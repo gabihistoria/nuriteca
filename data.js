@@ -3076,11 +3076,11 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-10",
+    "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-10",
     "parceiro": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://www.fundatec.org.br",
     "siteOficial": "https://www.fundatec.org.br",
     "fonteTipo": "secundaria",
     "categoria": "concursos",
@@ -3102,11 +3102,53 @@ window.SNAPSHOT = [
     "descricao": "Cadastro reserva em 52 cargos do maior grupo hospitalar 100% SUS do Sul, com contratação CLT e salários de R$ 2.010,60 a R$ 12.974,40. Há cargos de apoio, técnicos, administrativos, de educação, enfermagem e várias especialidades médicas. Banca Fundatec.",
     "abertura": "2026-11-05",
     "encerramento": "2026-12-04",
-    "taxa": "Informação não confirmada.",
-    "fonte": "https://folha.qconcursos.com/n/grupo-hospitalar-conceicao-abre-concurso-para-cadastro-de-reserva-em-porto-alegre-rs",
+    "taxa": "R$ 19,90 (fundamental), R$ 109,09 (técnico) ou R$ 146,46 (superior), boleto até 07/12/2026",
+    "fonte": "https://www.aprovaconcursos.com.br/noticias/?p=168715",
     "seo": {
       "titulo": "Concurso GHC 2026: edital, inscrições, vagas e salários",
-      "descricao": "Concurso GHC 2026 (Hospital Conceição, Porto Alegre): edital 03/2026 da Fundatec, 52 cargos, salários de R$ 2.010 a R$ 12.974 e inscrições até 4/12."
+      "descricao": "Concurso GHC 2026 (Hospital Conceição, Porto Alegre): edital 03/2026 da Fundatec, 52 cargos, salários de R$ 2.010 a R$ 12.974 e inscrições até 4/12.",
+      "intro": "O concurso GHC 2026 (edital 03/2026) está com inscrições abertas até 4 de dezembro pela Fundatec, com cadastro reserva em 52 cargos e salários de R$ 2.010,60 a R$ 12.974,40.",
+      "secoes": [
+        {
+          "titulo": "Concurso GHC 2026: o que é o edital 03/2026",
+          "texto": [
+            "O Grupo Hospitalar Conceição (GHC) é a rede de hospitais federais de Porto Alegre ligada ao Ministério da Saúde, com atendimento 100% pelo SUS. Fazem parte dela o Hospital Nossa Senhora da Conceição, o Hospital da Criança Conceição, o Hospital Cristo Redentor e o Hospital Fêmina.",
+            "O edital 03/2026 foi publicado no Diário Oficial da União em 5 de novembro de 2026 e é o terceiro concurso do GHC no ano. Ele forma cadastro reserva: os aprovados são chamados conforme as vagas surgem durante a validade do concurso, com contrato CLT."
+          ]
+        },
+        {
+          "titulo": "Vagas, cargos e salários do concurso GHC",
+          "texto": [
+            "São 52 cargos e especialidades de nível fundamental, técnico e superior, como administrador, analista de gestão hospitalar, analista sanitarista, biólogo/biomédico, técnico de enfermagem, técnico em prótese dentária, auxiliar e vigia.",
+            "Os salários do concurso GHC vão de R$ 2.010,60 a R$ 12.974,40, conforme o cargo e a jornada de 120, 150 ou 180 horas por mês, em regime de plantão ou de rotina."
+          ]
+        },
+        {
+          "titulo": "Inscrições, taxa e data da prova do concurso GHC",
+          "texto": [
+            "As inscrições do concurso GHC 2026 vão de 5 de novembro a 4 de dezembro de 2026, somente pelo site da Fundatec. A taxa é de R$ 19,90 para nível fundamental, R$ 109,09 para nível técnico e R$ 146,46 para nível superior, com boleto até 7 de dezembro.",
+            "A prova objetiva está prevista para 10 de janeiro de 2027. Confira no edital os conteúdos e as etapas de cada cargo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "p": "Até quando vão as inscrições do concurso GHC 2026?",
+          "r": "Até 4 de dezembro de 2026, pelo site da Fundatec. O boleto da taxa pode ser pago até 7 de dezembro."
+        },
+        {
+          "p": "O concurso GHC tem vagas imediatas?",
+          "r": "Não. O edital 03/2026 forma cadastro reserva em 52 cargos. Os aprovados são chamados conforme a necessidade do hospital, durante a validade do concurso."
+        },
+        {
+          "p": "Qual é o salário do concurso GHC?",
+          "r": "De R$ 2.010,60 a R$ 12.974,40, conforme o cargo e a jornada mensal."
+        },
+        {
+          "p": "Quando é a prova do concurso GHC 2026?",
+          "r": "A prova objetiva está prevista para 10 de janeiro de 2027."
+        }
+      ]
     }
   },
   {
@@ -4550,7 +4592,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": false,
-    "verificadoEm": "2026-11-11",
+    "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-11",
     "parceiro": false,
     "linkEdital": "",
@@ -4567,7 +4609,7 @@ window.SNAPSHOT = [
     "id": "cuiaba-fiscal-previsto-2026",
     "titulo": "Concurso para fiscal municipal de Cuiabá (previsto, 198 vagas)",
     "subtipo": "Concurso previsto",
-    "instituicao": "Prefeitura de Cuiabá",
+    "instituicao": "Prefeitura de Cuiabá – Secretaria Municipal de Ordem Pública (SORP)",
     "estado": "MT",
     "municipio": "Cuiabá",
     "area": "Fiscalização",
@@ -4577,10 +4619,47 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://focoenem.com.br/noticias/editais-de-10-de-novembro-de-2026-atualizacoes-e-prazos/",
+    "fonte": "https://folha.qconcursos.com/n/concurso-cuiaba-mt-edital-autorizado-2026",
     "seo": {
       "titulo": "Concurso fiscal Cuiabá: 198 vagas autorizadas",
-      "descricao": "Concurso fiscal municipal de Cuiabá autorizado em 9/11/2026, com 198 vagas previstas de nível superior. Banca e datas ainda não definidas. Acompanhe aqui."
+      "descricao": "Concurso fiscal municipal de Cuiabá autorizado em 9/11/2026, com 198 vagas previstas de nível superior. Banca e datas ainda não definidas. Acompanhe aqui.",
+      "intro": "O concurso fiscal Cuiabá foi autorizado pela Prefeitura com 198 vagas de fiscal municipal, de nível superior, para a Secretaria Municipal de Ordem Pública (SORP). O edital ainda não foi publicado.",
+      "secoes": [
+        {
+          "titulo": "Concurso fiscal Cuiabá: em que pé está",
+          "texto": [
+            "A autorização é o primeiro passo. Agora a Prefeitura de Cuiabá precisa formar a comissão que vai preparar o edital e escolher a banca organizadora. Só depois disso saem as datas de inscrição, a taxa, o salário e o conteúdo da prova.",
+            "Até 1º de dezembro de 2026, banca e cronograma ainda não tinham sido divulgados. A Nuriteca atualiza esta página assim que o edital sair."
+          ]
+        },
+        {
+          "titulo": "Não confunda com o concurso de auditor fiscal (ISS Cuiabá)",
+          "texto": [
+            "Quem pesquisa concurso fiscal Cuiabá também encontra o concurso de 2024 da Secretaria Municipal de Fazenda para auditor fiscal tributário (ISS), organizado pela FGV, com 12 vagas imediatas e salário inicial de R$ 21.980,47. Esse concurso já teve o resultado homologado.",
+            "O concurso autorizado agora é outro: são 198 vagas de fiscal municipal na Secretaria Municipal de Ordem Pública."
+          ]
+        },
+        {
+          "titulo": "Como se preparar enquanto o edital não sai",
+          "texto": [
+            "Concursos de fiscal municipal costumam cobrar língua portuguesa, direito administrativo, direito constitucional e legislação do município, como a Lei Orgânica e o código de posturas. Usar editais anteriores de fiscal de outras capitais ajuda a montar uma base de estudo, mas o conteúdo oficial só vale depois que o edital de Cuiabá for publicado."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "p": "O edital do concurso fiscal Cuiabá já saiu?",
+          "r": "Ainda não. Até 1º de dezembro de 2026, o concurso estava autorizado, mas sem banca e sem edital publicado."
+        },
+        {
+          "p": "Quantas vagas tem o concurso fiscal Cuiabá?",
+          "r": "A autorização prevê 198 vagas de fiscal municipal para a Secretaria Municipal de Ordem Pública (SORP)."
+        },
+        {
+          "p": "Qual escolaridade o concurso fiscal Cuiabá exige?",
+          "r": "Nível superior, segundo a autorização divulgada pela Prefeitura."
+        }
+      ]
     }
   },
   {
@@ -5288,7 +5367,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-12",
+    "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-12",
     "parceiro": false,
     "linkEdital": "",
@@ -5317,8 +5396,45 @@ window.SNAPSHOT = [
     "gratuidade": "Bolsa a combinar",
     "fonte": "https://clickpetroleoegas.com.br/24-meses-de-estagio-com-plano-de-saude-numa-empresa-de-navios-que-atendem-plataformas-de-petroleo-bram-offshore-abre-programa-de-estagio-com-inscricoes-ate-30-de-novembro-de-btl96-mhbb01/",
     "seo": {
-      "titulo": "Estágio Bram Offshore 2027: inscrições até 30/11",
-      "descricao": "Estágio Bram Offshore 2027 no Rio, São Gonçalo e Porto do Açu: Administração, Contábeis, Economia e Engenharias, com plano de saúde. Inscrições até 30/11."
+      "titulo": "Estágio e trainee offshore 2027: programa Bram Offshore",
+      "descricao": "Estágio Bram Offshore 2027 no Rio, São Gonçalo e Porto do Açu: Administração, Contábeis, Economia e Engenharias, com plano de saúde. Inscrições até 30/11.",
+      "intro": "O Programa de Estágio Bram Offshore 2027 é uma das portas de entrada no setor offshore para estudantes. Se você procura trainee offshore 2027, veja abaixo a diferença entre os dois programas e o que a Bram já divulgou.",
+      "secoes": [
+        {
+          "titulo": "Estágio ou trainee offshore: qual a diferença",
+          "texto": [
+            "O estágio é para quem ainda está na faculdade: aqui, a partir do 4º período. O trainee é para recém-formados, com contrato CLT e salário.",
+            "A Bram Offshore teve um Programa de Trainee 2026 de 18 meses para recém-formados, com três trilhas (Linha de Frente, Corporativo e Tech), trabalho dividido entre escritório e embarcações e inscrições até 30 de novembro de 2025. Até 1º de dezembro de 2026, a Nuriteca não encontrou anúncio de um trainee offshore 2027 da empresa."
+          ]
+        },
+        {
+          "titulo": "Como é o Programa de Estágio Bram Offshore 2027",
+          "texto": [
+            "O estágio dura até 24 meses, com 6 horas por dia, no Rio de Janeiro, em São Gonçalo e no Porto do Açu. Aceita estudantes de Administração, Ciências Contábeis, Economia e Engenharias a partir do 4º período.",
+            "Tem plano de saúde e visitas às embarcações. O valor da bolsa não foi divulgado. O processo seletivo tem testes de inglês e raciocínio lógico em dezembro, e o início está previsto para 15 de fevereiro de 2027."
+          ]
+        },
+        {
+          "titulo": "Sobre a Bram Offshore",
+          "texto": [
+            "A Bram Offshore é uma empresa brasileira de apoio marítimo à indústria de petróleo e gás e faz parte do Grupo Edison Chouest Offshore."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "p": "A Bram Offshore tem trainee 2027?",
+          "r": "Até 1º de dezembro de 2026, não encontramos anúncio. A edição anterior, o Trainee 2026, teve inscrições até 30 de novembro de 2025."
+        },
+        {
+          "p": "Quanto paga o estágio da Bram Offshore?",
+          "r": "A empresa não divulgou o valor da bolsa. O programa oferece plano de saúde."
+        },
+        {
+          "p": "O estágio offshore exige inglês?",
+          "r": "O processo seletivo do estágio Bram Offshore 2027 tem teste de inglês e de raciocínio lógico."
+        }
+      ]
     }
   },
   {
@@ -6376,7 +6492,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-19",
+    "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-19",
     "parceiro": false,
     "fonteTipo": "secundaria",
@@ -6406,7 +6522,44 @@ window.SNAPSHOT = [
     "fonte": "https://concursosnobrasil.com/concursos/sc/2026/11/13/sc-prefeitura-de-florianopolis-abre-nova-selecao-para-docentes/",
     "seo": {
       "titulo": "Processo seletivo Florianópolis 2027: professores",
-      "descricao": "Processo seletivo Florianópolis 2027 para professores temporários: salários de R$ 1.431 a R$ 6.493, prova prevista para 13/12. Inscrições encerradas em 26/11."
+      "descricao": "Processo seletivo Florianópolis 2027 para professores temporários: salários de R$ 1.431 a R$ 6.493, prova prevista para 13/12. Inscrições encerradas em 26/11.",
+      "intro": "Procurando concurso público em Florianópolis para 2027? A seleção aberta para 2027 na Prefeitura é este processo seletivo de professores e especialistas, para contratos temporários no ano letivo de 2027.",
+      "secoes": [
+        {
+          "titulo": "Tem concurso público em Florianópolis em 2027?",
+          "texto": [
+            "Este edital é um processo seletivo, não um concurso público efetivo. Os aprovados assinam contrato temporário para o ano letivo de 2027, sem estabilidade. O concurso público é o que dá cargo efetivo.",
+            "Até 1º de dezembro de 2026, a Nuriteca não encontrou edital de concurso público da Prefeitura de Florianópolis com inscrições previstas para 2027. O último concurso amplo da Prefeitura teve inscrições no início de 2026. Quando sair um novo, ele aparece na Nuriteca."
+          ]
+        },
+        {
+          "titulo": "Como funciona o processo seletivo de professores de Florianópolis 2027",
+          "texto": [
+            "O Edital nº 021/2026 da Secretaria Municipal de Educação forma cadastro de reserva de professores de várias disciplinas, professor auxiliar, intérprete educacional, administrador escolar, orientador e supervisor educacional para toda a rede municipal.",
+            "Os salários vão de R$ 1.431,10 a R$ 6.493,56, conforme a formação e a carga horária, de 10 a 40 horas. A seleção tem prova escrita, prevista para 13 de dezembro de 2026, nas áreas que não usam a Prova Nacional Docente, além de prova de títulos."
+          ]
+        },
+        {
+          "titulo": "Inscrições encerradas: o que acompanhar agora",
+          "texto": [
+            "As inscrições terminaram em 26 de novembro de 2026. Quem se inscreveu deve acompanhar no site da seleção o local de prova, o gabarito e a classificação, que define a ordem de chamada para os contratos de 2027."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "p": "Tem concurso público em Florianópolis em 2027?",
+          "r": "Até 1º de dezembro de 2026, não havia edital de concurso público da Prefeitura com inscrições previstas para 2027. A seleção aberta para 2027 é o processo seletivo de professores temporários (Edital 021/2026)."
+        },
+        {
+          "p": "O processo seletivo de Florianópolis 2027 dá estabilidade?",
+          "r": "Não. É contratação temporária para o ano letivo de 2027. Estabilidade só existe no cargo efetivo, aprovado em concurso público."
+        },
+        {
+          "p": "Quando é a prova do processo seletivo de Florianópolis?",
+          "r": "A prova escrita está prevista para 13 de dezembro de 2026, nas áreas que não usam a Prova Nacional Docente."
+        }
+      ]
     }
   },
   {

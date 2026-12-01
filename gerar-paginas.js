@@ -215,6 +215,7 @@ function itemJsonLd(o){
       provider: { "@type": "Organization", name: o.instituicao, ...(o.siteOficial || o.linkInscricao ? { sameAs: o.siteOficial || o.linkInscricao } : {}) },
       ...(/gratuit/i.test((o.gratuidade||"")+(o.taxa||"")) ? { isAccessibleForFree: true } : {}) });
   }
+  if (o.seo && o.seo.faq && o.seo.faq.length) graph.push({ "@type": "FAQPage", mainEntity: o.seo.faq.map(f => ({ "@type": "Question", name: f.p, acceptedAnswer: { "@type": "Answer", text: f.r } })) });
   const vaga = jobPostingLd(o, url);
   if (vaga) graph.push(vaga);
   return { "@context": "https://schema.org", "@graph": graph };
@@ -276,6 +277,7 @@ ${!isOpen(o) && rel.length ? `<div class="aviso"><p>Esta oportunidade já encerr
 <p class="intro">${esc(autoIntro(o))}</p>
 <h2>Sobre ${{concursos:"o concurso",cursos:"o curso",graduacao:"a graduação",pos:"a pós-graduação",stricto:"a seleção",bolsas:"a bolsa",descontos:"a oportunidade",intercambio:"o programa",carreira:"o programa"}[o.categoria] || "a oportunidade"}</h2>
 <p class="desc">${esc(o.descricao)}</p>${sobreExtra ? `<p>${esc(sobreExtra)}</p>` : ""}
+${(o.seo && o.seo.secoes || []).map(x => `<h2>${esc(x.titulo)}</h2>${[].concat(x.texto).map(t => `<p>${esc(t)}</p>`).join("")}`).join("")}
 ${sec("Quem pode participar", [["Requisitos", /^confira os requisitos completos no edital/i.test(o.prerequisitos||"") ? "" : o.prerequisitos], ["Escolaridade", o.escolaridade], ["Onde", ondeTxt(o)], ["Modalidade", o.modalidade]])}
 ${sec("Vagas, benefícios e certificado", [["Vagas", o.vagas], ["Área", /diversas/i.test(o.area||"") ? "" : o.area], ["Custo", o.gratuidade && !/^gratuito$/i.test(o.gratuidade) ? o.gratuidade : (/gratuit/i.test(o.gratuidade||"") ? "Gratuito" : "")], ["Certificado", o.certificacao && !/não se aplica/i.test(o.certificacao) ? o.certificacao : ""]])}
 ${sec("Datas e prazos", [["Abertura das inscrições", o.abertura ? fmtDate(o.abertura) : ""], ["Fim das inscrições", o.fluxoContinuo ? "Fluxo contínuo" : (o.encerramento ? fmtDate(o.encerramento) : "")], ["Situação", st.txt], ["Taxa de inscrição", o.taxa], ["Isenção da taxa", o.isencao && !/não se aplica/i.test(o.isencao) ? o.isencao : ""]])}
@@ -283,6 +285,7 @@ ${sec("Datas e prazos", [["Abertura das inscrições", o.abertura ? fmtDate(o.ab
 <ol class="steps">${howTo(o).map(x => `<li>${esc(x)}</li>`).join("")}</ol>
 <div class="btns">${btns}<a class="btn ghost" href="/#op-${esc(o.id)}">Salvar na Nuriteca</a></div>
 <p class="note">A inscrição é feita só no site oficial da instituição. Datas podem ser prorrogadas ou mudar: confira sempre o edital.${o.fonte ? ` Fonte da informação: <a href="${esc(o.fonte)}" rel="noopener nofollow" target="_blank">${esc(hostOf(o.fonte))}</a>${o.fonteTipo === "oficial" ? " (fonte oficial)" : ""}.` : ""}</p>
+${(o.seo && o.seo.faq || []).length ? `<h2>Perguntas frequentes</h2>${o.seo.faq.map(f => `<h3>${esc(f.p)}</h3><p>${esc(f.r)}</p>`).join("")}` : ""}
 <p class="upd">Última atualização: ${esc(fmtDate(o.verificadoEm || o.criadoEm || ""))}</p>
 ${rel.length ? `<h2>${isOpen(o) ? "Aproveite e veja também" : "Outras oportunidades abertas"}</h2><ul class="list">${rel.map(listItem).join("")}</ul>` : ""}
 ${guias.length ? `<h2>Leia também</h2><ul class="list">${guias.map(g => `<li><a href="/guias/${g.slug}/"><strong>${esc(g.titulo)}</strong><span>Guia da Nuriteca</span></a></li>`).join("")}</ul>` : ""}
