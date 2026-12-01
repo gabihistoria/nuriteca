@@ -76,6 +76,7 @@ dt,dd{padding:11px 0;border-bottom:1px solid var(--line);margin:0}dt{font-weight
 .list li a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 18px;text-decoration:none;color:var(--ink)}
 .list li a:hover{border-color:var(--coral)}.list strong{display:block;font-family:Fraunces,serif;font-size:20px;line-height:1.25}
 .list span{font-size:14px;color:var(--muted)}
+.aviso{background:#FCEBE6;border:1px solid #F2C3B6;border-radius:18px;padding:16px 18px;margin:0 0 18px}.aviso p{margin:0 0 10px;font-weight:600}.aviso .list strong{font-size:17px}
 .cats{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}.cats a{font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--surface)}
 .guia h2{margin-top:38px}.guia ul{padding-left:22px}.guia li{margin:6px 0}.guia p,.guia li{font-size:17.5px}.exemplo{background:#F4EFE9;border-left:4px solid #B9583C;border-radius:8px;padding:12px 16px;font-style:italic}.aviso{background:#FBEDE3;border:1px solid #F1D3C2;border-radius:16px;padding:14px 18px;font-size:16px!important}.fontes{font-size:14px;color:var(--muted)}.guia table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}.guia th,.guia td{border:1px solid #E6DED5;padding:8px 10px;text-align:left;vertical-align:top}.guia th{background:#F4EFE9}.fontes li{font-size:14px!important}
 .intro{font-size:19px;line-height:1.55}.steps{padding-left:22px}.steps li{margin:8px 0;font-size:17px}.upd{font-size:14px;color:var(--muted);margin-top:18px}h3{font-family:Fraunces,serif;font-size:21px;margin:26px 0 8px}
@@ -236,10 +237,15 @@ function jobPostingLd(o, url){
       ...(o.siteOficial && !/ciadeestagios|academiadouniversitario|gupy|99jobs|eureca|vagas\.com|instagram|linkedin|ciee|nube/i.test(o.siteOficial) ? { sameAs: o.siteOficial } : {}) },
     jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", ...(cidade ? { addressLocality: cidade } : {}), ...(uf ? { addressRegion: uf } : {}), addressCountry: "BR" } } };
 }
-function related(o){
-  const same = DATA.filter(x => x.categoria === o.categoria && x.id !== o.id && isOpen(x));
+function related(o, n = 6){
+  // Abertas da mesma categoria primeiro; se faltar, completa com abertas de outras categorias do mesmo estado ou área.
+  const abertas = DATA.filter(x => x.id !== o.id && isOpen(x));
+  const fim = x => parseDate(x.encerramento, true) || Infinity;
   const score = x => (x.estado === o.estado ? 2 : 0) + (x.area && x.area === o.area ? 1 : 0) + (x.estado === "Nacional" ? 0.5 : 0);
-  return same.sort((a,b) => score(b) - score(a)).slice(0, 5);
+  const ord = (a,b) => score(b) - score(a) || fim(a) - fim(b);
+  const same = abertas.filter(x => x.categoria === o.categoria).sort(ord);
+  const outras = abertas.filter(x => x.categoria !== o.categoria && score(x) >= 1).sort(ord);
+  return same.concat(outras).slice(0, n);
 }
 function guidesFor(o){
   const txt = [o.titulo, o.descricao, o.area, o.subtipo].join(" ");
@@ -266,6 +272,7 @@ function itemPage(o){
 <h1>${esc((o.seo && o.seo.h1) || o.titulo)}</h1>
 <p class="meta">${esc([o.instituicao, o.subtipo].filter(Boolean).join(" · "))}</p>
 <span class="status ${st.cls}">${esc(st.txt)}</span>
+${!isOpen(o) && rel.length ? `<div class="aviso"><p>Esta oportunidade já encerrou. Veja estas, que estão com inscrições abertas:</p><ul class="list">${rel.slice(0,3).map(listItem).join("")}</ul></div>` : ""}
 <p class="intro">${esc(autoIntro(o))}</p>
 <h2>Sobre ${{concursos:"o concurso",cursos:"o curso",graduacao:"a graduação",pos:"a pós-graduação",stricto:"a seleção",bolsas:"a bolsa",descontos:"a oportunidade",intercambio:"o programa",carreira:"o programa"}[o.categoria] || "a oportunidade"}</h2>
 <p class="desc">${esc(o.descricao)}</p>${sobreExtra ? `<p>${esc(sobreExtra)}</p>` : ""}
@@ -277,8 +284,8 @@ ${sec("Datas e prazos", [["Abertura das inscrições", o.abertura ? fmtDate(o.ab
 <div class="btns">${btns}<a class="btn ghost" href="/#op-${esc(o.id)}">Salvar na Nuriteca</a></div>
 <p class="note">A inscrição é feita só no site oficial da instituição. Datas podem ser prorrogadas ou mudar: confira sempre o edital.${o.fonte ? ` Fonte da informação: <a href="${esc(o.fonte)}" rel="noopener nofollow" target="_blank">${esc(hostOf(o.fonte))}</a>${o.fonteTipo === "oficial" ? " (fonte oficial)" : ""}.` : ""}</p>
 <p class="upd">Última atualização: ${esc(fmtDate(o.verificadoEm || o.criadoEm || ""))}</p>
+${rel.length ? `<h2>${isOpen(o) ? "Aproveite e veja também" : "Outras oportunidades abertas"}</h2><ul class="list">${rel.map(listItem).join("")}</ul>` : ""}
 ${guias.length ? `<h2>Leia também</h2><ul class="list">${guias.map(g => `<li><a href="/guias/${g.slug}/"><strong>${esc(g.titulo)}</strong><span>Guia da Nuriteca</span></a></li>`).join("")}</ul>` : ""}
-${rel.length ? `<h2>Oportunidades relacionadas</h2><ul class="list">${rel.map(listItem).join("")}</ul>` : ""}
 <p style="margin-top:22px"><a href="/${c.slug}/">Ver todas em ${esc(c.nome.toLowerCase())} →</a>${o.estado && o.estado !== "Nacional" && ESTADOS[o.estado] ? ` · <a href="/estados/${slugify(ESTADOS[o.estado])}/">Oportunidades em ${esc(ESTADOS[o.estado])} →</a>` : ""}</p>`;
   return page({ title: seoTitle(o), desc: seoDesc(o), url: itemUrl(o), body, ogType: "article", noindex: closedLong(o), jsonld: itemJsonLd(o), modified: o.verificadoEm || "" });
 }
