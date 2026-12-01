@@ -306,7 +306,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.pebsp.com/6-editais-de-especializacao-ead-em-universidades-e-institutos-federais/",
     "fonteTipo": "secundaria",
     "verificado": true,
-    "verificadoEm": "2026-11-08",
+    "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-06",
     "redirects": [
       "/pos-graduacao/ifsuldeminas-especializacoes-ead-2027/"
@@ -989,7 +989,7 @@ window.SNAPSHOT = [
     "fonte": "https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/D70610824B6BDD9266B820E9F9E5A3527D9125712B300C4F3A4A49DB948553E2.html",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-11-25",
+    "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-06",
     "seo": {
       "titulo": "Concurso Polícia Civil PE 2026: vagas, salários e inscrições"
@@ -5464,7 +5464,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-12",
+    "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-12",
     "parceiro": false,
     "linkEdital": "",
@@ -5483,7 +5483,7 @@ window.SNAPSHOT = [
     "modalidade": "EAD",
     "vagas": "Informação não confirmada",
     "escolaridade": "Livre",
-    "descricao": "47 cursos gratuitos, 100% online e sem tutor, com carga de 20 a 60 horas e certificado, de modelagem 3D a desenvolvimento de jogos. Dá para escolher mais de um. Atenção: as atividades precisam ser concluídas até 17 de dezembro.",
+    "descricao": "47 cursos gratuitos, 100% online e sem tutor, com carga de 20 a 60 horas e certificado, de modelagem 3D a desenvolvimento de jogos. Dá para escolher mais de um. Atenção: as atividades precisam ser concluídas até 17 de dezembro. Atenção: é preciso concluir o curso até 17/12/2026; quem não terminar até lá perde o direito ao certificado.",
     "prerequisitos": "Cadastro na plataforma de Cursos Livres do IFMS.",
     "documentos": "Nome, CPF e e-mail no cadastro.",
     "encerramento": "2026-12-05",
@@ -6588,7 +6588,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-19",
+    "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-19",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -6961,7 +6961,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-23",
+    "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-23",
     "subtipo": "Doutorado acadêmico",
     "instituicao": "Universidade Federal do Rio Grande do Sul (UFRGS) – PPGMAp",
@@ -10074,7 +10074,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-27",
+    "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-27",
     "parceiro": false,
     "id": "tjsp-escrevente-2026",
@@ -11855,6 +11855,77 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "10 cursos grátis do IFRJ online com certificado",
       "descricao": "IFRJ oferece 10 cursos livres gratuitos e on-line com certificado, de educação inclusiva a videoaula e educação financeira. Inscrições até 11/12."
+    }
+  },
+  {
+    "fluxoContinuo": false,
+    "verificado": true,
+    "verificadoEm": "2026-12-01",
+    "criadoEm": "2026-12-01",
+    "parceiro": false,
+    "id": "tjsp-oficial-de-justica-2026",
+    "titulo": "Concurso TJSP 2026 para Oficial de Justiça (132 vagas)",
+    "categoria": "concursos",
+    "subtipo": "Concurso público",
+    "instituicao": "Tribunal de Justiça de São Paulo (TJSP), banca Vunesp",
+    "estado": "SP",
+    "municipio": "Capital e circunscrições judiciárias do estado",
+    "area": "Judiciário",
+    "modalidade": "Presencial (prova)",
+    "vagas": "132 + cadastro de reserva",
+    "escolaridade": "Ensino superior",
+    "descricao": "Edital 01/2026 do Tribunal de Justiça de São Paulo para Oficial de Justiça, com 132 vagas imediatas e cadastro de reserva. Remuneração de R$ 9.856,95, mais auxílios, e jornada de 40 horas. A prova objetiva e discursiva está prevista para 14 de março de 2027.",
+    "prerequisitos": "Nível superior. Demais requisitos no edital.",
+    "documentos": "Inscrição pela internet no site da Vunesp; documentos exigidos na posse conforme o edital.",
+    "abertura": "2026-10-28T10:00",
+    "encerramento": "2026-12-10T23:59",
+    "taxa": "R$ 96,00 (pagamento até 11/12/2026)",
+    "gratuidade": "Pago",
+    "isencao": "O prazo para pedir redução da taxa já terminou (28 a 30/10/2026).",
+    "certificacao": "Não se aplica.",
+    "linkEdital": "",
+    "linkInscricao": "https://www.vunesp.com.br",
+    "siteOficial": "https://www.tjsp.jus.br",
+    "fonte": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-tj-sp-publicado",
+    "fonteTipo": "secundaria",
+    "seo": {
+      "titulo": "Concurso TJSP Oficial de Justiça 2026: 132 vagas, R$ 9,8 mil",
+      "intro": "O TJSP está com inscrições abertas até 10 de dezembro para Oficial de Justiça, cargo de nível superior com 132 vagas imediatas e remuneração de R$ 9.856,95."
+    }
+  },
+  {
+    "fluxoContinuo": false,
+    "verificado": true,
+    "verificadoEm": "2026-12-01",
+    "criadoEm": "2026-12-01",
+    "parceiro": false,
+    "id": "banestes-banescor-concurso-2027",
+    "titulo": "Concurso Banestes e Banescor 2027 (645 vagas em cadastro de reserva)",
+    "categoria": "concursos",
+    "subtipo": "Concurso de banco público",
+    "instituicao": "Banco do Estado do Espírito Santo (Banestes) e Banestes Corretora (Banescor), banca FCC",
+    "estado": "ES",
+    "municipio": "Vitória",
+    "area": "Bancária",
+    "modalidade": "Presencial (prova)",
+    "vagas": "645 em cadastro de reserva (625 Banestes + 20 Banescor)",
+    "escolaridade": "Superior (Banestes) e médio (Banescor)",
+    "descricao": "Dois novos editais: 625 vagas em cadastro de reserva para cargos de nível superior do Banestes, como analista econômico-financeiro e assistente social, e 20 para assistente securitário (nível médio) na Banescor. Salários de R$ 4.444,43 a R$ 6.393,38, com lotação em Vitória. Prova objetiva prevista para 21/02/2027.",
+    "prerequisitos": "Formação exigida para cada cargo, conforme o edital.",
+    "documentos": "Inscrição pela internet no site da Fundação Carlos Chagas.",
+    "abertura": "2026-11-12T10:00",
+    "encerramento": "2026-12-11T23:59",
+    "taxa": "R$ 87,00 (Banestes) ou R$ 67,00 (Banescor), boleto até 14/12/2026",
+    "gratuidade": "Pago",
+    "isencao": "Pedidos de isenção encerrados em 14/11/2026.",
+    "certificacao": "Não se aplica (concurso público)",
+    "linkEdital": "",
+    "linkInscricao": "https://www.concursosfcc.com.br",
+    "siteOficial": "https://www.banestes.com.br",
+    "fonte": "https://www.es.gov.br/banestes-e-banescor-lancam-novos-editais-de-concurso-publico-com-645-vagas-para-cadastro-de-reserva",
+    "fonteTipo": "oficial",
+    "seo": {
+      "titulo": "Concurso Banestes 2027: 645 vagas e inscrições até 11/12"
     }
   }
 ];
