@@ -315,7 +315,6 @@ function catPage(key){
 <h1>${esc(c.titulo)}</h1>
 ${c.intro || ""}<p class="meta">Lista conferida pela Nuriteca, com link para o site oficial de cada oportunidade. Atualizada em ${fmtDate(new Date(NOW.getTime()-3*3600e3).toISOString().slice(0,10))}.</p>
 ${abertas.length ? `<ul class="list">${abertas.map(listItem).join("")}</ul>` : `<p class="note">Nenhuma oportunidade aberta nesta categoria agora. Volte em breve ou siga a <a href="https://www.instagram.com/nuriteca/">@nuriteca</a>.</p>`}
-${fechadas.length ? `<h2>Encerradas recentemente</h2><ul class="list">${fechadas.map(listItem).join("")}</ul>` : ""}
 ${(() => { const gs = GUIAS.filter(g => guideCats(g).has(key)); return gs.length ? `<h2>Guias sobre ${esc(c.nome.toLowerCase())}</h2><ul class="list">${gs.map(g => `<li><a href="/guias/${g.slug}/"><strong>${esc(g.titulo)}</strong><span>${esc(cut(g.descricao, 120))}</span></a></li>`).join("")}</ul>` : ""; })()}
 <div class="btns"><a class="btn" href="/">Buscar no site da Nuriteca</a></div>`;
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: c.titulo, url: SITE + url, inLanguage: "pt-BR",

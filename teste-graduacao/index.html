@@ -421,9 +421,9 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612031359"></script>
-<script defer src="/popup.js?v=202612031359"></script>
-<script src="/banners.js?v=202612031359"></script>
+<script src="/data.js?v=202612031401"></script>
+<script defer src="/popup.js?v=202612031401"></script>
+<script src="/banners.js?v=202612031401"></script>
 <script src="/curriculo.js"></script>
 <script src="/testes.js"></script>
 <script>
@@ -578,12 +578,12 @@ function scoreItem(o, pq){
 
 /* ---------- filtros ---------- */
 let F = Object.assign({q:"",categoria:"",estado:"",municipio:"",instituicao:"",area:"",escolaridade:"",modalidade:"",gratuidade:"",certificacao:"",abertas:false,ate:"",ordem:"relevancia",pagina:1}, store.get("filtros",{}), {pagina:1});
-function uniq(field){ return [...new Set(DATA.map(o=>o[field]).filter(v=>v && v!==UNCONF))].sort((a,b)=>a.localeCompare(b,"pt")); }
+function uniq(field){ return [...new Set(DATA.filter(o=>statusOf(o)!=="encerrada").map(o=>o[field]).filter(v=>v && v!==UNCONF))].sort((a,b)=>a.localeCompare(b,"pt")); }
 function modalidadeMatch(o,m){ const mm = norm(o.modalidade); if(m==="EAD") return mm.includes("ead")||mm.includes("online"); if(m==="Presencial") return mm.includes("presencial") && !mm.includes("semi"); if(m==="Semipresencial") return mm.includes("semi"); return true; }
 function certKind(o){ const c=norm(o.certificacao); if(c.includes("diploma")) return "Diploma"; if(c.includes("especializacao")) return "Certificado de especialização"; if(c.includes("certificado")) return "Certificado gratuito"; return "Não se aplica"; }
 function applyFilters(){
   const pq = parseQuery(F.q);
-  let list = DATA.map(o=>({o, s: F.q ? scoreItem(o,pq) : 0})).filter(x=>x.s>=0);
+  let list = DATA.filter(o=>statusOf(o)!=="encerrada").map(o=>({o, s: F.q ? scoreItem(o,pq) : 0})).filter(x=>x.s>=0);
   list = list.filter(({o})=>{
     if(F.categoria && o.categoria!==F.categoria) return false;
     if(F.estado && o.estado!==F.estado) return false;
@@ -854,7 +854,7 @@ let calMode = "mes";
 function events(){
   const ev = [];
   for(const o of DATA){
-    if(o.fluxoContinuo) continue;
+    if(o.fluxoContinuo || statusOf(o)==="encerrada") continue;
     const en = parseDate(o.encerramento,true), ab = parseDate(o.abertura,false);
     if(en) ev.push({o, d:en, tipo:"fim"});
     if(ab && statusOf(o)==="embreve") ev.push({o, d:ab, tipo:"inicio"});
