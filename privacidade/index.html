@@ -18,6 +18,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
 /* Ideia: fachada de arcos. Cada oportunidade é uma janela em arco, colorida como aquarela. */
+.carregando{min-height:75vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--muted);font-size:15px}
+.carregando .spin{width:30px;height:30px;border-radius:50%;border:3px solid color-mix(in srgb,var(--muted) 25%,transparent);border-top-color:var(--coral,#E8735F);animation:gira .8s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
 :root{
   --bg:#FBF4EC;          /* areia clara */
   --surface:#FFFBF6;
@@ -407,7 +410,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   </div>
 </header>
 
-<main id="app" tabindex="-1"></main>
+<main id="app" tabindex="-1"><div class="carregando" role="status"><span class="spin" aria-hidden="true"></span>Carregando oportunidades…</div></main>
 
 <footer>
   <div class="wrap">
@@ -421,9 +424,9 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612031359"></script>
-<script defer src="/popup.js?v=202612031359"></script>
-<script src="/banners.js?v=202612031359"></script>
+<script src="/data.js?v=202612031405"></script>
+<script defer src="/popup.js?v=202612031405"></script>
+<script src="/banners.js?v=202612031405"></script>
 <script src="/curriculo.js"></script>
 <script src="/testes.js"></script>
 <script>
