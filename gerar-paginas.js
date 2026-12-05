@@ -220,12 +220,31 @@ function itemJsonLd(o){
   if (vaga) graph.push(vaga);
   return { "@context": "https://schema.org", "@graph": graph };
 }
-// Vagas do Google (JobPosting): só programas de estágio, trainee e jovem aprendiz com prazo definido e ainda abertos.
-// Concursos ficam de fora: uma página costuma reunir vários cargos, e o Google pede uma vaga por página.
+// Vagas do Google (JobPosting): programas de estágio, trainee e jovem aprendiz com prazo definido e ainda abertos,
+// e, desde 04/12/2026, concursos e seletivos de cargo único (uma área e um nível de escolaridade), com número de vagas
+// e salário informados. Concursos com vários cargos ficam de fora: o Google pede uma vaga por página.
+function concursoCargoUnico(o){
+  if (o.categoria !== "concursos") return false;
+  const vagas = o.vagas || "";
+  if (!/^\s*\d/.test(vagas) || /^\s*[\d.]+\s*(vagas\s*)?em cadastro/i.test(vagas)) return false;
+  if (!/R\$\s?[\d.]+/.test([o.descricao, o.gratuidade, o.vagas].join(" "))) return false;
+  return !/divers|vári|conforme|todos os n|,|\be\b/i.test([o.area, o.escolaridade].join(" | ").replace(/Ensino /gi, ""));
+}
+function salarioLd(o){
+  const num = t => Number(t.replace(/\./g, "").replace(",", "."));
+  const m = [o.descricao, o.gratuidade].join(" ").match(/R\$\s?([\d.]+(?:,\d{2})?)(?:\s*(?:a|até)\s*R\$\s?([\d.]+(?:,\d{2})?))?/);
+  if (!m) return null;
+  const min = num(m[1]), max = m[2] ? num(m[2]) : null;
+  if (!(min >= 500)) return null; // valores por hora ou por aula: melhor não informar do que informar errado
+  return { "@type": "MonetaryAmount", currency: "BRL", value: { "@type": "QuantitativeValue", ...(max && max > min ? { minValue: min, maxValue: max } : { value: min }), unitText: "MONTH" } };
+}
 const SIGLAS_UF = "AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split(" ");
 function jobPostingLd(o, url){
-  if (o.categoria !== "carreira" || o.fluxoContinuo || !o.encerramento || !isOpen(o)) return null;
-  const tipo = /trainee/i.test(o.subtipo||"") ? ["FULL_TIME"] : /aprendiz/i.test(o.subtipo||"") ? ["PART_TIME"] : ["INTERN"];
+  const concurso = concursoCargoUnico(o);
+  if ((o.categoria !== "carreira" && !concurso) || o.fluxoContinuo || !o.encerramento || !isOpen(o)) return null;
+  const tipo = concurso ? (/seletiv|tempor|designa/i.test((o.subtipo||"") + " " + o.titulo) ? ["TEMPORARY"] : ["FULL_TIME"])
+    : /trainee/i.test(o.subtipo||"") ? ["FULL_TIME"] : /aprendiz/i.test(o.subtipo||"") ? ["PART_TIME"] : ["INTERN"];
+  const salario = concurso ? salarioLd(o) : null;
   const fim = o.encerramento.length === 10 ? `${o.encerramento}T23:59:00-03:00` : `${o.encerramento}:00-03:00`;
   const inicio = (o.abertura || o.criadoEm || o.verificadoEm || "").slice(0, 10);
   const uf = SIGLAS_UF.includes(o.estado) ? o.estado : "";
@@ -233,7 +252,7 @@ function jobPostingLd(o, url){
   const descr = [o.descricao, ok(o.prerequisitos) && `Requisitos: ${o.prerequisitos}`, ok(o.gratuidade) && `Remuneração e benefícios: ${o.gratuidade}`,
     ok(o.modalidade) && `Modalidade: ${o.modalidade}`].filter(Boolean).map(t => `<p>${esc(t)}</p>`).join("");
   return { "@type": "JobPosting", title: o.titulo.replace(/\s*\([^)]*\)\s*$/, ""), description: descr, url,
-    ...(inicio ? { datePosted: inicio } : {}), validThrough: fim, employmentType: tipo, directApply: false,
+    ...(inicio ? { datePosted: inicio } : {}), validThrough: fim, employmentType: tipo, directApply: false, ...(salario ? { baseSalary: salario } : {}),
     hiringOrganization: { "@type": "Organization", name: String(o.instituicao).split(" · ")[0].replace(/\s*\([a-zà-ú][^)]*\)\s*$/, ""),
       ...(o.siteOficial && !/ciadeestagios|academiadouniversitario|gupy|99jobs|eureca|vagas\.com|instagram|linkedin|ciee|nube/i.test(o.siteOficial) ? { sameAs: o.siteOficial } : {}) },
     jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", ...(cidade ? { addressLocality: cidade } : {}), ...(uf ? { addressRegion: uf } : {}), addressCountry: "BR" } } };
