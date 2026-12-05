@@ -13884,5 +13884,40 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Água Doce do Norte ES: seleção de professores DT 2027"
     }
+  },
+  {
+    "id": "working-holiday-japao-ferias-trabalho",
+    "titulo": "Visto de férias-trabalho (Working Holiday) no Japão para brasileiros",
+    "categoria": "intercambio",
+    "subtipo": "Visto de férias-trabalho",
+    "instituicao": "Governo do Japão (acordo Brasil–Japão)",
+    "estado": "Nacional",
+    "municipio": "Exterior",
+    "area": "Intercâmbio cultural e trabalho temporário",
+    "modalidade": "Presencial (no exterior)",
+    "vagas": "Cota anual definida pelo governo japonês",
+    "escolaridade": "Não exigida",
+    "descricao": "Programa novo, em vigor desde 01/12/2026, que permite a brasileiros de 18 a 30 anos passar até um ano no Japão e trabalhar para complementar os gastos da viagem. O objetivo principal precisa ser conhecer o país: não é visto de trabalho nem promessa de emprego. O visto é gratuito e o pedido é feito só na Embaixada, nos consulados ou nos escritórios consulares do Japão no Brasil. Desconfie de quem cobrar por \"vaga garantida\". Não falar japonês não é, sozinho, motivo para recusa.",
+    "prerequisitos": "Ter de 18 a 30 anos, ser brasileiro e morar no Brasil na hora do pedido, ter boa saúde, não ter antecedentes criminais e nunca ter recebido esse visto antes.",
+    "documentos": "Seguro de saúde, comprovação de recursos para o início da estadia, passagem de volta (ou dinheiro para comprá-la) e certidão de antecedentes criminais, conforme orientação do consulado.",
+    "abertura": "2026-12-01",
+    "encerramento": "",
+    "fluxoContinuo": true,
+    "taxa": "Gratuita",
+    "gratuidade": "Visto gratuito",
+    "isencao": "Não se aplica.",
+    "certificacao": "Não se aplica",
+    "linkEdital": "",
+    "linkInscricao": "",
+    "siteOficial": "https://www.br.emb-japan.go.jp",
+    "fonte": "https://atlaspublico.com.br/noticias/brasil-e-japao-criam-programa-de-visto-ferias-trabalho-a-75946",
+    "fonteTipo": "secundaria",
+    "verificado": true,
+    "verificadoEm": "2026-12-04",
+    "criadoEm": "2026-12-04",
+    "parceiro": false,
+    "seo": {
+      "titulo": "Working Holiday Japão: visto gratuito para brasileiros de 18 a 30 anos"
+    }
   }
 ];
