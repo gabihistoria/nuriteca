@@ -445,7 +445,7 @@ window.SNAPSHOT = [
     "fonte": "https://aprendamais.mec.gov.br/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-11-06",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-06",
     "seo": {
       "titulo": "Aprenda Mais MEC: cursos online gratuitos com certificado"
@@ -479,7 +479,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.diariodepernambuco.com.br/brasil/2026/10/11726760-mec-libera-novas-formacoes-online-para-professores.html",
     "fonteTipo": "secundaria",
     "verificado": true,
-    "verificadoEm": "2026-11-06",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-06",
     "seo": {
       "titulo": "AVAMEC: cursos gratuitos para professores com certificado do MEC"
@@ -513,7 +513,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.escolavirtual.gov.br/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-11-06",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-06",
     "seo": {
       "titulo": "Escola Virtual.Gov (Enap): cursos gratuitos online com certificado"
@@ -2754,7 +2754,7 @@ window.SNAPSHOT = [
     "fonte": "https://estude.ifrs.edu.br/inscricoes-abertas/cursos-ead-2025-plataforma-aprenda/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-11-09",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-09",
     "seo": {
       "titulo": "Curso gratuito de inglês online com certificado (IFRS)"
@@ -2819,10 +2819,10 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://moodle.ifrj.edu.br/",
     "siteOficial": "",
-    "fonte": "https://www.f5cariri.com.br/2026/09/instituto-federal-oferece-cursos-ead.html",
-    "fonteTipo": "secundaria",
+    "fonte": "https://moodle.ifrj.edu.br/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-11-09",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-09",
     "seo": {
       "titulo": "Curso gratuito de leitura em inglês online com certificado (IFRJ)"
@@ -3996,7 +3996,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-10",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-10",
     "parceiro": false,
     "linkEdital": "",
@@ -4066,7 +4066,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-10",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-10",
     "parceiro": false,
     "linkEdital": "",
@@ -4137,7 +4137,7 @@ window.SNAPSHOT = [
     "categoria": "cursos",
     "fluxoContinuo": true,
     "verificado": true,
-    "verificadoEm": "2026-11-10",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-10",
     "parceiro": false,
     "linkEdital": "",
@@ -4243,13 +4243,13 @@ window.SNAPSHOT = [
     "categoria": "cursos",
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-10",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-10",
     "parceiro": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "https://www.unasus.gov.br",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://www.unasus.gov.br/cursos/curso/46701",
+    "siteOficial": "https://www.unasus.gov.br/cursos/curso/46702",
+    "fonteTipo": "oficial",
     "estado": "Nacional",
     "municipio": "Online",
     "modalidade": "EAD",
@@ -4269,7 +4269,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Nenhum.",
     "encerramento": "2027-03-21",
     "certificacao": "Certificado digital gratuito (100 horas)",
-    "fonte": "https://www.correio24horas.com.br/economia/fiocruz-abre-33-mil-vagas-em-cursos-gratuitos-na-area-da-saude-para-estudar-em-casa-e-receber-certificado-1126",
+    "fonte": "https://www.unasus.gov.br/cursos/curso/46701",
     "seo": {
       "titulo": "Cursos gratuitos Fiocruz UNA-SUS 2026: 100 horas e certificado"
     }
@@ -4278,7 +4278,7 @@ window.SNAPSHOT = [
     "categoria": "cursos",
     "fluxoContinuo": true,
     "verificado": true,
-    "verificadoEm": "2026-11-10",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-10",
     "parceiro": false,
     "linkEdital": "",
@@ -4840,7 +4840,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-11",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-11",
     "parceiro": false,
     "linkEdital": "",
@@ -4875,7 +4875,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-11",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-11",
     "parceiro": false,
     "linkEdital": "",
@@ -7986,7 +7986,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-20",
+    "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-20",
     "parceiro": false,
     "id": "estagio-grupo-fleury-2027",
