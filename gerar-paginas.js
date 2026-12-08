@@ -89,12 +89,12 @@ const FOOTER = `<footer><div class="wrap"><p><strong>Navegue por categoria</stro
 <p style="margin-top:22px">A Nuriteca reúne oportunidades gratuitas e leva você ao site oficial. Aqui não há inscrição nem cobrança. Confira sempre o edital.</p>
 <p><a href="/">Página inicial</a> · <a href="https://www.instagram.com/nuriteca/" rel="noopener">@nuriteca no Instagram</a> · <a href="/contato/">Fale conosco</a> · <a href="/sobre/">Sobre</a> · <a href="/termos/">Termos de uso</a> · <a href="/privacidade/">Privacidade</a></p></div></footer>`;
 
-function page({title, desc, url, body, ogType="website", noindex=false, jsonld=null, modified=""}){
+function page({title, desc, url, body, ogType="website", noindex=false, jsonld=null, modified="", lang="pt-BR", locale="pt_BR"}){
   const ld = jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g,"\\u003c")}</script>` : "";
   return `<!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="google-adsense-account" content="ca-pub-9947070003952894"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9947070003952894" crossorigin="anonymous"></script><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="${lang}"><head><meta charset="utf-8"><meta name="google-adsense-account" content="ca-pub-9947070003952894"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9947070003952894" crossorigin="anonymous"></script><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE}${url}">${noindex ? `<meta name="robots" content="noindex,follow">` : `<meta name="robots" content="index,follow,max-image-preview:large">`}${modified ? `<meta property="article:modified_time" content="${esc(modified)}">` : ""}${ld}
-<meta property="og:type" content="${ogType}"><meta property="og:site_name" content="Nuriteca"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:image" content="${SITE}/icon-512.png"><meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="${ogType}"><meta property="og:site_name" content="Nuriteca"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:image" content="${SITE}/icon-512.png"><meta property="og:locale" content="${locale}">
 <meta name="theme-color" content="#FBF4EC">${ICON}${FONTS}<style>${CSS}</style></head>
 <body><header><div class="wrap">${LOGO}<a class="back" href="/">Ver todas →</a></div></header>
 <main class="wrap">${body}</main>${FOOTER}${BEACON}<script defer src="/popup.js?v=${POPUP_V}"></script></body></html>`;
@@ -375,19 +375,25 @@ function guiaPage(g){
     abertos = `<h2>${esc(a.titulo)}</h2>${items.length ? `<ul class="list">${items.map(listItem).join("")}</ul>` : `<p class="note">Nenhum aberto neste momento. Esta lista se atualiza sozinha quando a Nuriteca confere um novo edital.</p>`}${a.categoria ? `<p><a href="/${CATS[a.categoria].slug}/">Ver todos em ${esc(CATS[a.categoria].nome.toLowerCase())} →</a></p>` : ""}`;
   }
   const fontes = (g.fontes||[]).length ? `<h2>Fontes</h2><ul class="fontes">${g.fontes.map(([t,u]) => `<li><a href="${esc(u)}" rel="noopener nofollow" target="_blank">${esc(t)}</a></li>`).join("")}</ul>` : "";
-  const body = `<nav class="crumbs"><a href="/">Início</a> › <a href="/guias/">Guias</a></nav>
+  const lang = g.lang || "pt-BR", en = /^en/.test(lang);
+  const fontesEn = en && (g.fontes||[]).length ? fontes.replace("<h2>Fontes</h2>", "<h2>Sources</h2>") : fontes;
+  const body = en ? `<nav class="crumbs"><a href="/">Nuriteca</a> › <a href="/guias/">Guides</a></nav>
+<div class="arch" style="background:linear-gradient(180deg,#D9A441cc,#B9583C)"></div>
+<h1>${esc(g.titulo)}</h1><p class="meta">Nuriteca guide · Updated on ${g.atualizado.split("-").reverse().join("/")}</p>
+<article class="guia">${g.html}</article>${fontesEn}` : `<nav class="crumbs"><a href="/">Início</a> › <a href="/guias/">Guias</a></nav>
 <div class="arch" style="background:linear-gradient(180deg,#D9A441cc,#B9583C)"></div>
 <h1>${esc(g.titulo)}</h1><p class="meta">Guia da Nuriteca · Atualizado em ${fmtDate(g.atualizado)}</p>
 <article class="guia">${g.html}</article>${abertos}${fontes}${relGuias(g)}`;
   const ld = { "@context": "https://schema.org", "@graph": [
-    { "@type": "Article", headline: g.titulo, description: g.descricao, inLanguage: "pt-BR", datePublished: g.publicado || g.atualizado, dateModified: g.atualizado, mainEntityOfPage: SITE + url, author: { "@type": "Organization", name: "Nuriteca", url: SITE + "/" }, publisher: { "@type": "Organization", name: "Nuriteca", logo: { "@type": "ImageObject", url: SITE + "/icon-512.png" } } },
-    { "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Início", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: "Guias", item: SITE + "/guias/" }, { "@type": "ListItem", position: 3, name: g.titulo, item: SITE + url } ] } ] };
-  return page({ title: `${g.seoTitulo || g.titulo} | Nuriteca`, desc: cut(g.descricao, 158), url, body, ogType: "article", jsonld: ld, modified: g.atualizado });
+    { "@type": "Article", headline: g.titulo, description: g.descricao, inLanguage: lang, datePublished: g.publicado || g.atualizado, dateModified: g.atualizado, mainEntityOfPage: SITE + url, author: { "@type": "Organization", name: "Nuriteca", url: SITE + "/" }, publisher: { "@type": "Organization", name: "Nuriteca", logo: { "@type": "ImageObject", url: SITE + "/icon-512.png" } } },
+    { "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: en ? "Nuriteca" : "Início", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: en ? "Guides" : "Guias", item: SITE + "/guias/" }, { "@type": "ListItem", position: 3, name: g.titulo, item: SITE + url } ] } ] };
+  if (g.faq) ld["@graph"].push({ "@type": "FAQPage", inLanguage: lang, mainEntity: g.faq.map(([q,a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
+  return page({ title: `${g.seoTitulo || g.titulo} | Nuriteca`, desc: cut(g.descricao, 158), url, body, ogType: "article", jsonld: ld, modified: g.atualizado, lang, locale: g.locale || "pt_BR" });
 }
 function guideCats(g){ return new Set([...(g.categorias||[]), g.abertos && g.abertos.categoria].filter(Boolean)); }
 function relGuias(g){
   const mine = guideCats(g);
-  const others = GUIAS.filter(x => x.slug !== g.slug).map(x => ({ x, n: [...guideCats(x)].filter(k => mine.has(k)).length })).sort((a,b) => b.n - a.n).slice(0, 3).map(r => r.x);
+  const others = GUIAS.filter(x => x.slug !== g.slug && (x.lang||"pt-BR") === (g.lang||"pt-BR")).map(x => ({ x, n: [...guideCats(x)].filter(k => mine.has(k)).length })).sort((a,b) => b.n - a.n).slice(0, 3).map(r => r.x);
   return others.length ? `<h2>Outros guias</h2><ul class="list">${others.map(x => `<li><a href="/guias/${x.slug}/"><strong>${esc(x.titulo)}</strong><span>${esc(cut(x.descricao, 120))}</span></a></li>`).join("")}</ul>` : "";
 }
 function guiasIndex(){
