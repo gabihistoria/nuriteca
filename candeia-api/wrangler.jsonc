@@ -1,0 +1,8 @@
+{
+  "name": "candeia-api",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "candeia", "database_id": "a0a9b5ac-b5c3-4b42-baf6-215bf6daf0cc" }
+  ]
+}
