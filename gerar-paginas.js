@@ -270,6 +270,7 @@ function related(o, n = 6){
 function guidesFor(o){
   const txt = [o.titulo, o.descricao, o.area, o.subtipo].join(" ");
   const fit = g => { const a = g.abertos;
+    if (a && a.estrangeiros) return o.estrangeiros ? 2 : 0;
     if (a && a.categoria === o.categoria && (!a.filtro || a.filtro.test(txt)) && (!a.subtipo || a.subtipo.test(o.subtipo||""))) return 2;
     if (a && a.filtro && a.filtro.test(txt)) return 2;
     return (g.categorias || []).includes(o.categoria) && !(a && (a.filtro || a.subtipo)) ? 1 : 0; };
@@ -371,8 +372,8 @@ function guiaPage(g){
   if (g.abertos) {
     const a = g.abertos;
     const byEnd = (x,y) => ((parseDate(x.encerramento,true)||Infinity) - (parseDate(y.encerramento,true)||Infinity));
-    const items = DATA.filter(o => (!a.categoria || o.categoria === a.categoria) && isOpen(o) && (!a.subtipo || a.subtipo.test(o.subtipo||"")) && (!a.escolaridade || a.escolaridade.test((o.escolaridade||"")+" "+(o.prerequisitos||""))) && (!a.filtro || a.filtro.test([o.titulo,o.descricao,o.area,o.subtipo].join(" ")))).sort(byEnd);
-    abertos = `<h2>${esc(a.titulo)}</h2>${items.length ? `<ul class="list">${items.map(listItem).join("")}</ul>` : `<p class="note">Nenhum aberto neste momento. Esta lista se atualiza sozinha quando a Nuriteca confere um novo edital.</p>`}${a.categoria ? `<p><a href="/${CATS[a.categoria].slug}/">Ver todos em ${esc(CATS[a.categoria].nome.toLowerCase())} →</a></p>` : ""}`;
+    const items = DATA.filter(o => (!a.categoria || o.categoria === a.categoria) && isOpen(o) && (!a.estrangeiros || o.estrangeiros) && (!a.subtipo || a.subtipo.test(o.subtipo||"")) && (!a.escolaridade || a.escolaridade.test((o.escolaridade||"")+" "+(o.prerequisitos||""))) && (!a.filtro || a.filtro.test([o.titulo,o.descricao,o.area,o.subtipo].join(" ")))).sort(byEnd);
+    abertos = `<h2>${esc(a.titulo)}</h2>${items.length ? `<ul class="list">${items.map(listItem).join("")}</ul>` : (a.vazio ? `<p class="note">${esc(a.vazio)}</p>` : `<p class="note">Nenhum aberto neste momento. Esta lista se atualiza sozinha quando a Nuriteca confere um novo edital.</p>`)}${a.categoria ? `<p><a href="/${CATS[a.categoria].slug}/">Ver todos em ${esc(CATS[a.categoria].nome.toLowerCase())} →</a></p>` : ""}`;
   }
   const fontes = (g.fontes||[]).length ? `<h2>Fontes</h2><ul class="fontes">${g.fontes.map(([t,u]) => `<li><a href="${esc(u)}" rel="noopener nofollow" target="_blank">${esc(t)}</a></li>`).join("")}</ul>` : "";
   const lang = g.lang || "pt-BR", en = /^en/.test(lang);
@@ -380,7 +381,7 @@ function guiaPage(g){
   const body = en ? `<nav class="crumbs"><a href="/">Nuriteca</a> › <a href="/guias/">Guides</a></nav>
 <div class="arch" style="background:linear-gradient(180deg,#D9A441cc,#B9583C)"></div>
 <h1>${esc(g.titulo)}</h1><p class="meta">Nuriteca guide · Updated on ${g.atualizado.split("-").reverse().join("/")}</p>
-<article class="guia">${g.html}</article>${fontesEn}` : `<nav class="crumbs"><a href="/">Início</a> › <a href="/guias/">Guias</a></nav>
+<article class="guia">${g.html}</article>${abertos}${fontesEn}` : `<nav class="crumbs"><a href="/">Início</a> › <a href="/guias/">Guias</a></nav>
 <div class="arch" style="background:linear-gradient(180deg,#D9A441cc,#B9583C)"></div>
 <h1>${esc(g.titulo)}</h1><p class="meta">Guia da Nuriteca · Atualizado em ${fmtDate(g.atualizado)}</p>
 <article class="guia">${g.html}</article>${abertos}${fontes}${relGuias(g)}`;
