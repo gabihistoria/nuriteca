@@ -196,9 +196,9 @@ function salvar(){
 
 async function buscaCotacao(){
   try{
-    const r = await fetch("https://api.frankfurter.app/latest?from=USD&to=BRL"); const a = await r.json();
-    const r2 = await fetch("https://api.frankfurter.app/latest?from=EUR&to=BRL"); const b = await r2.json();
-    if(a.rates?.BRL && b.rates?.BRL){ COT = {USD:a.rates.BRL, EUR:b.rates.BRL, fonte:"Banco Central Europeu", data:a.date}; if(D.etapa===2) desenha(); }
+    // Frankfurter: cotações oficiais do Banco Central Europeu, base em euro.
+    const r = await fetch("https://api.frankfurter.dev/v1/latest?symbols=BRL,USD"); const j = await r.json();
+    if(j.rates?.BRL && j.rates?.USD){ COT = {EUR:j.rates.BRL, USD:j.rates.BRL/j.rates.USD, fonte:"Banco Central Europeu", data:new Date(j.date+"T12:00").toLocaleDateString("pt-BR")}; if(D.etapa===2) regua(); }
   }catch(e){}
 }
 
