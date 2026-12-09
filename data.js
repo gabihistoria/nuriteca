@@ -17318,5 +17318,40 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Curso gratuito de português para imigrantes em São Paulo"
     }
+  },
+  {
+    "id": "master-mind-ku-leuven-mestrado-belgica-2027",
+    "titulo": "Bolsa Master Mind: mestrado na KU Leuven (Bélgica) com € 10.750",
+    "categoria": "intercambio",
+    "subtipo": "Mestrado no exterior com bolsa",
+    "instituicao": "KU Leuven, com bolsa do Ministério da Educação de Flandres",
+    "estado": "Nacional",
+    "municipio": "Leuven, Bélgica",
+    "area": "Várias áreas (lista de mestrados elegíveis da KU Leuven)",
+    "modalidade": "Presencial (no exterior)",
+    "vagas": "3 bolsas Master Mind na KU Leuven",
+    "escolaridade": "Graduação",
+    "descricao": "O governo de Flandres paga € 10.750 para estudantes de qualquer nacionalidade fazerem mestrado na KU Leuven no ano letivo 2027-2028, valendo para o curso inteiro (1 ou 2 anos). A anuidade fica em cerca de € 1.200 por ano. Com a mesma inscrição você concorre também à Inspiring the Outstanding e, por ser brasileiro, à KU Leuven Scholarship for Central and South America. A universidade avisa que os valores são preliminares e serão confirmados até janeiro de 2027.",
+    "prerequisitos": "Graduação concluída fora de Flandres, notas altas no histórico e inglês comprovado (a prova precisa ser feita antes de 15/01; o resultado pode chegar depois). Não vale para cursos a distância nem programas de transição, e a bolsa não pode ser somada a outras bolsas da KU Leuven, do governo belga ou da Comissão Europeia.",
+    "documentos": "Inscrição completa no mestrado escolhido, com o formulário KU Leuven Scholarships & Master Mind Candidacy Form anexado, e registro da candidatura à bolsa no sistema online. Os pré-selecionados são avisados até 10/03/2027 e mandam um vídeo de 1 minuto até 16/03/2027.",
+    "abertura": "2026-10-15",
+    "encerramento": "2027-01-15T19:59",
+    "fluxoContinuo": false,
+    "taxa": "Informação não confirmada. Consulte a página de inscrição da KU Leuven.",
+    "gratuidade": "Bolsa de € 10.750 (parcial; anuidade de cerca de € 1.200 por ano)",
+    "isencao": "Não se aplica.",
+    "certificacao": "Diploma de mestrado da KU Leuven",
+    "linkEdital": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship",
+    "linkInscricao": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship",
+    "siteOficial": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship",
+    "fonte": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship",
+    "fonteTipo": "oficial",
+    "verificado": true,
+    "verificadoEm": "2026-12-09",
+    "criadoEm": "2026-12-09",
+    "seo": {
+      "titulo": "Mestrado na Bélgica com bolsa Master Mind de € 10.750 (KU Leuven)",
+      "descricao": "Bolsa do governo de Flandres para mestrado na KU Leuven em 2027-2028, aberta a brasileiros. Inscrição até 15/01/2027."
+    }
   }
 ];
