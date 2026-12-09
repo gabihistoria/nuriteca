@@ -188,7 +188,7 @@ const SIMB = {BRL:"R$",USD:"US$",EUR:"€"};
 let COT = {USD:5.40, EUR:6.00, fonte:"exemplo", data:""};
 
 const vazio = () => ({etapa:0,maxEtapa:0,nome:"",nascimento:"",nacionalidade:"",residencia:"",email:"",foto:"",
-  nativo:"",ensina:[],fala:[],formacao:"",certificacoes:"",experiencia:"",descricao:"",metodologia:"",niveis:[],ferramentas:[],
+  nativo:"",ensina:[],fala:[],formacao:"",certificacoes:"",experiencia:"",descricao:"",apresentacao:"",metodologia:"",niveis:[],ferramentas:[],
   valor:"",moeda:"BRL",disp:{},fuso:Intl.DateTimeFormat().resolvedOptions().timeZone||"America/Sao_Paulo",experimental:false,
   identidade:"pendente",docEnviado:false,selfieEnviada:false,consBio:false,aceites:{idade:false,termos:false,privacidade:false,conduta:false,publicidade:false},aceiteEm:"",versaoDocs:"",
   status:"incompleto"});
@@ -197,6 +197,7 @@ if(DEMO) document.getElementById("demoAviso").hidden=false;
 const CHAVE = DEMO ? "candeia-cadastro-demo2" : "candeia-cadastro";
 const exemplo = () => Object.assign(vazio(), {maxEtapa:6,nome:"Ananya Sharma",nascimento:"1994-05-12",nacionalidade:"IN",residencia:"IN",email:"ananya@exemplo.com",
   nativo:"Hindi",ensina:["Inglês"],fala:["Hindi"],formacao:"Mestrado em Literatura Inglesa, Universidade de Delhi",certificacoes:"CELTA",experiencia:"6 a 10 anos",
+  apresentacao:"Cresci em Jaipur ouvindo rádio em inglês com o meu avô e virei professora meio sem perceber. Adoro cozinhar, fotografar mercados de rua e conversar sobre séries. Acho que ninguém aprende idioma com medo de errar.",
   descricao:"Professora de inglês há 8 anos, com foco em conversação para adultos que travam na hora de falar.",metodologia:"Aulas de conversação com temas do dia a dia, correção na hora e material próprio enviado depois de cada aula.",
   niveis:["Intermediário (B1-B2)","Conversação"],ferramentas:["Google Meet","Zoom"],valor:"9",moeda:"USD",disp:{"0-noite":true,"2-noite":true,"4-tarde":true},experimental:true});
 let D;
@@ -252,6 +253,7 @@ const TELAS = [
   <fieldset class="full"><legend>Outros idiomas que fala</legend>${chipsHTML("fala",IDIOMAS)}</fieldset>
   <label class="f full">Formação acadêmica<input type="text" name="formacao" value="${esc(D.formacao)}" placeholder="Ex.: Licenciatura em Letras (Inglês), Universidade X" required></label>
   <label class="f full">Certificações <span class="dica">(opcional)</span><input type="text" name="certificacoes" value="${esc(D.certificacoes)}" placeholder="Ex.: CELTA, TOEFL, DELE, DELF"></label>
+  <label class="f full">Apresentação pessoal<textarea name="apresentacao" maxlength="400" required placeholder="Ex.: Sou professora de inglês, viajante apaixonada por diferentes culturas e já morei em três países. Acredito que aprender um idioma é também descobrir novas formas de enxergar o mundo.">${esc(D.apresentacao)}</textarea><span class="dica">É o destaque do seu cartão na vitrine. Vá além da formação: conte quem você é, o que você faz, do que gosta, histórias que viveu e a sua relação com o idioma. Escreva em primeira pessoa. Até 400 caracteres.</span></label>
   <label class="f full">Breve descrição profissional<textarea name="descricao" maxlength="300" required placeholder="Em poucas linhas: quem é você como professor?">${esc(D.descricao)}</textarea><span class="dica">Aparece no seu cartão. Até 300 caracteres.</span></label>
   <label class="f full">Metodologia de ensino<textarea name="metodologia" maxlength="800" required placeholder="Como são as suas aulas? Conversação, material próprio, foco em gramática...">${esc(D.metodologia)}</textarea></label>
   <fieldset class="full"><legend>Níveis que atende</legend>${chipsHTML("niveis",NIVEIS)}</fieldset>
@@ -312,9 +314,9 @@ ${D.aceiteEm?`<p class="dica">Aceite registrado em ${new Date(D.aceiteEm).toLoca
       <span class="portrait">${D.foto?`<img src="${D.foto}" alt="Foto de ${esc(D.nome)}">`:esc((D.nome||"?")[0])}</span></div>
     <div class="body">
       <h3>${esc((D.nome||"Seu nome").split(" ")[0])}${id?", "+id:""}</h3>
-      <div class="meta">${esc(D.nacionalidade?nomePais.of(D.nacionalidade):"Nacionalidade")} · <span class="selo" style="font-size:12px;padding:2px 8px">${D.identidade==="aprovado"?"✓ Identidade verificada":"Verificação pendente"}</span></div>
+      <div class="meta">${D.nacionalidade?`<img src="https://flagcdn.com/w40/${D.nacionalidade.toLowerCase()}.png" alt="" width="20" height="14" style="vertical-align:-2px;border-radius:2px;margin-right:5px">`:""}${esc(D.nacionalidade?nomePais.of(D.nacionalidade):"Nacionalidade")} · <span class="selo" style="font-size:12px;padding:2px 8px">${D.identidade==="aprovado"?"✓ Identidade verificada":"Verificação pendente"}</span></div>
       <div class="tags">${(D.ensina.length?D.ensina:["Idiomas"]).map(i=>`<span class="tag">${esc(i)}</span>`).join("")}</div>
-      <p style="margin:0;font-size:15px">${esc(D.descricao||"Sua descrição aparece aqui.")}</p>
+      <p style="margin:0;font-size:15.5px;font-family:var(--display,Georgia,serif);font-style:italic;padding-left:12px;border-left:3px solid #D9A441">“${esc(D.apresentacao||"Sua apresentação pessoal aparece aqui.")}”</p>
       ${D.experimental?`<span class="tag" style="justify-self:start">Primeira aula grátis</span>`:""}
       <div class="price"><b>${tres[0]}</b><span>${tres[1]} · ${tres[2]} por hora</span></div>
     </div>
@@ -322,7 +324,7 @@ ${D.aceiteEm?`<p class="dica">Aceite registrado em ${new Date(D.aceiteEm).toLoca
   <div class="resumo"><dl>
     ${linha("Nome",esc(D.nome),0)}${linha("Idade",id?id+" anos":"",0)}${linha("Residência",D.residencia?esc(nomePais.of(D.residencia)):"",0)}
     ${linha("Idioma nativo",esc(D.nativo),1)}${linha("Também fala",esc(D.fala.join(", ")),1)}${linha("Formação",esc(D.formacao),1)}
-    ${linha("Certificações",esc(D.certificacoes),1)}${linha("Experiência",esc(D.experiencia),1)}${linha("Níveis",esc(D.niveis.join(", ")),1)}
+    ${linha("Apresentação",esc(D.apresentacao),1)}${linha("Certificações",esc(D.certificacoes),1)}${linha("Experiência",esc(D.experiencia),1)}${linha("Níveis",esc(D.niveis.join(", ")),1)}
     ${linha("Ferramentas",esc(D.ferramentas.join(", ")),1)}${linha("Valor",v?fmt(v,D.moeda)+" por hora":"",2)}
     ${linha("Disponibilidade",Object.keys(D.disp).filter(k=>D.disp[k]).length+" turnos por semana",2)}${linha("Fuso",esc(D.fuso),2)}
   </dl>
@@ -362,6 +364,7 @@ function erros(e){
     if(!D.ensina.length) x.push(["ensina","Escolha ao menos um idioma que você ensina."]);
     if(!D.formacao.trim()) x.push(["formacao","Conte sua formação."]);
     if(!D.experiencia) x.push(["experiencia","Escolha o tempo de experiência."]);
+    if((D.apresentacao||"").trim().length<60) x.push(["apresentacao","Conte um pouco mais sobre você: ao menos 60 caracteres."]);
     if(D.descricao.trim().length<40) x.push(["descricao","Escreva ao menos 40 caracteres."]);
     if(D.metodologia.trim().length<40) x.push(["metodologia","Escreva ao menos 40 caracteres."]);
     if(!D.niveis.length) x.push(["niveis","Escolha ao menos um nível."]);
@@ -433,7 +436,7 @@ function desenha(){
 }
 function ir(n){ D.etapa=n; salvar(); desenha(); }
 
-const CAMPOS_PERFIL = ["formacao","certificacoes","descricao","metodologia"];
+const CAMPOS_PERFIL = ["formacao","certificacoes","apresentacao","descricao","metodologia"];
 function popRedes(){
   if(document.querySelector(".pop-fundo")) return;
   const f=document.createElement("div"); f.className="pop-fundo";
