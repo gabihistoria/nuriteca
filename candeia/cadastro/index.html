@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cadastro de professor · Candeia by Nuriteca</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F1F6F6; --surface:#fff; --ink:#1F2B2D; --muted:#5E6F72; --line:#D5E3E4;
+  --petroleo:#2F6B73; --petroleo-escuro:#1E4A50; --petroleo-claro:#7FB3B9;
+  --ocre:#D9A441; --coral:#E8735F; --erro:#B3412E;
+  --azul:#3B7DD8; --verde:#3C8C5A; --vermelho:#C8473A;
+  --display:"Fraunces",Georgia,serif; --body:"DM Sans","Segoe UI",system-ui,sans-serif;
+  --shadow:0 1px 0 rgba(20,50,55,.05),0 10px 26px -14px rgba(20,60,66,.45);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{--bg:#122326;--surface:#1A2F33;--ink:#EAF3F3;--muted:#A9C0C2;--line:#2B4549;--petroleo:#6FB0B8;--erro:#F08A76;color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.55}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ocre);outline-offset:2px;border-radius:6px}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header.top{background:var(--petroleo-escuro);color:#fff;position:sticky;top:0;z-index:10}
+.top .wrap{display:flex;align-items:center;min-height:60px;gap:12px}
+.logo{color:#fff;text-decoration:none;font-family:var(--display);font-weight:800;font-size:21px}
+.logo small{font-family:var(--body);font-weight:500;font-size:14px;opacity:.75}
+.top .salvo{margin-left:auto;font-size:13.5px;opacity:.8}
+.proto{background:color-mix(in srgb,var(--ocre) 22%,var(--surface));border-bottom:1px solid color-mix(in srgb,var(--ocre) 45%,var(--line));font-size:14px;text-align:center;padding:7px 12px}
+
+/* progresso */
+.prog{padding:22px 0 6px}
+.prog .barra{height:8px;background:var(--line);border-radius:999px;overflow:hidden}
+.prog .barra i{display:block;height:100%;background:linear-gradient(90deg,var(--petroleo),var(--petroleo-claro));border-radius:999px;transition:width .3s}
+.passos{display:flex;justify-content:space-between;margin-top:10px;gap:4px;list-style:none;padding:0}
+.passos li{flex:1;text-align:center;font-size:12.5px;color:var(--muted);cursor:pointer}
+.passos li b{display:grid;place-items:center;width:28px;height:28px;margin:0 auto 4px;border-radius:999px 999px 8px 8px;background:var(--surface);border:1.5px solid var(--line);font-size:13px}
+.passos li.feito b{background:var(--petroleo-claro);border-color:var(--petroleo-claro);color:#fff}
+.passos li.atual{color:var(--ink);font-weight:700}
+.passos li.atual b{background:var(--petroleo);border-color:var(--petroleo);color:#fff}
+
+/* janela em arco, como as da Nuriteca */
+.janela{background:var(--surface);border:1px solid var(--line);border-radius:28px 28px 18px 18px;box-shadow:var(--shadow);padding:26px 26px 22px;margin:18px 0 40px}
+.janela h2{font-size:clamp(24px,3.4vw,30px)}
+.janela .sub{color:var(--muted);margin:6px 0 18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+.full{grid-column:1/-1}
+label.f{display:grid;gap:5px;font-weight:600;font-size:14.5px}
+label.f span.dica,.dica{font-weight:400;color:var(--muted);font-size:13.5px}
+input[type=text],input[type=email],input[type=date],input[type=number],select,textarea{width:100%;border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 12px;font-size:16px}
+textarea{min-height:96px;resize:vertical}
+.err{color:var(--erro);font-size:13.5px;font-weight:600;min-height:0}
+.invalido{border-color:var(--erro)!important}
+fieldset{border:0;padding:0;margin:0}
+legend{font-weight:600;font-size:14.5px;margin-bottom:6px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:transparent;border-radius:999px;padding:6px 13px;font-size:14.5px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--petroleo);border-color:var(--petroleo);color:#fff}
+@media (prefers-color-scheme: dark){.chip[aria-pressed="true"]{color:#0E2C30}}
+.btns{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-top:24px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:11px 22px;background:var(--petroleo);color:#fff;font-weight:600;cursor:pointer;text-decoration:none}
+@media (prefers-color-scheme: dark){.btn{color:#0E2C30}}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.nota{background:color-mix(in srgb,var(--petroleo) 9%,var(--surface));border:1px solid color-mix(in srgb,var(--petroleo) 25%,var(--line));border-radius:14px;padding:12px 14px;font-size:14.5px}
+
+/* foto */
+.fotobox{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.fotoprev{width:120px;height:138px;border-radius:999px 999px 14px 14px;background:var(--bg);border:2px dashed var(--line);display:grid;place-items:center;color:var(--muted);font-size:13px;text-align:center;overflow:hidden;flex:none}
+.fotoprev img{width:100%;height:100%;object-fit:cover}
+
+/* disponibilidade */
+.disp{width:100%;border-collapse:separate;border-spacing:4px;font-size:14px}
+.disp th{font-weight:600;color:var(--muted);font-size:13px}
+.disp td{text-align:center}
+.disp button{width:100%;min-width:44px;padding:8px 0;border-radius:10px;border:1.5px solid var(--line);background:transparent;cursor:pointer}
+.disp button[aria-pressed="true"]{background:var(--petroleo);border-color:var(--petroleo);color:#fff}
+
+/* régua de preço */
+.regua{margin:14px 0 6px}
+.faixa{position:relative;height:16px;border-radius:999px;display:flex;overflow:hidden}
+.faixa span{height:100%}
+.faixa .az{background:var(--azul)} .faixa .vd{background:var(--verde)} .faixa .vm{background:var(--vermelho)}
+.marca{position:relative;height:34px}
+.marca .pino{position:absolute;top:-30px;transform:translateX(-50%);transition:left .25s;display:flex;flex-direction:column;align-items:center}
+.marca .pino b{background:var(--ink);color:var(--bg);font-size:13px;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.marca .pino i{width:3px;height:26px;background:var(--ink);border-radius:2px}
+.escala{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);position:relative;height:18px}
+.escala span{position:absolute;transform:translateX(-50%)}
+.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:13.5px;margin-top:8px}
+.leg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle;background:var(--c)}
+.selo-faixa{font-weight:700;margin-top:8px}
+
+/* checks */
+.check{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.check input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--petroleo)}
+
+/* verificação */
+.passosv{counter-reset:v;list-style:none;padding:0;display:grid;gap:10px}
+.passosv li{counter-increment:v;display:flex;gap:12px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:11px 13px}
+.passosv li::before{content:counter(v);flex:none;width:28px;height:28px;border-radius:999px;background:var(--petroleo);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.selo{display:inline-flex;align-items:center;gap:6px;background:color-mix(in srgb,var(--petroleo) 14%,var(--surface));color:var(--petroleo);font-weight:700;font-size:13.5px;border-radius:999px;padding:4px 11px}
+
+/* prévia: cartão iluminado igual ao da vitrine */
+.previa{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:26px;align-items:start}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:999px 999px 22px 22px;box-shadow:var(--shadow);overflow:hidden}
+.photo{position:relative;height:260px;overflow:hidden;display:grid;place-items:end center;padding-bottom:24px;background:radial-gradient(80% 70% at 50% 100%,#2c6870 0%,#173d42 55%,#0d2629 100%)}
+.photo .beam{position:absolute;bottom:-10px;left:27%;width:46%;height:130%;transform-origin:50% 100%;background:linear-gradient(to top,rgba(255,226,160,.55),rgba(255,226,160,.12) 55%,transparent 85%);clip-path:polygon(44% 100%,56% 100%,100% 0,0 0);filter:blur(6px);mix-blend-mode:screen}
+.photo .b1{transform:rotate(-24deg)} .photo .b3{transform:rotate(24deg)}
+.photo .floor{position:absolute;bottom:4px;left:50%;width:70%;height:36px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(255,231,170,.95),rgba(255,206,120,.35) 60%,transparent);filter:blur(3px)}
+.photo .portrait{position:relative;z-index:1;width:140px;height:160px;border-radius:999px 999px 16px 16px;overflow:hidden;display:grid;place-items:center;color:#fff;font-family:var(--display);font-size:56px;font-weight:800;background:radial-gradient(90% 70% at 50% 30%,#7FB3B9,#2F6B73);border:3px solid rgba(255,240,205,.9);box-shadow:0 0 0 6px rgba(255,226,160,.18),0 0 40px 8px rgba(255,214,140,.45)}
+.photo .portrait img{width:100%;height:100%;object-fit:cover}
+.card .body{padding:15px 20px 18px;display:grid;gap:7px}
+.card h3{font-size:24px}
+.meta{color:var(--muted);font-size:14.5px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{background:color-mix(in srgb,var(--petroleo) 12%,var(--surface));color:var(--petroleo);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
+.price{border-top:1px solid var(--line);padding-top:9px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.price b{font-family:var(--display);font-size:24px}
+.price span{font-size:13.5px;color:var(--muted)}
+.resumo dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:14.5px}
+.resumo dt{color:var(--muted);font-weight:600}
+.resumo dd{margin:0}
+.resumo .ed{font-size:13.5px;color:var(--petroleo);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
+
+/* status */
+.status{display:grid;gap:8px;list-style:none;padding:0;margin:14px 0}
+.status li{display:flex;gap:12px;align-items:center;padding:11px 14px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--muted)}
+.status li i{width:12px;height:12px;border-radius:999px;background:var(--line);flex:none}
+.status li.atual{border-color:var(--petroleo);background:color-mix(in srgb,var(--petroleo) 10%,var(--surface));color:var(--ink);font-weight:700}
+.status li.atual i{background:var(--petroleo);box-shadow:0 0 0 4px color-mix(in srgb,var(--petroleo) 25%,transparent)}
+.status li.feito{color:var(--ink)} .status li.feito i{background:var(--petroleo-claro)}
+
+@media (max-width:720px){
+  .grid,.previa{grid-template-columns:1fr}
+  .janela{padding:20px 16px;border-radius:22px 22px 16px 16px}
+  .passos li span{display:none}
+  .disp{font-size:12.5px}
+}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="/candeia/">Candeia <small>by Nuriteca</small></a>
+  <span class="salvo" id="salvo" aria-live="polite"></span>
+</div></header>
+<div class="proto">Protótipo. O rascunho fica salvo só neste navegador até o login ficar pronto.</div>
+
+<main class="wrap">
+  <section class="prog" aria-label="Progresso do cadastro">
+    <div class="barra" role="progressbar" aria-valuemin="1" aria-valuemax="7" id="barra"><i></i></div>
+    <ol class="passos" id="passos"></ol>
+  </section>
+  <form id="form" class="janela" novalidate></form>
+</main>
+
+<script>
+const VERSAO_DOCS = "2026-12-09";
+const ETAPAS = ["Pessoais","Profissionais","Valores","Identidade","Termos","Prévia","Status"];
+const IDIOMAS = ["Inglês","Espanhol","Francês","Italiano","Alemão","Português","Mandarim","Japonês","Coreano","Árabe","Russo","Hindi","Holandês","Libras"];
+const NIVEIS = ["Iniciante (A1-A2)","Intermediário (B1-B2)","Avançado (C1-C2)","Conversação","Preparatório para exames"];
+const FERRAMENTAS = ["Google Meet","Zoom","Microsoft Teams","Skype","WhatsApp (vídeo)","Discord"];
+const DIAS = ["Seg","Ter","Qua","Qui","Sex","Sáb","Dom"];
+const TURNOS = [["manha","Manhã"],["tarde","Tarde"],["noite","Noite"]];
+const PAISES = "AR AU AT BE BO BR CA CL CN CO CR CU DK EC EG ES US FR DE GH GR GT HT HN IN ID IE IL IT JP MX MZ NL NG NZ NO PA PY PE PL PT GB DO RU SN ZA KR SE CH TR UA UY VE VN AO CV GW ST TL".split(" ");
+const nomePais = new Intl.DisplayNames(["pt-BR"],{type:"region"});
+const LISTA_PAISES = PAISES.map(c=>[c,nomePais.of(c)]).sort((a,b)=>a[1].localeCompare(b[1],"pt-BR"));
+const FUSOS = ["America/Sao_Paulo","America/Manaus","America/Rio_Branco","America/Noronha","America/Argentina/Buenos_Aires","America/Santiago","America/Bogota","America/Lima","America/Mexico_City","America/New_York","America/Chicago","America/Los_Angeles","Europe/Lisbon","Europe/London","Europe/Madrid","Europe/Paris","Europe/Berlin","Europe/Rome","Africa/Luanda","Africa/Maputo","Asia/Kolkata","Asia/Tokyo","Australia/Sydney"];
+const SIMB = {BRL:"R$",USD:"US$",EUR:"€"};
+// Cotação de exemplo; troca pela do dia quando a busca funciona.
+let COT = {USD:5.40, EUR:6.00, fonte:"exemplo", data:""};
+
+const vazio = () => ({etapa:0,maxEtapa:0,nome:"",nascimento:"",nacionalidade:"",residencia:"",email:"",foto:"",
+  nativo:"",ensina:[],fala:[],formacao:"",certificacoes:"",experiencia:"",descricao:"",metodologia:"",niveis:[],ferramentas:[],
+  valor:"",moeda:"BRL",disp:{},fuso:Intl.DateTimeFormat().resolvedOptions().timeZone||"America/Sao_Paulo",experimental:false,
+  identidade:"pendente",aceites:{idade:false,termos:false,privacidade:false,conduta:false,publicidade:false},aceiteEm:"",versaoDocs:"",
+  status:"incompleto"});
+let D;
+try{ D = Object.assign(vazio(), JSON.parse(localStorage.getItem("candeia-cadastro")||"{}")); }catch(e){ D = vazio(); }
+const $ = s => document.querySelector(s);
+const esc = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = (v,m) => SIMB[m]+" "+Number(v).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const emReais = (v,m) => m==="BRL" ? v : v*COT[m];
+function idade(n){ if(!n) return null; const d=new Date(n+"T00:00"), h=new Date(); let i=h.getFullYear()-d.getFullYear(); if(h<new Date(h.getFullYear(),d.getMonth(),d.getDate())) i--; return i; }
+
+function salvar(){
+  try{ localStorage.setItem("candeia-cadastro", JSON.stringify(D)); $("#salvo").textContent = "Rascunho salvo às "+new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"}); }
+  catch(e){ $("#salvo").textContent = "Não foi possível salvar o rascunho (a foto pode ser grande demais)."; }
+}
+
+async function buscaCotacao(){
+  try{
+    const r = await fetch("https://api.frankfurter.app/latest?from=USD&to=BRL"); const a = await r.json();
+    const r2 = await fetch("https://api.frankfurter.app/latest?from=EUR&to=BRL"); const b = await r2.json();
+    if(a.rates?.BRL && b.rates?.BRL){ COT = {USD:a.rates.BRL, EUR:b.rates.BRL, fonte:"Banco Central Europeu", data:a.date}; if(D.etapa===2) desenha(); }
+  }catch(e){}
+}
+
+/* ---------- etapas ---------- */
+const chipsHTML = (campo, opcoes) => `<div class="chips" data-campo="${campo}">${opcoes.map(o=>`<button type="button" class="chip" aria-pressed="${D[campo].includes(o)}" data-v="${esc(o)}">${esc(o)}</button>`).join("")}</div>`;
+const opts = (lista, sel, vazioTxt="Selecione") => `<option value="">${vazioTxt}</option>`+lista.map(([v,t])=>`<option value="${esc(v)}" ${v===sel?"selected":""}>${esc(t)}</option>`).join("");
+
+const TELAS = [
+() => `<h2>Informações pessoais</h2><p class="sub">Comece pelo básico. Só aparecem para os alunos o seu nome, a sua idade, a nacionalidade e a foto.</p>
+<div class="grid">
+  <label class="f full">Nome completo<input type="text" name="nome" value="${esc(D.nome)}" autocomplete="name" required></label>
+  <label class="f">Data de nascimento<input type="date" name="nascimento" value="${esc(D.nascimento)}" required><span class="dica">É preciso ter 18 anos ou mais.</span></label>
+  <label class="f">E-mail<input type="email" name="email" value="${esc(D.email)}" autocomplete="email" required></label>
+  <label class="f">Nacionalidade<select name="nacionalidade" required>${opts(LISTA_PAISES,D.nacionalidade)}</select></label>
+  <label class="f">País de residência<select name="residencia" required>${opts(LISTA_PAISES,D.residencia)}</select></label>
+  <div class="f full"><span style="font-weight:600;font-size:14.5px">Foto de perfil</span>
+    <div class="fotobox">
+      <div class="fotoprev" id="fotoprev">${D.foto?`<img src="${D.foto}" alt="Sua foto">`:"Sem foto"}</div>
+      <div style="flex:1;min-width:220px">
+        <input type="file" id="foto" accept="image/jpeg,image/png,image/webp">
+        <p class="dica">A foto precisa mostrar claramente o seu rosto, de frente e com boa luz. Não são aceitos logotipos, personagens, desenhos ou fotos de outras pessoas.</p>
+      </div>
+    </div>
+  </div>
+</div>`,
+
+() => `<h2>Informações profissionais</h2><p class="sub">Conte o que você ensina e como. É isso que faz o aluno escolher você.</p>
+<div class="grid">
+  <label class="f">Idioma nativo<select name="nativo" required>${opts(IDIOMAS.map(i=>[i,i]),D.nativo)}</select></label>
+  <label class="f">Tempo de experiência<select name="experiencia" required>${opts([["menos de 1 ano","Menos de 1 ano"],["1 a 2 anos","1 a 2 anos"],["3 a 5 anos","3 a 5 anos"],["6 a 10 anos","6 a 10 anos"],["mais de 10 anos","Mais de 10 anos"]],D.experiencia)}</select></label>
+  <fieldset class="full"><legend>Idiomas que ensina <span class="dica">(escolha um ou mais)</span></legend>${chipsHTML("ensina",IDIOMAS)}</fieldset>
+  <fieldset class="full"><legend>Outros idiomas que fala</legend>${chipsHTML("fala",IDIOMAS)}</fieldset>
+  <label class="f full">Formação acadêmica<input type="text" name="formacao" value="${esc(D.formacao)}" placeholder="Ex.: Licenciatura em Letras (Inglês), Universidade X" required></label>
+  <label class="f full">Certificações <span class="dica">(opcional)</span><input type="text" name="certificacoes" value="${esc(D.certificacoes)}" placeholder="Ex.: CELTA, TOEFL, DELE, DELF"></label>
+  <label class="f full">Breve descrição profissional<textarea name="descricao" maxlength="300" required placeholder="Em poucas linhas: quem é você como professor?">${esc(D.descricao)}</textarea><span class="dica">Aparece no seu cartão. Até 300 caracteres.</span></label>
+  <label class="f full">Metodologia de ensino<textarea name="metodologia" maxlength="800" required placeholder="Como são as suas aulas? Conversação, material próprio, foco em gramática...">${esc(D.metodologia)}</textarea></label>
+  <fieldset class="full"><legend>Níveis que atende</legend>${chipsHTML("niveis",NIVEIS)}</fieldset>
+  <fieldset class="full"><legend>Ferramentas que usa nas aulas</legend>${chipsHTML("ferramentas",FERRAMENTAS)}</fieldset>
+</div>`,
+
+() => `<h2>Valores e disponibilidade</h2><p class="sub">Você define o seu preço. A régua é só uma referência.</p>
+<div class="grid">
+  <label class="f">Valor da hora-aula<input type="number" name="valor" min="1" step="0.01" inputmode="decimal" value="${esc(D.valor)}" required></label>
+  <label class="f">Moeda de cobrança<select name="moeda">${opts([["BRL","Real (R$)"],["USD","Dólar (US$)"],["EUR","Euro (€)"]],D.moeda,"")}</select></label>
+  <div class="full" id="regua"></div>
+  <fieldset class="full"><legend>Dias e horários disponíveis</legend>
+    <table class="disp"><thead><tr><th></th>${DIAS.map(d=>`<th>${d}</th>`).join("")}</tr></thead><tbody>
+    ${TURNOS.map(([k,t])=>`<tr><th scope="row">${t}</th>${DIAS.map((d,i)=>{const id=i+"-"+k;return `<td><button type="button" class="slot" data-id="${id}" aria-pressed="${!!D.disp[id]}" aria-label="${d}, ${t}">${D.disp[id]?"✓":""}</button></td>`;}).join("")}</tr>`).join("")}
+    </tbody></table>
+    <p class="dica">Manhã: 6h às 12h · Tarde: 12h às 18h · Noite: 18h às 23h, no seu fuso horário.</p>
+  </fieldset>
+  <label class="f">Fuso horário<select name="fuso">${opts(FUSOS.map(f=>[f,f.replace(/_/g," ")]),D.fuso,"")}</select></label>
+  <label class="check" style="border:0;align-self:end"><input type="checkbox" name="experimental" ${D.experimental?"checked":""}> Ofereço uma aula experimental gratuita</label>
+</div>`,
+
+() => `<h2>Confirmação de identidade</h2><p class="sub">Obrigatória para todos os professores. Nenhum perfil é publicado sem ela.</p>
+<ol class="passosv">
+  <li><span><strong>Documento oficial com foto.</strong> RG, CNH, passaporte ou documento de identidade do seu país.</span></li>
+  <li><span><strong>Selfie.</strong> Uma foto sua na hora, para comparar com o documento.</span></li>
+  <li><span><strong>Maioridade.</strong> A data de nascimento do documento confirma que você tem 18 anos ou mais.</span></li>
+  <li><span><strong>Correspondência.</strong> O serviço confere se o documento, a selfie e os dados do cadastro são da mesma pessoa.</span></li>
+</ol>
+<div class="nota" style="margin-top:16px">A verificação é feita por um serviço especializado. A Candeia recebe só o resultado (aprovado ou não aprovado). Seus documentos nunca aparecem no perfil nem ficam públicos.</div>
+<p style="margin:16px 0 6px">Depois da aprovação, seu perfil ganha o selo <span class="selo">✓ Identidade verificada</span></p>
+<p class="dica">O selo confirma que você é quem diz ser. Ele não é uma certificação das suas qualificações acadêmicas.</p>
+<button class="btn" type="button" disabled style="margin-top:12px">Iniciar verificação (disponível no lançamento)</button>`,
+
+() => `<h2>Termos e autorizações</h2><p class="sub">Leia os documentos antes de marcar. <a href="/candeia/termos/" target="_blank" rel="noopener">Abrir Termos, Código de Conduta e Política de Privacidade</a></p>
+<label class="check"><input type="checkbox" name="a-idade" ${D.aceites.idade?"checked":""}> Declaro ter 18 anos ou mais.</label>
+<label class="check"><input type="checkbox" name="a-termos" ${D.aceites.termos?"checked":""}> Li e concordo com os <a href="/candeia/termos/#termos" target="_blank" rel="noopener">Termos de Uso</a> da Candeia.</label>
+<label class="check"><input type="checkbox" name="a-privacidade" ${D.aceites.privacidade?"checked":""}> Declaro estar ciente da <a href="/candeia/termos/#privacidade" target="_blank" rel="noopener">Política de Privacidade</a> da Candeia.</label>
+<label class="check"><input type="checkbox" name="a-conduta" ${D.aceites.conduta?"checked":""}> Li e concordo com o <a href="/candeia/termos/#conduta" target="_blank" rel="noopener">Código de Conduta</a> da Candeia e estou ciente de que infrações graves poderão resultar na exclusão definitiva da minha conta.</label>
+<p style="margin:22px 0 4px;font-weight:600">Opcional</p>
+<label class="check" style="border:1px dashed var(--line);border-radius:12px;padding:12px"><input type="checkbox" name="a-publicidade" ${D.aceites.publicidade?"checked":""}> Autorizo a utilização da minha imagem e das informações públicas do meu perfil em materiais publicitários, campanhas e redes sociais da Candeia e da Nuriteca. Estou ciente de que posso revogar essa autorização a qualquer momento.</label>
+<p class="dica">Não autorizar a publicidade não impede o seu cadastro.</p>
+${D.aceiteEm?`<p class="dica">Aceite registrado em ${new Date(D.aceiteEm).toLocaleString("pt-BR")} · versão dos documentos: ${D.versaoDocs}</p>`:""}`,
+
+() => { const id=idade(D.nascimento), v=Number(D.valor)||0, br=emReais(v,D.moeda);
+  const tres = ["BRL","USD","EUR"].map(m=>fmt(m==="BRL"?br:br/COT[m],m));
+  const linha=(rot,val,et)=>`<dt>${rot}</dt><dd>${val||"<em>não preenchido</em>"} <button class="ed" type="button" data-ir="${et}">editar</button></dd>`;
+  return `<h2>Prévia do seu perfil</h2><p class="sub">É assim que os alunos vão ver o seu cartão. Revise tudo antes de enviar.</p>
+<div class="previa">
+  <article class="card">
+    <div class="photo"><span class="beam b1"></span><span class="beam"></span><span class="beam b3"></span><span class="floor"></span>
+      <span class="portrait">${D.foto?`<img src="${D.foto}" alt="Foto de ${esc(D.nome)}">`:esc((D.nome||"?")[0])}</span></div>
+    <div class="body">
+      <h3>${esc((D.nome||"Seu nome").split(" ")[0])}${id?", "+id:""}</h3>
+      <div class="meta">${esc(D.nacionalidade?nomePais.of(D.nacionalidade):"Nacionalidade")} · <span class="selo" style="font-size:12px;padding:2px 8px">${D.identidade==="aprovado"?"✓ Identidade verificada":"Verificação pendente"}</span></div>
+      <div class="tags">${(D.ensina.length?D.ensina:["Idiomas"]).map(i=>`<span class="tag">${esc(i)}</span>`).join("")}</div>
+      <p style="margin:0;font-size:15px">${esc(D.descricao||"Sua descrição aparece aqui.")}</p>
+      ${D.experimental?`<span class="tag" style="justify-self:start">Primeira aula grátis</span>`:""}
+      <div class="price"><b>${tres[0]}</b><span>${tres[1]} · ${tres[2]} por hora</span></div>
+    </div>
+  </article>
+  <div class="resumo"><dl>
+    ${linha("Nome",esc(D.nome),0)}${linha("Idade",id?id+" anos":"",0)}${linha("Residência",D.residencia?esc(nomePais.of(D.residencia)):"",0)}
+    ${linha("Idioma nativo",esc(D.nativo),1)}${linha("Também fala",esc(D.fala.join(", ")),1)}${linha("Formação",esc(D.formacao),1)}
+    ${linha("Certificações",esc(D.certificacoes),1)}${linha("Experiência",esc(D.experiencia),1)}${linha("Níveis",esc(D.niveis.join(", ")),1)}
+    ${linha("Ferramentas",esc(D.ferramentas.join(", ")),1)}${linha("Valor",v?fmt(v,D.moeda)+" por hora":"",2)}
+    ${linha("Disponibilidade",Object.keys(D.disp).filter(k=>D.disp[k]).length+" turnos por semana",2)}${linha("Fuso",esc(D.fuso),2)}
+  </dl>
+  <p class="dica" style="margin-top:12px">Valores em outras moedas são aproximados, pela cotação ${COT.fonte==="exemplo"?"de exemplo":"do "+COT.fonte+" de "+COT.data}.</p></div>
+</div>`; },
+
+() => { const ordem=["incompleto","identidade","analise","aprovado","ativo"], extra=["pausado","suspenso"];
+  const nomes={incompleto:"Cadastro incompleto",identidade:"Aguardando verificação de identidade",analise:"Em análise",aprovado:"Perfil aprovado",ativo:"Perfil ativo",pausado:"Perfil pausado",suspenso:"Perfil suspenso"};
+  const desc={incompleto:"Faltam informações para enviar.",identidade:"Envie seus documentos para continuar.",analise:"A equipe da Candeia está revisando seu perfil.",aprovado:"Tudo certo. Seu perfil já pode ir para a vitrine.",ativo:"Seu perfil está aparecendo para os alunos.",pausado:"Seu perfil está escondido da vitrine. Você pode reativar quando quiser.",suspenso:"Seu perfil foi suspenso. Veja o e-mail com o motivo e como contestar."};
+  const pos=ordem.indexOf(D.status);
+  return `<h2>Situação do seu cadastro</h2><p class="sub">Acompanhe aqui cada etapa até o seu perfil aparecer na vitrine.</p>
+<ul class="status">${ordem.map((s,i)=>`<li class="${s===D.status?"atual":(pos>i?"feito":"")}"><i></i><span>${nomes[s]}${s===D.status?`<br><span class="dica" style="font-weight:400">${desc[s]}</span>`:""}</span></li>`).join("")}
+${extra.map(s=>`<li class="${s===D.status?"atual":""}"><i></i><span>${nomes[s]}${s===D.status?`<br><span class="dica" style="font-weight:400">${desc[s]}</span>`:""}</span></li>`).join("")}</ul>
+<div class="btns" style="justify-content:flex-start">
+  <button class="btn ghost" type="button" data-ir="1">Editar informações profissionais</button>
+  <button class="btn ghost" type="button" data-ir="2">Alterar valores</button>
+  <button class="btn ghost" type="button" id="pausar" ${["ativo","aprovado","pausado"].includes(D.status)?"":"disabled"}>${D.status==="pausado"?"Reativar perfil":"Pausar perfil"}</button>
+</div>
+<p class="dica" style="margin-top:14px">No protótipo, o envio para análise fica parado em "Aguardando verificação de identidade", porque a verificação só funciona no lançamento.</p>`; }
+];
+
+/* ---------- validação ---------- */
+function erros(e){
+  const x = [];
+  if(e===0){
+    if(!D.nome.trim().includes(" ")) x.push(["nome","Escreva nome e sobrenome."]);
+    const i=idade(D.nascimento); if(i===null) x.push(["nascimento","Informe a data de nascimento."]); else if(i<18) x.push(["nascimento","É preciso ter 18 anos ou mais para dar aulas na Candeia."]); else if(i>100) x.push(["nascimento","Confira a data de nascimento."]);
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(D.email)) x.push(["email","Informe um e-mail válido."]);
+    if(!D.nacionalidade) x.push(["nacionalidade","Escolha a nacionalidade."]);
+    if(!D.residencia) x.push(["residencia","Escolha o país onde mora."]);
+    if(!D.foto) x.push(["foto","A foto de perfil é obrigatória."]);
+  }
+  if(e===1){
+    if(!D.nativo) x.push(["nativo","Escolha o idioma nativo."]);
+    if(!D.ensina.length) x.push(["ensina","Escolha ao menos um idioma que você ensina."]);
+    if(!D.formacao.trim()) x.push(["formacao","Conte sua formação."]);
+    if(!D.experiencia) x.push(["experiencia","Escolha o tempo de experiência."]);
+    if(D.descricao.trim().length<40) x.push(["descricao","Escreva ao menos 40 caracteres."]);
+    if(D.metodologia.trim().length<40) x.push(["metodologia","Escreva ao menos 40 caracteres."]);
+    if(!D.niveis.length) x.push(["niveis","Escolha ao menos um nível."]);
+    if(!D.ferramentas.length) x.push(["ferramentas","Escolha ao menos uma ferramenta."]);
+  }
+  if(e===2){
+    if(!(Number(D.valor)>0)) x.push(["valor","Informe o valor da hora-aula."]);
+    if(!Object.values(D.disp).some(Boolean)) x.push(["disp","Marque ao menos um horário disponível."]);
+  }
+  if(e===4){
+    for(const k of ["idade","termos","privacidade","conduta"]) if(!D.aceites[k]) { x.push(["a-"+k,"Este aceite é obrigatório."]); }
+  }
+  return x;
+}
+function mostraErros(x){
+  document.querySelectorAll(".err").forEach(n=>n.remove());
+  document.querySelectorAll(".invalido").forEach(n=>n.classList.remove("invalido"));
+  for(const [campo,msg] of x){
+    let el = document.querySelector(`[name="${campo}"]`) || document.querySelector(`[data-campo="${campo}"]`) || (campo==="foto"&&$("#foto")) || (campo==="disp"&&$(".disp"));
+    if(!el) continue;
+    if(el.matches("input,select,textarea")) el.classList.add("invalido");
+    const p = document.createElement("p"); p.className="err"; p.textContent=msg;
+    (el.closest("label,fieldset,.f")||el.parentElement).appendChild(p);
+  }
+  const prim = document.querySelector(".invalido, .err"); if(prim) prim.scrollIntoView({block:"center",behavior:"smooth"});
+}
+
+/* ---------- régua ---------- */
+function regua(){
+  const box = $("#regua"); if(!box) return;
+  const v = Number(D.valor)||0, m = D.moeda, br = emReais(v,m);
+  const MAX = 90; // escala da régua em reais
+  const pct = Math.max(0, Math.min(100, br/MAX*100));
+  const conv = x => m==="BRL" ? fmt(x,"BRL") : fmt(x/COT[m],m)+" ("+fmt(x,"BRL")+")";
+  let cor, txt;
+  if(!v){ cor="var(--muted)"; txt="Digite um valor para ver onde ele fica na régua."; }
+  else if(br<30){ cor="var(--azul)"; txt="Valor econômico."; }
+  else if(br<=60){ cor="var(--verde)"; txt="Dentro da faixa recomendada pela Candeia."; }
+  else { cor="var(--vermelho)"; txt="Acima da faixa recomendada."; }
+  box.innerHTML = `<div class="regua" aria-hidden="true">
+    <div class="marca">${v?`<span class="pino" style="left:${pct}%"><b>${fmt(v,m)}</b><i></i></span>`:""}</div>
+    <div class="faixa"><span class="az" style="width:${30/MAX*100}%"></span><span class="vd" style="width:${30/MAX*100}%"></span><span class="vm" style="flex:1"></span></div>
+    <div class="escala"><span style="left:0;transform:none">${m==="BRL"?"R$ 0":SIMB[m]+" 0"}</span><span style="left:${30/MAX*100}%">${conv(30)}</span><span style="left:${60/MAX*100}%">${conv(60)}</span><span style="right:0;left:auto;transform:none">${m==="BRL"?"R$ 90+":fmt(90/COT[m],m)+"+"}</span></div>
+  </div>
+  <div class="leg"><span style="--c:var(--azul)">Abaixo de ${conv(30)}: econômico</span><span style="--c:var(--verde)">${conv(30)} a ${conv(60)}: recomendado</span><span style="--c:var(--vermelho)">Acima de ${conv(60)}</span></div>
+  <p class="selo-faixa" style="color:${cor}" aria-live="polite">${esc(txt)}${v&&m!=="BRL"?` Equivale a cerca de ${fmt(br,"BRL")}.`:""}</p>
+  <p class="nota" style="margin:8px 0 0">A Candeia recomenda valores entre R$ 30,00 e R$ 60,00 por hora-aula, incentivando um ensino acessível. Entretanto, você tem total autonomia para definir o valor dos seus serviços.</p>
+  ${m!=="BRL"?`<p class="dica">Cotação ${COT.fonte==="exemplo"?"de exemplo (a cotação do dia não pôde ser carregada)":"do "+COT.fonte+" de "+COT.data}: US$ 1 = ${fmt(COT.USD,"BRL")} · € 1 = ${fmt(COT.EUR,"BRL")}.</p>`:""}`;
+}
+
+/* ---------- desenho e eventos ---------- */
+function desenha(){
+  const e = D.etapa;
+  $("#barra i").style.width = ((e+1)/ETAPAS.length*100)+"%";
+  $("#barra").setAttribute("aria-valuenow", e+1);
+  $("#passos").innerHTML = ETAPAS.map((n,i)=>`<li class="${i===e?"atual":(i<=D.maxEtapa&&i!==e?"feito":"")}" data-ir="${i<=D.maxEtapa?i:""}"><b>${i+1}</b><span>${n}</span></li>`).join("");
+  const ultimo = e===ETAPAS.length-1;
+  $("#form").innerHTML = TELAS[e]() + `<div class="btns">
+    <div>${e>0&&!ultimo?`<button class="btn ghost" type="button" id="voltar">Voltar</button>`:""}</div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      ${!ultimo?`<button class="btn ghost" type="button" id="rascunho">Salvar rascunho</button>`:""}
+      ${e===5?`<button class="btn" type="button" id="enviar">Enviar para aprovação</button>`:(!ultimo?`<button class="btn" type="button" id="avancar">Continuar</button>`:"")}
+    </div></div>`;
+  if(e===2) regua();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function ir(n){ D.etapa=n; salvar(); desenha(); }
+
+document.addEventListener("input", ev => {
+  const t = ev.target; if(!t.name) return;
+  if(t.name.startsWith("a-")){ D.aceites[t.name.slice(2)] = t.checked; if(["idade","termos","privacidade","conduta"].every(k=>D.aceites[k])){ D.aceiteEm=new Date().toISOString(); D.versaoDocs=VERSAO_DOCS; } }
+  else if(t.type==="checkbox") D[t.name] = t.checked;
+  else D[t.name] = t.value;
+  t.classList.remove("invalido"); const er=t.closest("label")?.querySelector(".err"); if(er) er.remove();
+  if(t.name==="valor"||t.name==="moeda") regua();
+  salvar();
+});
+document.addEventListener("change", ev => { if(ev.target.name==="moeda"){ D.moeda=ev.target.value; regua(); salvar(); } });
+
+document.addEventListener("click", ev => {
+  const c = ev.target.closest(".chip"); if(c){ const campo=c.parentElement.dataset.campo, v=c.dataset.v, a=D[campo]; const i=a.indexOf(v); i>=0?a.splice(i,1):a.push(v); c.setAttribute("aria-pressed", i<0); salvar(); return; }
+  const s = ev.target.closest(".slot"); if(s){ const id=s.dataset.id; D.disp[id]=!D.disp[id]; s.setAttribute("aria-pressed",!!D.disp[id]); s.textContent=D.disp[id]?"✓":""; salvar(); return; }
+  const irp = ev.target.closest("[data-ir]"); if(irp && irp.dataset.ir!==""){ ir(Number(irp.dataset.ir)); return; }
+  if(ev.target.id==="voltar") return ir(D.etapa-1);
+  if(ev.target.id==="rascunho"){ salvar(); return; }
+  if(ev.target.id==="avancar"){ const x=erros(D.etapa); if(x.length) return mostraErros(x); D.maxEtapa=Math.max(D.maxEtapa,D.etapa+1); return ir(D.etapa+1); }
+  if(ev.target.id==="enviar"){
+    for(const e of [0,1,2,4]){ const x=erros(e); if(x.length){ ir(e); setTimeout(()=>mostraErros(x),50); return; } }
+    D.status = D.identidade==="aprovado" ? "analise" : "identidade"; D.maxEtapa=6; return ir(6);
+  }
+  if(ev.target.id==="pausar"){ D.status = D.status==="pausado" ? "ativo" : "pausado"; salvar(); desenha(); }
+});
+
+document.addEventListener("change", ev => {
+  if(ev.target.id!=="foto") return;
+  const f = ev.target.files[0]; if(!f) return;
+  if(!/^image\/(jpeg|png|webp)$/.test(f.type)){ mostraErros([["foto","Envie uma imagem JPG, PNG ou WEBP."]]); return; }
+  const img = new Image(), r = new FileReader();
+  r.onload = () => { img.onload = () => {
+      // reduz a foto para caber no rascunho
+      const lado = 480, cv = document.createElement("canvas"), k = Math.min(1, lado/Math.max(img.width,img.height));
+      cv.width = Math.round(img.width*k); cv.height = Math.round(img.height*k);
+      cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);
+      D.foto = cv.toDataURL("image/jpeg",.82); salvar();
+      $("#fotoprev").innerHTML = `<img src="${D.foto}" alt="Sua foto">`;
+      document.querySelectorAll(".err").forEach(n=>{ if(n.textContent.includes("foto")) n.remove(); });
+    }; img.src = r.result; };
+  r.readAsDataURL(f);
+});
+
+desenha(); buscaCotacao();
+</script>
+</body>
+</html>
