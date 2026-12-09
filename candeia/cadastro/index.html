@@ -183,7 +183,7 @@ let COT = {USD:5.40, EUR:6.00, fonte:"exemplo", data:""};
 const vazio = () => ({etapa:0,maxEtapa:0,nome:"",nascimento:"",nacionalidade:"",residencia:"",email:"",foto:"",
   nativo:"",ensina:[],fala:[],formacao:"",certificacoes:"",experiencia:"",descricao:"",metodologia:"",niveis:[],ferramentas:[],
   valor:"",moeda:"BRL",disp:{},fuso:Intl.DateTimeFormat().resolvedOptions().timeZone||"America/Sao_Paulo",experimental:false,
-  identidade:"pendente",aceites:{idade:false,termos:false,privacidade:false,conduta:false,publicidade:false},aceiteEm:"",versaoDocs:"",
+  identidade:"pendente",docEnviado:false,selfieEnviada:false,consBio:false,aceites:{idade:false,termos:false,privacidade:false,conduta:false,publicidade:false},aceiteEm:"",versaoDocs:"",
   status:"incompleto"});
 let D;
 try{ D = Object.assign(vazio(), JSON.parse(localStorage.getItem("candeia-cadastro")||"{}")); }catch(e){ D = vazio(); }
@@ -260,15 +260,22 @@ const TELAS = [
 
 () => `<h2>Confirmação de identidade</h2><p class="sub">Obrigatória para todos os professores. Nenhum perfil é publicado sem ela.</p>
 <ol class="passosv">
-  <li><span><strong>Documento oficial com foto.</strong> RG, CNH, passaporte ou documento de identidade do seu país.</span></li>
-  <li><span><strong>Selfie.</strong> Uma foto sua na hora, para comparar com o documento.</span></li>
-  <li><span><strong>Maioridade.</strong> A data de nascimento do documento confirma que você tem 18 anos ou mais.</span></li>
-  <li><span><strong>Correspondência.</strong> O serviço confere se o documento, a selfie e os dados do cadastro são da mesma pessoa.</span></li>
+  <li><span><strong>Documento oficial com foto.</strong> RG, CNH, passaporte ou documento de identidade do seu país, com a data de nascimento visível.</span></li>
+  <li><span><strong>Selfie segurando o documento.</strong> Seu rosto e o documento precisam aparecer juntos e nítidos.</span></li>
 </ol>
-<div class="nota" style="margin-top:16px">A verificação é feita por um serviço especializado. A Candeia recebe só o resultado (aprovado ou não aprovado). Seus documentos nunca aparecem no perfil nem ficam públicos.</div>
+<div class="grid" style="margin-top:16px">
+  <div class="f"><span style="font-weight:600;font-size:14.5px">Foto do documento</span>
+    <div class="fotobox"><div class="fotoprev" id="docprev" style="width:150px;height:100px;border-radius:12px">${D.docEnviado?"✓ Enviado":"Sem arquivo"}</div></div>
+    <input type="file" id="doc" accept="image/jpeg,image/png,image/webp" ${D.identidade!=="pendente"?"disabled":""}></div>
+  <div class="f"><span style="font-weight:600;font-size:14.5px">Selfie com o documento</span>
+    <div class="fotobox"><div class="fotoprev" id="selfieprev" style="width:100px;height:115px">${D.selfieEnviada?"✓ Enviada":"Sem arquivo"}</div></div>
+    <input type="file" id="selfie" accept="image/jpeg,image/png,image/webp" capture="user" ${D.identidade!=="pendente"?"disabled":""}></div>
+</div>
+${D.identidade==="enviado"?`<div class="nota" style="margin-top:16px;border-color:var(--petroleo)"><strong>Documentos recebidos.</strong> A equipe da Candeia confirma sua identidade em até 24 horas. Você recebe um aviso por e-mail assim que a análise terminar.</div>`:`<div class="nota" style="margin-top:16px">Depois do envio, a equipe da Candeia confirma sua identidade <strong>em até 24 horas</strong>. Seus documentos ficam guardados em área protegida, só são vistos para a conferência e são <strong>apagados assim que a análise termina</strong>. Eles nunca aparecem no perfil.</div>`}
 <p style="margin:16px 0 6px">Depois da aprovação, seu perfil ganha o selo <span class="selo">✓ Identidade verificada</span></p>
 <p class="dica">O selo confirma que você é quem diz ser. Ele não é uma certificação das suas qualificações acadêmicas.</p>
-<button class="btn" type="button" disabled style="margin-top:12px">Iniciar verificação (disponível no lançamento)</button>`,
+<label class="check" style="border:0"><input type="checkbox" name="consBio" ${D.consBio?"checked":""} ${D.identidade!=="pendente"?"disabled":""}> Autorizo a Candeia a usar a foto do meu documento e a minha selfie exclusivamente para confirmar a minha identidade. Sei que esses arquivos são apagados assim que a análise termina.</label>
+<button class="btn" type="button" id="enviarDocs" style="margin-top:12px" ${D.identidade!=="pendente"?"disabled":""}>${D.identidade==="pendente"?"Enviar documentos":"Documentos enviados"}</button>`,
 
 () => `<h2>Termos e autorizações</h2><p class="sub">Leia os documentos antes de marcar. <a href="/candeia/termos/" target="_blank" rel="noopener">Abrir Termos, Código de Conduta e Política de Privacidade</a></p>
 <label class="check"><input type="checkbox" name="a-idade" ${D.aceites.idade?"checked":""}> Declaro ter 18 anos ou mais.</label>
@@ -309,7 +316,7 @@ ${D.aceiteEm?`<p class="dica">Aceite registrado em ${new Date(D.aceiteEm).toLoca
 
 () => { const ordem=["incompleto","identidade","analise","aprovado","ativo"], extra=["pausado","suspenso"];
   const nomes={incompleto:"Cadastro incompleto",identidade:"Aguardando verificação de identidade",analise:"Em análise",aprovado:"Perfil aprovado",ativo:"Perfil ativo",pausado:"Perfil pausado",suspenso:"Perfil suspenso"};
-  const desc={incompleto:"Faltam informações para enviar.",identidade:"Envie seus documentos para continuar.",analise:"A equipe da Candeia está revisando seu perfil.",aprovado:"Tudo certo. Seu perfil já pode ir para a vitrine.",ativo:"Seu perfil está aparecendo para os alunos.",pausado:"Seu perfil está escondido da vitrine. Você pode reativar quando quiser.",suspenso:"Seu perfil foi suspenso. Veja o e-mail com o motivo e como contestar."};
+  const desc={incompleto:"Faltam informações para enviar.",identidade:"Documentos recebidos. A confirmação sai em até 24 horas.",analise:"A equipe da Candeia está revisando seu perfil.",aprovado:"Tudo certo. Seu perfil já pode ir para a vitrine.",ativo:"Seu perfil está aparecendo para os alunos.",pausado:"Seu perfil está escondido da vitrine. Você pode reativar quando quiser.",suspenso:"Seu perfil foi suspenso. Veja o e-mail com o motivo e como contestar."};
   const pos=ordem.indexOf(D.status);
   return `<h2>Situação do seu cadastro</h2><p class="sub">Acompanhe aqui cada etapa até o seu perfil aparecer na vitrine.</p>
 <ul class="status">${ordem.map((s,i)=>`<li class="${s===D.status?"atual":(pos>i?"feito":"")}"><i></i><span>${nomes[s]}${s===D.status?`<br><span class="dica" style="font-weight:400">${desc[s]}</span>`:""}</span></li>`).join("")}
@@ -319,7 +326,7 @@ ${extra.map(s=>`<li class="${s===D.status?"atual":""}"><i></i><span>${nomes[s]}$
   <button class="btn ghost" type="button" data-ir="2">Alterar valores</button>
   <button class="btn ghost" type="button" id="pausar" ${["ativo","aprovado","pausado"].includes(D.status)?"":"disabled"}>${D.status==="pausado"?"Reativar perfil":"Pausar perfil"}</button>
 </div>
-<p class="dica" style="margin-top:14px">No protótipo, o envio para análise fica parado em "Aguardando verificação de identidade", porque a verificação só funciona no lançamento.</p>`; }
+<p class="dica" style="margin-top:14px">No protótipo, o cadastro fica parado em "Aguardando verificação de identidade", porque a aprovação é feita pelo painel de administração, que ainda vai ser construído.</p>`; }
 ];
 
 /* ---------- validação ---------- */
@@ -347,6 +354,9 @@ function erros(e){
     if(!(Number(D.valor)>0)) x.push(["valor","Informe o valor da hora-aula."]);
     if(!Object.values(D.disp).some(Boolean)) x.push(["disp","Marque ao menos um horário disponível."]);
   }
+  if(e===3){
+    if(D.identidade==="pendente") x.push(["enviarDocs","Envie a foto do documento e a selfie para continuar."]);
+  }
   if(e===4){
     for(const k of ["idade","termos","privacidade","conduta"]) if(!D.aceites[k]) { x.push(["a-"+k,"Este aceite é obrigatório."]); }
   }
@@ -356,7 +366,7 @@ function mostraErros(x){
   document.querySelectorAll(".err").forEach(n=>n.remove());
   document.querySelectorAll(".invalido").forEach(n=>n.classList.remove("invalido"));
   for(const [campo,msg] of x){
-    let el = document.querySelector(`[name="${campo}"]`) || document.querySelector(`[data-campo="${campo}"]`) || (campo==="foto"&&$("#foto")) || (campo==="disp"&&$(".disp"));
+    let el = document.getElementById(campo) || document.querySelector(`[name="${campo}"]`) || document.querySelector(`[data-campo="${campo}"]`) || (campo==="foto"&&$("#foto")) || (campo==="disp"&&$(".disp"));
     if(!el) continue;
     if(el.matches("input,select,textarea")) el.classList.add("invalido");
     const p = document.createElement("p"); p.className="err"; p.textContent=msg;
@@ -425,13 +435,25 @@ document.addEventListener("click", ev => {
   if(ev.target.id==="rascunho"){ salvar(); return; }
   if(ev.target.id==="avancar"){ const x=erros(D.etapa); if(x.length) return mostraErros(x); D.maxEtapa=Math.max(D.maxEtapa,D.etapa+1); return ir(D.etapa+1); }
   if(ev.target.id==="enviar"){
-    for(const e of [0,1,2,4]){ const x=erros(e); if(x.length){ ir(e); setTimeout(()=>mostraErros(x),50); return; } }
+    for(const e of [0,1,2,3,4]){ const x=erros(e); if(x.length){ ir(e); setTimeout(()=>mostraErros(x),50); return; } }
     D.status = D.identidade==="aprovado" ? "analise" : "identidade"; D.maxEtapa=6; return ir(6);
+  }
+  if(ev.target.id==="enviarDocs"){
+    if(!D.docEnviado||!D.selfieEnviada) return mostraErros([["enviarDocs","Escolha a foto do documento e a selfie antes de enviar."]]);
+    if(!D.consBio) return mostraErros([["consBio","Para enviar, é preciso autorizar o uso dos documentos na verificação."]]);
+    D.identidade="enviado"; D.status="identidade"; salvar(); return desenha();
   }
   if(ev.target.id==="pausar"){ D.status = D.status==="pausado" ? "ativo" : "pausado"; salvar(); desenha(); }
 });
 
 document.addEventListener("change", ev => {
+  // Protótipo: os arquivos não saem do navegador. Na versão real, vão para a área protegida e são apagados depois da análise.
+  if(ev.target.id==="doc"||ev.target.id==="selfie"){
+    const f=ev.target.files[0]; if(!f) return;
+    if(!/^image\/(jpeg|png|webp)$/.test(f.type)) return mostraErros([[ev.target.id,"Envie uma imagem JPG, PNG ou WEBP."]]);
+    if(ev.target.id==="doc"){ D.docEnviado=true; $("#docprev").textContent="✓ Pronto"; } else { D.selfieEnviada=true; $("#selfieprev").textContent="✓ Pronta"; }
+    salvar(); return;
+  }
   if(ev.target.id!=="foto") return;
   const f = ev.target.files[0]; if(!f) return;
   if(!/^image\/(jpeg|png|webp)$/.test(f.type)){ mostraErros([["foto","Envie uma imagem JPG, PNG ou WEBP."]]); return; }
