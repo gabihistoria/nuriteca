@@ -90,6 +90,14 @@ textarea{min-height:70px}
   main{padding:16px 14px 60px}
   .dois,.docs{grid-template-columns:1fr}
 }
+.nac{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px}
+.janela{background:var(--surface);border:1px solid var(--line);border-radius:999px 999px 14px 14px;padding:16px 10px 12px;text-align:center;box-shadow:var(--shadow);animation:surge .5s ease both}
+.janela img{width:44px;height:33px;object-fit:cover;border-radius:6px;box-shadow:0 0 0 1px var(--line);display:block;margin:4px auto 8px}
+.janela b{display:block;font-family:var(--display);font-size:26px;font-variant-numeric:tabular-nums}
+.janela span{font-size:13px;color:var(--muted)}
+.janela .nova{display:inline-block;margin-top:4px;font-size:11px;font-weight:800;color:var(--verde)}
+@keyframes surge{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.janela{animation:none}}
 </style>
 </head>
 <body>
@@ -155,6 +163,7 @@ const CONT = [{id:"c1",usuario:"p4",penalidade:"Suspensão temporária (15 dias)
 const PAG = []; (function(){ let k=1; for(let i=59;i>=0;i--){ const n=Math.max(0,Math.round(1+i*0.0+ (59-i)/12 + ((i*7)%3))); for(let j=0;j<n;j++){ const m=["BRL","BRL","USD","EUR","BRL","USD"][(i+j)%6]; const st=(i+j)%23===0?"recusado":((i+j)%31===0?"pendente":"pago"); const pais={BRL:"Brasil",USD:["Índia","Argentina","Colômbia"][(i+j)%3],EUR:["França","Itália"][(i+j)%2]}[m]; const idi={BRL:"Inglês",USD:["Inglês","Espanhol","Espanhol"][(i+j)%3],EUR:["Francês","Italiano"][(i+j)%2]}[m]; PAG.push({id:"pg"+(k++),data:dia(i),moeda:m,valor:PRECO[m],status:st,pais,idioma:idi,metodo:m==="BRL"?"Pix":"Cartão"}); } } })();
 const REEMB = [{id:"r1",pagamento:"pg12",motivo:"Aluno banido em até 7 dias",data:dia(3),status:"realizado",moeda:"BRL",valor:2.99},{id:"r2",pagamento:"pg40",motivo:"Direito de arrependimento",data:dia(1),status:"solicitado",moeda:"USD",valor:.99}];
 const AUD = [{quando:dia(3),acao:"Banimento permanente",alvo:"Diego Fontes",detalhe:"Denúncia d1, assédio"},{quando:dia(3),acao:"Consulta à conversa",alvo:"Diego Fontes × Ananya Sharma",detalhe:"Apuração da denúncia d1"},{quando:dia(5),acao:"Suspensão temporária",alvo:"Rahul Verma",detalhe:"15 dias, reincidência"}];
+const BANDEIRA={"Brasil":"br","Índia":"in","Argentina":"ar","França":"fr","Colômbia":"co","Itália":"it","Portugal":"pt","Estados Unidos":"us","Reino Unido":"gb","Espanha":"es","Alemanha":"de","México":"mx","Chile":"cl","Canadá":"ca","Japão":"jp","China":"cn","Angola":"ao","Moçambique":"mz","Irlanda":"ie","Austrália":"au","África do Sul":"za","Nigéria":"ng","Peru":"pe","Uruguai":"uy","Venezuela":"ve","Coreia do Sul":"kr","Rússia":"ru","Holanda":"nl","Bélgica":"be","Suíça":"ch"};
 const nomeDe=id=>U.find(u=>u.id===id)?.nome||id;
 const taxa=p=>p.metodo==="Pix"?p.valor*0.0119:p.valor*0.0399+(p.moeda==="BRL"?0.39:0.30/COT.USD*COT[p.moeda]); // estimativa
 function audita(acao,alvo,detalhe){ AUD.unshift({quando:new Date(),acao,alvo,detalhe}); }
@@ -186,6 +195,11 @@ inicio(){
    ${kpi(REEMB.length,"Reembolsos","amarelo")}${kpi(DEN.filter(d=>d.status==="pendente").length,"Denúncias pendentes",DEN.some(d=>d.status==="pendente"&&d.gravidade==="grave")?"vermelho":"amarelo")}
    ${kpi(U.filter(u=>u.situacao==="suspenso").length,"Usuários suspensos","vermelho")}${kpi(U.filter(u=>u.situacao==="banido").length,"Usuários banidos","vermelho")}
    ${kpi(CONT.filter(c=>c.status==="pendente").length,"Contestações pendentes","amarelo")}
+  </div>
+  <div class="box"><h2>Professores por nacionalidade</h2>
+   <p style="margin:-4px 0 12px;color:var(--muted);font-size:14px">Cada país ganha uma janela quando o primeiro professor dele se cadastra. Contam os cadastrados, aprovados ou não.</p>
+   <div class="nac">${(()=>{ const g={}; prof.forEach(p=>{ (g[p.pais]=g[p.pais]||[]).push(p); }); return Object.entries(g).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0])).map(([pais,l],i)=>{ const c=BANDEIRA[pais]; const ativos=l.filter(p=>p.situacao==="ativo").length; const novo=l.every(p=>p.desde>=dia(7));
+     return `<div class="janela" style="animation-delay:${i*60}ms">${c?`<img src="https://flagcdn.com/w80/${c}.png" alt="">`:`<div style="font-size:28px">🌐</div>`}<b>${l.length}</b><span>${esc(pais)}<br>${ativos} ativo${ativos===1?"":"s"}</span>${novo?`<br><span class="nova">NOVO PAÍS</span>`:""}</div>`; }).join(""); })()}</div>
   </div>
   <div class="box grafico"><div class="filtros" style="justify-content:space-between"><h2 style="margin:0">Crescimento</h2>
    <div class="filtros">
