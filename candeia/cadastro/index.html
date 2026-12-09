@@ -194,8 +194,8 @@ const vazio = () => ({etapa:0,maxEtapa:0,nome:"",nascimento:"",nacionalidade:"",
   status:"incompleto"});
 const DEMO = new URLSearchParams(location.search).has("demo");
 if(DEMO) document.getElementById("demoAviso").hidden=false;
-const CHAVE = DEMO ? "candeia-cadastro-demo" : "candeia-cadastro";
-const exemplo = () => Object.assign(vazio(), {maxEtapa:6,nome:"Ananya Sharma",nascimento:"1994-05-12",nacionalidade:"Índia",residencia:"Índia",email:"ananya@exemplo.com",
+const CHAVE = DEMO ? "candeia-cadastro-demo2" : "candeia-cadastro";
+const exemplo = () => Object.assign(vazio(), {maxEtapa:6,nome:"Ananya Sharma",nascimento:"1994-05-12",nacionalidade:"IN",residencia:"IN",email:"ananya@exemplo.com",
   nativo:"Hindi",ensina:["Inglês"],fala:["Hindi"],formacao:"Mestrado em Literatura Inglesa, Universidade de Delhi",certificacoes:"CELTA",experiencia:"6 a 10 anos",
   descricao:"Professora de inglês há 8 anos, com foco em conversação para adultos que travam na hora de falar.",metodologia:"Aulas de conversação com temas do dia a dia, correção na hora e material próprio enviado depois de cada aula.",
   niveis:["Intermediário (B1-B2)","Conversação"],ferramentas:["Google Meet","Zoom"],valor:"9",moeda:"USD",disp:{"0-noite":true,"2-noite":true,"4-tarde":true},experimental:true});
