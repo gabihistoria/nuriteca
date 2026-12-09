@@ -369,7 +369,7 @@ document.addEventListener("click",ev=>{
     audita({pausado:"Conta pausada",ativo:"Conta reativada",suspenso:"Suspensão",banido:"Banimento permanente"}[u.situacao],u.nome,mot||"—"); toast("Situação atualizada."); vai("usuarios"); return; }
   if(t.dataset.reemb){ const r=REEMB.find(x=>x.id===t.dataset.reemb); r.status="realizado"; audita("Reembolso realizado",r.pagamento,r.motivo); toast("Devolução feita pela Stripe."); return vai("financeiro"); }
 });
-vai("inicio");
+vai(SECOES.some(x=>x[0]===location.hash.slice(1))?location.hash.slice(1):"inicio");
 </script>
 </body>
 </html>

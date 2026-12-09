@@ -156,6 +156,7 @@ legend{font-weight:600;font-size:14.5px;margin-bottom:6px;padding:0}
 </style>
 </head>
 <body>
+<div id="demoAviso" hidden style="background:#D9A441;color:#1f1a0a;text-align:center;font-size:14px;font-weight:600;padding:8px 12px">Modo demonstração: dados de exemplo, nada é enviado. Clique em qualquer etapa para ver. <a href="?demo" onclick="localStorage.removeItem('candeia-cadastro-demo')" style="color:inherit">Recomeçar</a></div>
 <header class="top"><div class="wrap">
   <a class="logo" href="/candeia/">Candeia <small>by Nuriteca</small></a>
   <span class="salvo" id="salvo" aria-live="polite"></span>
@@ -191,8 +192,16 @@ const vazio = () => ({etapa:0,maxEtapa:0,nome:"",nascimento:"",nacionalidade:"",
   valor:"",moeda:"BRL",disp:{},fuso:Intl.DateTimeFormat().resolvedOptions().timeZone||"America/Sao_Paulo",experimental:false,
   identidade:"pendente",docEnviado:false,selfieEnviada:false,consBio:false,aceites:{idade:false,termos:false,privacidade:false,conduta:false,publicidade:false},aceiteEm:"",versaoDocs:"",
   status:"incompleto"});
+const DEMO = new URLSearchParams(location.search).has("demo");
+if(DEMO) document.getElementById("demoAviso").hidden=false;
+const CHAVE = DEMO ? "candeia-cadastro-demo" : "candeia-cadastro";
+const exemplo = () => Object.assign(vazio(), {maxEtapa:6,nome:"Ananya Sharma",nascimento:"1994-05-12",nacionalidade:"Índia",residencia:"Índia",email:"ananya@exemplo.com",
+  nativo:"Hindi",ensina:["Inglês"],fala:["Hindi"],formacao:"Mestrado em Literatura Inglesa, Universidade de Delhi",certificacoes:"CELTA",experiencia:"6 a 10 anos",
+  descricao:"Professora de inglês há 8 anos, com foco em conversação para adultos que travam na hora de falar.",metodologia:"Aulas de conversação com temas do dia a dia, correção na hora e material próprio enviado depois de cada aula.",
+  niveis:["Intermediário (B1-B2)","Conversação"],ferramentas:["Google Meet","Zoom"],valor:"9",moeda:"USD",disp:{"0-noite":true,"2-noite":true,"4-tarde":true},experimental:true});
 let D;
-try{ D = Object.assign(vazio(), JSON.parse(localStorage.getItem("candeia-cadastro")||"{}")); }catch(e){ D = vazio(); }
+try{ D = Object.assign(DEMO ? exemplo() : vazio(), JSON.parse(localStorage.getItem(CHAVE)||"{}")); }catch(e){ D = DEMO ? exemplo() : vazio(); }
+if(DEMO) D.maxEtapa = 6;
 const $ = s => document.querySelector(s);
 const esc = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt = (v,m) => SIMB[m]+" "+Number(v).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -200,7 +209,7 @@ const emReais = (v,m) => m==="BRL" ? v : v*COT[m];
 function idade(n){ if(!n) return null; const d=new Date(n+"T00:00"), h=new Date(); let i=h.getFullYear()-d.getFullYear(); if(h<new Date(h.getFullYear(),d.getMonth(),d.getDate())) i--; return i; }
 
 function salvar(){
-  try{ localStorage.setItem("candeia-cadastro", JSON.stringify(D)); $("#salvo").textContent = "Rascunho salvo às "+new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"}); }
+  try{ localStorage.setItem(CHAVE, JSON.stringify(D)); $("#salvo").textContent = "Rascunho salvo às "+new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"}); }
   catch(e){ $("#salvo").textContent = "Não foi possível salvar o rascunho (a foto pode ser grande demais)."; }
 }
 
@@ -338,6 +347,7 @@ ${extra.map(s=>`<li class="${s===D.status?"atual":""}"><i></i><span>${nomes[s]}$
 /* ---------- validação ---------- */
 function erros(e){
   const x = [];
+  if(DEMO) return x;
   if(e===0){
     if(!D.nome.trim().includes(" ")) x.push(["nome","Escreva nome e sobrenome."]);
     const i=idade(D.nascimento); if(i===null) x.push(["nascimento","Informe a data de nascimento."]); else if(i<18) x.push(["nascimento","É preciso ter 18 anos ou mais para dar aulas na Candeia."]); else if(i>100) x.push(["nascimento","Confira a data de nascimento."]);
