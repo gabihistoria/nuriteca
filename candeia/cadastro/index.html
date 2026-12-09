@@ -147,6 +147,12 @@ legend{font-weight:600;font-size:14.5px;margin-bottom:6px;padding:0}
   .disp{font-size:12.5px}
 }
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
+.aviso-redes{background:color-mix(in srgb,#C8473A 10%,#fff);border:1.5px solid #C8473A;border-radius:14px;padding:10px 14px;font-size:14.5px;margin:0 0 14px}
+.pop-fundo{position:fixed;inset:0;background:rgba(20,40,44,.55);display:grid;place-items:center;z-index:50;padding:18px}
+.pop{background:#fff;border-radius:22px;max-width:420px;width:100%;padding:22px 22px 18px;text-align:center;box-shadow:0 20px 50px -20px rgba(0,0,0,.5);border-top:6px solid #C8473A}
+.pop h3{font-family:var(--display,Georgia,serif);font-size:21px;margin:6px 0 8px;color:#C8473A}
+.pop p{margin:0 0 16px;font-size:15px;line-height:1.5}
+.pop .icone{font-size:34px;line-height:1}
 </style>
 </head>
 <body>
@@ -229,7 +235,7 @@ const TELAS = [
   </div>
 </div>`,
 
-() => `<h2>Informações profissionais</h2><p class="sub">Conte o que você ensina e como. É isso que faz o aluno escolher você.</p>
+() => `<h2>Informações profissionais</h2><p class="sub">Conte o que você ensina e como. É isso que faz o aluno escolher você.</p><p class="aviso-redes" role="note"><b>Atenção:</b> é proibido colocar redes sociais, @, links, telefone ou e-mail no perfil. O contato só é liberado depois do match. Perfis que desrespeitarem a regra podem ser banidos.</p>
 <div class="grid">
   <label class="f">Idioma nativo<select name="nativo" required>${opts(IDIOMAS.map(i=>[i,i]),D.nativo)}</select></label>
   <label class="f">Tempo de experiência<select name="experiencia" required>${opts([["menos de 1 ano","Menos de 1 ano"],["1 a 2 anos","1 a 2 anos"],["3 a 5 anos","3 a 5 anos"],["6 a 10 anos","6 a 10 anos"],["mais de 10 anos","Mais de 10 anos"]],D.experiencia)}</select></label>
@@ -341,6 +347,7 @@ function erros(e){
     if(!D.foto) x.push(["foto","A foto de perfil é obrigatória."]);
   }
   if(e===1){
+    for(const c of CAMPOS_PERFIL) if(/[@＠]/.test(D[c]||"")) x.push([c,"Tire o @: redes sociais e contatos não são permitidos no perfil."]);
     if(!D.nativo) x.push(["nativo","Escolha o idioma nativo."]);
     if(!D.ensina.length) x.push(["ensina","Escolha ao menos um idioma que você ensina."]);
     if(!D.formacao.trim()) x.push(["formacao","Conte sua formação."]);
@@ -416,8 +423,22 @@ function desenha(){
 }
 function ir(n){ D.etapa=n; salvar(); desenha(); }
 
+const CAMPOS_PERFIL = ["formacao","certificacoes","descricao","metodologia"];
+function popRedes(){
+  if(document.querySelector(".pop-fundo")) return;
+  const f=document.createElement("div"); f.className="pop-fundo";
+  f.innerHTML=`<div class="pop" role="alertdialog" aria-modal="true" aria-labelledby="popT"><div class="icone" aria-hidden="true">⚠️</div><h3 id="popT">Não é permitido usar @</h3><p>É proibido colocar redes sociais, perfis com @, links ou qualquer contato no perfil da Candeia. O contato entre professor e aluno só é liberado depois do match.<br><br><b>Perfis que desrespeitarem esta regra podem ser banidos da plataforma.</b></p><button class="btn" type="button" id="popOk">Entendi</button></div>`;
+  document.body.appendChild(f); const ok=f.querySelector("#popOk"); ok.focus();
+  const fecha=()=>{ f.remove(); };
+  ok.onclick=fecha; f.addEventListener("keydown",e=>{ if(e.key==="Escape") fecha(); });
+}
+document.addEventListener("beforeinput", ev => {
+  const t=ev.target; if(!CAMPOS_PERFIL.includes(t.name)) return;
+  if(typeof ev.data==="string" && /[@＠]/.test(ev.data)){ ev.preventDefault(); popRedes(); }
+});
 document.addEventListener("input", ev => {
   const t = ev.target; if(!t.name) return;
+  if(CAMPOS_PERFIL.includes(t.name) && /[@＠]/.test(t.value)){ const pos=t.selectionStart; const antes=t.value.length; t.value=t.value.replace(/[@＠]/g,""); try{ t.setSelectionRange(pos-(antes-t.value.length),pos-(antes-t.value.length)); }catch(e){} popRedes(); }
   if(t.name.startsWith("a-")){ D.aceites[t.name.slice(2)] = t.checked; if(["idade","termos","privacidade","conduta"].every(k=>D.aceites[k])){ D.aceiteEm=new Date().toISOString(); D.versaoDocs=VERSAO_DOCS; } }
   else if(t.type==="checkbox") D[t.name] = t.checked;
   else D[t.name] = t.value;
