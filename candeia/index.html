@@ -256,7 +256,7 @@ function cartao(p, i){
   return `<article class="card" data-i="${i}" role="group" aria-roledescription="slide" aria-label="${esc(p.nome)}, ${esc(p.pais)}">
     ${foto(p)}
     <div class="body">
-      <h2>${esc(p.nome)}, ${p.idade}</h2>
+      <h2>${esc(p.nome)}</h2>
       <div class="nac"><img src="https://flagcdn.com/w40/${p.bandeira}.png" alt="" width="22" height="15">${esc(p.pais)}</div>
       <div class="tags"><span class="tag">Ensina ${esc(p.idiomas.map(i=>i.toLowerCase()).join(" e "))}</span></div>
       <p class="apres">“${esc(p.apresentacao)}”</p>
@@ -303,7 +303,7 @@ function desenhaLista(){
   document.getElementById("listTitle").textContent = `Todos os professores de ${idioma.toLowerCase()}`;
   document.getElementById("list").innerHTML = ps.length ? ps.map(p => { const [c1,c2] = cor(p), [brl,usd,eur] = tres(p);
     return `<li class="row"><span class="mini" style="background:radial-gradient(90% 70% at 50% 25%,${c1},${c2})" aria-hidden="true">${esc(p.nome[0])}</span>
-      <div><strong>${esc(p.nome)}, ${p.idade} <img src="https://flagcdn.com/w20/${p.bandeira}.png" alt="" width="18" height="12" style="vertical-align:middle;border-radius:2px"></strong><span class="meta">${esc(p.pais)} · ${p.idiomas.map(esc).join(", ")}</span></div>
+      <div><strong>${esc(p.nome)} <img src="https://flagcdn.com/w20/${p.bandeira}.png" alt="" width="18" height="12" style="vertical-align:middle;border-radius:2px"></strong><span class="meta">${esc(p.pais)} · ${p.idiomas.map(esc).join(", ")}</span></div>
       <div class="val"><b>${brl}</b><span>${usd} · ${eur}</span></div>
       <button class="btn ghost small ver" type="button" data-id="${p.id}">Ver perfil</button></li>`; }).join("")
     : `<li class="note">Ainda não há professores de ${esc(idioma.toLowerCase())}.</li>`;
@@ -314,7 +314,7 @@ function perfil(id){
   d.innerHTML = `<button class="close" type="button" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
     ${foto(p)}
     <div class="in">
-      <h2 id="pNome">${esc(p.nome)}, ${p.idade}</h2>
+      <h2 id="pNome">${esc(p.nome)}</h2>
       <div class="tags">${p.idiomas.map(i=>`<span class="tag">${esc(i)}</span>`).join("")}</div>
       <p class="apres" style="-webkit-line-clamp:unset">“${esc(p.apresentacao)}”</p>
       <p style="margin:0">${esc(p.desc)}</p>

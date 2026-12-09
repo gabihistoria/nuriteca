@@ -313,7 +313,7 @@ ${D.aceiteEm?`<p class="dica">Aceite registrado em ${new Date(D.aceiteEm).toLoca
     <div class="photo"><span class="beam b1"></span><span class="beam"></span><span class="beam b3"></span><span class="floor"></span>
       <span class="portrait">${D.foto?`<img src="${D.foto}" alt="Foto de ${esc(D.nome)}">`:esc((D.nome||"?")[0])}</span></div>
     <div class="body">
-      <h3>${esc((D.nome||"Seu nome").split(" ")[0])}${id?", "+id:""}</h3>
+      <h3>${esc((D.nome||"Seu nome").split(" ")[0])}</h3>
       <div class="meta">${D.nacionalidade?`<img src="https://flagcdn.com/w40/${D.nacionalidade.toLowerCase()}.png" alt="" width="20" height="14" style="vertical-align:-2px;border-radius:2px;margin-right:5px">`:""}${esc(D.nacionalidade?nomePais.of(D.nacionalidade):"Nacionalidade")} · <span class="selo" style="font-size:12px;padding:2px 8px">${D.identidade==="aprovado"?"✓ Identidade verificada":"Verificação pendente"}</span></div>
       <div class="tags">${(D.ensina.length?D.ensina:["Idiomas"]).map(i=>`<span class="tag">${esc(i)}</span>`).join("")}</div>
       <p style="margin:0;font-size:15.5px;font-family:var(--display,Georgia,serif);font-style:italic;padding-left:12px;border-left:3px solid #D9A441">“${esc(D.apresentacao||"Sua apresentação pessoal aparece aqui.")}”</p>
