@@ -65,9 +65,28 @@ nav.main a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff;font
 .card.dragging{transition:none;cursor:grabbing}
 .card.behind{transform:scale(.95) translateY(14px);opacity:.6;pointer-events:none}
 .card.behind2{transform:scale(.9) translateY(28px);opacity:.3;pointer-events:none}
-.photo{position:relative;height:250px;display:grid;place-items:center;color:#fff;font-family:var(--display);font-size:64px;font-weight:800}
-.photo::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 60% at 30% 20%,rgba(255,255,255,.45),transparent 60%);mix-blend-mode:soft-light}
-.photo .flag{position:absolute;bottom:12px;right:16px;font-size:28px;line-height:1;background:var(--surface);border-radius:999px;padding:6px 8px;box-shadow:var(--shadow)}
+.photo{position:relative;height:270px;overflow:hidden;display:grid;place-items:end center;padding-bottom:26px;
+  background:radial-gradient(80% 70% at 50% 100%,#2c6870 0%,#173d42 55%,#0d2629 100%)}
+/* spots de luz: feixes saindo de baixo, como uma luz que ilumina o professor */
+.photo .beam{position:absolute;bottom:-10px;width:46%;height:130%;transform-origin:50% 100%;
+  background:linear-gradient(to top,rgba(255,226,160,.55),rgba(255,226,160,.12) 55%,transparent 85%);
+  clip-path:polygon(44% 100%,56% 100%,100% 0,0 0);filter:blur(6px);mix-blend-mode:screen;animation:brilha 5s ease-in-out infinite}
+.photo .b1{left:27%;transform:rotate(-24deg)}
+.photo .b2{left:27%;transform:rotate(0deg);animation-delay:-1.6s}
+.photo .b3{left:27%;transform:rotate(24deg);animation-delay:-3.2s}
+.photo .floor{position:absolute;bottom:4px;left:50%;width:70%;height:38px;transform:translateX(-50%);border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,231,170,.95),rgba(255,206,120,.35) 60%,transparent);filter:blur(3px)}
+.photo .halo{position:absolute;bottom:40px;left:50%;width:210px;height:210px;transform:translateX(-50%);border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,236,190,.55),transparent);}
+.photo .portrait{position:relative;z-index:1;width:150px;height:170px;border-radius:999px 999px 16px 16px;display:grid;place-items:center;
+  color:#fff;font-family:var(--display);font-size:60px;font-weight:800;border:3px solid rgba(255,240,205,.9);
+  box-shadow:0 0 0 6px rgba(255,226,160,.18),0 0 40px 8px rgba(255,214,140,.45),0 18px 30px -10px rgba(0,0,0,.6)}
+.photo .portrait::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(to top,rgba(255,226,160,.35),transparent 55%);mix-blend-mode:screen}
+.photo .flag{position:absolute;z-index:2;bottom:14px;right:16px;font-size:26px;line-height:1;background:var(--surface);border-radius:999px;padding:6px 8px;box-shadow:var(--shadow)}
+.photo .spark{position:absolute;width:4px;height:4px;border-radius:50%;background:#FFE9B8;box-shadow:0 0 8px 2px rgba(255,222,150,.9);animation:sobe 6s linear infinite;opacity:0}
+@keyframes brilha{0%,100%{opacity:.75}50%{opacity:1}}
+@keyframes sobe{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-200px);opacity:0}}
+@media (prefers-reduced-motion: reduce){.photo .beam,.photo .spark{animation:none}.photo .spark{display:none}}
 .card .body{padding:16px 22px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h2{font-size:26px;font-weight:800}
 .meta{color:var(--muted);font-size:15px}
@@ -94,7 +113,7 @@ nav.main a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff;font
 .list-head h2{font-size:28px}
 .list{display:grid;gap:12px;margin:0 0 50px;padding:0;list-style:none}
 .row{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
-.mini{width:64px;height:72px;border-radius:999px 999px 10px 10px;display:grid;place-items:center;color:#fff;font-family:var(--display);font-weight:800;font-size:24px}
+.mini{width:64px;height:72px;border-radius:999px 999px 10px 10px;display:grid;place-items:center;color:#fff;font-family:var(--display);font-weight:800;font-size:24px;border:2px solid rgba(255,240,205,.9);box-shadow:0 0 14px 2px rgba(255,214,140,.45)}
 .row strong{display:block;font-size:17px}
 .row .meta{font-size:14px}
 .row .val{text-align:right}
@@ -104,7 +123,7 @@ nav.main a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff;font
 /* perfil completo */
 dialog{border:0;border-radius:22px;padding:0;max-width:520px;width:calc(100% - 32px);background:var(--surface);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
 dialog::backdrop{background:rgba(14,44,48,.55)}
-dialog .photo{height:220px;border-radius:0}
+dialog .photo{height:260px;border-radius:0}
 dialog .in{padding:20px 24px 24px;display:grid;gap:12px}
 dialog dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:15.5px}
 dialog dt{color:var(--muted);font-weight:600}
@@ -209,6 +228,15 @@ const cor = p => CORES[p.id % CORES.length];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 let idioma = "Inglês", fila = [];
+function foto(p){
+  const [c1,c2] = cor(p);
+  const sparks = [18,34,62,78,48].map((x,i)=>`<i class="spark" style="left:${x}%;bottom:${30+i*6}px;animation-delay:${-i*1.2}s"></i>`).join("");
+  return `<div class="photo" role="img" aria-label="Foto de ${esc(p.nome)}">
+    <span class="beam b1"></span><span class="beam b2"></span><span class="beam b3"></span>
+    <span class="halo"></span><span class="floor"></span>${sparks}
+    <span class="portrait" style="background:radial-gradient(90% 70% at 50% 30%,${c1},${c2})">${esc(p.nome[0])}</span>
+    <span class="flag" aria-hidden="true">${p.bandeira}</span></div>`;
+}
 
 function desenhaIdiomas(){
   document.getElementById("langs").innerHTML = IDIOMAS.map(l =>
@@ -219,7 +247,7 @@ function doIdioma(){ return PROFS.filter(p => p.idiomas.includes(idioma)); }
 function cartao(p, cls){
   const [c1,c2] = cor(p), [brl,usd,eur] = tres(p);
   return `<article class="card ${cls}" data-id="${p.id}" aria-label="${esc(p.nome)}, ${p.idade} anos, ${esc(p.pais)}">
-    <div class="photo" style="background:radial-gradient(90% 70% at 50% 25%,${c1},${c2})" role="img" aria-label="Foto de ${esc(p.nome)}">${esc(p.nome[0])}<span class="flag" aria-hidden="true">${p.bandeira}</span></div>
+    ${foto(p)}
     <span class="stamp yes" aria-hidden="true">INTERESSE</span><span class="stamp no" aria-hidden="true">PULAR</span>
     <div class="body">
       <h2>${esc(p.nome)}, ${p.idade}</h2>
@@ -278,7 +306,7 @@ function desenhaLista(){
 function perfil(id){
   const p = PROFS.find(x => x.id === +id), [c1,c2] = cor(p), [brl,usd,eur] = tres(p), d = document.getElementById("perfil");
   d.innerHTML = `<button class="close" type="button" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
-    <div class="photo" style="background:radial-gradient(90% 70% at 50% 25%,${c1},${c2})" role="img" aria-label="Foto de ${esc(p.nome)}">${esc(p.nome[0])}<span class="flag" aria-hidden="true">${p.bandeira}</span></div>
+    ${foto(p)}
     <div class="in">
       <h2 id="pNome">${esc(p.nome)}, ${p.idade}</h2>
       <div class="tags">${p.idiomas.map(i=>`<span class="tag">${esc(i)}</span>`).join("")}</div>
