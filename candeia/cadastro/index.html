@@ -48,7 +48,11 @@ header.top{background:var(--petroleo-escuro);color:#fff;position:sticky;top:0;z-
 .janela{background:var(--surface);border:1px solid var(--line);border-radius:28px 28px 18px 18px;box-shadow:var(--shadow);padding:26px 26px 22px;margin:18px 0 40px}
 .janela h2{font-size:clamp(24px,3.4vw,30px)}
 .janela .sub{color:var(--muted);margin:6px 0 18px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 16px}
+.grid>*{min-width:0}
+label.f>*{min-width:0}
+body{overflow-x:hidden}
+.tabwrap{overflow-x:auto}
 .full{grid-column:1/-1}
 label.f{display:grid;gap:5px;font-weight:600;font-size:14.5px}
 label.f span.dica,.dica{font-weight:400;color:var(--muted);font-size:13.5px}
@@ -137,7 +141,7 @@ legend{font-weight:600;font-size:14.5px;margin-bottom:6px;padding:0}
 .status li.feito{color:var(--ink)} .status li.feito i{background:var(--petroleo-claro)}
 
 @media (max-width:720px){
-  .grid,.previa{grid-template-columns:1fr}
+  .grid,.previa{grid-template-columns:minmax(0,1fr)}
   .janela{padding:20px 16px;border-radius:22px 22px 16px 16px}
   .passos li span{display:none}
   .disp{font-size:12.5px}
@@ -245,9 +249,9 @@ const TELAS = [
   <label class="f">Moeda de cobrança<select name="moeda">${opts([["BRL","Real (R$)"],["USD","Dólar (US$)"],["EUR","Euro (€)"]],D.moeda,"")}</select></label>
   <div class="full" id="regua"></div>
   <fieldset class="full"><legend>Dias e horários disponíveis</legend>
-    <table class="disp"><thead><tr><th></th>${DIAS.map(d=>`<th>${d}</th>`).join("")}</tr></thead><tbody>
+    <div class="tabwrap"><table class="disp"><thead><tr><th></th>${DIAS.map(d=>`<th>${d}</th>`).join("")}</tr></thead><tbody>
     ${TURNOS.map(([k,t])=>`<tr><th scope="row">${t}</th>${DIAS.map((d,i)=>{const id=i+"-"+k;return `<td><button type="button" class="slot" data-id="${id}" aria-pressed="${!!D.disp[id]}" aria-label="${d}, ${t}">${D.disp[id]?"✓":""}</button></td>`;}).join("")}</tr>`).join("")}
-    </tbody></table>
+    </tbody></table></div>
     <p class="dica">Manhã: 6h às 12h · Tarde: 12h às 18h · Noite: 18h às 23h, no seu fuso horário.</p>
   </fieldset>
   <label class="f">Fuso horário<select name="fuso">${opts(FUSOS.map(f=>[f,f.replace(/_/g," ")]),D.fuso,"")}</select></label>
