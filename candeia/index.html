@@ -76,13 +76,6 @@ nav.main a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff;font
 .card.longe{opacity:0;pointer-events:none}
 .photo{position:relative;height:270px;overflow:hidden;display:grid;place-items:end center;padding-bottom:26px;
   background:radial-gradient(80% 70% at 50% 100%,#2c6870 0%,#173d42 55%,#0d2629 100%)}
-/* spots de luz: feixes saindo de baixo, como uma luz que ilumina o professor */
-.photo .beam{position:absolute;bottom:-10px;width:46%;height:130%;transform-origin:50% 100%;
-  background:linear-gradient(to top,rgba(255,226,160,.55),rgba(255,226,160,.12) 55%,transparent 85%);
-  clip-path:polygon(44% 100%,56% 100%,100% 0,0 0);filter:blur(6px);mix-blend-mode:screen;animation:brilha 5s ease-in-out infinite}
-.photo .b1{left:27%;transform:rotate(-24deg)}
-.photo .b2{left:27%;transform:rotate(0deg);animation-delay:-1.6s}
-.photo .b3{left:27%;transform:rotate(24deg);animation-delay:-3.2s}
 .photo .floor{position:absolute;bottom:4px;left:50%;width:70%;height:38px;transform:translateX(-50%);border-radius:50%;
   background:radial-gradient(closest-side,rgba(255,231,170,.95),rgba(255,206,120,.35) 60%,transparent);filter:blur(3px)}
 .photo .halo{position:absolute;bottom:40px;left:50%;width:210px;height:210px;transform:translateX(-50%);border-radius:50%;
@@ -95,7 +88,7 @@ nav.main a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff;font
 .photo .spark{position:absolute;width:4px;height:4px;border-radius:50%;background:#FFE9B8;box-shadow:0 0 8px 2px rgba(255,222,150,.9);animation:sobe 6s linear infinite;opacity:0}
 @keyframes brilha{0%,100%{opacity:.75}50%{opacity:1}}
 @keyframes sobe{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-200px);opacity:0}}
-@media (prefers-reduced-motion: reduce){.photo .beam,.photo .spark{animation:none}.photo .spark{display:none}}
+@media (prefers-reduced-motion: reduce){.photo .spark{animation:none}.photo .spark{display:none}}
 .card .body{padding:16px 22px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h2{font-size:26px;font-weight:800}
 .meta{color:var(--muted);font-size:15px}
@@ -239,7 +232,6 @@ function foto(p){
   const [c1,c2] = cor(p);
   const sparks = [18,34,62,78,48].map((x,i)=>`<i class="spark" style="left:${x}%;bottom:${30+i*6}px;animation-delay:${-i*1.2}s"></i>`).join("");
   return `<div class="photo" role="img" aria-label="Foto de ${esc(p.nome)}">
-    <span class="beam b1"></span><span class="beam b2"></span><span class="beam b3"></span>
     <span class="halo"></span><span class="floor"></span>${sparks}
     <span class="portrait" style="background:radial-gradient(90% 70% at 50% 30%,${c1},${c2})">${esc(p.nome[0])}</span></div>`;
 }
