@@ -114,13 +114,16 @@ nav.main a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff;font
 .card.premium>.photo,.card.premium>.body{background-clip:padding-box}
 .card.premium>.photo{border-radius:999px 999px 0 0}
 .card.premium>.body{background:var(--surface);border-radius:0 0 19px 19px}
-.selo-premium{position:absolute;z-index:3;top:20px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:6px;padding:5px 14px 5px 11px;border-radius:999px;
+.nome-linha{display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap}
+@media (max-width:420px){.card .nome-linha h2{font-size:22px}.card .body{padding-left:16px;padding-right:16px}}
+.nome-linha .selo-premium{flex:none;padding:3px 9px 3px 8px;font-size:11px;letter-spacing:.12em;gap:5px}
+.nome-linha .selo-premium svg{width:10px;height:10px}
+.selo-premium{display:inline-flex;align-items:center;gap:6px;padding:5px 14px 5px 11px;border-radius:999px;
   background:linear-gradient(135deg,var(--ouro1),var(--ouro2) 55%,var(--ouro3));color:#3A2A08;font-weight:800;font-size:12.5px;letter-spacing:.14em;box-shadow:0 4px 14px -4px rgba(0,0,0,.45)}
 .selo-premium svg{width:12px;height:12px}
 .row.premium{border:2px solid var(--ouro2);background:linear-gradient(90deg,color-mix(in srgb,var(--ouro1) 22%,var(--surface)),var(--surface) 60%)}
 .mini-premium{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:linear-gradient(135deg,var(--ouro1),var(--ouro2));color:#3A2A08;font-size:11px;font-weight:800;letter-spacing:.12em;vertical-align:2px}
 .oque-premium{font-size:13px;color:var(--muted);margin:8px auto 0;max-width:60ch}
-dialog .photo .selo-premium{top:16px}
 
 /* lista */
 .list-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin:28px 0 14px}
@@ -266,7 +269,7 @@ let idioma = "Inglês", fila = [];
 function foto(p){
   const [c1,c2] = cor(p);
   const sparks = [18,34,62,78,48].map((x,i)=>`<i class="spark" style="left:${x}%;bottom:${30+i*6}px;animation-delay:${-i*1.2}s"></i>`).join("");
-  return `<div class="photo" role="img" aria-label="Foto de ${esc(p.nome)}">${p.premium?SELO:""}
+  return `<div class="photo" role="img" aria-label="Foto de ${esc(p.nome)}">
     <span class="halo"></span><span class="floor"></span>${sparks}
     <span class="portrait" style="background:radial-gradient(90% 70% at 50% 30%,${c1},${c2})">${esc(p.nome[0])}</span></div>`;
 }
@@ -283,7 +286,7 @@ function cartao(p, i){
   return `<article class="card${p.premium?" premium":""}" data-i="${i}" role="group" aria-roledescription="slide" aria-label="${esc(p.nome)}, ${esc(p.pais)}${p.premium?", Premium":""}">
     ${foto(p)}
     <div class="body">
-      <h2>${esc(p.nome)}</h2>
+      <div class="nome-linha"><h2>${esc(p.nome)}</h2>${p.premium?SELO:""}</div>
       <div class="nac"><img src="https://flagcdn.com/w40/${p.bandeira}.png" alt="" width="22" height="15">${esc(p.pais)}</div>
       <div class="tags"><span class="tag">Ensina ${esc(p.idiomas.map(i=>i.toLowerCase()).join(" e "))}</span></div>
       <p class="apres">“${esc(p.apresentacao)}”</p>
@@ -341,7 +344,7 @@ function perfil(id){
   d.innerHTML = `<button class="close" type="button" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
     ${foto(p)}
     <div class="in">
-      <h2 id="pNome">${esc(p.nome)}</h2>
+      <div class="nome-linha"><h2 id="pNome">${esc(p.nome)}</h2>${p.premium?SELO:""}</div>
       <div class="tags">${p.idiomas.map(i=>`<span class="tag">${esc(i)}</span>`).join("")}</div>
       <p class="apres" style="-webkit-line-clamp:unset">“${esc(p.apresentacao)}”</p>
       <p style="margin:0">${esc(p.desc)}</p>
