@@ -3,13 +3,14 @@
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
-import worker, { aceitarInteresse, processarEventoStripe, estadoPremium, avisoStripeValido, rotinaDiaria, INCLUSOS } from "./worker.js";
+import worker, { aceitarInteresse, processarEventoStripe, estadoPremium, avisoStripeValido, rotinaDiaria, INCLUSOS, criarApoio, dividirApoio, mensagemValida, VERSAO_COMISSAO } from "./worker.js";
 
 const dir = new URL(".", import.meta.url);
 function novoBanco() {
   const db = new DatabaseSync(":memory:");
   db.exec(readFileSync(new URL("schema.sql", dir), "utf8"));
   db.exec(readFileSync(new URL("migracao-2026-12-10-premium.sql", dir), "utf8"));
+  db.exec(readFileSync(new URL("migracao-2026-12-10b-apoios.sql", dir), "utf8"));
   // Imita o D1: prepare().bind().first()/all()/run()
   return {
     raw: db,
@@ -32,7 +33,7 @@ function novoBanco() {
 const chamadasStripe = [];
 globalThis.fetch = async (url, op) => {
   chamadasStripe.push({ url, op, body: op?.body ? Object.fromEntries(new URLSearchParams(op.body)) : {} });
-  if (String(url).includes("checkout/sessions")) return new Response(JSON.stringify({ url: "https://checkout.stripe.com/x" }), { status: 200 });
+  if (String(url).includes("checkout/sessions")) return new Response(JSON.stringify({ id: "cs_" + chamadasStripe.length, url: "https://checkout.stripe.com/x" }), { status: 200 });
   return new Response(JSON.stringify({ ok: true }), { status: 200 });
 };
 
@@ -214,6 +215,93 @@ await teste("rotas do professor exigem sessão e só mostram os dados dele", asy
   assert.equal(del.status, 404);
   const j2 = await (await worker.fetch(new Request("https://api/api/professor/painel", { headers: { Authorization: `Bearer ${t2}` } }), env)).json();
   assert.equal(j2.lancamentos.length, 0); assert.equal(j2.alunos, 0); assert.equal(j2.pagamentos.length, 0);
+});
+
+/* ===== apoios ===== */
+await teste("divisão 85/15 em centavos sempre fecha a conta", async () => {
+  for (const c of [500, 1000, 1234, 333, 99999, 101]) { const d = dividirApoio(c); assert.equal(d.comissao + d.liquido, c); assert.equal(d.comissao, Math.round(c * 0.15)); }
+  assert.deepEqual(dividirApoio(5000), { bruto: 5000, comissao: 750, liquido: 4250 });
+});
+await teste("mensagem de agradecimento não aceita contatos nem links", async () => {
+  assert.equal(mensagemValida("Obrigada pelas aulas, Kenji!").ok, true);
+  for (const m of ["me chama no 11 98765-4321", "meu insta @fulana", "fulana@gmail.com", "veja www.site.com"]) assert.equal(mensagemValida(m).ok, false, m);
+});
+DB.raw.exec(`INSERT INTO usuarios (id,email,papel,nome,pais) VALUES ('alA','alA@x','aluno','Clara Souza','PT')`);
+await teste("professor sem conta Stripe ou sem aceite da comissão não recebe apoio", async () => {
+  let r = await criarApoio(env, { id: "alA", email: "alA@x", pais: "PT" }, { professor_id: "prof", valor: 20 });
+  assert.equal(r.status, 409);
+  DB.raw.exec(`UPDATE professores SET stripe_conta='acct_prof', stripe_conta_ativa=1 WHERE usuario_id='prof'`);
+  r = await criarApoio(env, { id: "alA", email: "alA@x", pais: "PT" }, { professor_id: "prof", valor: 20 });
+  assert.equal(r.status, 409, "sem aceite ainda");
+  DB.raw.exec(`INSERT INTO aceites (id,usuario_id,documento,versao) VALUES ('ac1','prof','comissao-apoios','${VERSAO_COMISSAO}')`);
+});
+let apoioId;
+await teste("aluno escolhe o valor; Stripe recebe 15% de comissão e 85% para a conta do professor", async () => {
+  const antes = chamadasStripe.length;
+  const r = await criarApoio(env, { id: "alA", email: "alA@x", pais: "PT" }, { professor_id: "prof", valor: 37.5, mensagem: "Obrigada, você é incrível!" });
+  assert.equal(r.status, 200); apoioId = r.id;
+  assert.deepEqual([r.bruto, r.comissao, r.liquido], [37.5, 5.63, 31.87]);
+  const c = chamadasStripe.slice(antes).find((x) => String(x.url).includes("checkout/sessions")).body;
+  assert.equal(c["payment_intent_data[application_fee_amount]"], "563");
+  assert.equal(c["payment_intent_data[transfer_data][destination]"], "acct_prof");
+  assert.equal(c["line_items[0][price_data][unit_amount]"], "3750");
+  assert.equal(c["payment_method_types[1]"], "pix");
+  assert.equal((await DB.prepare("SELECT status FROM apoios WHERE id=?1").bind(apoioId).first()).status, "aguardando");
+});
+await teste("valores fora do limite e auto-apoio são recusados", async () => {
+  assert.equal((await criarApoio(env, { id: "alA" }, { professor_id: "prof", valor: 2 })).status, 400);
+  assert.equal((await criarApoio(env, { id: "alA" }, { professor_id: "prof", valor: 5000 })).status, 400);
+  assert.equal((await criarApoio(env, { id: "prof" }, { professor_id: "prof", valor: 10 })).status, 400);
+});
+const sessaoApoio = (extra = {}) => ({ object: { id: "cs_x", amount_total: 3750, currency: "brl", payment_status: "paid", payment_intent: "pi_apoio1", metadata: { tipo: "apoio", apoio_id: apoioId }, ...extra } });
+await teste("valor diferente do combinado não é confirmado", async () => {
+  const r = await processarEventoStripe(env, { id: "evt_ap0", type: "checkout.session.completed", data: sessaoApoio({ amount_total: 100 }) });
+  assert.equal(r.erro, "valor não confere");
+  DB.raw.exec(`UPDATE apoios SET status='aguardando' WHERE id='${apoioId}'`);
+});
+await teste("pagamento confirmado avisa professor e aluno, uma vez só", async () => {
+  await processarEventoStripe(env, { id: "evt_ap1", type: "checkout.session.completed", data: sessaoApoio() });
+  await processarEventoStripe(env, { id: "evt_ap1b", type: "checkout.session.completed", data: sessaoApoio() });
+  const a = await DB.prepare("SELECT * FROM apoios WHERE id=?1").bind(apoioId).first();
+  assert.equal(a.status, "confirmado"); assert.equal(a.repasse, "pendente");
+  assert.equal((await DB.prepare("SELECT COUNT(*) n FROM notificacoes WHERE chave=?1").bind(`apoio-${apoioId}`).first()).n, 1);
+  assert.equal((await DB.prepare("SELECT COUNT(*) n FROM notificacoes WHERE usuario_id='alA'").bind().first()).n, 1);
+});
+await teste("Pix: espera o pagamento e confirma quando cai", async () => {
+  const r = await criarApoio(env, { id: "alA", email: "alA@x", pais: "PT" }, { professor_id: "prof", valor: 10 });
+  const ses = { id: "cs_pix", amount_total: 1000, currency: "brl", payment_intent: "pi_pix", metadata: { tipo: "apoio", apoio_id: r.id } };
+  await processarEventoStripe(env, { id: "evt_px1", type: "checkout.session.completed", data: { object: { ...ses, payment_status: "unpaid" } } });
+  assert.equal((await DB.prepare("SELECT status FROM apoios WHERE id=?1").bind(r.id).first()).status, "aguardando");
+  await processarEventoStripe(env, { id: "evt_px2", type: "checkout.session.async_payment_succeeded", data: { object: { ...ses, payment_status: "paid" } } });
+  assert.equal((await DB.prepare("SELECT status FROM apoios WHERE id=?1").bind(r.id).first()).status, "confirmado");
+});
+await teste("liberação, repasse e devolução atualizam o saldo do professor", async () => {
+  DB.raw.exec(`UPDATE apoios SET disponivel_em='2020-01-01T00:00:00.000Z' WHERE id='${apoioId}'`);
+  await rotinaDiaria(env);
+  assert.equal((await DB.prepare("SELECT repasse FROM apoios WHERE id=?1").bind(apoioId).first()).repasse, "disponivel");
+  await processarEventoStripe(env, { id: "evt_po1", type: "payout.paid", account: "acct_prof", data: { object: { arrival_date: Math.floor(Date.now() / 1000) } } });
+  assert.equal((await DB.prepare("SELECT repasse FROM apoios WHERE id=?1").bind(apoioId).first()).repasse, "repassado");
+  await processarEventoStripe(env, { id: "evt_rf1", type: "charge.refunded", data: { object: { payment_intent: "pi_pix" } } });
+  assert.equal((await DB.prepare("SELECT status FROM apoios WHERE stripe_pagamento='pi_pix'").bind().first()).status, "reembolsado");
+});
+await teste("conta Stripe do professor desativada para de aceitar apoios", async () => {
+  await processarEventoStripe(env, { id: "evt_acc", type: "account.updated", data: { object: { id: "acct_prof", payouts_enabled: false, capabilities: { transfers: "inactive" } } } });
+  assert.equal((await criarApoio(env, { id: "alA" }, { professor_id: "prof", valor: 10 })).status, 409);
+});
+await teste("painel do professor e painel da administração mostram os apoios com os totais certos", async () => {
+  const token = "token-de-teste-com-mais-de-20-caracteres";
+  const j = await (await worker.fetch(new Request("https://api/api/professor/painel", { headers: { Authorization: `Bearer ${token}` } }), env)).json();
+  const t = j.apoios.totais[0];
+  assert.deepEqual([t.apoios, t.bruto, t.comissao, t.liquido, t.repassado], [1, 37.5, 5.63, 31.87, 31.87]);
+  assert.equal(j.apoios.historico.length, 2); assert.equal(j.apoios.historico.find((h) => h.id === apoioId).aluno, "Clara");
+  const adm = "token-da-administracao-bem-comprido-123";
+  const h = [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(adm)))].map((x) => x.toString(16).padStart(2, "0")).join("");
+  DB.raw.exec(`INSERT INTO usuarios (id,email,papel,nome) VALUES ('adm','adm@x','admin','Gabi'); INSERT INTO sessoes VALUES ('${h}','adm','2999-01-01')`);
+  assert.equal((await worker.fetch(new Request("https://api/api/admin/apoios", { headers: { Authorization: `Bearer ${token}` } }), env)).status, 403);
+  const a = await (await worker.fetch(new Request("https://api/api/admin/apoios?moeda=BRL&pais=PT", { headers: { Authorization: `Bearer ${adm}` } }), env)).json();
+  assert.equal(a.transacoes.length, 2); assert.equal(a.totais[0].comissao, 5.63);
+  const vazio = await (await worker.fetch(new Request("https://api/api/admin/apoios?moeda=EUR", { headers: { Authorization: `Bearer ${adm}` } }), env)).json();
+  assert.equal(vazio.transacoes.length, 0);
 });
 
 console.log(`\n${ok} testes passaram.`);

@@ -5,8 +5,9 @@
 // - Premium: assinatura na Stripe (ciclo de 30 dias), ativação e renovação automáticas pelo aviso da Stripe,
 //   20 matches inclusos por ciclo, excedentes medidos e cobrados pela Stripe no fim do ciclo, avisos ao professor.
 // - Painel do professor: os dados dele e a gestão financeira que ele mesmo preenche.
+// - Apoios (gorjetas): o aluno paga pela Stripe Connect; 15% ficam com a Candeia e 85% vão direto para a conta Stripe do professor.
 //
-// Segredos (wrangler secret put ...): STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET.
+// Segredos (wrangler secret put ...): STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET, STRIPE_WEBHOOK_SECRET_CONNECT.
 // Variáveis (wrangler.jsonc): STRIPE_PRECO_PREMIUM_BRL/USD/EUR, STRIPE_PRECO_EXCEDENTE_BRL/USD/EUR,
 //   STRIPE_MEDIDOR (nome do evento do medidor de excedentes), SITE.
 // Login e chat ainda não existem: as rotas do professor já exigem sessão e passam a funcionar quando o login entrar.
@@ -224,9 +225,10 @@ export async function processarEventoStripe(env, evento) {
   if (ja) return { duplicado: true };
 
   const o = evento.data?.object || {};
-  let resultado = { ignorado: true };
+  let resultado = (await eventoApoio(env, evento)) || { ignorado: true };
 
-  if (evento.type === "invoice.paid") resultado = await faturaPaga(env, o);
+  if (resultado.ignorado === undefined) { /* já tratado como apoio */ }
+  else if (evento.type === "invoice.paid") resultado = await faturaPaga(env, o);
   else if (evento.type === "invoice.payment_failed") resultado = await faturaFalhou(env, o);
   else if (evento.type === "customer.subscription.updated") resultado = await assinaturaMudou(env, o);
   else if (evento.type === "customer.subscription.deleted") resultado = await assinaturaEncerrada(env, o);
@@ -361,7 +363,7 @@ async function mudarCancelamento(env, p, cancelar) {
 /* ---------- Painel do professor ---------- */
 async function painel(env, p, de, ate) {
   const q = (sql, ...b) => env.DB.prepare(sql).bind(...b);
-  const [alunos, nac, porMes, pags, lanc, notif] = await Promise.all([
+  const [alunos, nac, porMes, pags, lanc, notif, apoios, aceite] = await Promise.all([
     q(`SELECT COUNT(DISTINCT aluno_id) AS n FROM interesses WHERE professor_id = ?1 AND status = 'aceito' AND respondido_em BETWEEN ?2 AND ?3`, p.usuario_id, de, ate).first(),
     q(`SELECT COALESCE(u.pais, '') AS pais, COUNT(DISTINCT i.aluno_id) AS n FROM interesses i JOIN usuarios u ON u.id = i.aluno_id
         WHERE i.professor_id = ?1 AND i.status = 'aceito' AND i.respondido_em BETWEEN ?2 AND ?3 GROUP BY u.pais ORDER BY n DESC`, p.usuario_id, de, ate).all(),
@@ -371,6 +373,11 @@ async function painel(env, p, de, ate) {
         WHERE professor_id = ?1 ORDER BY criado_em DESC LIMIT 200`, p.usuario_id).all(),
     q(`SELECT * FROM lancamentos WHERE professor_id = ?1 AND data BETWEEN substr(?2, 1, 10) AND substr(?3, 1, 10) ORDER BY data DESC`, p.usuario_id, de, ate).all(),
     q(`SELECT id, titulo, texto, lida, criado_em FROM notificacoes WHERE usuario_id = ?1 ORDER BY criado_em DESC LIMIT 30`, p.usuario_id).all(),
+    q(`SELECT a.id, a.moeda, a.bruto_centavos, a.comissao_centavos, a.liquido_centavos, a.mensagem, a.status, a.repasse, a.pais_aluno,
+              a.confirmado_em, a.disponivel_em, a.repassado_em, u.nome AS aluno
+         FROM apoios a JOIN usuarios u ON u.id = a.aluno_id
+        WHERE a.professor_id = ?1 AND a.status IN ('confirmado','reembolsado') ORDER BY a.confirmado_em DESC LIMIT 500`, p.usuario_id).all(),
+    q(`SELECT 1 AS ok FROM aceites WHERE usuario_id = ?1 AND documento = 'comissao-apoios' AND versao = ?2`, p.usuario_id, VERSAO_COMISSAO).first(),
   ]);
   return {
     premium: estadoPremium(p),
@@ -380,6 +387,13 @@ async function painel(env, p, de, ate) {
     pagamentos: pags.results,
     lancamentos: lanc.results,
     notificacoes: notif.results,
+    apoios: {
+      ativo: !!(p.stripe_conta && p.stripe_conta_ativa && aceite),
+      aceite_comissao: !!aceite, versao_comissao: VERSAO_COMISSAO, conta_conectada: !!p.stripe_conta,
+      totais: totaisApoios(apoios.results),
+      // Só o primeiro nome do aluno: o e-mail nunca sai do servidor.
+      historico: apoios.results.map((a) => ({ ...a, aluno: String(a.aluno || "").split(" ")[0] })),
+    },
   };
 }
 
@@ -393,6 +407,164 @@ function validaLancamento(d) {
   if (d.status && !STATUS.includes(d.status)) e.push("status");
   if (d.aulas && !(Number.isInteger(Number(d.aulas)) && Number(d.aulas) >= 0 && Number(d.aulas) < 10000)) e.push("aulas");
   return e;
+}
+
+/* ---------- Apoios (gorjetas) ---------- */
+export const COMISSAO_PCT = 15;                 // % da Candeia
+export const VERSAO_COMISSAO = "2026-12-10";    // versão do texto da comissão nos Termos
+export const APOIO_MIN = { BRL: 500, USD: 100, EUR: 100 };      // centavos: R$ 5, US$ 1, € 1
+export const APOIO_MAX = { BRL: 100000, USD: 20000, EUR: 20000 }; // R$ 1.000, US$ 200, € 200
+const DIAS_LIBERACAO = 7;                      // estimativa até o valor ficar disponível na Stripe do professor
+
+// Divide em centavos: a comissão é arredondada e o professor fica com o resto, então a soma bate sempre.
+export function dividirApoio(brutoCentavos) {
+  const comissao = Math.round((brutoCentavos * COMISSAO_PCT) / 100);
+  return { bruto: brutoCentavos, comissao, liquido: brutoCentavos - comissao };
+}
+// Mesma regra do chat antes do match: mensagem de agradecimento sem contatos nem links.
+export function mensagemValida(texto) {
+  const t = String(texto || "").trim().slice(0, 300);
+  if (!t) return { ok: true, texto: "" };
+  const contato = /(https?:\/\/|www\.|\.(com|br|net|org|io)\b|@[a-z0-9_.]{2,}|[\w.+-]+@[\w-]+\.\w+|(\d[\s().-]*){8,})/i;
+  if (contato.test(t)) return { ok: false, erro: "A mensagem não pode ter telefone, e-mail, @ ou links." };
+  return { ok: true, texto: t };
+}
+
+async function podeReceberApoio(env, profId) {
+  const p = await env.DB.prepare(
+    `SELECT p.*, u.nome, u.bloqueado FROM professores p JOIN usuarios u ON u.id = p.usuario_id WHERE p.usuario_id = ?1`
+  ).bind(profId).first();
+  if (!p || p.bloqueado || !p.publicado || p.identidade !== "aprovado") return { ok: false, erro: "professor indisponível" };
+  if (!p.stripe_conta || !p.stripe_conta_ativa) return { ok: false, erro: "Este professor ainda não recebe apoios." };
+  const ac = await env.DB.prepare(`SELECT 1 FROM aceites WHERE usuario_id = ?1 AND documento = 'comissao-apoios' AND versao = ?2`).bind(profId, VERSAO_COMISSAO).first();
+  if (!ac) return { ok: false, erro: "Este professor ainda não recebe apoios." };
+  return { ok: true, p };
+}
+
+export async function criarApoio(env, aluno, dados) {
+  if (!dados || typeof dados !== "object") return { status: 400, erro: "dados inválidos" };
+  if (dados.professor_id === aluno.id) return { status: 400, erro: "não é possível apoiar a si mesmo" };
+  const ver = await podeReceberApoio(env, String(dados.professor_id || ""));
+  if (!ver.ok) return { status: 409, erro: ver.erro };
+  const p = ver.p, moeda = p.moeda || "BRL";
+  const centavos = Math.round(Number(dados.valor) * 100);
+  if (!Number.isFinite(centavos) || centavos < APOIO_MIN[moeda] || centavos > APOIO_MAX[moeda])
+    return { status: 400, erro: `Escolha um valor entre ${dinheiro(APOIO_MIN[moeda] / 100, moeda)} e ${dinheiro(APOIO_MAX[moeda] / 100, moeda)}.` };
+  const msg = mensagemValida(dados.mensagem);
+  if (!msg.ok) return { status: 400, erro: msg.erro };
+  // Trava contra abuso: no máximo 5 apoios em aberto por aluno na última hora.
+  const umaHora = new Date(Date.now() - 36e5).toISOString();
+  const abertos = await env.DB.prepare(`SELECT COUNT(*) AS n FROM apoios WHERE aluno_id = ?1 AND status = 'aguardando' AND criado_em > ?2`).bind(aluno.id, umaHora).first();
+  if ((abertos?.n || 0) >= 5) return { status: 429, erro: "Muitos apoios em aberto. Tente de novo mais tarde." };
+
+  const { bruto, comissao, liquido } = dividirApoio(centavos), id = uid();
+  await env.DB.prepare(
+    `INSERT INTO apoios (id, aluno_id, professor_id, moeda, bruto_centavos, comissao_centavos, liquido_centavos, mensagem, pais_aluno, stripe_conta)
+     VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)`
+  ).bind(id, aluno.id, p.usuario_id, moeda, bruto, comissao, liquido, msg.texto || null, aluno.pais || null, p.stripe_conta).run();
+
+  const site = env.SITE || ORIGENS[0];
+  const sessao = await stripe(env, "POST", "checkout/sessions", {
+    mode: "payment",
+    "payment_method_types[0]": "card",
+    "payment_method_types[1]": moeda === "BRL" ? "pix" : undefined,
+    line_items: { 0: { quantity: 1, price_data: { currency: moeda.toLowerCase(), unit_amount: bruto, product_data: { name: `Apoio voluntário a ${String(p.nome || "").split(" ")[0]}` } } } },
+    payment_intent_data: { application_fee_amount: comissao, transfer_data: { destination: p.stripe_conta }, metadata: { tipo: "apoio", apoio_id: id } },
+    metadata: { tipo: "apoio", apoio_id: id },
+    client_reference_id: aluno.id,
+    customer_email: aluno.email,
+    expires_at: Math.floor(Date.now() / 1000) + 3600,
+    success_url: `${site}/candeia/?apoio=ok&id=${id}`,
+    cancel_url: `${site}/candeia/?apoio=cancelado`,
+  }, `apoio-${id}`);
+  await env.DB.prepare(`UPDATE apoios SET stripe_sessao = ?2 WHERE id = ?1`).bind(id, sessao.id).run();
+  return { status: 200, id, url: sessao.url, bruto: bruto / 100, comissao: comissao / 100, liquido: liquido / 100, moeda };
+}
+
+async function confirmarApoio(env, sessao) {
+  const id = sessao.metadata?.apoio_id;
+  const a = id && (await env.DB.prepare(`SELECT * FROM apoios WHERE id = ?1`).bind(id).first());
+  if (!a) return { erro: "apoio não encontrado" };
+  // Confere valor e moeda com o que foi gravado: nada de confirmar um valor diferente.
+  if (sessao.amount_total !== a.bruto_centavos || String(sessao.currency).toUpperCase() !== a.moeda) {
+    await env.DB.prepare(`UPDATE apoios SET status = 'falhou' WHERE id = ?1 AND status = 'aguardando'`).bind(id).run();
+    return { erro: "valor não confere" };
+  }
+  const t = agora(), libera = new Date(Date.now() + DIAS_LIBERACAO * 864e5).toISOString();
+  const r = await env.DB.prepare(
+    `UPDATE apoios SET status = 'confirmado', stripe_pagamento = ?2, confirmado_em = ?3, disponivel_em = ?4 WHERE id = ?1 AND status = 'aguardando'`
+  ).bind(id, sessao.payment_intent || null, t, libera).run();
+  if (r.meta?.changes) {
+    const aluno = await env.DB.prepare(`SELECT nome FROM usuarios WHERE id = ?1`).bind(a.aluno_id).first();
+    const primeiro = String(aluno?.nome || "Um aluno").split(" ")[0];
+    await avisar(env, a.professor_id, `apoio-${id}`, `${primeiro} apoiou você`,
+      `Você recebeu um apoio de ${dinheiro(a.bruto_centavos / 100, a.moeda)}. Depois da comissão da Candeia, ${dinheiro(a.liquido_centavos / 100, a.moeda)} vão para a sua conta.${a.mensagem ? ` Mensagem: "${a.mensagem}"` : ""}`);
+    await avisar(env, a.aluno_id, `apoio-ok-${id}`, "Apoio confirmado", `Obrigado! Seu apoio de ${dinheiro(a.bruto_centavos / 100, a.moeda)} foi confirmado.`);
+  }
+  return { apoio: id, confirmado: !!r.meta?.changes };
+}
+
+async function eventoApoio(env, evento) {
+  const o = evento.data?.object || {};
+  if (evento.type === "checkout.session.completed" && o.metadata?.tipo === "apoio")
+    return o.payment_status === "paid" ? confirmarApoio(env, o) : { aguardando_pix: true };
+  if (evento.type === "checkout.session.async_payment_succeeded" && o.metadata?.tipo === "apoio") return confirmarApoio(env, o);
+  if ((evento.type === "checkout.session.async_payment_failed" || evento.type === "checkout.session.expired") && o.metadata?.tipo === "apoio") {
+    await env.DB.prepare(`UPDATE apoios SET status = ?2 WHERE id = ?1 AND status = 'aguardando'`)
+      .bind(o.metadata.apoio_id, evento.type.endsWith("expired") ? "expirado" : "falhou").run();
+    return { apoio: o.metadata.apoio_id, encerrado: true };
+  }
+  if (evento.type === "account.updated") {
+    const ativa = o.payouts_enabled && (o.capabilities?.transfers === "active") ? 1 : 0;
+    const r = await env.DB.prepare(`UPDATE professores SET stripe_conta_ativa = ?2 WHERE stripe_conta = ?1`).bind(o.id, ativa).run();
+    return { conta: o.id, ativa: !!ativa, alterados: r.meta?.changes || 0 };
+  }
+  if (evento.type === "payout.paid" && evento.account) {
+    // Repasse da Stripe para o banco do professor: marca como repassados os apoios já liberados até a data de chegada.
+    const chegada = o.arrival_date ? iso(o.arrival_date) : agora();
+    const r = await env.DB.prepare(
+      `UPDATE apoios SET repasse = 'repassado', repassado_em = ?2 WHERE stripe_conta = ?1 AND status = 'confirmado' AND repasse IN ('pendente','disponivel') AND disponivel_em <= ?2`
+    ).bind(evento.account, chegada).run();
+    return { repassados: r.meta?.changes || 0 };
+  }
+  if (evento.type === "charge.refunded" && o.payment_intent) {
+    const r = await env.DB.prepare(`UPDATE apoios SET status = 'reembolsado', repasse = 'estornado' WHERE stripe_pagamento = ?1`).bind(o.payment_intent).run();
+    if (r.meta?.changes) return { apoio_reembolsado: o.payment_intent };
+  }
+  return null;
+}
+
+async function abrirContaApoios(env, u, p) {
+  const ac = await env.DB.prepare(`SELECT 1 FROM aceites WHERE usuario_id = ?1 AND documento = 'comissao-apoios' AND versao = ?2`).bind(u.id, VERSAO_COMISSAO).first();
+  if (!ac) return { status: 409, erro: "Aceite a comissão de 15% dos apoios antes de ativar." };
+  let conta = p.stripe_conta;
+  if (!conta) {
+    const c = await stripe(env, "POST", "accounts", {
+      type: "express", country: (u.pais || "BR").toUpperCase(), email: u.email,
+      capabilities: { transfers: { requested: "true" } },
+      business_profile: { product_description: "Aulas de idiomas oferecidas na Candeia by Nuriteca" },
+      metadata: { usuario_id: u.id },
+    }, `conta-${u.id}`);
+    conta = c.id;
+    await env.DB.prepare(`UPDATE professores SET stripe_conta = ?2, stripe_conta_ativa = 0 WHERE usuario_id = ?1 AND stripe_conta IS NULL`).bind(u.id, conta).run();
+  }
+  const site = env.SITE || ORIGENS[0];
+  const link = await stripe(env, "POST", "account_links", {
+    account: conta, type: "account_onboarding",
+    refresh_url: `${site}/candeia/professor/#apoios`, return_url: `${site}/candeia/professor/?conta=ok#apoios`,
+  });
+  return { status: 200, url: link.url };
+}
+
+function totaisApoios(lista) {
+  const por = {};
+  for (const a of lista) {
+    if (a.status !== "confirmado") continue;
+    const m = (por[a.moeda] ||= { moeda: a.moeda, apoios: 0, bruto: 0, comissao: 0, liquido: 0, disponivel: 0, pendente: 0, repassado: 0 });
+    m.apoios++; m.bruto += a.bruto_centavos; m.comissao += a.comissao_centavos; m.liquido += a.liquido_centavos;
+    m[a.repasse === "repassado" ? "repassado" : a.repasse === "disponivel" ? "disponivel" : "pendente"] += a.liquido_centavos;
+  }
+  return Object.values(por).map((m) => Object.fromEntries(Object.entries(m).map(([k, v]) => [k, typeof v === "number" && k !== "apoios" ? v / 100 : v])));
 }
 
 /* ---------- rotina diária ---------- */
@@ -420,7 +592,9 @@ export async function rotinaDiaria(env) {
   for (const p of acabaram.results)
     await avisar(env, p.usuario_id, `fim-${p.premium_ate}`, "Seu Premium terminou",
       "O ciclo acabou sem renovação, então o selo dourado e o destaque saíram do seu cartão. Você pode assinar de novo pelo painel.");
-  return { reenviados: pend.results.length, avisos_renovacao: renovam.results.length, encerrados: acabaram.results.length };
+  // 4) Apoios cujo prazo de liberação passou: ficam como disponíveis na conta do professor.
+  const lib = await env.DB.prepare(`UPDATE apoios SET repasse = 'disponivel' WHERE status = 'confirmado' AND repasse = 'pendente' AND disponivel_em <= ?1`).bind(t).run();
+  return { reenviados: pend.results.length, avisos_renovacao: renovam.results.length, encerrados: acabaram.results.length, apoios_liberados: lib.meta?.changes || 0 };
 }
 
 /* ---------- rotas ---------- */
@@ -469,10 +643,44 @@ export default {
       // Aviso da Stripe: único caminho que liga, renova ou desliga o Premium.
       if (url.pathname === "/api/stripe/aviso" && req.method === "POST") {
         const corpo = await req.text();
-        if (!(await avisoStripeValido(corpo, req.headers.get("Stripe-Signature"), env.STRIPE_WEBHOOK_SECRET)))
+        const assin = req.headers.get("Stripe-Signature");
+        // Dois destinos de aviso na Stripe: o da conta da Candeia e o das contas conectadas (Connect), cada um com seu segredo.
+        if (!(await avisoStripeValido(corpo, assin, env.STRIPE_WEBHOOK_SECRET)) && !(await avisoStripeValido(corpo, assin, env.STRIPE_WEBHOOK_SECRET_CONNECT)))
           return new Response("assinatura inválida", { status: 400 });
         const r = await processarEventoStripe(env, JSON.parse(corpo));
         return new Response(JSON.stringify(r), { status: 200, headers: { "Content-Type": "application/json" } });
+      }
+
+      // Apoio: só aluno com sessão.
+      if (url.pathname === "/api/apoios" && req.method === "POST") {
+        const u = await usuarioDaSessao(req, env);
+        if (!u) return json(req, { erro: "entre na sua conta para apoiar" }, 401);
+        if (u.papel !== "aluno") return json(req, { erro: "só alunos podem enviar apoios" }, 403);
+        const { status = 200, ...r } = await criarApoio(env, u, await req.json().catch(() => null));
+        return json(req, r, status);
+      }
+      const ap = url.pathname.match(/^\/api\/apoios\/([\w-]{1,64})$/);
+      if (ap && req.method === "GET") {
+        const u = await usuarioDaSessao(req, env);
+        if (!u) return json(req, { erro: "entre na sua conta" }, 401);
+        const a = await env.DB.prepare(`SELECT id, moeda, bruto_centavos, status, mensagem, confirmado_em FROM apoios WHERE id = ?1 AND aluno_id = ?2`).bind(ap[1], u.id).first();
+        return a ? json(req, { ...a, bruto: a.bruto_centavos / 100 }) : json(req, { erro: "não encontrado" }, 404);
+      }
+
+      // Administração: só papel admin.
+      if (url.pathname === "/api/admin/apoios" && req.method === "GET") {
+        const u = await usuarioDaSessao(req, env);
+        if (!u || u.papel !== "admin") return json(req, { erro: "acesso restrito" }, 403);
+        const f = url.searchParams, de = f.get("de") || "2000-01-01", ate = (f.get("ate") || "2999-12-31") + "T23:59:59.999Z";
+        const { results } = await env.DB.prepare(
+          `SELECT a.id, a.moeda, a.bruto_centavos, a.comissao_centavos, a.liquido_centavos, a.status, a.repasse, a.pais_aluno,
+                  a.confirmado_em, a.repassado_em, a.stripe_pagamento, a.professor_id, pu.nome AS professor, pu.pais AS pais_professor
+             FROM apoios a JOIN usuarios pu ON pu.id = a.professor_id
+            WHERE a.status IN ('confirmado','reembolsado') AND a.confirmado_em BETWEEN ?1 AND ?2
+              AND (?3 = '' OR a.professor_id = ?3) AND (?4 = '' OR a.pais_aluno = ?4 OR pu.pais = ?4) AND (?5 = '' OR a.moeda = ?5)
+            ORDER BY a.confirmado_em DESC LIMIT 2000`
+        ).bind(de, ate, f.get("professor") || "", f.get("pais") || "", f.get("moeda") || "").all();
+        return json(req, { totais: totaisApoios(results), transacoes: results });
       }
 
       // Daqui para baixo, só professor com sessão.
@@ -485,6 +693,14 @@ export default {
         const responde = ({ status = 200, ...r }) => json(req, r, status);
 
         if (url.pathname === "/api/premium/assinar" && req.method === "POST") return responde(await abrirAssinatura(env, u, p));
+        if (url.pathname === "/api/professor/apoios/aceite" && req.method === "POST") {
+          const d = await req.json().catch(() => ({}));
+          if (d.versao !== VERSAO_COMISSAO || d.aceito !== true) return json(req, { erro: "aceite inválido", versao_atual: VERSAO_COMISSAO }, 400);
+          const ip = await sha256hex(req.headers.get("CF-Connecting-IP") || "");
+          await env.DB.prepare(`INSERT OR IGNORE INTO aceites (id, usuario_id, documento, versao, ip_hash) VALUES (?1, ?2, 'comissao-apoios', ?3, ?4)`).bind(uid(), u.id, VERSAO_COMISSAO, ip).run();
+          return json(req, { ok: true, versao: VERSAO_COMISSAO });
+        }
+        if (url.pathname === "/api/professor/apoios/conta" && req.method === "POST") return responde(await abrirContaApoios(env, u, p));
         if (url.pathname === "/api/premium/cancelar" && req.method === "POST") return responde(await mudarCancelamento(env, p, true));
         if (url.pathname === "/api/premium/reativar" && req.method === "POST") return responde(await mudarCancelamento(env, p, false));
 

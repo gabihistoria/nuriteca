@@ -113,7 +113,27 @@ nav.main a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff;font
 .card.premium{border:0;padding:3px;background:linear-gradient(150deg,var(--ouro1),var(--ouro2) 40%,var(--ouro3) 70%,var(--ouro1));box-shadow:0 0 0 1px rgba(169,119,31,.25),0 14px 34px -14px rgba(169,119,31,.65)}
 .card.premium>.photo,.card.premium>.body{background-clip:padding-box}
 .card.premium>.photo{border-radius:999px 999px 0 0}
-.card.premium>.body{background:var(--surface);border-radius:0 0 19px 19px}
+.card.premium>.body{position:relative;overflow:hidden;border-radius:0 0 19px 19px;color:#3A2A08;
+  background:linear-gradient(160deg,#FFF3C4 0%,#F6DE9A 22%,#E9C46A 48%,#D9A441 72%,#F3D58A 100%)}
+/* brilho que passa pelo ouro */
+.card.premium>.body::after{content:"";position:absolute;inset:-40% -60%;pointer-events:none;
+  background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.55) 48%,rgba(255,255,255,.12) 54%,transparent 62%);
+  transform:translateX(-60%);animation:reluz 4.5s ease-in-out infinite}
+@keyframes reluz{0%,55%{transform:translateX(-60%)}100%{transform:translateX(60%)}}
+.card.premium>.body>*{position:relative;z-index:1}
+.card.premium .nac,.card.premium .price span{color:#5C4512}
+.card.premium .tag{background:rgba(255,255,255,.55);color:#6B4A0E}
+.card.premium .apres{color:#3A2A08;border-left-color:#8A5E12;-webkit-line-clamp:4;flex-shrink:0}
+.card.premium .price{border-top-color:rgba(122,84,16,.35)}
+.card.premium .btn.ghost{background:rgba(255,255,255,.6);border-color:rgba(122,84,16,.45);color:#3A2A08}
+.card.premium .btn:not(.ghost){background:#3A2A08;color:#FCE7A8}
+.card.premium .selo-premium{background:#3A2A08;color:#F6DE9A}
+.card.premium .selo-premium path{fill:#F6DE9A}
+.row.premium{background:linear-gradient(100deg,#FFF3C4,#F6DE9A 35%,#E9C46A 70%,#F3D58A)!important;border-color:#C8902C!important;color:#3A2A08}
+.row.premium .meta,.row.premium .val span{color:#5C4512}
+.row.premium .mini-premium{background:#3A2A08;color:#F6DE9A}
+.row.premium .btn.ghost{background:rgba(255,255,255,.6);border-color:rgba(122,84,16,.45)}
+@media (prefers-reduced-motion: reduce){.card.premium>.body::after{animation:none;display:none}}
 .nome-linha{display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap}
 @media (max-width:420px){.card .nome-linha h2{font-size:22px}.card .body{padding-left:16px;padding-right:16px}}
 .nome-linha .selo-premium{flex:none;padding:3px 9px 3px 8px;font-size:11px;letter-spacing:.12em;gap:5px}
@@ -124,6 +144,23 @@ nav.main a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff;font
 .row.premium{border:2px solid var(--ouro2);background:linear-gradient(90deg,color-mix(in srgb,var(--ouro1) 22%,var(--surface)),var(--surface) 60%)}
 .mini-premium{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:linear-gradient(135deg,var(--ouro1),var(--ouro2));color:#3A2A08;font-size:11px;font-weight:800;letter-spacing:.12em;vertical-align:2px}
 .oque-premium{font-size:13px;color:var(--muted);margin:8px auto 0;max-width:60ch}
+
+/* apoio voluntário */
+.apoio-box{display:grid;gap:8px;border:1.5px dashed color-mix(in srgb,var(--ocre) 70%,var(--line));border-radius:16px;padding:12px 14px;background:color-mix(in srgb,var(--ocre) 8%,var(--surface))}
+.apoio-box p{margin:0;font-size:15px}
+.btn.apoiar{background:var(--ocre);color:#2E2006;justify-self:start}
+#apoio .in{gap:14px}
+.valores{display:flex;gap:8px;flex-wrap:wrap}
+.valores button{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer}
+.valores button[aria-pressed="true"]{background:var(--petroleo);border-color:var(--petroleo);color:#fff}
+#apoio label{display:grid;gap:5px;font-weight:600;font-size:15px}
+#apoio input,#apoio textarea{font-weight:400!important;border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 12px;font:inherit;color:inherit;width:100%}
+#apoio textarea{min-height:80px;resize:vertical}
+.divisao{display:grid;grid-template-columns:1fr auto;gap:4px 12px;font-size:14.5px;background:var(--bg);border-radius:12px;padding:10px 12px}
+.divisao b{font-variant-numeric:tabular-nums;text-align:right}
+.erro-apoio{color:#C8473A;font-weight:600;font-size:14px;min-height:1em;margin:0}
+.ok-apoio{text-align:center;display:grid;gap:10px;justify-items:center;padding:10px 0}
+.ok-apoio svg{width:64px;height:64px}
 
 /* lista */
 .list-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin:28px 0 14px}
@@ -232,6 +269,7 @@ dialog dd{margin:0}
 </footer>
 
 <dialog id="perfil" aria-labelledby="pNome"></dialog>
+<dialog id="apoio" aria-labelledby="aTitulo"></dialog>
 
 <script>
 // Câmbio de exemplo. Na versão real, a cotação é atualizada todo dia.
@@ -357,9 +395,60 @@ function perfil(id){
       </dl>
       <p class="note">Valores aproximados em real, dólar e euro. A aula é combinada na moeda do professor (${p.moeda}).</p>
       <button class="btn" type="button" onclick="document.getElementById('perfil').close(); aviso('Interesse enviado para ${esc(p.nome)}. Quando aceitar, a conversa abre.')">Tenho interesse</button>
+      <div class="apoio-box">
+        <p><strong>Gostou do seu professor?</strong> Reconheça seu trabalho e contribua para o seu crescimento profissional!</p>
+        <button class="btn apoiar" type="button" data-apoiar="${p.id}">Apoiar professor</button>
+      </div>
     </div>`;
   d.showModal();
 }
+
+/* ---------- apoio voluntário ---------- */
+// Mesmas regras do servidor: 85% para o professor, 15% para a Candeia; valores em centavos.
+const APOIO = { pct:15, min:{BRL:5,USD:1,EUR:1}, max:{BRL:1000,USD:200,EUR:200}, sugest:{BRL:[10,20,50],USD:[3,5,10],EUR:[3,5,10]} };
+const CONTATO = /(https?:\/\/|www\.|\.(com|br|net|org|io)\b|@[a-z0-9_.]{2,}|[\w.+-]+@[\w-]+\.\w+|(\d[\s().-]*){8,})/i;
+const dividir = v => { const c = Math.round(v*100), com = Math.round(c*APOIO.pct/100); return { bruto:c/100, comissao:com/100, liquido:(c-com)/100 }; };
+let apoioProf = null, apoioValor = 0;
+function abrirApoio(id){
+  apoioProf = PROFS.find(x => x.id === +id); const m = apoioProf.moeda; apoioValor = APOIO.sugest[m][1];
+  const d = document.getElementById("apoio");
+  d.innerHTML = `<button class="close" type="button" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
+    <div class="in" style="padding-top:26px">
+      <h2 id="aTitulo">Apoiar ${esc(apoioProf.nome)}</h2>
+      <p style="margin:0;color:var(--muted)">Gostou do seu professor? Reconheça seu trabalho e contribua para o seu crescimento profissional!</p>
+      <div><p style="margin:0 0 6px;font-weight:600">Quanto você quer oferecer?</p>
+        <div class="valores" role="group" aria-label="Valores sugeridos">${APOIO.sugest[m].map(v => `<button type="button" data-v="${v}" aria-pressed="${v===apoioValor}">${fmt(v,m)}</button>`).join("")}</div></div>
+      <label>Ou escolha outro valor (${SIMBOLO[m]})<input id="aValor" type="number" inputmode="decimal" min="${APOIO.min[m]}" max="${APOIO.max[m]}" step="0.01" value="${apoioValor}"></label>
+      <label>Mensagem de agradecimento <span style="font-weight:400;color:var(--muted)">(opcional)</span><textarea id="aMsg" maxlength="300" placeholder="Ex.: Obrigada pela paciência nas aulas!"></textarea></label>
+      <div class="divisao" id="aDiv"></div>
+      <p class="note" style="margin:0">O apoio é voluntário. Não é pagamento de aula e não muda nada na contratação. 85% vão para o professor e 15% ficam com a Candeia para manter a plataforma. A mensagem não pode ter telefone, e-mail, @ ou links.</p>
+      <p class="erro-apoio" id="aErro" role="alert"></p>
+      <button class="btn" type="button" id="aPagar">Continuar para o pagamento</button>
+      <p class="note" style="margin:0;text-align:center">Pagamento seguro pela Stripe${m==="BRL"?", com cartão ou Pix":", com cartão"}.</p>
+    </div>`;
+  atualizaDivisao(); d.showModal();
+}
+function atualizaDivisao(){
+  const m = apoioProf.moeda, v = Number(document.getElementById("aValor").value) || 0, x = dividir(v);
+  document.getElementById("aDiv").innerHTML = `<span>Você apoia com</span><b>${fmt(x.bruto,m)}</b><span>Vai para ${esc(apoioProf.nome)} (85%)</span><b>${fmt(x.liquido,m)}</b><span>Fica com a Candeia (15%)</span><b>${fmt(x.comissao,m)}</b>`;
+  document.querySelectorAll("#apoio .valores button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.v === v));
+}
+function pagarApoio(){
+  const m = apoioProf.moeda, v = Number(document.getElementById("aValor").value), msg = document.getElementById("aMsg").value.trim(), er = document.getElementById("aErro");
+  if (!(v >= APOIO.min[m] && v <= APOIO.max[m])) { er.textContent = `Escolha um valor entre ${fmt(APOIO.min[m],m)} e ${fmt(APOIO.max[m],m)}.`; return; }
+  if (msg && CONTATO.test(msg)) { er.textContent = "A mensagem não pode ter telefone, e-mail, @ ou links."; return; }
+  // Versão real: POST /api/apoios devolve o endereço do pagamento da Stripe e o aluno é levado para lá.
+  // No protótipo, o pagamento é simulado e a confirmação aparece direto.
+  const x = dividir(v);
+  document.querySelector("#apoio .in").innerHTML = `<div class="ok-apoio">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#D9A441"/><path d="M19 33l9 9 17-19" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h2 id="aTitulo">Apoio confirmado!</h2>
+      <p style="margin:0">Você apoiou ${esc(apoioProf.nome)} com <strong>${fmt(x.bruto,m)}</strong>. ${fmt(x.liquido,m)} vão para o professor.</p>
+      ${msg ? `<p class="apres" style="-webkit-line-clamp:unset;text-align:left">“${esc(msg)}”</p>` : ""}
+      <p class="note" style="margin:0">O comprovante chega no seu e-mail. Protótipo: nenhum pagamento foi feito.</p>
+      <button class="btn" type="button" onclick="this.closest('dialog').close()">Fechar</button></div>`;
+}
+document.addEventListener("input", e => { if (e.target.id === "aValor" || e.target.id === "aMsg") { document.getElementById("aErro").textContent = ""; if (e.target.id === "aValor") atualizaDivisao(); } });
 
 function aviso(t){
   let a = document.getElementById("aviso");
@@ -378,6 +467,9 @@ function trocaIdioma(l){
 document.addEventListener("click", e => {
   const l = e.target.closest(".lang"); if(l) return trocaIdioma(l.dataset.l);
   const v = e.target.closest(".ver"); if(v) return perfil(v.dataset.id);
+  const ap = e.target.closest("[data-apoiar]"); if(ap){ document.getElementById("perfil").close(); return abrirApoio(ap.dataset.apoiar); }
+  const vv = e.target.closest("#apoio .valores button"); if(vv){ document.getElementById("aValor").value = vv.dataset.v; return atualizaDivisao(); }
+  if(e.target.id === "aPagar") return pagarApoio();
   const q = e.target.closest(".quero"); if(q){ const p = PROFS.find(x => x.id === +q.dataset.id); return aviso(`Interesse enviado para ${p.nome}. Quando aceitar, a conversa abre.`); }
   const pt = e.target.closest("[data-ir]"); if(pt) return vaiPara(+pt.dataset.ir);
   const c = e.target.closest(".card.lado"); if(c) return vaiPara(+c.dataset.i);
@@ -390,6 +482,10 @@ document.addEventListener("keydown", e => {
   if(e.key === "ArrowRight") vaiPara(atual + 1);
 });
 trocaIdioma(idioma);
+// Volta do pagamento na Stripe (versão real).
+(function(){ const q = new URLSearchParams(location.search).get("apoio");
+  if (q === "ok") aviso("Apoio confirmado! Obrigado por reconhecer o trabalho do seu professor.");
+  if (q === "cancelado") aviso("O apoio não foi concluído. Nada foi cobrado."); })();
 </script>
 </body>
 </html>

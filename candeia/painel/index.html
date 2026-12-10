@@ -170,7 +170,7 @@ function audita(acao,alvo,detalhe){ AUD.unshift({quando:new Date(),acao,alvo,det
 function toast(t){ const e=document.getElementById("toast"); e.textContent=t; e.style.display="block"; clearTimeout(e._t); e._t=setTimeout(()=>e.style.display="none",3000); }
 
 /* ===== navegação ===== */
-const SECOES=[["inicio","Início"],["aprovacoes","Aprovação de professores"],["denuncias","Denúncias"],["contestacoes","Contestações"],["usuarios","Usuários"],["financeiro","Financeiro"],["conversa","Segurança nas conversas"],["auditoria","Auditoria"]];
+const SECOES=[["inicio","Início"],["aprovacoes","Aprovação de professores"],["denuncias","Denúncias"],["contestacoes","Contestações"],["usuarios","Usuários"],["financeiro","Financeiro"],["apoios","Apoios (gorjetas)"],["conversa","Segurança nas conversas"],["auditoria","Auditoria"]];
 let atual="inicio";
 function badges(){ return {aprovacoes:APROV.filter(a=>a.status==="pendente").length, denuncias:DEN.filter(d=>d.status==="pendente").length, contestacoes:CONT.filter(c=>c.status==="pendente").length}; }
 function nav(){ const b=badges(); document.getElementById("nav").innerHTML=SECOES.map(([k,n])=>`<button type="button" data-s="${k}" ${k===atual?'aria-current="page"':""}>${n}${b[k]?`<span class="badge ${k==="denuncias"&&DEN.some(d=>d.status==="pendente"&&d.gravidade==="grave")?"red":""}">${b[k]}</span>`:""}</button>`).join(""); }
@@ -369,6 +369,61 @@ document.addEventListener("click",ev=>{
     audita({pausado:"Conta pausada",ativo:"Conta reativada",suspenso:"Suspensão",banido:"Banimento permanente"}[u.situacao],u.nome,mot||"—"); toast("Situação atualizada."); vai("usuarios"); return; }
   if(t.dataset.reemb){ const r=REEMB.find(x=>x.id===t.dataset.reemb); r.status="realizado"; audita("Reembolso realizado",r.pagamento,r.motivo); toast("Devolução feita pela Stripe."); return vai("financeiro"); }
 });
+/* ===== apoios voluntários (gorjetas) ===== */
+// Na versão real: GET /api/admin/apoios?de=&ate=&professor=&pais=&moeda=
+const COMISSAO_APOIO=15;
+const APOIOS=[]; (function(){ let s=11; const r=()=>(s=(s*16807)%2147483647)/2147483647;
+  const profs=U.filter(u=>u.tipo==="professor"&&["ativo","pausado","suspenso"].includes(u.situacao));
+  const alunos=[...U.filter(u=>u.tipo==="aluno"&&u.situacao!=="banido"),{id:"x1",nome:"Hiro Tanaka",pais:"Japão"},{id:"x2",nome:"Laura Gómez",pais:"Argentina"},{id:"x3",nome:"Tom Becker",pais:"Alemanha"},{id:"x4",nome:"Marta Silva",pais:"Portugal"}];
+  const moedaDe=p=>p.valor.startsWith("R$")?"BRL":p.valor.startsWith("€")?"EUR":"USD";
+  for(let i=0;i<140;i++){ const p=profs[Math.floor(r()*profs.length)], a=alunos[Math.floor(r()*alunos.length)], m=moedaDe(p);
+    const bruto=m==="BRL"?[5,10,10,20,20,30,50][Math.floor(r()*7)]:[1,2,3,5,5,10,15][Math.floor(r()*7)];
+    const c=Math.round(bruto*100), com=Math.round(c*COMISSAO_APOIO/100), d=dia(Math.floor(Math.pow(r(),1.4)*180)), idade=(hoje-d)/864e5;
+    APOIOS.push({id:"ap"+i,pi:"pi_3Q"+(100000+i*37).toString(36).toUpperCase(),data:d,professor:p.id,aluno:a.nome,pais:a.pais,moeda:m,bruto:c/100,comissao:com/100,liquido:(c-com)/100,
+      status:i%41===7?"reembolsado":"confirmado",repasse:i%41===7?"estornado":idade>30?"repassado":idade>7?"disponivel":"pendente"}); }
+  APOIOS.sort((a,b)=>b.data-a.data); })();
+let FA={periodo:"90",professor:"",pais:"",moeda:""};
+function apoiosFiltrados(){ const ini=FA.periodo==="tudo"?new Date(2000,0,1):dia(+FA.periodo);
+  return APOIOS.filter(a=>a.data>=ini&&(!FA.professor||a.professor===FA.professor)&&(!FA.pais||a.pais===FA.pais)&&(!FA.moeda||a.moeda===FA.moeda)); }
+TELAS.apoios=function(){
+  const profs=[...new Set(APOIOS.map(a=>a.professor))], paises=[...new Set(APOIOS.map(a=>a.pais))].sort();
+  return `<div class="box" style="margin-top:0"><div class="filtros">
+    <select id="faPer" aria-label="Período">${[["7","7 dias"],["30","30 dias"],["90","90 dias"],["180","6 meses"],["tudo","Tudo"]].map(([k,n])=>`<option value="${k}" ${FA.periodo===k?"selected":""}>${n}</option>`).join("")}</select>
+    <select id="faProf" aria-label="Professor"><option value="">Todos os professores</option>${profs.map(id=>`<option value="${id}" ${FA.professor===id?"selected":""}>${esc(nomeDe(id))}</option>`).join("")}</select>
+    <select id="faPais" aria-label="País do aluno"><option value="">Todos os países</option>${paises.map(p=>`<option ${FA.pais===p?"selected":""}>${esc(p)}</option>`).join("")}</select>
+    <select id="faMoeda" aria-label="Moeda"><option value="">Todas as moedas</option>${["BRL","USD","EUR"].map(m=>`<option ${FA.moeda===m?"selected":""}>${m}</option>`).join("")}</select>
+    <button class="btn ghost" type="button" id="faCsv">Baixar CSV</button></div></div>
+  <div id="faRes"></div>`;
+};
+TELAS.apoios_depois=function(){
+  const l=apoiosFiltrados(), ok=l.filter(a=>a.status==="confirmado"), emR=(a,k)=>a[k]*COT[a.moeda];
+  const tot=k=>ok.reduce((s,a)=>s+emR(a,k),0);
+  const porMoeda=["BRL","USD","EUR"].map(m=>{ const x=ok.filter(a=>a.moeda===m); return [m,x.length,x.reduce((s,a)=>s+a.bruto,0),x.reduce((s,a)=>s+a.comissao,0),x.reduce((s,a)=>s+a.liquido,0)]; }).filter(r=>r[1]);
+  const meses=[]; { const ini=FA.periodo==="tudo"?new Date(Math.min(...APOIOS.map(a=>+a.data))):dia(+FA.periodo); const d=new Date(ini.getFullYear(),ini.getMonth(),1); while(d<=hoje){ meses.push(d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")); d.setMonth(d.getMonth()+1); } }
+  const k=a=>a.data.getFullYear()+"-"+String(a.data.getMonth()+1).padStart(2,"0");
+  const vol=meses.map(m=>ok.filter(a=>k(a)===m).reduce((s,a)=>s+emR(a,"bruto"),0)), com=meses.map(m=>ok.filter(a=>k(a)===m).reduce((s,a)=>s+emR(a,"comissao"),0));
+  const W=640,H=220,P=34,mx=Math.max(1,...vol),x=i=>P+(meses.length===1?(W-2*P)/2:i*(W-2*P)/(meses.length-1)),y=v=>H-P-v/mx*(H-2*P);
+  const rot=m=>new Date(+m.slice(0,4),+m.slice(5)-1,1).toLocaleDateString("pt-BR",{month:"short",year:"2-digit"});
+  const graf=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Volume de apoios e comissão por mês"><line x1="${P}" y1="${H-P}" x2="${W-P}" y2="${H-P}" stroke="var(--line)"/>
+    ${vol.map((v,i)=>`<rect x="${x(i)-9}" y="${y(v)}" width="12" height="${H-P-y(v)}" rx="3" fill="var(--ocre)" opacity=".85"><title>${rot(meses[i])}: ${money(v)} movimentados</title></rect><rect x="${x(i)+4}" y="${y(com[i])}" width="12" height="${H-P-y(com[i])}" rx="3" fill="var(--petroleo)"><title>${rot(meses[i])}: ${money(com[i])} de comissão</title></rect><text x="${x(i)+3}" y="${H-10}" font-size="12" text-anchor="middle" fill="var(--muted)">${rot(meses[i])}</text>`).join("")}</svg>`;
+  const rep={pendente:'<span class="tag t-amarelo">em liberação</span>',disponivel:'<span class="tag t-azul">disponível</span>',repassado:'<span class="tag t-verde">repassado</span>',estornado:'<span class="tag t-vermelho">devolvido</span>'};
+  document.getElementById("faRes").innerHTML=`<div class="cards" style="margin-top:16px">
+      ${kpi(ok.length,"Apoios realizados","azul")}${kpi(money(tot("bruto")),"Volume movimentado (em R$)","azul")}
+      ${kpi(money(tot("comissao")),`Receita da Candeia (${COMISSAO_APOIO}%)`,"verde")}${kpi(money(tot("liquido")),"Destinado aos professores","ocre")}
+      ${kpi(l.filter(a=>a.status==="reembolsado").length,"Devolvidos","vermelho")}</div>
+    <div class="dois"><div class="box"><h2>Por mês</h2><div class="grafico">${graf}</div><div class="legenda"><span style="--c:var(--ocre)">Volume movimentado</span><span style="--c:var(--petroleo)">Comissão da Candeia</span></div></div>
+      <div class="box"><h2>Por moeda</h2><div class="tw"><table><tr><th>Moeda</th><th>Apoios</th><th>Volume</th><th>Candeia (15%)</th><th>Professores (85%)</th></tr>
+      ${porMoeda.map(([m,n,b,c,li])=>`<tr><td>${m}</td><td>${n}</td><td>${money(b,m)}</td><td>${money(c,m)}</td><td>${money(li,m)}</td></tr>`).join("")||`<tr><td colspan="5" class="vazio">Nada no filtro.</td></tr>`}</table></div>
+      <p class="vazio" style="font-size:13px">Valores em R$ convertidos pela cotação de exemplo. As taxas da Stripe saem da parte da Candeia.</p></div></div>
+    <div class="box"><h2>Histórico de transações</h2><div class="tw"><table><tr><th>Data</th><th>Aluno</th><th>País</th><th>Professor</th><th>Bruto</th><th>Candeia</th><th>Professor</th><th>Repasse</th><th>Código Stripe</th></tr>
+    ${l.slice(0,300).map(a=>`<tr><td>${fmtDH(a.data)}</td><td>${esc(a.aluno)}</td><td>${esc(a.pais)}</td><td>${esc(nomeDe(a.professor))}</td><td>${money(a.bruto,a.moeda)}</td><td>${money(a.comissao,a.moeda)}</td><td>${a.status==="confirmado"?money(a.liquido,a.moeda):`<s>${money(a.liquido,a.moeda)}</s>`}</td><td>${rep[a.repasse]}</td><td><code style="font-size:12px">${a.pi}</code></td></tr>`).join("")||`<tr><td colspan="9" class="vazio">Nenhum apoio no filtro.</td></tr>`}</table></div></div>`;
+};
+document.addEventListener("change",ev=>{ const m={faPer:"periodo",faProf:"professor",faPais:"pais",faMoeda:"moeda"}[ev.target.id]; if(m){ FA[m]=ev.target.value; TELAS.apoios_depois(); } });
+document.addEventListener("click",ev=>{ if(ev.target.id!=="faCsv") return;
+  const linhas=[["data","aluno","pais_aluno","professor","moeda","bruto","comissao_candeia","liquido_professor","situacao","repasse","codigo_stripe"],...apoiosFiltrados().map(a=>[a.data.toISOString(),a.aluno,a.pais,nomeDe(a.professor),a.moeda,a.bruto.toFixed(2).replace(".",","),a.comissao.toFixed(2).replace(".",","),a.liquido.toFixed(2).replace(".",","),a.status,a.repasse,a.pi])];
+  const csv="\uFEFF"+linhas.map(r=>r.map(c=>`"${String(c).replace(/"/g,'""')}"`).join(";")).join("\n");
+  const el=document.createElement("a"); el.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"})); el.download="apoios candeia.csv"; el.click(); });
+
 vai(SECOES.some(x=>x[0]===location.hash.slice(1))?location.hash.slice(1):"inicio");
 </script>
 </body>

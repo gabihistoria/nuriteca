@@ -207,7 +207,7 @@ let COT = {USD:5.40, EUR:6.00, fonte:"exemplo", data:""};
 const vazio = () => ({etapa:0,maxEtapa:0,nome:"",nascimento:"",nacionalidade:"",residencia:"",email:"",foto:"",
   nativo:"",ensina:[],fala:[],formacao:"",certificacoes:"",experiencia:"",descricao:"",apresentacao:"",metodologia:"",niveis:[],ferramentas:[],
   valor:"",moeda:"BRL",disp:{},fuso:Intl.DateTimeFormat().resolvedOptions().timeZone||"America/Sao_Paulo",experimental:false,
-  identidade:"pendente",docEnviado:false,selfieEnviada:false,consBio:false,aceites:{idade:false,termos:false,privacidade:false,conduta:false,publicidade:false},aceiteEm:"",versaoDocs:"",
+  identidade:"pendente",docEnviado:false,selfieEnviada:false,consBio:false,aceites:{idade:false,termos:false,privacidade:false,conduta:false,comissao:false,publicidade:false},aceiteEm:"",versaoDocs:"",
   status:"incompleto",premium:false,premiumAte:"",premiumCancelado:false,matchesMes:0});
 const DEMO = new URLSearchParams(location.search).has("demo");
 if(DEMO) document.getElementById("demoAviso").hidden=false;
@@ -316,6 +316,7 @@ ${D.identidade==="enviado"?`<div class="nota" style="margin-top:16px;border-colo
 <label class="check"><input type="checkbox" name="a-termos" ${D.aceites.termos?"checked":""}> Li e concordo com os <a href="/candeia/termos/#termos" target="_blank" rel="noopener">Termos de Uso</a> da Candeia.</label>
 <label class="check"><input type="checkbox" name="a-privacidade" ${D.aceites.privacidade?"checked":""}> Declaro estar ciente da <a href="/candeia/termos/#privacidade" target="_blank" rel="noopener">Política de Privacidade</a> da Candeia.</label>
 <label class="check"><input type="checkbox" name="a-conduta" ${D.aceites.conduta?"checked":""}> Li e concordo com o <a href="/candeia/termos/#conduta" target="_blank" rel="noopener">Código de Conduta</a> da Candeia e estou ciente de que infrações graves poderão resultar na exclusão definitiva da minha conta.</label>
+<label class="check"><input type="checkbox" name="a-comissao" ${D.aceites.comissao?"checked":""}> Li e concordo com as regras dos <a href="/candeia/termos/#apoios" target="_blank" rel="noopener">apoios voluntários (gorjetas)</a>: dos apoios que eu receber dos alunos, <strong>15% ficam com a Candeia</strong> como comissão e 85% vão para a minha conta.</label>
 <p style="margin:22px 0 4px;font-weight:600">Opcional</p>
 <label class="check" style="border:1px dashed var(--line);border-radius:12px;padding:12px"><input type="checkbox" name="a-publicidade" ${D.aceites.publicidade?"checked":""}> Autorizo a utilização da minha imagem e das informações públicas do meu perfil em materiais publicitários, campanhas e redes sociais da Candeia e da Nuriteca. Estou ciente de que posso revogar essa autorização a qualquer momento.</label>
 <p class="dica">Não autorizar a publicidade não impede o seu cadastro.</p>
@@ -428,7 +429,7 @@ function erros(e){
     if(D.identidade==="pendente") x.push(["enviarDocs","Envie a foto do documento e a selfie para continuar."]);
   }
   if(e===4){
-    for(const k of ["idade","termos","privacidade","conduta"]) if(!D.aceites[k]) { x.push(["a-"+k,"Este aceite é obrigatório."]); }
+    for(const k of ["idade","termos","privacidade","conduta","comissao"]) if(!D.aceites[k]) { x.push(["a-"+k,"Este aceite é obrigatório."]); }
   }
   return x;
 }
@@ -502,7 +503,7 @@ document.addEventListener("beforeinput", ev => {
 document.addEventListener("input", ev => {
   const t = ev.target; if(!t.name) return;
   if(CAMPOS_PERFIL.includes(t.name) && /[@＠]/.test(t.value)){ const pos=t.selectionStart; const antes=t.value.length; t.value=t.value.replace(/[@＠]/g,""); try{ t.setSelectionRange(pos-(antes-t.value.length),pos-(antes-t.value.length)); }catch(e){} popRedes(); }
-  if(t.name.startsWith("a-")){ D.aceites[t.name.slice(2)] = t.checked; if(["idade","termos","privacidade","conduta"].every(k=>D.aceites[k])){ D.aceiteEm=new Date().toISOString(); D.versaoDocs=VERSAO_DOCS; } }
+  if(t.name.startsWith("a-")){ D.aceites[t.name.slice(2)] = t.checked; if(["idade","termos","privacidade","conduta","comissao"].every(k=>D.aceites[k])){ D.aceiteEm=new Date().toISOString(); D.versaoDocs=VERSAO_DOCS; } }
   else if(t.type==="checkbox") D[t.name] = t.checked;
   else D[t.name] = t.value;
   t.classList.remove("invalido"); const er=t.closest("label")?.querySelector(".err"); if(er) er.remove();

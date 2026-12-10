@@ -85,6 +85,26 @@ function lancamentosIniciais(){
 }
 let LANC = ler(CHAVE_LANC) || lancamentosIniciais();
 
+/* apoios voluntários recebidos (o servidor devolve em "apoios") */
+const COMISSAO = 15;
+const MENSAGENS = ["Obrigada pela paciência com a minha pronúncia!","Graças às suas aulas passei na entrevista em São Paulo.","Você explica gramática como ninguém.","Valeu pelas dicas de música brasileira!","Aulas leves e divertidas, obrigado!","","","","Meu português melhorou muito, obrigado, professor!",""];
+const APOIOS = []; semente = 42;
+for (let i = 0; i < 46; i++) {
+  const d = dia(Math.floor(Math.pow(rnd(), 1.6) * 360)), bruto = [5,10,10,15,20,20,25,30,50][Math.floor(rnd()*9)];
+  const com = Math.round(bruto*COMISSAO)/100, liq = Math.round((bruto - com)*100)/100, idade = (hoje - d)/864e5;
+  const m = MATCHES[Math.floor(rnd()*MATCHES.length)];
+  APOIOS.push({ id:"ap"+i, data:d, aluno:m.aluno.split(" ")[0], pais:m.pais, moeda:"BRL", bruto, comissao:com, liquido:liq,
+    mensagem: MENSAGENS[i % MENSAGENS.length], status: i === 17 ? "reembolsado" : "confirmado",
+    repasse: i === 17 ? "estornado" : idade > 30 ? "repassado" : idade > 7 ? "disponivel" : "pendente" });
+}
+APOIOS.sort((a,b) => b.data - a.data);
+const ACEITE_APOIOS = { aceito_em: dia(150), versao: "2026-12-10", conta: "ativa" };
+function totaisApoios(lista){
+  const ok = lista.filter(a => a.status === "confirmado"), s = k => Math.round(ok.reduce((t,a) => t + a[k], 0)*100)/100;
+  const por = r => Math.round(ok.filter(a => a.repasse === r).reduce((t,a) => t + a.liquido, 0)*100)/100;
+  return { n: ok.length, bruto: s("bruto"), comissao: s("comissao"), liquido: s("liquido"), disponivel: por("disponivel"), pendente: por("pendente"), repassado: por("repassado") };
+}
+
 /* ===== período ===== */
 const PERIODOS = [["30","30 dias"],["90","90 dias"],["365","12 meses"],["ano","Este ano"],["tudo","Tudo"]];
 let PER = "90";
@@ -118,7 +138,7 @@ function financas(){
 }
 
 /* ===== gráficos ===== */
-function grafico(labels, series, { altura = 230, dinheiro = false } = {}){
+function grafico(labels, series, { altura = 230, dinheiro = false, rotulo = rotMes } = {}){
   const W = 560, H = altura, P = 36, n = labels.length; if (!n) return `<p class="vazio">Sem dados no período.</p>`;
   const comuns = series.filter(s => !s.propria);
   const max = Math.max(1, ...comuns.flatMap(s => s.valores.map(v => Math.abs(v))));
@@ -128,14 +148,14 @@ function grafico(labels, series, { altura = 230, dinheiro = false } = {}){
   const x = i => P + (n === 1 ? (W - 2*P)/2 : i * (W - 2*P) / (n - 1));
   const barras = series.filter(s => s.tipo === "barra"), lb = barras.length, bw = Math.max(4, Math.min(22, (W - 2*P) / n / (lb + 1)));
   let svg = `<line x1="${P}" y1="${y(0)}" x2="${W-P}" y2="${y(0)}" stroke="var(--line)"/>`;
-  barras.forEach((s, j) => s.valores.forEach((v, i) => { const bx = x(i) - (lb*bw)/2 + j*bw; svg += `<rect x="${bx}" y="${Math.min(y(v), y(0))}" width="${bw - 2}" height="${Math.abs(y(v) - y(0))}" rx="3" fill="${s.cor}" opacity=".8"><title>${esc(rotMes(labels[i]))} · ${esc(s.nome)}: ${dinheiro ? money(v) : v}</title></rect>`; }));
+  barras.forEach((s, j) => s.valores.forEach((v, i) => { const bx = x(i) - (lb*bw)/2 + j*bw; svg += `<rect x="${bx}" y="${Math.min(y(v), y(0))}" width="${bw - 2}" height="${Math.abs(y(v) - y(0))}" rx="3" fill="${s.cor}" opacity=".8"><title>${esc(rotulo(labels[i]))} · ${esc(s.nome)}: ${dinheiro ? money(v) : v}</title></rect>`; }));
   series.filter(s => s.tipo === "linha").forEach(s => {
     const yy = s.propria ? escala(Math.max(1, ...s.valores), 0) : y;
     svg += `<polyline fill="none" stroke="${s.cor}" stroke-width="2.5" stroke-linejoin="round" points="${s.valores.map((v,i) => x(i)+","+yy(v)).join(" ")}"/>`;
-    s.valores.forEach((v,i) => svg += `<circle cx="${x(i)}" cy="${yy(v)}" r="3.5" fill="${s.cor}"><title>${esc(rotMes(labels[i]))} · ${esc(s.nome)}: ${dinheiro ? money(v) : v}</title></circle>`);
+    s.valores.forEach((v,i) => svg += `<circle cx="${x(i)}" cy="${yy(v)}" r="3.5" fill="${s.cor}"><title>${esc(rotulo(labels[i]))} · ${esc(s.nome)}: ${dinheiro ? money(v) : v}</title></circle>`);
   });
   const passo = Math.ceil(n / 8);
-  labels.forEach((l,i) => { if (i % passo === 0 || i === n-1) svg += `<text x="${x(i)}" y="${H-10}" font-size="12" fill="var(--muted)" text-anchor="middle">${esc(rotMes(l))}</text>`; });
+  labels.forEach((l,i) => { if (i % passo === 0 || i === n-1) svg += `<text x="${x(i)}" y="${H-10}" font-size="12" fill="var(--muted)" text-anchor="middle">${esc(rotulo(l))}</text>`; });
   svg += `<text x="4" y="${P-14}" font-size="12" fill="var(--muted)">máx. ${dinheiro ? money(max) : max}</text>`;
   return `<div class="grafico"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(series.map(s => s.nome).join(", "))}">${svg}</svg></div>
     <div class="legenda">${series.map(s => `<span style="--c:${s.cor}">${esc(s.nome)}</span>`).join("")}</div>`;
@@ -154,7 +174,7 @@ const tagStatus = s => ({pago:'<span class="tag t-verde">pago</span>',pendente:'
 const tagCob = c => ({incluso:'<span class="tag t-verde">incluso</span>',excedente:'<span class="tag t-amarelo">adicional</span>',avulso:'<span class="tag t-azul">avulso</span>'}[c]);
 
 /* ===== telas ===== */
-const SECOES = [["inicio","Início"],["premium","Premium e matches"],["alunos","Meus alunos"],["pagamentos","Pagamentos à Candeia"],["financas","Minhas finanças"]];
+const SECOES = [["inicio","Início"],["premium","Premium e matches"],["alunos","Meus alunos"],["apoios","Apoios recebidos"],["pagamentos","Pagamentos à Candeia"],["financas","Minhas finanças"]];
 let atual = "inicio";
 function nav(){
   const novas = NOTIFS.filter(n => n.nova).length;
@@ -196,6 +216,7 @@ inicio(){
     ${kpi(money(f.despesaMes), "Despesas deste mês", "vermelho")}
     ${kpi(`<span class="${f.lucroPer>=0?"valor-pos":"valor-neg"}">${money(f.lucroPer)}</span>`, "Lucro líquido estimado no período", "verde")}
     ${kpi(money(f.aReceber), "A receber (pendente)", "amarelo")}
+    ${kpi(money(totaisApoios(APOIOS.filter(a => noPer(a.data))).liquido), "Apoios recebidos no período (líquido)", "ocre")}
   </div>
   <div class="dois">
     <div class="box"><h2>Crescimento</h2>${grafico(meses, [{nome:"Matches no mês",cor:"var(--petroleo)",tipo:"barra",valores:porMes},{nome:"Total de alunos (escala própria)",cor:"var(--ocre)",tipo:"linha",propria:true,valores:acumulado}])}</div>
@@ -259,6 +280,42 @@ alunos(){
   </div><p class="dica" style="margin-top:10px">O país aparece quando o aluno informa no cadastro.</p></div>
   <div class="box"><h2>Alunos do período</h2><div class="tw"><table><tr><th>Aluno</th><th>País</th><th>Match em</th><th>Como foi pago</th></tr>
   ${ms.slice().reverse().map(m => `<tr><td>${esc(m.aluno)}</td><td>${bandeira(m.pais)} ${esc(nomePais(m.pais))}</td><td>${fmtD(m.data)}</td><td>${tagCob(m.cobranca)}</td></tr>`).join("")}</table></div></div>`;
+},
+
+apoios(){
+  const lista = APOIOS.filter(a => noPer(a.data)), t = totaisApoios(lista), meses = mesesDoPer();
+  const ok = a => a.status === "confirmado";
+  const brutoM = meses.map(k => Math.round(lista.filter(a => ok(a) && ym(a.data) === k).reduce((s,a) => s + a.bruto, 0)*100)/100);
+  const liqM = meses.map(k => Math.round(lista.filter(a => ok(a) && ym(a.data) === k).reduce((s,a) => s + a.liquido, 0)*100)/100);
+  const anos = [...new Set(APOIOS.map(a => String(a.data.getFullYear())))].sort();
+  const brutoA = anos.map(y => Math.round(APOIOS.filter(a => ok(a) && String(a.data.getFullYear()) === y).reduce((s,a) => s + a.bruto, 0)*100)/100);
+  const liqA = anos.map(y => Math.round(APOIOS.filter(a => ok(a) && String(a.data.getFullYear()) === y).reduce((s,a) => s + a.liquido, 0)*100)/100);
+  const msgs = lista.filter(a => ok(a) && a.mensagem).slice(0, 6);
+  const rep = {pendente:'<span class="tag t-amarelo">em liberação</span>',disponivel:'<span class="tag t-azul">disponível</span>',repassado:'<span class="tag t-verde">repassado</span>',estornado:'<span class="tag t-vermelho">devolvido ao aluno</span>'};
+  return `
+  <div class="box" style="margin-top:0"><h2>Receber apoios</h2>
+    <p style="margin:0 0 6px"><span class="tag t-verde">Conta Stripe ativa</span> <span class="tag t-verde">Comissão aceita</span></p>
+    <p class="dica" style="margin:0">Você aceitou a comissão de ${COMISSAO}% da Candeia sobre os apoios em ${fmtD(ACEITE_APOIOS.aceito_em)} (versão ${ACEITE_APOIOS.versao} dos Termos). Os ${100-COMISSAO}% restantes caem direto na sua conta Stripe, que repassa para o seu banco.</p>
+  </div>
+  <div class="cards" style="margin-top:16px">
+    ${kpi(t.n, "Apoios recebidos no período", "ocre")}
+    ${kpi(money(t.bruto), "Valor bruto", "azul")}
+    ${kpi(money(t.comissao), `Comissão da Candeia (${COMISSAO}%)`, "vermelho")}
+    ${kpi(money(t.liquido), "Valor líquido para você", "verde")}
+    ${kpi(money(t.disponivel), "Saldo disponível", "verde")}
+    ${kpi(money(t.pendente), "Pendente de repasse", "amarelo")}
+    ${kpi(money(t.repassado), "Já repassado ao seu banco", "azul")}
+  </div>
+  <div class="dois">
+    <div class="box"><h2>Recebimentos por mês</h2>${grafico(meses, [{nome:"Bruto",cor:"var(--ocre)",tipo:"barra",valores:brutoM},{nome:"Líquido para você",cor:"var(--verde)",tipo:"barra",valores:liqM}], {dinheiro:true})}</div>
+    <div class="box"><h2>Recebimentos por ano</h2>${grafico(anos.map(y => y+"-01"), [{nome:"Bruto",cor:"var(--ocre)",tipo:"barra",valores:brutoA},{nome:"Líquido para você",cor:"var(--verde)",tipo:"barra",valores:liqA}], {dinheiro:true, rotulo: k => k.slice(0,4)})}</div>
+  </div>
+  <div class="box"><h2>Mensagens de agradecimento</h2>
+    ${msgs.length ? `<div class="notif">${msgs.map(a => `<div><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0 6 4 10 5 6 6 5 10 4 6 0 5 4 4Z" fill="#D9A441"/></svg><span><b>“${esc(a.mensagem)}”</b>${esc(a.aluno)} ${bandeira(a.pais)} · ${fmtD(a.data)} · ${money(a.bruto)}</span></div>`).join("")}</div>` : `<p class="vazio">Nenhuma mensagem no período.</p>`}
+  </div>
+  <div class="box"><h2>Histórico de apoios</h2><div class="tw"><table><tr><th>Data</th><th>Aluno</th><th>Bruto</th><th>Comissão</th><th>Líquido</th><th>Repasse</th><th>Mensagem</th></tr>
+  ${lista.map(a => `<tr><td>${fmtD(a.data)}</td><td>${bandeira(a.pais)} ${esc(a.aluno)}</td><td>${money(a.bruto)}</td><td>${money(a.comissao)}</td><td>${a.status==="confirmado"?`<b>${money(a.liquido)}</b>`:`<s>${money(a.liquido)}</s>`}</td><td>${rep[a.repasse]}</td><td>${esc(a.mensagem) || "—"}</td></tr>`).join("") || `<tr><td colspan="7" class="vazio">Nenhum apoio no período.</td></tr>`}</table></div>
+  <p class="dica">Em liberação: a Stripe segura o valor por alguns dias antes de liberar (prazo estimado de 7 dias). Disponível: já está no saldo da sua conta Stripe. Repassado: a Stripe já mandou para o seu banco. Os apoios são voluntários; a Candeia não usa esse valor para nada além da comissão de ${COMISSAO}%.</p></div>`;
 },
 
 pagamentos(){
