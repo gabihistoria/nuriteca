@@ -1246,4 +1246,129 @@ window.GUIAS = [
     ]
   ]
 },
+{
+  slug: "paises-onde-brasileiros-podem-morar-legalmente",
+  categorias: ["intercambio", "carreira"],
+  titulo: "Países onde brasileiro pode morar legalmente em 2027: Espanha, Geórgia, Canadá e mais",
+  seoTitulo: "Onde brasileiro pode morar legalmente: 10 países e vistos (2027)",
+  descricao: "Visto de nômade digital da Espanha e de Portugal, um ano sem visto na Geórgia, residência Mercosul, Canadá, Alemanha, Irlanda, Japão e Itália: requisitos e valores atualizados.",
+  publicado: "2026-12-10",
+  atualizado: "2026-12-10",
+  abertos: { categoria: "intercambio", filtro: /working holiday|férias-trabalho|visto/i, titulo: "Vistos e programas com inscrição aberta agora" },
+  html: `
+<p>Morar fora legalmente não depende de ter passaporte europeu. Há países que recebem brasileiros só pela nacionalidade, outros que dão visto a quem trabalha de casa para empresa estrangeira e outros que abrem a porta pelo estudo. O que muda de um para outro é o que você precisa provar: renda, diploma, idade ou um ancestral.</p>
+<p>Este guia junta os caminhos mais usados e os mais novos, com os valores de 2026 e o que já se sabe para 2027. Regra de imigração muda com frequência, então confira sempre a página oficial antes de comprar passagem.</p>
+
+<h2>Resumo: qual caminho combina com você</h2>
+<div style="overflow-x:auto"><table>
+<tr><th>País</th><th>Caminho</th><th>O que pesa</th><th>Para quem</th></tr>
+<tr><td>Espanha</td><td>Visto de nômade digital</td><td>Renda de cerca de €2.849 por mês (2026)</td><td>Quem trabalha remoto para fora da Espanha</td></tr>
+<tr><td>Portugal</td><td>Visto D8 (nômade digital)</td><td>Renda de €3.680 por mês (2026)</td><td>Trabalho remoto com renda mais alta</td></tr>
+<tr><td>Geórgia</td><td>Entrada sem visto por 365 dias</td><td>Passaporte válido</td><td>Quem quer testar a vida fora com pouca burocracia</td></tr>
+<tr><td>Argentina, Uruguai e vizinhos</td><td>Residência Mercosul</td><td>Só a nacionalidade e documentos</td><td>Quem quer morar perto, sem renda mínima de entrada</td></tr>
+<tr><td>Colômbia</td><td>Visto de nômade digital</td><td>3 salários mínimos colombianos por mês</td><td>Trabalho remoto com renda menor</td></tr>
+<tr><td>Canadá</td><td>Estudo, depois trabalho e residência</td><td>Dinheiro para curso e manutenção</td><td>Quem pensa em imigrar de vez, a longo prazo</td></tr>
+<tr><td>Alemanha</td><td>Cartão de Oportunidade</td><td>Formação, idioma e €1.091 por mês guardados</td><td>Profissional qualificado sem emprego ainda</td></tr>
+<tr><td>Irlanda</td><td>Visto de estudante (Stamp 2)</td><td>Curso e comprovação financeira</td><td>Quem quer estudar inglês e trabalhar meio período</td></tr>
+<tr><td>Japão</td><td>Working Holiday</td><td>Ter de 18 a 30 anos</td><td>Jovens que querem um ano de experiência</td></tr>
+<tr><td>Itália</td><td>Cidadania por descendência</td><td>Pai, mãe, avô ou avó italianos</td><td>Quem tem ascendência próxima</td></tr>
+</table></div>
+
+<h2>Espanha: visto de nômade digital</h2>
+<p>É o caminho mais direto para quem já trabalha de casa e quer manter o emprego. O nome oficial é autorização de residência para teletrabalho internacional. Ele vale para quem trabalha como empregado ou como autônomo para empresas e clientes de fora da Espanha.</p>
+<p><b>O que é preciso provar:</b></p>
+<ul>
+<li><b>Renda de 200% do salário mínimo espanhol.</b> O salário mínimo de 2026 é de €1.221 em 14 pagamentos, ou €17.094 por ano. Isso dá cerca de <b>€34.188 por ano, ou €2.849 por mês</b>, para quem vai sozinho. Cada familiar aumenta o valor exigido.</li>
+<li><b>A conta sobe em 2027.</b> O governo espanhol já fixou o salário mínimo de 2027 em €1.286 por mês (€18.004 por ano), em vigor a partir de 1º de janeiro. Pela mesma regra, o piso passa para cerca de €36.000 por ano, ou €3.000 por mês. Confirme o valor no consulado quando for pedir.</li>
+<li><b>Vínculo com o trabalho:</b> pelo menos 3 meses com a empresa ou os clientes estrangeiros, com autorização para trabalhar a partir da Espanha.</li>
+<li><b>Qualificação:</b> diploma de ensino superior ou 3 anos de experiência na área.</li>
+<li>Seguro saúde com cobertura na Espanha e certidão de antecedentes criminais.</li>
+</ul>
+<p>Até 20% da renda pode vir de clientes espanhóis. O pedido pode ser feito no consulado, no Brasil, ou de dentro da Espanha, pela Unidade de Grandes Empresas (UGE). Pedido feito por dentro gera uma autorização de prazo maior.</p>
+
+<h2>Portugal: o D8 continua, a porta fácil fechou</h2>
+<p>Portugal mudou muito para brasileiros. A "manifestação de interesse", que permitia entrar como turista e se regularizar depois, acabou em 2024. Em 2025, a Lei 61/2025 acabou com a autorização de residência CPLP para quem entra sem visto. E desde 2026 os pedidos de visto são entregues pessoalmente na VFS Global.</p>
+<p>Para quem trabalha remoto, o caminho é o <b>visto D8 (nômade digital)</b>. Ele exige renda média de pelo menos <b>quatro salários mínimos portugueses</b> nos últimos três meses: €3.680 por mês em 2026, vinda de empregador ou clientes de fora de Portugal.</p>
+<p><b>Atenção para quem sonha com a cidadania:</b> a nova lei de nacionalidade passou o prazo de residência legal para brasileiros de 5 para 7 anos.</p>
+
+<h2>Geórgia: um ano inteiro sem visto</h2>
+<p>A Geórgia, no Cáucaso (não confundir com o estado americano), deixa brasileiros entrarem e ficarem até <b>365 dias sem visto</b>. Basta passaporte válido, e a imigração pode pedir comprovação de hospedagem e de dinheiro.</p>
+<p><b>O que mudou em 2026:</b> desde 1º de março, estrangeiro que trabalha para empresa georgiana ou abre negócio no país precisa de uma permissão de trabalho. Quem trabalha remoto <b>só para empresas e clientes de fora</b>, sem vínculo com a Geórgia, ficou de fora dessa exigência, segundo os esclarecimentos do Ministério do Trabalho georgiano relatados por escritórios locais. Se a ideia é atender clientes de lá, conte com a permissão.</p>
+<p>Ficar sem visto não é o mesmo que ter residência. Para continuar depois de um ano, é preciso uma autorização de residência.</p>
+
+<h2>Argentina, Uruguai e vizinhos: residência Mercosul</h2>
+<p>É o caminho mais simples do mundo para brasileiro. Pelo Acordo de Residência do Mercosul, basta a nacionalidade para pedir <b>residência temporária de 2 anos</b>, que depois pode virar permanente. Não há exigência de emprego ou renda para a temporária.</p>
+<ul>
+<li><b>Argentina:</b> o pedido é feito pelo sistema on-line da migração (RaDEX). Pede passaporte ou RG e certidão de antecedentes da Polícia Federal apostilada. Documentos em português não precisam de tradução juramentada.</li>
+<li><b>Uruguai:</b> brasileiros podem pedir a temporária Mercosul (2 anos, renovável uma vez) ou ir direto para a permanente, que é gratuita para brasileiros e não pede comprovação de renda.</li>
+</ul>
+<p>O acordo vale também para Paraguai, Chile, Bolívia, Peru, Equador e Colômbia, cada um com seus procedimentos.</p>
+
+<h2>Colômbia: nômade digital com renda menor</h2>
+<p>O visto V de nômade digital permite morar até <b>2 anos</b> na Colômbia trabalhando remoto para empresa ou clientes estrangeiros. A renda mínima é de <b>3 salários mínimos colombianos</b>, cerca de 5,25 milhões de pesos por mês em 2026, bem abaixo do exigido na Europa. É obrigatório ter seguro saúde que cubra o país. O pedido é feito on-line, no site da chancelaria colombiana.</p>
+<p>Esse visto não conta tempo para a residência permanente colombiana.</p>
+
+<h2>Canadá: o caminho é longo e ficou mais estreito</h2>
+<p>O Canadá não tem visto de nômade digital nem working holiday para brasileiros. A rota mais usada é <b>estudar, trabalhar e depois pedir residência</b>: permissão de estudo numa instituição credenciada (DLI), permissão de trabalho depois de formado (PGWP) e, com experiência canadense, o Express Entry ou um programa de província.</p>
+<p><b>O que mudou:</b> o país está cortando residentes temporários. Para 2026, o teto foi de 155 mil permissões de estudo para estudantes novos. A taxa de processamento dos programas econômicos de residência subiu para CAD 990. É um caminho caro, que pede planejamento de anos.</p>
+
+<h2>Alemanha: Cartão de Oportunidade (Chancenkarte)</h2>
+<p>Permite morar até <b>1 ano</b> na Alemanha procurando emprego qualificado, sem contrato assinado antes. Nesse período dá para trabalhar até 20 horas por semana e fazer períodos de experiência.</p>
+<ul>
+<li>Quem tem diploma ou formação totalmente reconhecida na Alemanha recebe o cartão direto.</li>
+<li>Quem não tem precisa de formação de pelo menos 2 anos ou diploma, alemão A1 ou inglês B2, e <b>6 pontos</b> numa tabela que conta reconhecimento parcial, idioma, experiência, idade e ligação com o país.</li>
+<li>É preciso comprovar <b>€1.091 por mês</b>, ou €13.092 para os 12 meses.</li>
+</ul>
+
+<h2>Irlanda: estudar inglês e trabalhar meio período</h2>
+<p>O visto de estudante (Stamp 2) é o caminho mais comum de brasileiros para a Irlanda. Ele permite trabalhar <b>20 horas por semana</b> durante as aulas e 40 horas nas férias oficiais (de junho a setembro e de 15 de dezembro a 15 de janeiro).</p>
+<p>O curso de inglês costuma ser de 25 semanas, e a imigração pede comprovação financeira, além de seguro saúde. Confira o valor exigido na página do Irish Immigration, porque ele foi aumentado em 2025.</p>
+
+<h2>Japão: Working Holiday, a novidade de 2026</h2>
+<p>Brasil e Japão assinaram em julho de 2026 o primeiro acordo de <b>férias-trabalho</b> entre os dois países. Os pedidos começaram em 1º de dezembro de 2026.</p>
+<ul>
+<li>Para brasileiros de <b>18 a 30 anos</b>, residentes no Brasil.</li>
+<li>Visto gratuito, para ficar até <b>12 meses</b>. Dá para trabalhar, mas o objetivo principal tem que ser turismo e intercâmbio cultural.</li>
+<li>São <b>100 vistos no primeiro ano</b>. O pedido é feito no consulado japonês da sua região, com currículo, plano de atividades, carta de motivação e comprovação de recursos.</li>
+<li>Não saber japonês não é, sozinho, motivo para recusa.</li>
+</ul>
+<p>Veja os detalhes na página do <a href="/intercambios-gratuitos/working-holiday-japao-ferias-trabalho/">Working Holiday no Japão</a>.</p>
+
+<h2>Itália: cidadania ficou restrita</h2>
+<p>Desde 2025, ter um antepassado italiano não basta. A Lei 74/2025, conhecida como Decreto Tajani, limitou o reconhecimento automático da cidadania para quem nasceu fora da Itália. Para pedidos novos, o que conta é ter <b>pai, mãe, avô ou avó</b> com cidadania italiana, conforme as condições da lei. Quem tem só bisavô ou trisavô ficou de fora da via administrativa.</p>
+<p>A Corte Constitucional italiana manteve a reforma na Sentença 63/2026, de abril de 2026. Depois disso, ainda levou uma parte da discussão à Corte de Justiça da União Europeia, então há processos na Justiça que podem mudar o cenário. Pedidos apresentados até 27 de março de 2025 seguem as regras antigas.</p>
+
+<h2>Antes de decidir</h2>
+<ul>
+<li><b>Imposto:</b> morar mais de 183 dias num país costuma tornar você residente fiscal lá. Veja também a saída fiscal do Brasil com um contador.</li>
+<li><b>Documentos:</b> antecedentes criminais, certidões e diplomas quase sempre precisam de apostila de Haia. Peça com antecedência.</li>
+<li><b>Desconfie de atalho:</b> quem promete visto garantido ou emprego certo no exterior em troca de pagamento costuma ser golpe. Os pedidos oficiais são feitos nos consulados e nos sites do governo de cada país.</li>
+</ul>
+`,
+  faq: [
+    ["Qual a renda mínima para o visto de nômade digital da Espanha?", "Em 2026, 200% do salário mínimo espanhol: cerca de €34.188 por ano, ou €2.849 por mês, para quem vai sozinho. Com o salário mínimo de 2027, a mesma regra leva o piso para cerca de €36.000 por ano a partir de janeiro."],
+    ["Brasileiro precisa de visto para morar na Geórgia?", "Não para ficar até 365 dias. Brasileiros entram sem visto e podem ficar um ano. Desde março de 2026, trabalhar para empresa georgiana ou ter negócio no país exige permissão de trabalho; trabalho remoto só para fora ficou isento."],
+    ["Qual o país mais fácil para brasileiro morar legalmente?", "Pela burocracia, os países do Mercosul, como Argentina e Uruguai: basta a nacionalidade para pedir residência temporária de 2 anos, sem comprovar emprego. Para quem trabalha remoto, a Geórgia permite ficar um ano sem visto."],
+    ["Ainda dá para ir para Portugal e tirar a residência lá?", "Não como antes. A manifestação de interesse acabou em 2024, e a Lei 61/2025 acabou com a residência CPLP para quem entra sem visto. Hoje é preciso sair do Brasil com o visto certo, como o D8 para trabalho remoto."],
+    ["O Canadá tem working holiday para brasileiros?", "Não. O caminho mais usado é estudar numa instituição credenciada, trabalhar depois de formado e então pedir residência pelo Express Entry ou por um programa de província."]
+  ],
+  fontes: [
+    ["BOE: Real Decreto 126/2026, salário mínimo da Espanha em 2026", "https://www.boe.es/eli/es/rd/2026/02/18/126/con"],
+    ["BOE: Real Decreto 1013/2026, salário mínimo da Espanha em 2027", "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf"],
+    ["Plano Espanha: visto de nômade digital para brasileiros (2026)", "https://planoespanha.com/pt/blog/visto-nomade-digital-espanha-2026-guia-brasileiros/"],
+    ["Cidadania e Visto: entrada de brasileiros em Portugal em 2026", "https://www.cidadaniaevisto.com.br/blog/entrada-de-brasileiros-em-portugal-2026"],
+    ["Cidadania e Visto: visto D8 em 2026", "https://www.cidadaniaevisto.com.br/blog/visto-nomade-digital-portugal-requisitos-2026"],
+    ["Mundial Vistos: Geórgia, regras para brasileiros", "https://mundialvistos.com.br/guia_vistos/georgia/"],
+    ["Espero.ge: o que o Ministério do Trabalho georgiano esclareceu sobre as regras de 2026", "https://espero.ge/articles/en/new-rules-for-labor-migration-in-georgia-from-2026.html"],
+    ["Itamaraty: Uruguai, residência Mercosul", "http://www.portalconsular.itamaraty.gov.br/seu-destino/uruguai"],
+    ["Global Tax: residência Mercosul no Uruguai", "https://globaltax.com.uy/pt-br/residencia-mercosul-no-uruguai/"],
+    ["Derecho en Zapatillas: brasileiros que se mudam para a Argentina", "https://www.derechoenzapatillas.com/2026/guia-pratico-para-brasileiros-que-se-mudam-para-a-argentina-2025-2026/"],
+    ["Nexo Legal: visto de nômade digital da Colômbia", "https://nexo.legal/digital-nomad-colombia-visa-complete-guide/"],
+    ["CCBC: Canadá em 2026, novas diretrizes migratórias", "https://www.ccbc.org.br/publicacoes/artigos-ccbc/canada-em-2026-novas-diretrizes-migratorias-e-os-impactos-diretos-para-brasileiros/"],
+    ["Embaixada da Alemanha: Cartão de Oportunidade", "https://luanda.diplo.de/ao-pt/service-pt-luanda/visaeinreise/2661864-2661864"],
+    ["Irish Immigration: perguntas frequentes para estudantes", "https://www.irishimmigration.ie/br/coming-to-study-in-ireland/frequently-asked-questions-for-students/"],
+    ["Mercado & Eventos: Working Holiday no Japão aberto a brasileiros", "https://www.mercadoeeventos.com.br/noticias/destinos/exterior/japao-libera-visto-gratuito-para-brasileiros-trabalharem-durante-ferias-de-ate-um-ano/"],
+    ["Damiani & Damiani: Decreto Tajani e Sentença 63/2026", "https://damianianddamiani.com/pt-br/reforma-cidadania-italiana-iure-sanguinis-decreto-tajani-2025/"]
+  ]
+},
 ];
