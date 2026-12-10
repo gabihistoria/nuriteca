@@ -108,11 +108,25 @@ nav.main a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff;font
 .steps b{flex:none;width:30px;height:30px;border-radius:999px;background:var(--petroleo);color:#fff;display:grid;place-items:center;font-size:15px}
 .empty{position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(370px,calc(100% - 108px));height:640px;display:grid;place-items:center;text-align:center;border:2px dashed var(--line);border-radius:999px 999px 22px 22px;padding:40px;color:var(--muted)}
 
+/* Premium: contorno dourado e etiqueta */
+:root{--ouro1:#F6DE9A;--ouro2:#D9A441;--ouro3:#A9771F}
+.card.premium{border:0;padding:3px;background:linear-gradient(150deg,var(--ouro1),var(--ouro2) 40%,var(--ouro3) 70%,var(--ouro1));box-shadow:0 0 0 1px rgba(169,119,31,.25),0 14px 34px -14px rgba(169,119,31,.65)}
+.card.premium>.photo,.card.premium>.body{background-clip:padding-box}
+.card.premium>.photo{border-radius:999px 999px 0 0}
+.card.premium>.body{background:var(--surface);border-radius:0 0 19px 19px}
+.selo-premium{position:absolute;z-index:3;top:20px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:6px;padding:5px 14px 5px 11px;border-radius:999px;
+  background:linear-gradient(135deg,var(--ouro1),var(--ouro2) 55%,var(--ouro3));color:#3A2A08;font-weight:800;font-size:12.5px;letter-spacing:.14em;box-shadow:0 4px 14px -4px rgba(0,0,0,.45)}
+.selo-premium svg{width:12px;height:12px}
+.row.premium{border:2px solid var(--ouro2);background:linear-gradient(90deg,color-mix(in srgb,var(--ouro1) 22%,var(--surface)),var(--surface) 60%)}
+.mini-premium{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:linear-gradient(135deg,var(--ouro1),var(--ouro2));color:#3A2A08;font-size:11px;font-weight:800;letter-spacing:.12em;vertical-align:2px}
+.oque-premium{font-size:13px;color:var(--muted);margin:8px auto 0;max-width:60ch}
+dialog .photo .selo-premium{top:16px}
+
 /* lista */
 .list-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin:28px 0 14px}
 .list-head h2{font-size:28px}
 .list{display:grid;gap:12px;margin:0 0 50px;padding:0;list-style:none}
-.row{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.row{display:grid;grid-template-columns:64px 1fr auto auto;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
 .mini{width:64px;height:72px;border-radius:999px 999px 10px 10px;display:grid;place-items:center;color:#fff;font-family:var(--display);font-weight:800;font-size:24px;border:2px solid rgba(255,240,205,.9);box-shadow:0 0 14px 2px rgba(255,214,140,.45)}
 .row strong{display:block;font-size:17px}
 .row .meta{font-size:14px}
@@ -191,12 +205,13 @@ dialog dd{margin:0}
       <li><b>2</b><span>Gostou de alguém? Toque em "Tenho interesse".</span></li>
       <li><b>3</b><span>Quando o professor aceita, a conversa abre e vocês combinam a aula.</span></li>
     </ol>
+    <p class="oque-premium">Professores com contorno dourado e a etiqueta Premium são assinantes e aparecem primeiro, em rodízio. A etiqueta não é selo de qualidade.</p>
   </section>
 
   <section aria-labelledby="listTitle">
     <div class="list-head">
       <h2 id="listTitle">Todos os professores</h2>
-      <span class="note">Do menor para o maior valor por aula</span>
+      <span class="note">Premium primeiro, depois do menor para o maior valor por aula</span>
     </div>
     <ul class="list" id="list"></ul>
   </section>
@@ -224,13 +239,13 @@ const CORES = [["#7FB3B9","#2F6B73"],["#F3C98B","#D9A441"],["#F2A898","#E8735F"]
 
 // Perfis fictícios só para o protótipo.
 const PROFS = [
-  {id:1,apresentacao:"Cresci em Jaipur ouvindo rádio em inglês com o meu avô e virei professora meio sem perceber. Adoro cozinhar, fotografar mercados de rua e conversar sobre séries. Acho que ninguém aprende idioma com medo de errar, então minhas aulas são leves.",nome:"Ananya",idade:29,pais:"Índia",bandeira:"in",idiomas:["Inglês"],moeda:"USD",valor:9,desc:"Professora de inglês há 6 anos, com foco em conversação para o trabalho e entrevistas.",formacao:"Licenciatura em Letras (Inglês)",experiencia:"6 anos",modalidade:"Online, pelo Google Meet"},
-  {id:2,apresentacao:"Sou de Rosário, toco violão em roda de amigos e torço pelo Newell’s sem vergonha nenhuma. Antes de dar aula, fui garçom em Barcelona e aprendi que conversa boa se faz com paciência e mate.",nome:"Martín",idade:34,pais:"Argentina",bandeira:"ar",idiomas:["Espanhol"],moeda:"USD",valor:12,desc:"Espanhol rioplatense do zero à fluência. Aulas leves, com música, notícias e muito papo.",formacao:"Professorado de Língua e Literatura",experiencia:"9 anos",modalidade:"Online"},
+  {id:1,premium:true,apresentacao:"Cresci em Jaipur ouvindo rádio em inglês com o meu avô e virei professora meio sem perceber. Adoro cozinhar, fotografar mercados de rua e conversar sobre séries. Acho que ninguém aprende idioma com medo de errar, então minhas aulas são leves.",nome:"Ananya",idade:29,pais:"Índia",bandeira:"in",idiomas:["Inglês"],moeda:"USD",valor:9,desc:"Professora de inglês há 6 anos, com foco em conversação para o trabalho e entrevistas.",formacao:"Licenciatura em Letras (Inglês)",experiencia:"6 anos",modalidade:"Online, pelo Google Meet"},
+  {id:2,premium:true,apresentacao:"Sou de Rosário, toco violão em roda de amigos e torço pelo Newell’s sem vergonha nenhuma. Antes de dar aula, fui garçom em Barcelona e aprendi que conversa boa se faz com paciência e mate.",nome:"Martín",idade:34,pais:"Argentina",bandeira:"ar",idiomas:["Espanhol"],moeda:"USD",valor:12,desc:"Espanhol rioplatense do zero à fluência. Aulas leves, com música, notícias e muito papo.",formacao:"Professorado de Língua e Literatura",experiencia:"9 anos",modalidade:"Online"},
   {id:3,apresentacao:"Fui engenheiro por dez anos antes de virar professor. Moro em Pune com minha família, jogo críquete aos domingos e leio romances policiais. Gosto de aluno que pergunta o porquê das coisas.",nome:"Rahul",idade:41,pais:"Índia",bandeira:"in",idiomas:["Inglês"],moeda:"USD",valor:7,desc:"Inglês para iniciantes e preparação para o IELTS, com material próprio e correção de redação.",formacao:"Mestrado em Literatura Inglesa",experiencia:"15 anos",modalidade:"Online"},
-  {id:4,apresentacao:"Sou de Lyon, já morei no Canadá e na Espanha e acredito que um idioma é uma porta para outro jeito de ver o mundo. Fora da aula, estou num museu, num café ou planejando a próxima viagem.",nome:"Camille",idade:27,pais:"França",bandeira:"fr",idiomas:["Francês","Inglês"],moeda:"EUR",valor:18,desc:"Francês para viagem, estudo e intercâmbio. Também preparo para o DELF.",formacao:"Licence en Lettres Modernes",experiencia:"4 anos",modalidade:"Online"},
+  {id:4,premium:true,apresentacao:"Sou de Lyon, já morei no Canadá e na Espanha e acredito que um idioma é uma porta para outro jeito de ver o mundo. Fora da aula, estou num museu, num café ou planejando a próxima viagem.",nome:"Camille",idade:27,pais:"França",bandeira:"fr",idiomas:["Francês","Inglês"],moeda:"EUR",valor:18,desc:"Francês para viagem, estudo e intercâmbio. Também preparo para o DELF.",formacao:"Licence en Lettres Modernes",experiencia:"4 anos",modalidade:"Online"},
   {id:5,apresentacao:"Filha de italianos, cresci em Buenos Aires falando dois idiomas em casa. Morei em Bolonha, sou apaixonada por cinema antigo e acho que toda língua tem um sotaque que conta a história de uma família.",nome:"Valentina",idade:31,pais:"Argentina",bandeira:"ar",idiomas:["Espanhol","Italiano"],moeda:"USD",valor:10,desc:"Espanhol e italiano com foco em conversação. Morei em Bolonha e adoro ensinar pelos dois lados.",formacao:"Tradutorado Público",experiencia:"7 anos",modalidade:"Online"},
   {id:6,apresentacao:"Sou de Hamburgo, pai de duas meninas e ciclista nas horas vagas. Já ensinei alemão para refugiados e para executivos, e o que aprendi é que gramática fica fácil quando faz sentido na vida da pessoa.",nome:"Lukas",idade:38,pais:"Alemanha",bandeira:"de",idiomas:["Alemão","Inglês"],moeda:"EUR",valor:22,desc:"Alemão para quem quer morar, estudar ou trabalhar na Alemanha. Gramática sem drama.",formacao:"Staatsexamen em Germanística",experiencia:"11 anos",modalidade:"Online"},
-  {id:7,apresentacao:"Sou de Austin, Texas, e me mudei para o Brasil por causa do forró. Danço, faço podcast sobre música e aprendo português todo dia com os meus alunos, então a gente erra junto sem drama.",nome:"Emily",idade:25,pais:"Estados Unidos",bandeira:"us",idiomas:["Inglês"],moeda:"USD",valor:15,desc:"Inglês americano para conversação e pronúncia, com aulas cheias de cultura pop.",formacao:"BA em Educação",experiencia:"3 anos",modalidade:"Online"},
+  {id:7,premium:true,apresentacao:"Sou de Austin, Texas, e me mudei para o Brasil por causa do forró. Danço, faço podcast sobre música e aprendo português todo dia com os meus alunos, então a gente erra junto sem drama.",nome:"Emily",idade:25,pais:"Estados Unidos",bandeira:"us",idiomas:["Inglês"],moeda:"USD",valor:15,desc:"Inglês americano para conversação e pronúncia, com aulas cheias de cultura pop.",formacao:"BA em Educação",experiencia:"3 anos",modalidade:"Online"},
   {id:8,apresentacao:"Nasci em Nápoles e cozinho como minha nonna me ensinou. Trabalhei com turismo antes de ensinar e adoro ajudar descendentes a reencontrar a história da própria família no idioma.",nome:"Giulia",idade:33,pais:"Itália",bandeira:"it",idiomas:["Italiano"],moeda:"EUR",valor:16,desc:"Italiano para descendentes, cidadania e viagem. Aulas com gastronomia e história.",formacao:"Laurea in Lingue",experiencia:"8 anos",modalidade:"Online"},
   {id:9,apresentacao:"Sou de Medellín, fiz mochilão pela América do Sul inteira e já morei seis meses no Brasil. Gosto de salsa, de livros de viagem e de alunos que querem falar desde a primeira aula.",nome:"Sofía",idade:30,pais:"Colômbia",bandeira:"co",idiomas:["Espanhol"],moeda:"USD",valor:8,desc:"Espanhol para iniciantes com sotaque neutro, ótimo para quem vai viajar pela América Latina.",formacao:"Licenciatura em Línguas Modernas",experiencia:"5 anos",modalidade:"Online"},
   {id:10,apresentacao:"Sou japonês, mas meu coração é paulistano: morei dez anos no Bom Retiro e me apaixonei por pastel de feira. Sei bem como é chegar num país novo sem falar a língua, e é isso que me move a ensinar.",nome:"Kenji",idade:36,pais:"Japão",bandeira:"jp",idiomas:["Português para estrangeiros"],moeda:"BRL",valor:60,desc:"Morei 10 anos em São Paulo e ensino português para estrangeiros que chegam ao Brasil.",formacao:"Letras (Português)",experiencia:"6 anos",modalidade:"Online"}
@@ -243,11 +258,15 @@ const tres = p => ["BRL","USD","EUR"].map(m => fmt(em(p,m), m));
 const cor = p => CORES[p.id % CORES.length];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
+// Rodízio: a cada visita, os professores Premium sorteiam uma posição entre si.
+const SORTEIO = {}; PROFS.forEach(p => SORTEIO[p.id] = Math.random());
+const ordena = ps => ps.slice().sort((a,b) => (b.premium?1:0) - (a.premium?1:0) || (a.premium ? SORTEIO[a.id] - SORTEIO[b.id] : emReais(a) - emReais(b)));
+const SELO = `<span class="selo-premium"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0 6 4 10 5 6 6 5 10 4 6 0 5 4 4Z" fill="#3A2A08"/></svg>PREMIUM</span>`;
 let idioma = "Inglês", fila = [];
 function foto(p){
   const [c1,c2] = cor(p);
   const sparks = [18,34,62,78,48].map((x,i)=>`<i class="spark" style="left:${x}%;bottom:${30+i*6}px;animation-delay:${-i*1.2}s"></i>`).join("");
-  return `<div class="photo" role="img" aria-label="Foto de ${esc(p.nome)}">
+  return `<div class="photo" role="img" aria-label="Foto de ${esc(p.nome)}">${p.premium?SELO:""}
     <span class="halo"></span><span class="floor"></span>${sparks}
     <span class="portrait" style="background:radial-gradient(90% 70% at 50% 30%,${c1},${c2})">${esc(p.nome[0])}</span></div>`;
 }
@@ -256,12 +275,12 @@ function desenhaIdiomas(){
   document.getElementById("langs").innerHTML = IDIOMAS.map(l =>
     `<button class="lang" type="button" aria-pressed="${l===idioma}" data-l="${esc(l)}">${esc(l)}</button>`).join("");
 }
-function doIdioma(){ return PROFS.filter(p => p.idiomas.includes(idioma)); }
+function doIdioma(){ return ordena(PROFS.filter(p => p.idiomas.includes(idioma))); }
 
 let atual = 0;
 function cartao(p, i){
   const [brl,usd,eur] = tres(p);
-  return `<article class="card" data-i="${i}" role="group" aria-roledescription="slide" aria-label="${esc(p.nome)}, ${esc(p.pais)}">
+  return `<article class="card${p.premium?" premium":""}" data-i="${i}" role="group" aria-roledescription="slide" aria-label="${esc(p.nome)}, ${esc(p.pais)}${p.premium?", Premium":""}">
     ${foto(p)}
     <div class="body">
       <h2>${esc(p.nome)}</h2>
@@ -307,11 +326,11 @@ function vaiPara(i){ atual = Math.max(0, Math.min(fila.length - 1, i)); posicion
 window.addEventListener("resize", posiciona);
 
 function desenhaLista(){
-  const ps = doIdioma().slice().sort((a,b) => emReais(a) - emReais(b));
+  const ps = doIdioma();
   document.getElementById("listTitle").textContent = `Todos os professores de ${idioma.toLowerCase()}`;
   document.getElementById("list").innerHTML = ps.length ? ps.map(p => { const [c1,c2] = cor(p), [brl,usd,eur] = tres(p);
-    return `<li class="row"><span class="mini" style="background:radial-gradient(90% 70% at 50% 25%,${c1},${c2})" aria-hidden="true">${esc(p.nome[0])}</span>
-      <div><strong>${esc(p.nome)} <img src="https://flagcdn.com/w20/${p.bandeira}.png" alt="" width="18" height="12" style="vertical-align:middle;border-radius:2px"></strong><span class="meta">${esc(p.pais)} · ${p.idiomas.map(esc).join(", ")}</span></div>
+    return `<li class="row${p.premium?" premium":""}"><span class="mini" style="background:radial-gradient(90% 70% at 50% 25%,${c1},${c2})" aria-hidden="true">${esc(p.nome[0])}</span>
+      <div><strong>${esc(p.nome)} <img src="https://flagcdn.com/w20/${p.bandeira}.png" alt="" width="18" height="12" style="vertical-align:middle;border-radius:2px">${p.premium?`<span class="mini-premium">PREMIUM</span>`:""}</strong><span class="meta">${esc(p.pais)} · ${p.idiomas.map(esc).join(", ")}</span></div>
       <div class="val"><b>${brl}</b><span>${usd} · ${eur}</span></div>
       <button class="btn ghost small ver" type="button" data-id="${p.id}">Ver perfil</button></li>`; }).join("")
     : `<li class="note">Ainda não há professores de ${esc(idioma.toLowerCase())}.</li>`;
