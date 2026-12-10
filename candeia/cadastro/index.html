@@ -132,6 +132,21 @@ legend{font-weight:600;font-size:14.5px;margin-bottom:6px;padding:0}
 .resumo dd{margin:0}
 .resumo .ed{font-size:13.5px;color:var(--petroleo);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
 
+/* Premium */
+.prem{margin-top:22px;border-radius:20px;padding:3px;background:linear-gradient(150deg,#F6DE9A,#D9A441 45%,#A9771F 75%,#F6DE9A)}
+.prem .in{background:var(--surface);border-radius:17px;padding:18px 20px;display:grid;gap:10px}
+.prem h3{margin:0;font-size:22px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.prem .tagp,.tagp{display:inline-block;padding:3px 11px;border-radius:999px;background:linear-gradient(135deg,#F6DE9A,#D9A441 55%,#A9771F);color:#3A2A08;font:800 12px/1.4 var(--body,system-ui);letter-spacing:.14em}
+.prem ul{margin:0;padding-left:20px;display:grid;gap:4px;font-size:15px}
+.prem .preco{font-family:var(--display,Georgia,serif);font-size:26px;font-weight:800}
+.prem .barra{height:10px;border-radius:999px;background:var(--line);overflow:hidden}
+.prem .barra i{display:block;height:100%;background:linear-gradient(90deg,#D9A441,#A9771F)}
+.btn.ouro{background:linear-gradient(135deg,#E9C46A,#C8902C);color:#2E2006}
+.card.premium{border:0;padding:3px;background:linear-gradient(150deg,#F6DE9A,#D9A441 45%,#A9771F 75%,#F6DE9A)}
+.card.premium>.body{background:var(--surface);border-radius:0 0 19px 19px}
+.card.premium>.photo{border-radius:999px 999px 0 0}
+.card .photo .tagp{position:absolute;z-index:3;top:18px;left:50%;transform:translateX(-50%)}
+
 /* status */
 .status{display:grid;gap:8px;list-style:none;padding:0;margin:14px 0}
 .status li{display:flex;gap:12px;align-items:center;padding:11px 14px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--muted)}
@@ -172,7 +187,7 @@ legend{font-weight:600;font-size:14.5px;margin-bottom:6px;padding:0}
 </main>
 
 <script>
-const VERSAO_DOCS = "2026-12-09";
+const VERSAO_DOCS = "2026-12-10";
 const ETAPAS = ["Pessoais","Profissionais","Valores","Identidade","Termos","Prévia","Status"];
 const IDIOMAS = ["Inglês","Espanhol","Francês","Italiano","Alemão","Português","Mandarim","Japonês","Coreano","Árabe","Russo","Hindi","Holandês","Libras"];
 const NIVEIS = ["Iniciante (A1-A2)","Intermediário (B1-B2)","Avançado (C1-C2)","Conversação","Preparatório para exames"];
@@ -184,6 +199,8 @@ const nomePais = new Intl.DisplayNames(["pt-BR"],{type:"region"});
 const LISTA_PAISES = PAISES.map(c=>[c,nomePais.of(c)]).sort((a,b)=>a[1].localeCompare(b[1],"pt-BR"));
 const FUSOS = ["America/Sao_Paulo","America/Manaus","America/Rio_Branco","America/Noronha","America/Argentina/Buenos_Aires","America/Santiago","America/Bogota","America/Lima","America/Mexico_City","America/New_York","America/Chicago","America/Los_Angeles","Europe/Lisbon","Europe/London","Europe/Madrid","Europe/Paris","Europe/Berlin","Europe/Rome","Africa/Luanda","Africa/Maputo","Asia/Kolkata","Asia/Tokyo","Australia/Sydney"];
 const SIMB = {BRL:"R$",USD:"US$",EUR:"€"};
+// Candeia Premium: mensalidade por moeda do cadastro, matches incluídos e taxa avulsa.
+const PREMIUM = {BRL:49.90, USD:12.99, EUR:12.99}, MATCH = {BRL:2.99, USD:0.99, EUR:0.99}, INCLUIDOS = 20;
 // Cotação de exemplo; troca pela do dia quando a busca funciona.
 let COT = {USD:5.40, EUR:6.00, fonte:"exemplo", data:""};
 
@@ -191,7 +208,7 @@ const vazio = () => ({etapa:0,maxEtapa:0,nome:"",nascimento:"",nacionalidade:"",
   nativo:"",ensina:[],fala:[],formacao:"",certificacoes:"",experiencia:"",descricao:"",apresentacao:"",metodologia:"",niveis:[],ferramentas:[],
   valor:"",moeda:"BRL",disp:{},fuso:Intl.DateTimeFormat().resolvedOptions().timeZone||"America/Sao_Paulo",experimental:false,
   identidade:"pendente",docEnviado:false,selfieEnviada:false,consBio:false,aceites:{idade:false,termos:false,privacidade:false,conduta:false,publicidade:false},aceiteEm:"",versaoDocs:"",
-  status:"incompleto"});
+  status:"incompleto",premium:false,premiumAte:"",premiumCancelado:false,matchesMes:0});
 const DEMO = new URLSearchParams(location.search).has("demo");
 if(DEMO) document.getElementById("demoAviso").hidden=false;
 const CHAVE = DEMO ? "candeia-cadastro-demo2" : "candeia-cadastro";
@@ -309,8 +326,8 @@ ${D.aceiteEm?`<p class="dica">Aceite registrado em ${new Date(D.aceiteEm).toLoca
   const linha=(rot,val,et)=>`<dt>${rot}</dt><dd>${val||"<em>não preenchido</em>"} <button class="ed" type="button" data-ir="${et}">editar</button></dd>`;
   return `<h2>Prévia do seu perfil</h2><p class="sub">É assim que os alunos vão ver o seu cartão. Revise tudo antes de enviar.</p>
 <div class="previa">
-  <article class="card">
-    <div class="photo"><span class="beam b1"></span><span class="beam"></span><span class="beam b3"></span><span class="floor"></span>
+  <article class="card${D.premium?" premium":""}">
+    <div class="photo">${D.premium?`<span class="tagp">PREMIUM</span>`:""}<span class="beam b1"></span><span class="beam"></span><span class="beam b3"></span><span class="floor"></span>
       <span class="portrait">${D.foto?`<img src="${D.foto}" alt="Foto de ${esc(D.nome)}">`:esc((D.nome||"?")[0])}</span></div>
     <div class="body">
       <h3>${esc((D.nome||"Seu nome").split(" ")[0])}</h3>
@@ -343,8 +360,41 @@ ${extra.map(s=>`<li class="${s===D.status?"atual":""}"><i></i><span>${nomes[s]}$
   <button class="btn ghost" type="button" data-ir="2">Alterar valores</button>
   <button class="btn ghost" type="button" id="pausar" ${["ativo","aprovado","pausado"].includes(D.status)?"":"disabled"}>${D.status==="pausado"?"Reativar perfil":"Pausar perfil"}</button>
 </div>
+${caixaPremium()}
 <p class="dica" style="margin-top:14px">No protótipo, o cadastro fica parado em "Aguardando verificação de identidade", porque a aprovação é feita pelo painel de administração, que ainda vai ser construído.</p>`; }
 ];
+
+/* ---------- Premium ---------- */
+function caixaPremium(){
+  const m=D.moeda||"BRL", mens=fmt(PREMIUM[m],m), avulso=fmt(MATCH[m],m), ativo=D.premium&&D.premiumAte&&new Date(D.premiumAte)>new Date();
+  const ate=D.premiumAte?new Date(D.premiumAte).toLocaleDateString("pt-BR"):"";
+  if(ativo){ const usados=Math.min(D.matchesMes,INCLUIDOS), resta=INCLUIDOS-usados;
+    return `<div class="prem"><div class="in">
+      <h3>Candeia Premium <span class="tagp">ATIVO</span></h3>
+      <p style="margin:0">Seu cartão aparece antes dos outros professores, com contorno dourado e a etiqueta Premium.</p>
+      <p style="margin:0"><b>${usados} de ${INCLUIDOS}</b> matches incluídos usados neste ciclo. ${resta?`Ainda restam ${resta}.`:`A partir de agora, cada adicional custa ${avulso} e entra na cobrança do fim do ciclo.`}</p>
+      <div class="barra" aria-hidden="true"><i style="width:${usados/INCLUIDOS*100}%"></i></div>
+      <p class="dica" style="margin:0">${D.premiumCancelado?`Assinatura cancelada. Os benefícios seguem até ${ate} e não haverá nova cobrança.`:`Próxima cobrança de ${mens} em ${ate}. Os matches que sobrarem não passam para o próximo ciclo.`}</p>
+      <div class="btns" style="justify-content:flex-start;margin:0">
+        <a class="btn" href="/candeia/professor/">Abrir meu painel</a>
+        ${DEMO?`<button class="btn ghost small" type="button" id="simMatch">Simular um match (demonstração)</button>`:""}
+        ${D.premiumCancelado?`<button class="btn ouro" type="button" id="reativarPremium">Reativar a assinatura</button>`:`<button class="btn ghost" type="button" id="cancelarPremium">Cancelar assinatura</button>`}
+      </div></div></div>`; }
+  return `<div class="prem"><div class="in">
+    <h3>Seja <span class="tagp">PREMIUM</span></h3>
+    <p style="margin:0">Apareça na frente dos outros professores do seu idioma e ganhe matches todo mês.</p>
+    <ul>
+      <li><b>Prioridade na vitrine:</b> seu cartão vem antes dos professores sem assinatura, em rodízio com os outros Premium.</li>
+      <li><b>Contorno dourado</b> e a etiqueta Premium no seu cartão.</li>
+      <li><b>${INCLUIDOS} matches incluídos a cada ciclo de 30 dias</b>, sem pagar a taxa de ${avulso} por match. Do 21º em diante, cada adicional custa ${avulso}, somado e cobrado só no fim do ciclo.</li>
+      <li><b>Painel do professor</b> com contador de matches, histórico de pagamentos e uma ferramenta para organizar suas finanças.</li>
+    </ul>
+    <div><span class="preco">${mens}</span> <span class="dica">a cada 30 dias · no cartão · cancele quando quiser</span></div>
+    <p class="dica" style="margin:0">O Premium liga assim que o pagamento é confirmado. Os matches incluídos valem só no ciclo: o que não for usado não acumula. Renovação automática. Veja as regras nos <a href="/candeia/termos/#termos" target="_blank" rel="noopener">Termos de Uso</a>.</p>
+    <label class="check" style="margin:0"><input type="checkbox" id="aceitePremium"> Li e concordo com as regras do Candeia Premium, incluindo a renovação automática a cada 30 dias e a cobrança dos matches adicionais no fim do ciclo.</label>
+    <div class="btns" style="justify-content:flex-start;margin:0"><button class="btn ouro" type="button" id="assinarPremium">Assinar o Premium</button></div>
+  </div></div>`;
+}
 
 /* ---------- validação ---------- */
 function erros(e){
@@ -477,6 +527,15 @@ document.addEventListener("click", ev => {
     if(!D.consBio) return mostraErros([["consBio","Para enviar, é preciso autorizar o uso dos documentos na verificação."]]);
     D.identidade="enviado"; D.status="identidade"; salvar(); return desenha();
   }
+  if(ev.target.id==="assinarPremium"){
+    if(!document.getElementById("aceitePremium").checked) return mostraErros([["aceitePremium","Marque a caixa de aceite das regras do Premium para assinar."]]);
+    // Protótipo: na versão real, aqui abre o pagamento da Stripe e o Premium só liga quando a cobrança é confirmada.
+    const ate=new Date(Date.now()+30*864e5);
+    Object.assign(D,{premium:true,premiumAte:ate.toISOString(),premiumCancelado:false,matchesMes:0}); salvar(); return desenha();
+  }
+  if(ev.target.id==="cancelarPremium"){ D.premiumCancelado=true; salvar(); return desenha(); }
+  if(ev.target.id==="reativarPremium"){ D.premiumCancelado=false; salvar(); return desenha(); }
+  if(ev.target.id==="simMatch"){ D.matchesMes++; salvar(); return desenha(); }
   if(ev.target.id==="pausar"){ D.status = D.status==="pausado" ? "ativo" : "pausado"; salvar(); desenha(); }
 });
 

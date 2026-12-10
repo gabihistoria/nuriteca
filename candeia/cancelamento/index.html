@@ -54,6 +54,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--petroleo);outlin
 .passos{counter-reset:p;list-style:none;padding:0}
 .passos li{counter-increment:p;position:relative;padding-left:38px}
 .passos li::before{content:counter(p);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--petroleo);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -82,9 +83,12 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--petroleo);outlin
 </div>
 <div class="campo"><label for="telefone">WhatsApp ou telefone <small style="font-weight:400">(opcional)</small></label><input id="telefone" name="telefone" type="tel" autocomplete="tel"></div>
 
-<h2 style="border:0;padding:0;margin-top:22px">Sobre o match</h2>
+<div class="campo"><label for="tipo">O que você quer cancelar?</label>
+<select id="tipo" name="tipo" required><option value="match">Um match</option><option value="premium">A assinatura Premium</option></select></div>
+
+<h2 style="border:0;padding:0;margin-top:22px" id="tSobre">Sobre o match</h2>
 <div class="dupla">
-<div class="campo"><label for="aluno">Nome do aluno do match</label><input id="aluno" name="aluno" type="text" required></div>
+<div class="campo" id="campoAluno"><label for="aluno">Nome do aluno do match</label><input id="aluno" name="aluno" type="text" required></div>
 <div class="campo"><label for="data">Data do pagamento</label><input id="data" name="data" type="date" required></div>
 </div>
 <div class="dupla">
@@ -102,8 +106,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--petroleo);outlin
 
 <h2 style="border:0;padding:0;margin-top:22px">Declarações</h2>
 <label class="check"><input type="checkbox" name="d1" required> Declaro que as informações deste formulário são verdadeiras.</label>
-<label class="check"><input type="checkbox" name="d2" required> Estou ciente de que, com o cancelamento, a conversa deste match será encerrada.</label>
-<label class="check"><input type="checkbox" name="d3" required> Declaro que não vou seguir com aulas com este aluno fora da Candeia depois do reembolso. Sei que, se isso acontecer, o pedido é considerado fraudulento, o valor pode ser cobrado de novo e meu perfil pode ser excluído, conforme os <a href="/candeia/termos/#termos" target="_blank" rel="noopener">Termos de Uso</a>.</label>
+<label class="check"><input type="checkbox" name="d2" required> <span id="txtD2">Estou ciente de que, com o cancelamento, a conversa deste match será encerrada.</span></label>
+<label class="check" id="checkD3"><input type="checkbox" name="d3" required> Declaro que não vou seguir com aulas com este aluno fora da Candeia depois do reembolso. Sei que, se isso acontecer, o pedido é considerado fraudulento, o valor pode ser cobrado de novo e meu perfil pode ser excluído, conforme os <a href="/candeia/termos/#termos" target="_blank" rel="noopener">Termos de Uso</a>.</label>
 
 <p class="erro" id="erro" role="alert"></p>
 <button class="btn" id="enviar" type="submit">Enviar pedido</button>
@@ -119,11 +123,18 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--petroleo);outlin
 </main>
 <script>
 const f=document.getElementById("form"), erro=document.getElementById("erro");
+function tipo(){ const pr=f.tipo.value==="premium";
+  document.getElementById("tSobre").textContent=pr?"Sobre a assinatura":"Sobre o match";
+  document.getElementById("campoAluno").hidden=pr; f.aluno.required=!pr;
+  document.getElementById("checkD3").hidden=pr; f.d3.required=!pr;
+  document.getElementById("txtD2").textContent=pr?"Estou ciente de que, com a desistência, o Premium e os matches incluídos do mês são encerrados na hora.":"Estou ciente de que, com o cancelamento, a conversa deste match será encerrada.";
+  f.codigo.previousElementSibling.firstChild.textContent=pr?"Código do pagamento da assinatura ":"Código do pagamento ou do match "; }
+f.tipo.addEventListener("change",tipo); tipo();
 f.addEventListener("submit",ev=>{
   ev.preventDefault(); erro.textContent="";
   const d=Object.fromEntries(new FormData(f));
   const falta=[...f.querySelectorAll("[required]")].find(el=>el.type==="checkbox"?!el.checked:!el.value.trim());
-  if(falta){ erro.textContent=falta.type==="checkbox"?"Marque as três declarações para enviar.":"Preencha todos os campos obrigatórios."; falta.focus(); return; }
+  if(falta){ erro.textContent=falta.type==="checkbox"?"Marque todas as declarações para enviar.":"Preencha todos os campos obrigatórios."; falta.focus(); return; }
   if(!/^\S+@\S+\.\S+$/.test(d.email)){ erro.textContent="Confira o e-mail."; f.email.focus(); return; }
   const pago=new Date(d.data+"T12:00:00"), dias=Math.floor((Date.now()-pago)/864e5);
   if(dias<0){ erro.textContent="A data do pagamento está no futuro."; f.data.focus(); return; }
@@ -131,8 +142,8 @@ f.addEventListener("submit",ev=>{
   const prazo=dias<=7?"Dentro dos 7 dias ("+dias+" dia(s) desde o pagamento)":"FORA dos 7 dias ("+dias+" dias desde o pagamento)";
   document.getElementById("enviar").disabled=true;
   fetch("https://formsubmit.co/ajax/nuriteca@gabihistoria.com.br",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json","Accept":"application/json"},
-    body:JSON.stringify({protocolo,prazo,nome:d.nome,email:d.email,telefone:d.telefone||"-",aluno:d.aluno,data_pagamento:d.data,valor:d.valor,forma_pagamento:d.meio,codigo:d.codigo||"-",motivo:d.motivo,justificativa:d.justificativa||"(não preenchida)",declaracoes:"aceitas em "+n.toLocaleString("pt-BR"),
-      _subject:"Candeia · Cancelamento · "+protocolo+" · "+d.nome,_replyto:d.email,_template:"table",_captcha:"false"})})
+    body:JSON.stringify({protocolo,tipo:d.tipo==="premium"?"Assinatura Premium":"Match",prazo,nome:d.nome,email:d.email,telefone:d.telefone||"-",aluno:d.aluno||"-",data_pagamento:d.data,valor:d.valor,forma_pagamento:d.meio,codigo:d.codigo||"-",motivo:d.motivo,justificativa:d.justificativa||"(não preenchida)",declaracoes:"aceitas em "+n.toLocaleString("pt-BR"),
+      _subject:"Candeia · Cancelamento "+(d.tipo==="premium"?"Premium":"match")+" · "+protocolo+" · "+d.nome,_replyto:d.email,_template:"table",_captcha:"false"})})
     .then(r=>r.json().catch(()=>({}))).then(j=>{ if(String(j.success)==="false") console.error("FormSubmit:",j); }).catch(e=>console.error("FormSubmit:",e));
   document.getElementById("protocolo").textContent=protocolo;
   document.getElementById("emailOk").textContent=d.email;

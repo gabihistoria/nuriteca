@@ -4,5 +4,18 @@
   "compatibility_date": "2026-12-01",
   "d1_databases": [
     { "binding": "DB", "database_name": "candeia", "database_id": "a0a9b5ac-b5c3-4b42-baf6-215bf6daf0cc" }
-  ]
+  ],
+  // Rotina diária às 8h de Brasília (11h UTC): reenvia excedentes, avisa renovação e fim do Premium.
+  "triggers": { "crons": ["0 11 * * *"] },
+  // Ids dos preços criados na Stripe (ver CONFIGURAR-PREMIUM.md). As chaves secretas vão por "wrangler secret put".
+  "vars": {
+    "SITE": "https://nuriteca.com.br",
+    "STRIPE_MEDIDOR": "candeia_match_excedente",
+    "STRIPE_PRECO_PREMIUM_BRL": "",
+    "STRIPE_PRECO_PREMIUM_USD": "",
+    "STRIPE_PRECO_PREMIUM_EUR": "",
+    "STRIPE_PRECO_EXCEDENTE_BRL": "",
+    "STRIPE_PRECO_EXCEDENTE_USD": "",
+    "STRIPE_PRECO_EXCEDENTE_EUR": ""
+  }
 }
