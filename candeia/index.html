@@ -123,7 +123,9 @@ nav.main a[aria-current="page"]{background:rgba(255,255,255,.14);color:#fff;font
 .card.premium>.body>*{position:relative;z-index:1}
 .card.premium .nac,.card.premium .price span{color:#5C4512}
 .card.premium .tag{background:rgba(255,255,255,.55);color:#6B4A0E}
-.card.premium .apres{color:#3A2A08;border-left-color:#8A5E12;-webkit-line-clamp:4;flex-shrink:0}
+.card.premium .apres{color:#3A2A08;border-left-color:#8A5E12;-webkit-line-clamp:4;min-height:0;flex-shrink:1}
+.card.premium .price,.card.premium .acoes-card,.card.premium .nome-linha,.card.premium .nac,.card.premium .tags{flex:none}
+@media (max-width:600px){.card.premium .apres{-webkit-line-clamp:3}}
 .card.premium .price{border-top-color:rgba(122,84,16,.35)}
 .card.premium .btn.ghost{background:rgba(255,255,255,.6);border-color:rgba(122,84,16,.45);color:#3A2A08}
 .card.premium .btn:not(.ghost){background:#3A2A08;color:#FCE7A8}
