@@ -19838,5 +19838,40 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-11",
     "criadoEm": "2026-12-11",
     "parceiro": false
+  },
+  {
+    "fluxoContinuo": false,
+    "verificado": true,
+    "verificadoEm": "2026-12-11",
+    "criadoEm": "2026-12-11",
+    "parceiro": false,
+    "id": "sciences-po-mestrado-refugiados-2027",
+    "titulo": "Sciences Po: 5 bolsas integrais de mestrado em Paris para pessoas refugiadas",
+    "categoria": "intercambio",
+    "subtipo": "Mestrado no exterior com bolsa",
+    "instituicao": "Sciences Po (Paris), com divulgação do ACNUR",
+    "estado": "Internacional",
+    "municipio": "Paris, França",
+    "area": "Áreas dos mestrados da Sciences Po",
+    "modalidade": "Presencial (no exterior)",
+    "vagas": "5 bolsas integrais",
+    "escolaridade": "Graduação concluída",
+    "descricao": "Programa da Sciences Po para pessoas refugiadas fazerem um mestrado de dois anos em Paris, em inglês ou francês, com início em setembro de 2027. São cinco bolsas integrais. Vale para quem tem refúgio reconhecido e mora no primeiro país de asilo fora da União Europeia, o que inclui quem vive como refugiado no Brasil.",
+    "prerequisitos": "Refúgio reconhecido no país onde mora, residência num primeiro país de asilo fora da União Europeia, graduação em área relacionada, inglês ou francês no nível B2 ou acima e até 40 anos. Quem já foi reassentado não pode participar.",
+    "documentos": "Formulário de candidatura do ACNUR; demais documentos conforme o programa.",
+    "abertura": "2026-10-20",
+    "encerramento": "2027-01-31",
+    "taxa": "Informação não confirmada.",
+    "gratuidade": "Bolsa integral",
+    "isencao": "Não se aplica.",
+    "certificacao": "Diploma de mestrado da Sciences Po",
+    "linkEdital": "https://help.unhcr.org/brazil/2026/10/23/education-opportunity-27/",
+    "linkInscricao": "https://enketo.unhcr.org/x/JvGymjFb",
+    "siteOficial": "https://www.sciencespo.fr/",
+    "fonte": "https://help.unhcr.org/brazil/2026/10/23/education-opportunity-27/",
+    "fonteTipo": "oficial",
+    "seo": {
+      "titulo": "Sciences Po: mestrado com bolsa integral para refugiados"
+    }
   }
 ];
