@@ -1371,4 +1371,65 @@ window.GUIAS = [
     ["Damiani & Damiani: Decreto Tajani e Sentença 63/2026", "https://damianianddamiani.com/pt-br/reforma-cidadania-italiana-iure-sanguinis-decreto-tajani-2025/"]
   ]
 },
+{
+  "slug": "estudar-no-brasil-mocambicanos",
+  "abertos": {
+    "titulo": "Abertos agora para estrangeiros",
+    "estrangeiros": true,
+    "vazio": "Nenhuma oportunidade para estrangeiros aberta neste momento. Esta lista se atualiza sozinha quando a Nuriteca confere um novo edital."
+  },
+  "lang": "pt-MZ",
+  "locale": "pt_MZ",
+  "categorias": [
+    "intercambio",
+    "stricto",
+    "graduacao"
+  ],
+  "titulo": "Estudar no Brasil sendo moçambicano: licenciatura gratuita, mestrado e doutoramento com bolsa",
+  "seoTitulo": "Estudar no Brasil sendo moçambicano: bolsas e licenciatura gratuita 2027",
+  "descricao": "Guia para estudantes de Moçambique: PEC-G (licenciatura sem propinas), Unilab, PEC-PG (mestrado e doutoramento com bolsa), requisitos, prazos de 2027 e visto de estudante em Maputo.",
+  "publicado": "2026-12-11",
+  "atualizado": "2026-12-11",
+  "faq": [
+    [
+      "Moçambicanos precisam do Celpe-Bras para o PEC-G?",
+      "Não, se fizeram todo o ensino secundário numa escola em que o português era a língua oficial. Nesse caso, pede-se média de pelo menos 65% em português."
+    ],
+    [
+      "O PEC-G dá bolsa?",
+      "Não. O curso é gratuito, mas o estudante tem de provar que alguém vai pagar as despesas de vida no Brasil."
+    ],
+    [
+      "Quanto paga a bolsa do PEC-PG?",
+      "No ciclo atual, R$ 2.100 por mês no mestrado e R$ 3.100 por mês no doutoramento."
+    ],
+    [
+      "Onde peço o visto de estudante para o Brasil?",
+      "Na Embaixada do Brasil em Maputo, depois de receber a carta de aceitação da universidade."
+    ]
+  ],
+  "fontes": [
+    [
+      "Ministério das Relações Exteriores: PEC-G",
+      "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/sobre"
+    ],
+    [
+      "Ministério das Relações Exteriores: processo seletivo do PEC-PG 2027",
+      "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-pg-pos-graduacao-1/processo-seletivo"
+    ],
+    [
+      "CNPq: Chamada Pública 16/2026 (PEC-PG)",
+      "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-16-2026/copy_of_ChamadaPblica_CNPq_CAPES_MRE_16_2026_2717524.pdf"
+    ],
+    [
+      "Unilab: edital do PSEI (países participantes)",
+      "https://prointer.unilab.edu.br/wp-content/uploads/2026/07/consolidado_apos_13aditivo.pdf"
+    ],
+    [
+      "Embaixada do Brasil em Maputo",
+      "https://www.gov.br/mre/pt-br/embaixada-maputo"
+    ]
+  ],
+  "html": "\n<p>As universidades públicas brasileiras não cobram propinas, nem a brasileiros nem a estrangeiros. Para quem vem de Moçambique, há uma vantagem que a maior parte dos estrangeiros não tem: o português. Em vários programas, quem fez o ensino secundário em português fica dispensado do exame de proficiência que os outros candidatos têm de fazer.</p>\n<p>Este guia junta os caminhos oficiais para estudar no Brasil a partir de Moçambique, do primeiro ano da licenciatura ao doutoramento, com o que cada um paga, o que não paga e quando abre.</p>\n\n<h2>Resumo dos caminhos</h2>\n<div style=\"overflow-x:auto\"><table>\n<tr><th>Programa</th><th>Nível</th><th>O que oferece</th><th>Próxima janela</th></tr>\n<tr><td>PEC-G</td><td>Licenciatura</td><td>Vaga sem propinas e sem exame de admissão</td><td>Edital para entrar em 2028, previsto para março de 2027</td></tr>\n<tr><td>Unilab (PSEI)</td><td>Licenciatura</td><td>Vaga numa universidade federal criada para os países de língua portuguesa</td><td>Acompanhar a página da Prointer/Unilab</td></tr>\n<tr><td>PEC-PG</td><td>Mestrado e doutoramento</td><td>Bolsa mensal do governo brasileiro</td><td>Seleção feita pelas universidades entre março de 2027 e março de 2028</td></tr>\n<tr><td>Candidatura direta</td><td>Mestrado e doutoramento</td><td>Curso gratuito na universidade pública; bolsa conforme o programa</td><td>Cada programa tem o seu edital, quase sempre no segundo semestre</td></tr>\n</table></div>\n\n<h2>PEC-G: licenciatura sem propinas</h2>\n<p>O Programa de Estudantes-Convênio de Graduação é o caminho mais conhecido. O candidato é selecionado pelo percurso escolar, sem exame de admissão, e estuda de graça numa universidade brasileira. Moçambique está entre os países participantes.</p>\n<p><b>O que não cobre:</b> o PEC-G não paga subsídio, alojamento nem passagem. Na candidatura, um responsável financeiro tem de assinar um termo a garantir as despesas no Brasil durante todo o curso. Editais anteriores pediam pelo menos 400 dólares americanos por mês.</p>\n<p><b>Principais requisitos:</b></p>\n<ul>\n<li>ter pelo menos 18 anos até 1 de janeiro do ano de entrada;</li>\n<li>ser moçambicano, morar em Moçambique e não ter visto de residência no Brasil (o de turista não impede);</li>\n<li>ter concluído o ensino secundário geral (12.ª classe), com o certificado de habilitações;</li>\n<li>quem fez todo o ensino secundário numa escola em que o português era a língua oficial não precisa do Celpe-Bras, mas precisa de média igual ou superior a 65% na disciplina de português.</li>\n</ul>\n<p><b>Como funciona:</b> primeiro faz-se uma pré-inscrição gratuita num formulário on-line do Ministério da Educação do Brasil. Depois entregam-se os documentos na Embaixada do Brasil em Maputo. Cada candidato pode indicar até dois cursos.</p>\n<p><b>Quando:</b> para entrar em 2027, a pré-inscrição decorreu entre março e maio de 2026. O edital para entrar em 2028 deve sair por volta de março de 2027. Vale começar já a juntar o certificado da 12.ª classe e as pautas com as notas.</p>\n\n<h2>Unilab: a universidade federal feita para a lusofonia</h2>\n<p>A Universidade da Integração Internacional da Lusofonia Afro-Brasileira (Unilab) foi criada para receber estudantes do Brasil e dos países de língua portuguesa. Tem campi no Ceará (Redenção e Acarape) e na Bahia (São Francisco do Conde).</p>\n<p>Todos os anos a Unilab abre o <b>Processo Seletivo de Estudantes Internacionais (PSEI)</b>, só para cidadãos de Angola, Cabo Verde, Guiné-Bissau, Moçambique, São Tomé e Príncipe e Timor-Leste. A candidatura é gratuita, feita por formulário eletrónico, com o documento de identificação e os documentos escolares digitalizados. Nas últimas edições, o edital saiu no segundo semestre.</p>\n<p>O edital novo do PSEI ainda não está confirmado. Acompanhe a página da Pró-Reitoria de Relações Institucionais e Internacionais (Prointer) da Unilab.</p>\n\n<h2>PEC-PG: mestrado e doutoramento com bolsa</h2>\n<p>O Programa de Estudantes-Convênio de Pós-Graduação paga uma bolsa mensal a estrangeiros que fazem mestrado ou doutoramento no Brasil. No ciclo atual, os valores são de <b>R$ 2.100 por mês no mestrado</b> (até 24 meses) e <b>R$ 3.100 por mês no doutoramento</b> (até 48 meses). A inscrição é gratuita.</p>\n<p><b>O processo mudou:</b> agora o CNPq escolhe primeiro as universidades e os programas que vão receber bolsistas, e são eles que selecionam os candidatos.</p>\n<ol>\n<li>Em dezembro de 2026, o CNPq publica a lista final das universidades e programas participantes.</li>\n<li>Escolha um programa dessa lista e veja o edital dele.</li>\n<li>Entre março de 2027 e março de 2028, cada universidade faz a sua seleção e atribui as bolsas.</li>\n</ol>\n<p><b>Requisitos gerais:</b> ser moçambicano e morar em Moçambique, não ter nacionalidade brasileira nem residência permanente no Brasil, ter a licenciatura (para o mestrado) ou o mestrado (para o doutoramento) e não estar a fazer no Brasil um curso do mesmo nível. Quem estudou pelo PEC-G costuma ter de voltar a Moçambique por um tempo antes de concorrer ao PEC-PG; confirme no edital.</p>\n\n<h2>Candidatura direta a mestrado ou doutoramento</h2>\n<p>Fora do PEC-PG, qualquer estrangeiro pode concorrer diretamente aos mestrados e doutoramentos das universidades públicas brasileiras, que também não cobram propinas. Muitos programas reservam vagas para estrangeiros no seu próprio edital. A bolsa, nesse caso, depende do programa (CAPES, CNPq ou fundação estadual) e não é garantida.</p>\n<p>Para quem já tem doutoramento, grupos de pesquisa de São Paulo publicam o ano todo vagas de pós-doutoramento com bolsa da FAPESP, muitas abertas a qualquer nacionalidade.</p>\n<p>Na Nuriteca, a secção <a href=\"/mestrado-e-doutorado/\">Mestrado e doutorado</a> lista os editais abertos em todo o Brasil, atualizados quase todos os dias. Quem também pensa em estudar na Europa encontra as bolsas com prazo próximo no guia <a href=\"/guias/bolsas-de-intercambio-gratuitas-2027/\">Bolsas de intercâmbio gratuitas para 2027</a>.</p>\n\n<p>No fim desta página há uma lista, atualizada sozinha, com as oportunidades abertas agora que aceitam estrangeiros.</p>\n\n<h2>Visto de estudante</h2>\n<p>Para estudar no Brasil é preciso o <b>visto temporário de estudo (VITEM IV)</b>, pedido na Embaixada do Brasil em Maputo depois de receber a carta de aceitação da universidade. O visto de turista não serve para estudar. Ao chegar ao Brasil, o estudante tem de pedir a autorização de residência na Polícia Federal no prazo indicado no visto.</p>\n\n<h2>Perguntas frequentes</h2>\n<p><b>Moçambicanos precisam do Celpe-Bras para o PEC-G?</b><br>Não, se fizeram todo o ensino secundário numa escola em que o português era a língua oficial. Nesse caso, pede-se média de pelo menos 65% em português.</p>\n<p><b>O PEC-G dá bolsa?</b><br>Não. O curso é gratuito, mas o estudante tem de provar que alguém vai pagar as despesas de vida no Brasil.</p>\n<p><b>Posso entrar numa universidade brasileira com a nota do Enem?</b><br>O Enem é o exame do ensino médio brasileiro. Estrangeiros podem fazê-lo, mas a prova é aplicada no Brasil. Para quem está em Moçambique, o PEC-G e o PSEI da Unilab são os caminhos pensados para quem se candidata a partir de fora.</p>\n"
+},
 ];
