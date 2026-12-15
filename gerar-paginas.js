@@ -184,7 +184,7 @@ function autoIntro(o){
 function autoSobre(o){
   const p = [];
   if (ok(o.modalidade) || ok(o.area)) p.push(`${ok(o.modalidade) ? `A oportunidade é ${o.modalidade === "EAD" ? "a distância (EaD)" : lower1(o.modalidade)}` : "A oportunidade"}${ok(o.area) && !/diversas/i.test(o.area) ? `, na área de ${lower1(o.area)}` : ""}${o.subtipo ? ` (${lower1(o.subtipo)})` : ""}.`);
-  if (isPaid(o)) p.push(`A taxa de inscrição é de ${noPeriod(o.taxa)}${/gratuito/i.test(o.gratuidade||"") ? ", mas o curso em si é gratuito" : ""}.`);
+  if (isPaid(o)) p.push(`A taxa de inscrição é ${/^de /i.test(o.taxa) ? noPeriod(o.taxa).replace(/^De /, "de ") : "de " + noPeriod(o.taxa)}${/gratuito/i.test(o.gratuidade||"") ? ", mas o curso em si é gratuito" : ""}.`);
   else if (/gratuit/i.test((o.taxa||"") + (o.gratuidade||""))) p.push("A inscrição é gratuita.");
   if (ok(o.certificacao) && !/não se aplica/i.test(o.certificacao)) p.push(/^certificad|^diploma/i.test(o.certificacao) ? `${noPeriod(o.certificacao)}.` : `Certificado: ${lower1(noPeriod(o.certificacao))}.`);
   return p.join(" ");
