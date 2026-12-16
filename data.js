@@ -26514,5 +26514,41 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "GCUB-Mob: mestrado e doutorado no Brasil com bolsa"
     }
+  },
+  {
+    "categoria": "intercambio",
+    "estado": "Nacional",
+    "modalidade": "Presencial (no exterior)",
+    "escolaridade": "Ensino médio, graduação ou mestrado (conforme a modalidade)",
+    "fluxoContinuo": false,
+    "isencao": "Não se aplica.",
+    "fonteTipo": "oficial",
+    "verificado": true,
+    "verificadoEm": "2026-12-16",
+    "criadoEm": "2026-12-16",
+    "parceiro": false,
+    "id": "unesco-china-grande-muralha-2027-2028",
+    "titulo": "Bolsa UNESCO/China A Grande Muralha 2027-2028: estudar na China com tudo pago",
+    "subtipo": "Mestrado ou doutorado no exterior com bolsa",
+    "instituicao": "UNESCO e Governo da China (China Scholarship Council)",
+    "municipio": "Universidades da China",
+    "area": "Todas as áreas oferecidas pelas universidades do programa do CSC",
+    "vagas": "75 bolsas no total, 16 para novos bolsistas; cada país indica no máximo 2 candidatos (um deles deve ser mulher)",
+    "descricao": "Bolsa da UNESCO com o governo chinês para estudar na China a partir de setembro de 2027. Há quatro modalidades: um ano como pesquisador visitante (General Scholar, com ensino médio, ou Senior Scholar, com mestrado), mestrado (2 a 3 anos) e doutorado (até 5 anos). Não há graduação completa. A China dá isenção da anuidade, moradia no campus ou auxílio-moradia, seguro saúde e mesada de CNY 3.000 (visitante geral e mestrado) ou CNY 3.500 (visitante sênior e doutorado); a UNESCO paga a passagem de ida e volta e mais US$ 80 por mês. O Brasil está na lista de países convidados. A UNESCO não aceita candidatura direta: o candidato preenche a inscrição online no sistema do governo chinês (Agency Number 00001, categoria Type A) e entrega à comissão nacional do seu país até 28/01/2027, que escolhe até dois nomes e os envia à UNESCO até 15/02/2027. O resultado sai em julho de 2027.",
+    "prerequisitos": "Ser de um país convidado (o Brasil está na lista). Visitante geral: ensino médio e menos de 45 anos. Visitante sênior: mestrado ou ser professor associado, com menos de 50 anos. Mestrado: graduação e menos de 35 anos. Doutorado: mestrado e menos de 40 anos. Inglês para cursos em inglês, ou HSK 3 (visitante) / HSK 4 (mestrado e doutorado) para cursos em chinês. Carta de pré-aceite de uma universidade chinesa é obrigatória. Boa saúde.",
+    "documentos": "Formulário online do sistema do governo chinês (campuschina.org), carta de pré-aceite da universidade, diplomas e históricos, plano de estudo ou pesquisa, cartas de recomendação, formulário de exame médico (Anexo III) e certificado de idioma (Anexo IV), conforme as diretrizes.",
+    "abertura": "",
+    "encerramento": "2027-01-28T23:59",
+    "taxa": "Gratuita. Passaporte e visto ficam por conta do candidato.",
+    "gratuidade": "Bolsa integral (anuidade, moradia, mesada, seguro e passagem)",
+    "certificacao": "Diploma ou certificado da universidade chinesa",
+    "linkEdital": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/12/Application%20Guidelines%20for%20the%202027-2028%20the%20UNESCO%20China%20-%20the%20Great%20Wall%20Co-sponsored%20Fellowships%20Programme_0.pdf",
+    "linkInscricao": "https://www.campuschina.org/",
+    "siteOficial": "https://www.unesco.org/en/fellowships/greatwall",
+    "fonte": "https://www.unesco.org/en/fellowships/greatwall",
+    "seo": {
+      "titulo": "Bolsa UNESCO Grande Muralha 2027: estudar na China com tudo pago",
+      "descricao": "Mestrado, doutorado ou um ano na China com anuidade, moradia, mesada e passagem pagas. Brasil convidado. Prazo na comissão nacional: 28/01/2027."
+    }
   }
 ];

@@ -90,7 +90,12 @@ nav.main a[aria-current="page"]{background:var(--surface);color:var(--ink);box-s
 .hero h1{font-size:clamp(36px,5.6vw,64px);font-weight:800;letter-spacing:-.02em}
 .hero h1 em{font-style:italic;color:var(--terracota);font-weight:600}
 .hero p.lead{color:var(--muted);font-size:19px;max-width:34ch;margin:16px 0 24px}
-.books svg{width:100%;height:auto;display:block;max-width:460px;margin-left:auto}
+.books svg{width:100%;height:auto;display:block;max-width:310px;margin-left:auto}
+.hero-side{display:grid;gap:14px;justify-items:end}
+.books{width:100%;max-width:310px}
+.hero-ad{width:300px;max-width:100%;display:grid;gap:4px}
+.hero-ad-tag{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.hero-ad img{display:block;width:100%;height:auto;border-radius:12px}
 .facade{position:relative;aspect-ratio:4/4.4;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:end}
 .arch{border-radius:999px 999px 10px 10px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
 .arch::after{content:"";position:absolute;inset:0;background:
@@ -244,7 +249,9 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 
 @media (max-width:860px){
   .hero{grid-template-columns:1fr;padding-top:28px}
+  .hero-side{display:contents}
   .books{order:-1;max-width:300px}
+  .hero-ad{order:2;justify-self:center}
   .cats{grid-template-columns:repeat(3,1fr)}
   .search-layout,.detail{grid-template-columns:1fr}
   .filters{display:none}
@@ -424,9 +431,9 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612161145"></script>
-<script defer src="/popup.js?v=202612161145"></script>
-<script src="/banners.js?v=202612161145"></script>
+<script src="/data.js?v=202612161408"></script>
+<script defer src="/popup.js?v=202612161408"></script>
+<script src="/banners.js?v=202612161408"></script>
 <script src="/curriculo.js"></script>
 <script src="/testes.js"></script>
 <script>
@@ -678,6 +685,7 @@ function viewInicio(){
           ${["Pedagogia","concurso professor","especialização EAD","mestrado","cursos técnicos"].map(e=>`<button class="chip" data-q="${esc(e)}">${esc(e)}</button>`).join("")}
         </div>
       </div>
+      <div class="hero-side">
       <div class="books" aria-hidden="true">
         <svg viewBox="0 0 440 420" role="presentation">
           <defs>
@@ -744,6 +752,11 @@ function viewInicio(){
           </g>`:`
           <path d="M70 140 C 60 110, 76 92, 96 90 C 96 114, 86 132, 70 140z" fill="var(--salvia)" opacity=".85"/>`}
         </svg>
+      </div>
+      <aside class="hero-ad" aria-label="Publicidade">
+        <span class="hero-ad-tag">Publicidade</span>
+        <a rel="sponsored noopener" target="_blank" href="https://www.awin1.com/cread.php?s=5140949&amp;v=32843&amp;q=453987&amp;r=3168839"><img src="https://www.awin1.com/cshow.php?s=5140949&amp;v=32843&amp;q=453987&amp;r=3168839" width="300" height="250" alt="GOL: onde tem sol, tem GOL. Reserve sua viagem de verão" loading="lazy"></a>
+      </aside>
       </div>
     </section>
     <nav class="cats" aria-label="Categorias">
