@@ -376,18 +376,20 @@ function guiaPage(g){
     abertos = `<h2>${esc(a.titulo)}</h2>${items.length ? `<ul class="list">${items.map(listItem).join("")}</ul>` : (a.vazio ? `<p class="note">${esc(a.vazio)}</p>` : `<p class="note">Nenhum aberto neste momento. Esta lista se atualiza sozinha quando a Nuriteca confere um novo edital.</p>`)}${a.categoria ? `<p><a href="/${CATS[a.categoria].slug}/">Ver todos em ${esc(CATS[a.categoria].nome.toLowerCase())} →</a></p>` : ""}`;
   }
   const fontes = (g.fontes||[]).length ? `<h2>Fontes</h2><ul class="fontes">${g.fontes.map(([t,u]) => `<li><a href="${esc(u)}" rel="noopener nofollow" target="_blank">${esc(t)}</a></li>`).join("")}</ul>` : "";
-  const lang = g.lang || "pt-BR", en = /^en/.test(lang);
-  const fontesEn = en && (g.fontes||[]).length ? fontes.replace("<h2>Fontes</h2>", "<h2>Sources</h2>") : fontes;
-  const body = en ? `<nav class="crumbs"><a href="/">Nuriteca</a> › <a href="/guias/">Guides</a></nav>
+  const lang = g.lang || "pt-BR", lg = lang.slice(0,2);
+  const L = { en: ["Guides","Nuriteca guide · Updated on","Sources"], es: ["Guías","Guía de Nuriteca · Actualizado el","Fuentes"], fr: ["Guides","Guide Nuriteca · Mis à jour le","Sources"] }[lg];
+  const en = !!L;
+  const fontesEn = L && (g.fontes||[]).length ? fontes.replace("<h2>Fontes</h2>", `<h2>${L[2]}</h2>`) : fontes;
+  const body = L ? `<nav class="crumbs"><a href="/">Nuriteca</a> › <a href="/guias/">${L[0]}</a></nav>
 <div class="arch" style="background:linear-gradient(180deg,#D9A441cc,#B9583C)"></div>
-<h1>${esc(g.titulo)}</h1><p class="meta">Nuriteca guide · Updated on ${g.atualizado.split("-").reverse().join("/")}</p>
+<h1>${esc(g.titulo)}</h1><p class="meta">${L[1]} ${g.atualizado.split("-").reverse().join("/")}</p>
 <article class="guia">${g.html}</article>${abertos}${fontesEn}` : `<nav class="crumbs"><a href="/">Início</a> › <a href="/guias/">Guias</a></nav>
 <div class="arch" style="background:linear-gradient(180deg,#D9A441cc,#B9583C)"></div>
 <h1>${esc(g.titulo)}</h1><p class="meta">Guia da Nuriteca · Atualizado em ${fmtDate(g.atualizado)}</p>
 <article class="guia">${g.html}</article>${abertos}${fontes}${relGuias(g)}`;
   const ld = { "@context": "https://schema.org", "@graph": [
     { "@type": "Article", headline: g.titulo, description: g.descricao, inLanguage: lang, datePublished: g.publicado || g.atualizado, dateModified: g.atualizado, mainEntityOfPage: SITE + url, author: { "@type": "Organization", name: "Nuriteca", url: SITE + "/" }, publisher: { "@type": "Organization", name: "Nuriteca", logo: { "@type": "ImageObject", url: SITE + "/icon-512.png" } } },
-    { "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: en ? "Nuriteca" : "Início", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: en ? "Guides" : "Guias", item: SITE + "/guias/" }, { "@type": "ListItem", position: 3, name: g.titulo, item: SITE + url } ] } ] };
+    { "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: en ? "Nuriteca" : "Início", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: en ? L[0] : "Guias", item: SITE + "/guias/" }, { "@type": "ListItem", position: 3, name: g.titulo, item: SITE + url } ] } ] };
   if (g.faq) ld["@graph"].push({ "@type": "FAQPage", inLanguage: lang, mainEntity: g.faq.map(([q,a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
   return page({ title: `${g.seoTitulo || g.titulo} | Nuriteca`, desc: cut(g.descricao, 158), url, body, ogType: "article", jsonld: ld, modified: g.atualizado, lang, locale: g.locale || "pt_BR" });
 }

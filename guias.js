@@ -1432,4 +1432,227 @@ window.GUIAS = [
   ],
   "html": "\n<p>As universidades públicas brasileiras não cobram propinas, nem a brasileiros nem a estrangeiros. Para quem vem de Moçambique, há uma vantagem que a maior parte dos estrangeiros não tem: o português. Em vários programas, quem fez o ensino secundário em português fica dispensado do exame de proficiência que os outros candidatos têm de fazer.</p>\n<p>Este guia junta os caminhos oficiais para estudar no Brasil a partir de Moçambique, do primeiro ano da licenciatura ao doutoramento, com o que cada um paga, o que não paga e quando abre.</p>\n\n<h2>Resumo dos caminhos</h2>\n<div style=\"overflow-x:auto\"><table>\n<tr><th>Programa</th><th>Nível</th><th>O que oferece</th><th>Próxima janela</th></tr>\n<tr><td>PEC-G</td><td>Licenciatura</td><td>Vaga sem propinas e sem exame de admissão</td><td>Edital para entrar em 2028, previsto para março de 2027</td></tr>\n<tr><td>Unilab (PSEI)</td><td>Licenciatura</td><td>Vaga numa universidade federal criada para os países de língua portuguesa</td><td>Acompanhar a página da Prointer/Unilab</td></tr>\n<tr><td>PEC-PG</td><td>Mestrado e doutoramento</td><td>Bolsa mensal do governo brasileiro</td><td>Seleção feita pelas universidades entre março de 2027 e março de 2028</td></tr>\n<tr><td>Candidatura direta</td><td>Mestrado e doutoramento</td><td>Curso gratuito na universidade pública; bolsa conforme o programa</td><td>Cada programa tem o seu edital, quase sempre no segundo semestre</td></tr>\n</table></div>\n\n<h2>PEC-G: licenciatura sem propinas</h2>\n<p>O Programa de Estudantes-Convênio de Graduação é o caminho mais conhecido. O candidato é selecionado pelo percurso escolar, sem exame de admissão, e estuda de graça numa universidade brasileira. Moçambique está entre os países participantes.</p>\n<p><b>O que não cobre:</b> o PEC-G não paga subsídio, alojamento nem passagem. Na candidatura, um responsável financeiro tem de assinar um termo a garantir as despesas no Brasil durante todo o curso. Editais anteriores pediam pelo menos 400 dólares americanos por mês.</p>\n<p><b>Principais requisitos:</b></p>\n<ul>\n<li>ter pelo menos 18 anos até 1 de janeiro do ano de entrada;</li>\n<li>ser moçambicano, morar em Moçambique e não ter visto de residência no Brasil (o de turista não impede);</li>\n<li>ter concluído o ensino secundário geral (12.ª classe), com o certificado de habilitações;</li>\n<li>quem fez todo o ensino secundário numa escola em que o português era a língua oficial não precisa do Celpe-Bras, mas precisa de média igual ou superior a 65% na disciplina de português.</li>\n</ul>\n<p><b>Como funciona:</b> primeiro faz-se uma pré-inscrição gratuita num formulário on-line do Ministério da Educação do Brasil. Depois entregam-se os documentos na Embaixada do Brasil em Maputo. Cada candidato pode indicar até dois cursos.</p>\n<p><b>Quando:</b> para entrar em 2027, a pré-inscrição decorreu entre março e maio de 2026. O edital para entrar em 2028 deve sair por volta de março de 2027. Vale começar já a juntar o certificado da 12.ª classe e as pautas com as notas.</p>\n\n<h2>Unilab: a universidade federal feita para a lusofonia</h2>\n<p>A Universidade da Integração Internacional da Lusofonia Afro-Brasileira (Unilab) foi criada para receber estudantes do Brasil e dos países de língua portuguesa. Tem campi no Ceará (Redenção e Acarape) e na Bahia (São Francisco do Conde).</p>\n<p>Todos os anos a Unilab abre o <b>Processo Seletivo de Estudantes Internacionais (PSEI)</b>, só para cidadãos de Angola, Cabo Verde, Guiné-Bissau, Moçambique, São Tomé e Príncipe e Timor-Leste. A candidatura é gratuita, feita por formulário eletrónico, com o documento de identificação e os documentos escolares digitalizados. Nas últimas edições, o edital saiu no segundo semestre.</p>\n<p>O edital novo do PSEI ainda não está confirmado. Acompanhe a página da Pró-Reitoria de Relações Institucionais e Internacionais (Prointer) da Unilab.</p>\n\n<h2>PEC-PG: mestrado e doutoramento com bolsa</h2>\n<p>O Programa de Estudantes-Convênio de Pós-Graduação paga uma bolsa mensal a estrangeiros que fazem mestrado ou doutoramento no Brasil. No ciclo atual, os valores são de <b>R$ 2.100 por mês no mestrado</b> (até 24 meses) e <b>R$ 3.100 por mês no doutoramento</b> (até 48 meses). A inscrição é gratuita.</p>\n<p><b>O processo mudou:</b> agora o CNPq escolhe primeiro as universidades e os programas que vão receber bolsistas, e são eles que selecionam os candidatos.</p>\n<ol>\n<li>Em dezembro de 2026, o CNPq publica a lista final das universidades e programas participantes.</li>\n<li>Escolha um programa dessa lista e veja o edital dele.</li>\n<li>Entre março de 2027 e março de 2028, cada universidade faz a sua seleção e atribui as bolsas.</li>\n</ol>\n<p><b>Requisitos gerais:</b> ser moçambicano e morar em Moçambique, não ter nacionalidade brasileira nem residência permanente no Brasil, ter a licenciatura (para o mestrado) ou o mestrado (para o doutoramento) e não estar a fazer no Brasil um curso do mesmo nível. Quem estudou pelo PEC-G costuma ter de voltar a Moçambique por um tempo antes de concorrer ao PEC-PG; confirme no edital.</p>\n\n<h2>Candidatura direta a mestrado ou doutoramento</h2>\n<p>Fora do PEC-PG, qualquer estrangeiro pode concorrer diretamente aos mestrados e doutoramentos das universidades públicas brasileiras, que também não cobram propinas. Muitos programas reservam vagas para estrangeiros no seu próprio edital. A bolsa, nesse caso, depende do programa (CAPES, CNPq ou fundação estadual) e não é garantida.</p>\n<p>Para quem já tem doutoramento, grupos de pesquisa de São Paulo publicam o ano todo vagas de pós-doutoramento com bolsa da FAPESP, muitas abertas a qualquer nacionalidade.</p>\n<p>Na Nuriteca, a secção <a href=\"/mestrado-e-doutorado/\">Mestrado e doutorado</a> lista os editais abertos em todo o Brasil, atualizados quase todos os dias. Quem também pensa em estudar na Europa encontra as bolsas com prazo próximo no guia <a href=\"/guias/bolsas-de-intercambio-gratuitas-2027/\">Bolsas de intercâmbio gratuitas para 2027</a>.</p>\n\n<p>No fim desta página há uma lista, atualizada sozinha, com as oportunidades abertas agora que aceitam estrangeiros.</p>\n\n<h2>Visto de estudante</h2>\n<p>Para estudar no Brasil é preciso o <b>visto temporário de estudo (VITEM IV)</b>, pedido na Embaixada do Brasil em Maputo depois de receber a carta de aceitação da universidade. O visto de turista não serve para estudar. Ao chegar ao Brasil, o estudante tem de pedir a autorização de residência na Polícia Federal no prazo indicado no visto.</p>\n\n<h2>Perguntas frequentes</h2>\n<p><b>Moçambicanos precisam do Celpe-Bras para o PEC-G?</b><br>Não, se fizeram todo o ensino secundário numa escola em que o português era a língua oficial. Nesse caso, pede-se média de pelo menos 65% em português.</p>\n<p><b>O PEC-G dá bolsa?</b><br>Não. O curso é gratuito, mas o estudante tem de provar que alguém vai pagar as despesas de vida no Brasil.</p>\n<p><b>Posso entrar numa universidade brasileira com a nota do Enem?</b><br>O Enem é o exame do ensino médio brasileiro. Estrangeiros podem fazê-lo, mas a prova é aplicada no Brasil. Para quem está em Moçambique, o PEC-G e o PSEI da Unilab são os caminhos pensados para quem se candidata a partir de fora.</p>\n"
 },
+{
+  "slug": "study-in-brazil-for-free",
+  "lang": "en",
+  "locale": "en_US",
+  "categorias": [
+    "graduacao",
+    "stricto",
+    "intercambio"
+  ],
+  "abertos": {
+    "titulo": "Open now to international applicants",
+    "estrangeiros": true,
+    "vazio": "No opportunities for international applicants are open right now. This list updates automatically when Nuriteca checks a new call."
+  },
+  "titulo": "Study in Brazil for free: PEC-G, PEC-PG, GCUB and university selections for international students",
+  "seoTitulo": "Study in Brazil for free: scholarships for international students",
+  "descricao": "How international students can study in Brazil without tuition: PEC-G for bachelor's degrees, PEC-PG and GCUB-Mob scholarships for master's and PhD, UNILA and Unilab, Portuguese requirements and when each call opens.",
+  "publicado": "2026-12-16",
+  "atualizado": "2026-12-16",
+  "faq": [
+    [
+      "Are Brazilian public universities really free for foreigners?",
+      "Yes. Federal and state public universities charge no tuition to anyone. You still need to pay for housing, food and travel unless a scholarship covers them."
+    ],
+    [
+      "Do I need to speak Portuguese?",
+      "For a bachelor's degree, yes: PEC-G asks for the Celpe-Bras certificate or a year of Portuguese in Brazil first. For a master's or PhD, many programmes accept English at the start and ask for Portuguese later."
+    ],
+    [
+      "Does PEC-G pay a scholarship?",
+      "No. PEC-G gives you a free place, but a guarantor must commit to paying your living costs in Brazil."
+    ],
+    [
+      "How much does PEC-PG pay?",
+      "In the current cycle, R$ 2,100 a month for a master's and R$ 3,100 a month for a PhD."
+    ]
+  ],
+  "fontes": [
+    [
+      "Ministry of Foreign Affairs of Brazil: PEC-PG selection process",
+      "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-pg-pos-graduacao-1/processo-seletivo"
+    ],
+    [
+      "UNILA: International Selection Process call for 2027 (Edital 32/2026)",
+      "https://www.unach.edu.ec/wp-content/uploads/2026/06/2026-06-02_edital_psi_portugues_2027-1.pdf"
+    ],
+    [
+      "Unilab: Office of International Relations (Prointer)",
+      "https://prointer.unilab.edu.br/"
+    ],
+    [
+      "GCUB: Coimbra Group of Brazilian Universities",
+      "https://www.gcub.org.br/"
+    ],
+    [
+      "FAPESP: postdoctoral fellowships",
+      "https://fapesp.br/en/postdoc"
+    ]
+  ],
+  "html": "\n<p>Brazil's public universities charge no tuition, to Brazilians or to anyone else. Several programmes are built specifically for international students, from a bachelor's degree to a PhD. The catch is timing: most of them open only once a year, and the main windows for 2027 entry have already closed. This guide shows what each programme offers and when to get ready for the next round.</p>\n\n<h2>At a glance</h2>\n<div style=\"overflow-x:auto\"><table>\n<tr><th>Programme</th><th>Level</th><th>Who can apply</th><th>What you get</th><th>Next window</th></tr>\n<tr><td>PEC-G</td><td>Bachelor's</td><td>Citizens of partner countries</td><td>Tuition-free place, no entrance exam</td><td>Call for 2028 entry expected around March 2027</td></tr>\n<tr><td>PEC-PG</td><td>Master's and PhD</td><td>Citizens of partner countries</td><td>Monthly scholarship</td><td>Universities select students between March 2027 and March 2028</td></tr>\n<tr><td>GCUB-Mob</td><td>Master's and PhD</td><td>Any country with diplomatic ties to Brazil</td><td>Monthly scholarship and fee waiver</td><td>2026/27 call ran from 25 May to 6 July 2026; next one expected mid-2027</td></tr>\n<tr><td>UNILA (PSI)</td><td>Bachelor's</td><td>Latin America and the Caribbean</td><td>Tuition-free place, possible housing and meal support</td><td>2027 call ran from 26 May to 24 June 2026</td></tr>\n<tr><td>Unilab (PSEI)</td><td>Bachelor's</td><td>Angola, Cape Verde, Guinea-Bissau, Mozambique, São Tomé and Príncipe, Timor-Leste</td><td>Tuition-free place</td><td>Usually in the second half of the year</td></tr>\n</table></div>\n\n<h2>PEC-G: a free bachelor's degree</h2>\n<p>The Undergraduate Student Agreement Programme (PEC-G) is run by Brazil's Ministry of Education and Ministry of Foreign Affairs. Students from partner countries get a tuition-free place at a Brazilian university, selected on their school record with no entrance exam. The 2027 edition offered up to 1,400 places in degree and Portuguese courses for nationals of 75 countries.</p>\n<p><b>What it does not cover:</b> there is no stipend, housing or airfare. A guarantor signs a statement promising to cover your living costs for the whole course. Earlier calls set this at a minimum of 400 US dollars a month.</p>\n<p><b>Portuguese:</b> you either already hold the Celpe-Bras (Brazil's official Portuguese certificate), or you first spend a year on the PEC-PLE Portuguese course in Brazil and pass the Celpe-Bras before starting your degree. Students who did all of secondary school in Portuguese may be exempt.</p>\n<p><b>How to apply:</b> fill in the free online pre-registration from Brazil's Ministry of Education and hand in your documents at the Brazilian embassy or consulate in your country. The embassy confirms whether your country is on the list. For 2028 entry, the call is expected around March 2027.</p>\n\n<h2>PEC-PG: master's and PhD scholarships</h2>\n<p>The Graduate Student Agreement Programme (PEC-PG) pays a monthly scholarship to international master's and PhD students: <b>R$ 2,100 a month for a master's</b> (up to 24 months) and <b>R$ 3,100 a month for a PhD</b> (up to 48 months). Applying is free.</p>\n<ol>\n<li>In December 2026, Brazil's research council (CNPq) publishes the list of universities and programmes that can host PEC-PG students.</li>\n<li>Choose a programme from that list and read its own call.</li>\n<li>Between March 2027 and March 2028, each university selects its students and awards the scholarships.</li>\n</ol>\n<p>You cannot be Brazilian or hold permanent residence in Brazil, and you cannot already be enrolled at the same level in Brazil.</p>\n\n<h2>GCUB-Mob: master's and PhD with a scholarship</h2>\n<p>The Coimbra Group of Brazilian Universities (GCUB) runs its own mobility programme for citizens of any country with diplomatic relations with Brazil. It offers master's places (up to 24 months) and PhD places (up to 48 months) with a <b>tuition and fee waiver and a monthly scholarship</b> set at the level paid by Brazil's federal funding agencies. Flights, visa and health insurance are on you. You do not need Portuguese to apply, but you must prove intermediate Portuguese before defending your thesis.</p>\n<p>The 2026/27 call took applications from 25 May to 6 July 2026. Expect the next one around the same time in 2027.</p>\n\n<h2>UNILA and Unilab: universities built for international students</h2>\n<p><b>UNILA</b>, in Foz do Iguaçu, runs an International Selection Process for Latin Americans and Caribbeans with no fee and no exam. For 2027 it offered 480 places in 29 degrees. Read our <a href=\"/guias/estudiar-en-brasil-gratis/\">guide in Spanish</a>.</p>\n<p><b>Unilab</b>, in Ceará and Bahia, has a selection only for Portuguese-speaking African countries and Timor-Leste. Read our <a href=\"/guias/unilab-estudantes-internacionais/\">guide in Portuguese</a>.</p>\n\n<h2>Applying directly</h2>\n<p>Outside these programmes, any international student can apply directly to master's and PhD programmes at Brazilian public universities, which also charge no tuition. A scholarship is not guaranteed, but many programmes reserve places for foreigners. Postdocs can apply for FAPESP fellowships in São Paulo, which pay R$ 12,570 a month and are often open to any nationality.</p>\n\n<h2>Student visa</h2>\n<p>You need a temporary study visa (VITEM IV), requested at a Brazilian embassy or consulate after you receive your acceptance letter. A tourist visa does not allow you to study.</p>\n\n<h2>Frequently asked questions</h2>\n<p><b>Are Brazilian public universities really free for foreigners?</b><br>Yes. Federal and state public universities charge no tuition to anyone. You still need to pay for housing, food and travel unless a scholarship covers them.</p>\n<p><b>Do I need to speak Portuguese?</b><br>For a bachelor's degree, yes: PEC-G asks for the Celpe-Bras certificate or a year of Portuguese in Brazil first. For a master's or PhD, many programmes accept English at the start and ask for Portuguese later.</p>\n<p><b>Does PEC-G pay a scholarship?</b><br>No. PEC-G gives you a free place, but a guarantor must commit to paying your living costs in Brazil.</p>\n<p><b>How much does PEC-PG pay?</b><br>In the current cycle, R$ 2,100 a month for a master's and R$ 3,100 a month for a PhD.</p>\n"
+},
+{
+  "slug": "estudiar-en-brasil-gratis",
+  "lang": "es",
+  "locale": "es_LA",
+  "categorias": [
+    "graduacao",
+    "stricto",
+    "intercambio"
+  ],
+  "abertos": {
+    "titulo": "Abiertas ahora para extranjeros",
+    "estrangeiros": true,
+    "vazio": "No hay oportunidades abiertas para extranjeros en este momento. Esta lista se actualiza sola cuando Nuriteca revisa una nueva convocatoria."
+  },
+  "titulo": "Estudiar gratis en Brasil: UNILA, PEC-G, PEC-PG y GCUB para latinoamericanos",
+  "seoTitulo": "Estudiar gratis en Brasil: UNILA y becas para latinoamericanos",
+  "descricao": "Cómo estudiar en Brasil sin pagar: el proceso internacional de la UNILA para latinoamericanos y caribeños, PEC-G para pregrado, becas PEC-PG y GCUB-Mob para maestría y doctorado, requisitos y fechas.",
+  "publicado": "2026-12-16",
+  "atualizado": "2026-12-16",
+  "faq": [
+    [
+      "¿La universidad pública en Brasil es gratis para extranjeros?",
+      "Sí. Las universidades públicas federales y estatales no cobran matrícula ni mensualidad a nadie. Los gastos de vivienda, comida y viaje corren por tu cuenta, salvo que tengas una beca."
+    ],
+    [
+      "¿Tengo que hablar portugués para entrar a la UNILA?",
+      "No es obligatorio un certificado para postularte. Basta con declarar que entiendes portugués o español; las clases son bilingües."
+    ],
+    [
+      "¿La UNILA cobra la inscripción?",
+      "No. En el proceso para 2027 no hubo tasa de inscripción ni de matrícula."
+    ],
+    [
+      "¿Cuánto paga la beca PEC-PG?",
+      "En el ciclo actual, R$ 2.100 al mes en la maestría y R$ 3.100 al mes en el doctorado."
+    ]
+  ],
+  "fontes": [
+    [
+      "UNILA: Edital 32/2026, Proceso Selectivo Internacional para 2027",
+      "https://www.unach.edu.ec/wp-content/uploads/2026/06/2026-06-02_edital_psi_portugues_2027-1.pdf"
+    ],
+    [
+      "UNILA: formas de ingreso",
+      "https://portal.unila.edu.br/ingresso"
+    ],
+    [
+      "Ministerio de Relaciones Exteriores de Brasil: PEC-PG",
+      "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-pg-pos-graduacao-1/processo-seletivo"
+    ],
+    [
+      "GCUB: Grupo Coimbra de Universidades Brasileñas",
+      "https://www.gcub.org.br/"
+    ]
+  ],
+  "html": "\n<p>Las universidades públicas de Brasil no cobran matrícula ni mensualidad, ni a brasileños ni a extranjeros. Para quien vive en América Latina o el Caribe hay además una universidad federal creada justamente para recibirte: la UNILA, en Foz do Iguaçu, en la triple frontera con Argentina y Paraguay. Esta guía reúne los caminos oficiales, qué cubre cada uno y cuándo abre.</p>\n\n<h2>Resumen</h2>\n<div style=\"overflow-x:auto\"><table>\n<tr><th>Programa</th><th>Nivel</th><th>Qué ofrece</th><th>Próxima ventana</th></tr>\n<tr><td>UNILA (PSI)</td><td>Pregrado</td><td>Cupo gratuito, sin examen; posible vivienda y ayuda para comida</td><td>Edición 2027: del 26/05 al 24/06/2026</td></tr>\n<tr><td>PEC-G</td><td>Pregrado</td><td>Cupo gratuito, sin examen</td><td>Convocatoria para 2028 prevista para marzo de 2027</td></tr>\n<tr><td>PEC-PG</td><td>Maestría y doctorado</td><td>Beca mensual</td><td>Las universidades seleccionan entre marzo de 2027 y marzo de 2028</td></tr>\n<tr><td>GCUB-Mob</td><td>Maestría y doctorado</td><td>Beca mensual y exención de tasas</td><td>Edición 2026/27: del 25/05 al 06/07/2026</td></tr>\n</table></div>\n\n<h2>UNILA: el Proceso Selectivo Internacional (PSI)</h2>\n<p>La Universidad Federal de la Integración Latinoamericana selecciona cada año a estudiantes latinoamericanos y caribeños (excepto brasileños) para sus carreras de pregrado. <b>No hay examen ni tasa de inscripción</b>: la nota sale del promedio de las materias de la secundaria, y la universidad busca diversidad de países.</p>\n<ul>\n<li><b>Cupos:</b> para 2027 fueron 480 cupos en 29 carreras.</li>\n<li><b>Requisitos:</b> tener 18 años, haber terminado la secundaria fuera de Brasil y declarar que entiendes portugués o español.</li>\n<li><b>Documentos:</b> documento de identidad, partida de nacimiento, título y certificado de notas de la secundaria y una declaración firmada. Los documentos en español, inglés o francés no necesitan traducción al inscribirte.</li>\n<li><b>Ayudas:</b> en la modalidad Demanda Social, quien demuestra vulnerabilidad puede recibir residencia estudiantil y comida subsidiada en el comedor universitario (R$ 1 el desayuno y R$ 2 el almuerzo o la cena, más un complemento de R$ 200).</li>\n<li><b>Calendario de 2027:</b> inscripciones del 26 de mayo al 24 de junio de 2026, resultado final en noviembre y clases desde el 1 de marzo de 2027. La próxima edición debería seguir fechas parecidas en 2027.</li>\n</ul>\n\n<h2>PEC-G: pregrado gratis en cualquier región de Brasil</h2>\n<p>El Programa de Estudiantes-Convenio de Grado, del gobierno brasileño, ofrece cupos gratuitos en universidades de todo el país a estudiantes de países socios. No da beca: un responsable debe garantizar tus gastos en Brasil (convocatorias anteriores pedían al menos 400 dólares al mes). Hay que presentar el Celpe-Bras, el examen oficial de portugués, o hacer antes un año de portugués en Brasil (PEC-PLE). La inscripción se hace en la embajada o el consulado de Brasil en tu país, que confirma si tu país participa. Para entrar en 2028, la convocatoria se espera hacia marzo de 2027.</p>\n\n<h2>PEC-PG: beca para maestría y doctorado</h2>\n<p>Paga <b>R$ 2.100 al mes en la maestría</b> (hasta 24 meses) y <b>R$ 3.100 al mes en el doctorado</b> (hasta 48 meses). En diciembre de 2026, el CNPq publica la lista de universidades y programas participantes; cada uno abre su propia selección entre marzo de 2027 y marzo de 2028. Postularse es gratis.</p>\n\n<h2>GCUB-Mob: otra beca para maestría y doctorado</h2>\n<p>El Grupo Coimbra de Universidades Brasileñas ofrece maestría (hasta 24 meses) y doctorado (hasta 48 meses) con <b>exención de tasas y beca mensual</b>, para ciudadanos de cualquier país con relaciones diplomáticas con Brasil. Pasajes, visa y seguro corren por tu cuenta. No se exige portugués para postular, pero hay que acreditar nivel intermedio antes de la defensa. La edición 2026/27 recibió postulaciones del 25 de mayo al 6 de julio de 2026.</p>\n\n<h2>Visa de estudiante</h2>\n<p>Para estudiar en Brasil necesitas la visa temporal de estudio (VITEM IV), que se pide en la embajada o el consulado de Brasil con la carta de aceptación de la universidad. Ciudadanos del Mercosur y países asociados tienen además la vía de la residencia del Acuerdo de Residencia del Mercosur; confírmalo con el consulado.</p>\n\n<h2>Preguntas frecuentes</h2>\n<p><b>¿La universidad pública en Brasil es gratis para extranjeros?</b><br>Sí. Las universidades públicas federales y estatales no cobran matrícula ni mensualidad a nadie. Los gastos de vivienda, comida y viaje corren por tu cuenta, salvo que tengas una beca.</p>\n<p><b>¿Tengo que hablar portugués para entrar a la UNILA?</b><br>No es obligatorio un certificado para postularte. Basta con declarar que entiendes portugués o español; las clases son bilingües.</p>\n<p><b>¿La UNILA cobra la inscripción?</b><br>No. En el proceso para 2027 no hubo tasa de inscripción ni de matrícula.</p>\n<p><b>¿Cuánto paga la beca PEC-PG?</b><br>En el ciclo actual, R$ 2.100 al mes en la maestría y R$ 3.100 al mes en el doctorado.</p>\n"
+},
+{
+  "slug": "etudier-au-bresil-gratuitement",
+  "lang": "fr",
+  "locale": "fr_FR",
+  "categorias": [
+    "graduacao",
+    "stricto",
+    "intercambio"
+  ],
+  "abertos": {
+    "titulo": "Ouvert maintenant aux candidats étrangers",
+    "estrangeiros": true,
+    "vazio": "Aucune opportunité n'est ouverte aux candidats étrangers pour le moment. Cette liste se met à jour toute seule quand Nuriteca vérifie un nouvel appel."
+  },
+  "titulo": "Étudier gratuitement au Brésil : PEC-G, PEC-PG et GCUB pour les étudiants étrangers",
+  "seoTitulo": "Étudier gratuitement au Brésil : bourses pour étudiants étrangers",
+  "descricao": "Comment étudier au Brésil sans frais de scolarité : le PEC-G pour la licence, les bourses PEC-PG et GCUB-Mob pour le master et le doctorat, le portugais exigé, le visa et les dates des prochains appels.",
+  "publicado": "2026-12-16",
+  "atualizado": "2026-12-16",
+  "faq": [
+    [
+      "Les universités publiques brésiliennes sont-elles gratuites pour les étrangers ?",
+      "Oui. Les universités publiques fédérales et d'État ne font payer aucun frais de scolarité. Le logement, la nourriture et le voyage restent à votre charge, sauf bourse."
+    ],
+    [
+      "Faut-il parler portugais ?",
+      "Pour la licence, oui : le PEC-G demande le Celpe-Bras ou une année de portugais au Brésil avant le cursus. Pour le master ou le doctorat, beaucoup de programmes acceptent l'anglais au départ."
+    ],
+    [
+      "Le PEC-G verse-t-il une bourse ?",
+      "Non. La place est gratuite, mais un garant doit s'engager à payer vos frais de vie au Brésil."
+    ],
+    [
+      "Combien verse la bourse PEC-PG ?",
+      "Pour le cycle actuel, 2 100 reais par mois en master et 3 100 reais par mois en doctorat."
+    ]
+  ],
+  "fontes": [
+    [
+      "Ministère des Affaires étrangères du Brésil : processus de sélection du PEC-PG",
+      "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-pg-pos-graduacao-1/processo-seletivo"
+    ],
+    [
+      "GCUB : Groupe Coimbra des universités brésiliennes",
+      "https://www.gcub.org.br/"
+    ],
+    [
+      "FAPESP : bourses postdoctorales",
+      "https://fapesp.br/en/postdoc"
+    ]
+  ],
+  "html": "\n<p>Les universités publiques du Brésil ne font payer aucun frais de scolarité, ni aux Brésiliens ni aux étrangers. Le gouvernement brésilien et un réseau d'universités ont aussi des programmes conçus pour les étudiants de pays partenaires. L'ambassade du Brésil dans votre pays vous confirme si vous pouvez candidater. Le portugais est le vrai défi, et la plupart des appels n'ouvrent qu'une fois par an. Voici ce que chaque programme offre et quand se préparer.</p>\n\n<h2>En bref</h2>\n<div style=\"overflow-x:auto\"><table>\n<tr><th>Programme</th><th>Niveau</th><th>Ce qu'il offre</th><th>Prochaine fenêtre</th></tr>\n<tr><td>PEC-G</td><td>Licence</td><td>Place gratuite, sans concours</td><td>Appel pour une entrée en 2028 attendu vers mars 2027</td></tr>\n<tr><td>PEC-PG</td><td>Master et doctorat</td><td>Bourse mensuelle</td><td>Sélection par les universités entre mars 2027 et mars 2028</td></tr>\n<tr><td>GCUB-Mob</td><td>Master et doctorat</td><td>Bourse mensuelle et exonération des frais</td><td>Édition 2026/27 : du 25 mai au 6 juillet 2026</td></tr>\n</table></div>\n\n<h2>PEC-G : une licence gratuite</h2>\n<p>Le Programme Étudiants-Convention de premier cycle (PEC-G), géré par les ministères brésiliens de l'Éducation et des Affaires étrangères, offre des places gratuites dans des universités brésiliennes. La sélection se fait sur dossier scolaire, sans concours. L'édition 2027 proposait jusqu'à 1 400 places pour des ressortissants de 75 pays.</p>\n<p><b>Ce qui n'est pas couvert :</b> pas de bourse, ni logement, ni billet d'avion. Un garant signe un engagement à couvrir vos frais de vie pendant tout le cursus (au moins 400 dollars américains par mois dans les appels précédents).</p>\n<p><b>Le portugais :</b> soit vous avez déjà le Celpe-Bras (le certificat officiel de portugais du Brésil), soit vous suivez d'abord une année de portugais au Brésil par le PEC-PLE et passez le Celpe-Bras avant de commencer la licence.</p>\n<p><b>Candidature :</b> pré-inscription gratuite en ligne auprès du ministère brésilien de l'Éducation, puis dépôt du dossier à l'ambassade ou au consulat du Brésil dans votre pays, qui confirme si votre pays participe. Pour une entrée en 2028, l'appel est attendu vers mars 2027.</p>\n\n<h2>PEC-PG : bourse de master et de doctorat</h2>\n<p>Le PEC-PG verse <b>2 100 reais par mois en master</b> (jusqu'à 24 mois) et <b>3 100 reais par mois en doctorat</b> (jusqu'à 48 mois). La candidature est gratuite.</p>\n<ol>\n<li>En décembre 2026, le CNPq (conseil brésilien de la recherche) publie la liste des universités et programmes participants.</li>\n<li>Choisissez un programme dans cette liste et lisez son propre appel.</li>\n<li>Entre mars 2027 et mars 2028, chaque université sélectionne ses étudiants et attribue les bourses.</li>\n</ol>\n\n<h2>GCUB-Mob : une autre bourse de master et de doctorat</h2>\n<p>Le Groupe Coimbra des universités brésiliennes (GCUB) propose des places en master (jusqu'à 24 mois) et en doctorat (jusqu'à 48 mois) avec <b>exonération des frais et bourse mensuelle</b>, au niveau des agences fédérales brésiliennes. Ouvert aux ressortissants de tout pays ayant des relations diplomatiques avec le Brésil. Billets, visa et assurance sont à votre charge. Le portugais n'est pas exigé pour postuler, mais il faut prouver un niveau intermédiaire avant la soutenance. L'édition 2026/27 a reçu les candidatures du 25 mai au 6 juillet 2026.</p>\n\n<h2>Candidature directe et postdoctorat</h2>\n<p>Hors de ces programmes, tout étudiant étranger peut postuler directement aux masters et doctorats des universités publiques, sans frais de scolarité ; la bourse n'est pas garantie. Pour les docteurs, la FAPESP finance à São Paulo des postdoctorats à 12 570 reais par mois, souvent ouverts à toutes les nationalités.</p>\n\n<h2>Visa étudiant</h2>\n<p>Il faut le visa temporaire d'études (VITEM IV), demandé à l'ambassade ou au consulat du Brésil avec la lettre d'admission. Le visa touristique ne permet pas d'étudier.</p>\n\n<h2>Questions fréquentes</h2>\n<p><b>Les universités publiques brésiliennes sont-elles gratuites pour les étrangers ?</b><br>Oui. Les universités publiques fédérales et d'État ne font payer aucun frais de scolarité. Le logement, la nourriture et le voyage restent à votre charge, sauf bourse.</p>\n<p><b>Faut-il parler portugais ?</b><br>Pour la licence, oui : le PEC-G demande le Celpe-Bras ou une année de portugais au Brésil avant le cursus. Pour le master ou le doctorat, beaucoup de programmes acceptent l'anglais au départ.</p>\n<p><b>Le PEC-G verse-t-il une bourse ?</b><br>Non. La place est gratuite, mais un garant doit s'engager à payer vos frais de vie au Brésil.</p>\n<p><b>Combien verse la bourse PEC-PG ?</b><br>Pour le cycle actuel, 2 100 reais par mois en master et 3 100 reais par mois en doctorat.</p>\n"
+},
+{
+  "slug": "unilab-estudantes-internacionais",
+  "lang": "pt",
+  "locale": "pt_PT",
+  "categorias": [
+    "graduacao",
+    "intercambio"
+  ],
+  "abertos": {
+    "titulo": "Abertos agora para estrangeiros",
+    "estrangeiros": true,
+    "vazio": "Nenhuma oportunidade para estrangeiros aberta neste momento. Esta lista atualiza-se sozinha quando a Nuriteca confere um novo edital."
+  },
+  "titulo": "Unilab: como estudar no Brasil sendo de Cabo Verde, Guiné-Bissau, São Tomé e Príncipe, Timor-Leste, Angola ou Moçambique",
+  "seoTitulo": "Unilab: licenciatura gratuita no Brasil para PALOP e Timor-Leste",
+  "descricao": "Guia do Processo Seletivo de Estudantes Internacionais (PSEI) da Unilab, a universidade federal brasileira criada para a lusofonia: quem pode concorrer, documentos, campi, quando abre e outros caminhos como o PEC-G e o PEC-PG.",
+  "publicado": "2026-12-16",
+  "atualizado": "2026-12-16",
+  "faq": [
+    [
+      "Quem pode concorrer ao PSEI da Unilab?",
+      "Só cidadãos de Angola, Cabo Verde, Guiné-Bissau, Moçambique, São Tomé e Príncipe e Timor-Leste."
+    ],
+    [
+      "A candidatura à Unilab é paga?",
+      "Não. A inscrição no PSEI é gratuita e feita por formulário eletrónico."
+    ],
+    [
+      "Preciso do Celpe-Bras para a Unilab?",
+      "O PSEI é pensado para estudantes de países de língua portuguesa. Confirme no edital de cada ano o que é pedido sobre a língua."
+    ],
+    [
+      "A Unilab dá bolsa?",
+      "O curso é gratuito. Os apoios de permanência (alimentação, alojamento ou auxílio) dependem de editais próprios da universidade, à parte do PSEI."
+    ]
+  ],
+  "fontes": [
+    [
+      "Unilab: Pró-Reitoria de Relações Institucionais e Internacionais (Prointer)",
+      "https://prointer.unilab.edu.br/"
+    ],
+    [
+      "Unilab: edital do PSEI 2026 (Edital Prointer 03/2025, consolidado)",
+      "https://prointer.unilab.edu.br/wp-content/uploads/2026/07/consolidado_apos_13aditivo.pdf"
+    ],
+    [
+      "Ministério das Relações Exteriores do Brasil: PEC-PG",
+      "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-pg-pos-graduacao-1/processo-seletivo"
+    ]
+  ],
+  "html": "\n<p>A Universidade da Integração Internacional da Lusofonia Afro-Brasileira (Unilab) é uma universidade federal brasileira criada para juntar estudantes do Brasil e dos países de língua portuguesa. Não cobra propinas e tem um processo de seleção só para quem vem dos PALOP e de Timor-Leste. Mais de duas mil pessoas desses países estudam lá.</p>\n<p>Este guia explica como funciona a candidatura e que outros caminhos existem para estudar no Brasil. Quem é de Angola ou de Moçambique tem também guias próprios: <a href=\"/guias/estudar-no-brasil-angolanos/\">Angola</a> e <a href=\"/guias/estudar-no-brasil-mocambicanos/\">Moçambique</a>.</p>\n\n<h2>Onde fica a Unilab</h2>\n<p>A Unilab tem campi no estado do Ceará, nas cidades de Redenção e Acarape, perto de Fortaleza, e no estado da Bahia, em São Francisco do Conde, na região de Salvador. Os cursos de graduação (licenciatura) são presenciais.</p>\n\n<h2>O PSEI: seleção de estudantes internacionais</h2>\n<div style=\"overflow-x:auto\"><table>\n<tr><th>Ponto</th><th>Como funciona</th></tr>\n<tr><td>Quem pode concorrer</td><td>Cidadãos de Angola, Cabo Verde, Guiné-Bissau, Moçambique, São Tomé e Príncipe e Timor-Leste</td></tr>\n<tr><td>Nível</td><td>Graduação (licenciatura), cursos presenciais</td></tr>\n<tr><td>Custo</td><td>Inscrição gratuita e curso sem propinas</td></tr>\n<tr><td>Como se candidata</td><td>Formulário eletrónico, com o Bilhete de Identidade e os documentos escolares digitalizados</td></tr>\n<tr><td>Quando</td><td>Nas últimas edições, o edital saiu no segundo semestre</td></tr>\n</table></div>\n<p>O resultado do PSEI vale para o semestre escolhido na inscrição e forma também uma lista de reserva. Leia sempre o edital do ano, porque podem sair aditivos que mudam datas e documentos.</p>\n<p><b>Dica:</b> digitalize desde já o Bilhete de Identidade (frente e verso), o certificado e as notas do ensino médio. A falta de anexos é dos motivos mais comuns para a inscrição ser recusada.</p>\n\n<h2>Outros caminhos para a licenciatura: o PEC-G</h2>\n<p>O Programa de Estudantes-Convênio de Graduação dá vaga gratuita noutras universidades brasileiras, pelo histórico escolar e sem vestibular. Não paga mesada: um responsável tem de garantir as despesas no Brasil. Quem fez todo o ensino médio em português costuma ficar dispensado do exame Celpe-Bras. A candidatura faz-se na Embaixada do Brasil, e o edital para entrar em 2028 deve sair por volta de março de 2027.</p>\n\n<h2>Mestrado e doutoramento com bolsa</h2>\n<p><b>PEC-PG:</b> bolsa de R$ 2.100 por mês no mestrado e R$ 3.100 no doutoramento. Em dezembro de 2026 o CNPq publica as universidades participantes, e cada uma faz a sua seleção entre março de 2027 e março de 2028.</p>\n<p><b>GCUB-Mob:</b> mestrado e doutoramento com isenção de propinas e bolsa mensal, para cidadãos de qualquer país com relações diplomáticas com o Brasil. A edição 2026/27 recebeu candidaturas de 25 de maio a 6 de julho de 2026.</p>\n<p>A própria Unilab tem mestrados com vagas para estrangeiros, como o de Estudos de Linguagens: Contextos Lusófonos Brasil-África, no campus dos Malês.</p>\n\n<h2>Visto de estudante</h2>\n<p>Para estudar no Brasil é preciso o visto temporário de estudo (VITEM IV), pedido na Embaixada do Brasil depois da carta de aceitação. O visto de turista não serve para estudar.</p>\n\n<h2>Perguntas frequentes</h2>\n<p><b>Quem pode concorrer ao PSEI da Unilab?</b><br>Só cidadãos de Angola, Cabo Verde, Guiné-Bissau, Moçambique, São Tomé e Príncipe e Timor-Leste.</p>\n<p><b>A candidatura à Unilab é paga?</b><br>Não. A inscrição no PSEI é gratuita e feita por formulário eletrónico.</p>\n<p><b>Preciso do Celpe-Bras para a Unilab?</b><br>O PSEI é pensado para estudantes de países de língua portuguesa. Confirme no edital de cada ano o que é pedido sobre a língua.</p>\n<p><b>A Unilab dá bolsa?</b><br>O curso é gratuito. Os apoios de permanência (alimentação, alojamento ou auxílio) dependem de editais próprios da universidade, à parte do PSEI.</p>\n"
+},
 ];
