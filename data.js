@@ -1018,12 +1018,12 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/seap-pe-abre-concurso-publico-com-700-vagas-para-policial-penal",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://www.cebraspe.org.br/concursos/seap_pe_26",
+    "siteOficial": "https://www.cebraspe.org.br/concursos/seap_pe_26",
+    "fonte": "https://www.cebraspe.org.br/concursos/seap_pe_26",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-06",
     "seo": {
       "titulo": "Concurso Policial Penal PE 2026 (SEAP-PE): vagas e inscrições"
@@ -3401,13 +3401,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-10",
     "parceiro": false,
-    "linkEdital": "https://blog-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/09110027/Edital-Itueta-MG-2026.pdf",
-    "linkInscricao": "",
+    "linkEdital": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/25027/?file=site/anexos/806/00%20-%20EDITAL%20N%BA%2001-2026-CONCURSO%20ITUETA-MG.pdf",
+    "linkInscricao": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=806",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "categoria": "concursos",
     "modalidade": "Presencial",
     "certificacao": "Não se aplica (concurso público)",
@@ -3428,7 +3428,7 @@ window.SNAPSHOT = [
     "abertura": "2027-01-25",
     "encerramento": "2027-02-25",
     "taxa": "R$ 60,00 a R$ 100,00",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-novembro-2026/",
+    "fonte": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/25027/?file=site/anexos/806/00%20-%20EDITAL%20N%BA%2001-2026-CONCURSO%20ITUETA-MG.pdf",
     "seo": {
       "titulo": "Concurso Itueta MG 2026: 79 vagas e datas"
     }
@@ -4374,7 +4374,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-17",
     "encerramento": "2026-12-17",
     "taxa": "R$ 110,00",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-10-novembro-2026/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso SP Águas 2026: 190 vagas de até R$ 12 mil"
     }
@@ -4592,13 +4592,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": false,
-    "verificadoEm": "2026-12-01",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-11",
     "parceiro": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.cuiaba.mt.gov.br/noticias/apos-mais-de-duas-decadas-prefeitura-de-cuiaba-autoriza-concurso-para-fiscais-da-sorp-com-198-vagas",
+    "fonteTipo": "oficial",
     "isencao": "Informação não confirmada.",
     "documentos": "Lista completa no edital.",
     "categoria": "concursos",
@@ -4619,7 +4619,7 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://folha.qconcursos.com/n/concurso-cuiaba-mt-edital-autorizado-2026",
+    "fonte": "https://www.cuiaba.mt.gov.br/noticias/apos-mais-de-duas-decadas-prefeitura-de-cuiaba-autoriza-concurso-para-fiscais-da-sorp-com-198-vagas",
     "seo": {
       "titulo": "Concurso fiscal Cuiabá: 198 vagas autorizadas",
       "descricao": "Concurso fiscal municipal de Cuiabá autorizado em 9/11/2026, com 198 vagas previstas de nível superior. Banca e datas ainda não definidas. Acompanhe aqui.",
@@ -6844,7 +6844,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-23",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-23",
     "subtipo": "Concurso público municipal",
     "instituicao": "Prefeitura de Piraquara",
@@ -6863,11 +6863,11 @@ window.SNAPSHOT = [
     "isencao": "Consulte o edital.",
     "gratuidade": "",
     "certificacao": "Não se aplica",
-    "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://concursosnobrasil.com/concursos/pr/2026/11/19/concurso-prefeitura-de-piraquara-pr-promove-50-vagas-para-professor/",
-    "fonteTipo": "secundaria",
+    "linkEdital": "https://www.institutounivida.org.br/sistemauploads/Edital_de_Abertura_126-20261.pdf",
+    "linkInscricao": "https://www.institutounivida.org.br/concurso/piraquara2026",
+    "siteOficial": "https://www.piraquara.pr.gov.br/portal/noticias/0/3/6528/prefeitura-de-piraquara-abre-concurso-publico-para-professor/",
+    "fonte": "https://www.institutounivida.org.br/sistemauploads/Edital_de_Abertura_126-20261.pdf",
+    "fonteTipo": "oficial",
     "id": "piraquara-pr-concurso-professor-126-2026",
     "titulo": "Concurso da Prefeitura de Piraquara (PR) para Professor (Edital 126/2026)",
     "categoria": "concursos",
@@ -6980,7 +6980,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-23",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-23",
     "subtipo": "Concurso público municipal",
     "instituicao": "Prefeitura de Marabá",
@@ -6999,11 +6999,11 @@ window.SNAPSHOT = [
     "isencao": "Consulte o edital.",
     "gratuidade": "",
     "certificacao": "Não se aplica",
-    "linkEdital": "",
-    "linkInscricao": "",
+    "linkEdital": "https://portalfadesp.org.br/wp-content/uploads/2026/11/Edital-No-01_2026_GMM.pdf",
+    "linkInscricao": "https://portalfadesp.org.br/?page_id=28663",
     "siteOficial": "",
-    "fonte": "https://concursosnobrasil.com/concursos/pa/2026/11/13/para-concurso-prefeitura-de-maraba-abre-127-vagas-em-edital/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://portalfadesp.org.br/wp-content/uploads/2026/11/Edital-No-01_2026_GMM.pdf",
+    "fonteTipo": "oficial",
     "id": "maraba-pa-concurso-2026",
     "titulo": "Concurso da Prefeitura de Marabá (PA)",
     "categoria": "concursos",
@@ -7048,7 +7048,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-23",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-23",
     "subtipo": "Concurso público municipal",
     "instituicao": "Câmara Municipal de Carmo da Cachoeira",
@@ -7068,10 +7068,10 @@ window.SNAPSHOT = [
     "gratuidade": "",
     "certificacao": "Não se aplica",
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://concursosnobrasil.com/concursos/mg/2026/11/17/camara-de-carmo-da-cachoeira-mg-divulga-edital-de-concurso-publico/",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://portal.glconsultoria.com.br/edital/ver/336",
+    "siteOficial": "https://www.carmodacachoeira.mg.gov.br/portal/editais/0/3/1138",
+    "fonte": "https://www.carmodacachoeira.mg.gov.br/portal/editais/0/3/1138",
+    "fonteTipo": "oficial",
     "id": "camara-carmo-da-cachoeira-mg-concurso-2026",
     "titulo": "Concurso da Câmara Municipal de Carmo da Cachoeira (MG)",
     "categoria": "concursos",
@@ -7423,7 +7423,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-19",
     "parceiro": false,
     "id": "custodia-pe-concurso-2026",
@@ -7447,10 +7447,10 @@ window.SNAPSHOT = [
     "isencao": "Pedidos de 18 a 20/11/2026 para inscritos no CadÚnico com renda de até meio salário mínimo por pessoa.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://folha.qconcursos.com/n/prefeitura-de-custodia-pe-abre-concurso-com-384-vagas-para-diferentes-niveis",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://igeduc.selecao.net.br/informacoes/192/",
+    "siteOficial": "https://custodia.pe.gov.br/edital-no-002-2026-do-concurso-publico-unificado-do-municipio-de-custodia-pe/",
+    "fonte": "https://custodia.pe.gov.br/edital-no-002-2026-do-concurso-publico-unificado-do-municipio-de-custodia-pe/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Custódia PE 2026: 384 vagas e salários até R$ 8 mil"
     }
@@ -7458,7 +7458,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-19",
     "parceiro": false,
     "id": "gcm-angra-dos-reis-concurso-2026",
@@ -7482,10 +7482,10 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://concurso.idib.org.br/editais/375",
     "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-18-novembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://concurso.idib.org.br/editais/375",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso GCM Angra dos Reis 2026: 200 vagas, nível médio"
     }
@@ -9738,7 +9738,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-26",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-26",
     "parceiro": false,
     "id": "estagio-fsb-start-2027",
@@ -9762,9 +9762,9 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica",
     "certificacao": "Não se aplica",
     "linkEdital": "",
-    "linkInscricao": "https://www.ciadeestagios.com.br/vagas/fsbholding/",
-    "siteOficial": "https://www.ciadeestagios.com.br/vagas/fsbholding/",
-    "fonte": "https://www.ciadeestagios.com.br/vagas/fsbholding/",
+    "linkInscricao": "https://start.fsbholding.com.br/",
+    "siteOficial": "",
+    "fonte": "https://start.fsbholding.com.br/",
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio FSB 2027: bolsa de R$ 2 mil em DF, RJ e SP"
@@ -10546,7 +10546,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-27",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-27",
     "parceiro": false,
     "id": "estagio-corteva-2027",
@@ -10570,9 +10570,9 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica",
     "certificacao": "Não se aplica",
     "linkEdital": "",
-    "linkInscricao": "https://carreira.ciadeestagios.com.br/?lang=pt&redirect=%2Fempresas%2F7030%2F",
-    "siteOficial": "https://www.ciadeestagios.com.br/vagas/corteva/",
-    "fonte": "https://www.ciadeestagios.com.br/vagas/corteva/",
+    "linkInscricao": "https://apply.corteva.com/careers",
+    "siteOficial": "",
+    "fonte": "https://apply.corteva.com/careers",
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio Corteva 2027: bolsa de R$ 2.200, inscrições até 23/12"
@@ -10721,13 +10721,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada. Consulte o edital.",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/27080543/edital-crf-mg-2026-1.pdf",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkEdital": "",
+    "linkInscricao": "https://www.institutoibest.org.br/concurso/63-conselho-regional-de-farmacia-do-estado-de-minas-gerais",
+    "siteOficial": "https://portal.crfmg.org.br/concurso",
+    "fonteTipo": "oficial",
     "id": "crf-mg-concurso-2026",
     "titulo": "Concurso CRF-MG 2026 (Conselho Regional de Farmácia de Minas Gerais)",
     "categoria": "concursos",
@@ -10747,7 +10747,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-crf-mg/",
+    "fonte": "https://portal.crfmg.org.br/concurso",
     "seo": {
       "titulo": "Concurso CRF-MG 2026: vagas, salários de até R$ 8,9 mil",
       "descricao": "Concurso do Conselho Regional de Farmácia de MG: 210 vagas entre imediatas e reserva, salários até R$ 8.889 e inscrições até 21/12/2026."
@@ -10756,13 +10756,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada. Consulte o edital.",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/27105408/Edital-Pareci-Novo-RS-2026.pdf",
-    "linkInscricao": "",
+    "linkEdital": "",
+    "linkInscricao": "https://objetivas.selecao.net.br/informacoes/2634/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "pareci-novo-rs-concurso-2026",
     "titulo": "Concurso Prefeitura de Pareci Novo (RS) 2026",
     "categoria": "concursos",
@@ -10782,7 +10782,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-27-novembro-2026/",
+    "fonte": "https://objetivas.selecao.net.br/informacoes/2634/",
     "seo": {
       "titulo": "Concurso Pareci Novo RS 2026: 45 vagas e inscrições",
       "descricao": "Concurso da Prefeitura de Pareci Novo (RS) pelo Instituto Objetiva: 45 vagas, salários de até R$ 12.066,62 e inscrições de 2 a 22/12/2026."
@@ -10791,13 +10791,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada. Consulte o edital.",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/27111308/Edital-Fundhas-SP-2026.pdf",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkEdital": "https://fundhas.org.br/newsite/wp-content/uploads/2026/11/Edital-Fundhas-CP_072026-9.0.pdf",
+    "linkInscricao": "https://avancasp.selecao.net.br/informacoes/294/",
+    "siteOficial": "https://fundhas.org.br/concursoeprocesso/concurso-publico-cargos-diversos-edital-07-2026/",
+    "fonteTipo": "oficial",
     "id": "fundhas-sjc-concurso-2026",
     "titulo": "Concurso Fundhas 2026 (São José dos Campos, SP)",
     "categoria": "concursos",
@@ -10817,7 +10817,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-27-novembro-2026/",
+    "fonte": "https://fundhas.org.br/newsite/wp-content/uploads/2026/11/Edital-Fundhas-CP_072026-9.0.pdf",
     "seo": {
       "titulo": "Concurso Fundhas 2026: vagas em São José dos Campos",
       "descricao": "Concurso da Fundhas (São José dos Campos, SP): 20 vagas nas áreas administrativa e de educação, salários até R$ 5.007,08, inscrições até 28/12."
@@ -10826,13 +10826,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada. Consulte o edital.",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/27105722/Edital-IPREC-Cachoeirinha-RS-2026.pdf",
-    "linkInscricao": "",
+    "linkEdital": "",
+    "linkInscricao": "https://portal.institutolegalle.org.br/edital/ver/92",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "iprec-cachoeirinha-rs-concurso-2026",
     "titulo": "Concurso IPREC Cachoeirinha (RS) 2026",
     "categoria": "concursos",
@@ -10852,7 +10852,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-27-novembro-2026/",
+    "fonte": "https://portal.institutolegalle.org.br/edital/ver/92",
     "seo": {
       "titulo": "Concurso IPREC Cachoeirinha RS 2026: nível médio",
       "descricao": "Concurso do IPREC de Cachoeirinha (RS) pela Legalle: cadastro reserva para nível médio, salário de R$ 3.348,51 e inscrições até 25/12/2026."
@@ -10861,13 +10861,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada. Consulte o edital.",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/27111028/Edital-01-PS-Santo-Amaro-da-Imperatriz-SC-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.santoamaro.sc.gov.br/concurso/edital-de-chamamento-n01-2026/1642",
+    "fonteTipo": "oficial",
     "id": "santo-amaro-da-imperatriz-sc-pss-01-2026",
     "titulo": "Processo seletivo Prefeitura de Santo Amaro da Imperatriz (SC), Edital 01/2026",
     "categoria": "concursos",
@@ -10887,7 +10887,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (processo seletivo)",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-27-novembro-2026/",
+    "fonte": "https://www.santoamaro.sc.gov.br/concurso/edital-de-chamamento-n01-2026/1642",
     "seo": {
       "titulo": "Processo seletivo Santo Amaro da Imperatriz SC 2026",
       "descricao": "Seleção temporária da Prefeitura de Santo Amaro da Imperatriz (SC) pela Fucap: funções de todos os níveis, até R$ 10.885,60, inscrições até 23/12."
@@ -10896,13 +10896,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada. Consulte o edital.",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/27110352/Edital-Rio-Branco-MT-2026.pdf",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkEdital": "",
+    "linkInscricao": "https://www.inscricoesceibtec.com.br/concurso.php?id=1",
+    "siteOficial": "https://riobranco.mt.gov.br/transparencia/concursos-publicos/4231-edital-de-concurso-publico-n-001-2026",
+    "fonteTipo": "oficial",
     "id": "rio-branco-mt-concurso-2026",
     "titulo": "Concurso Prefeitura e Câmara de Rio Branco (MT) 2026",
     "categoria": "concursos",
@@ -10922,7 +10922,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-27-novembro-2026/",
+    "fonte": "https://riobranco.mt.gov.br/transparencia/concursos-publicos/4231-edital-de-concurso-publico-n-001-2026",
     "seo": {
       "titulo": "Concurso Rio Branco MT 2026: 58 vagas na prefeitura",
       "descricao": "Concurso da Prefeitura e Câmara de Rio Branco (MT) pelo CEIBTEC: 58 vagas de todos os níveis, salários até R$ 6.206,13, inscrições de 4/12 a 7/1."
@@ -10992,7 +10992,7 @@ window.SNAPSHOT = [
     "gratuidade": "Bolsa integral",
     "isencao": "Não se aplica",
     "certificacao": "Informação não confirmada.",
-    "fonte": "https://www.beloud.com/news/149664420",
+    "fonte": "https://afs.org/global-stem/academies",
     "seo": {
       "titulo": "AFS Global STEM Academies 2027: bolsas integrais",
       "descricao": "AFS e bp oferecem 10 bolsas integrais para brasileiros de 15 a 17 anos em programa de STEM e sustentabilidade. Inscrições até 17/01/2027."
@@ -11001,13 +11001,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
-    "linkEdital": "",
+    "linkEdital": "https://www.ce.gov.br/seduc/wp-content/uploads/sites/63/2026/12/Chamada-Fulbright-DAI-2027-2028.pdf",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://fulbright.org.br/",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11027,7 +11027,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-05",
     "gratuidade": "Bolsa integral",
     "certificacao": "Informação não confirmada.",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/dai-bolsa-para-professores-de-ingles-nos-estados-unidos-recebe-inscricoes/",
+    "fonte": "https://www.ce.gov.br/seduc/wp-content/uploads/sites/63/2026/12/Chamada-Fulbright-DAI-2027-2028.pdf",
     "seo": {
       "titulo": "Fulbright DAI 2027: professor de inglês nos EUA",
       "descricao": "Professores de inglês da rede pública podem passar cerca de cinco meses nos EUA com tudo pago. Prazo até 05/01/2027; alguns estados fecham antes."
@@ -11036,13 +11036,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.american.edu/admissions/international/au-egls.cfm",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11062,7 +11062,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-15",
     "gratuidade": "Anuidade, moradia e alimentação cobertas",
     "certificacao": "Diploma de graduação (bacharelado)",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/faculdade-nos-eua-de-graca/",
+    "fonte": "https://www.american.edu/admissions/international/au-egls.cfm",
     "seo": {
       "titulo": "Faculdade nos EUA de graça: bolsa American University",
       "descricao": "Bolsa cobre anuidade, moradia e alimentação na graduação da American University, em Washington. Sem SAT. Inscrições até 15/01/2027."
@@ -11071,13 +11071,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://humber.ca/international/humber-brazil",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11097,7 +11097,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-31",
     "gratuidade": "Bolsa parcial",
     "certificacao": "Diploma do curso no Canadá",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/humber-college-oferece-bolsa-para-fazer-faculdade-no-canada/",
+    "fonte": "https://humber.ca/international/humber-brazil",
     "seo": {
       "titulo": "Bolsas para faculdade no Canadá: Humber Polytechnic",
       "descricao": "Bolsas parciais de CAD 1.500 a CAD 10.000 para brasileiros que entram na graduação do Humber, em Toronto. Prazo até 31/01/2027."
@@ -11106,13 +11106,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://internationaloffice.usask.ca/awards.php",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11132,7 +11132,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-02-15",
     "gratuidade": "Bolsa parcial",
     "certificacao": "Diploma de graduação",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/universidade-de-saskatchewan-faculdade-canada/",
+    "fonte": "https://internationaloffice.usask.ca/awards.php",
     "seo": {
       "titulo": "Bolsa de CAD 10 mil para graduação no Canadá (USask)",
       "descricao": "University of Saskatchewan oferece CAD 10.000 a alunos internacionais em mais de 60 cursos de graduação. Prazo até 15/02/2027."
@@ -11141,13 +11141,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://whtrust.org/",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11167,7 +11167,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-09",
     "gratuidade": "Bolsa integral",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/bolsas-de-mestrado-em-oxford/",
+    "fonte": "https://whtrust.org/",
     "seo": {
       "titulo": "Mestrado em Oxford com bolsa integral (Weidenfeld)",
       "descricao": "Bolsa Weidenfeld-Hoffmann cobre a anuidade e paga cerca de £ 21.805 de manutenção no mestrado em Oxford. Prazo até 09/01/2027."
@@ -11176,13 +11176,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.ru.nl/en/education/studying-at-radboud-university/finances",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11202,7 +11202,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-31",
     "gratuidade": "Bolsa parcial (anuidade reduzida, visto e seguro)",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/pos-graduacao-na-holanda-radboud/",
+    "fonte": "https://www.ru.nl/en/education/studying-at-radboud-university/finances",
     "seo": {
       "titulo": "Bolsa Radboud 2027: mestrado na Holanda",
       "descricao": "Até 26 bolsas reduzem a anuidade do mestrado na Radboud University para € 2.711 e cobrem visto e seguro. Prazo até 31/01/2027."
@@ -11211,13 +11211,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
-    "linkEdital": "",
+    "linkEdital": "https://assets-eu-01.kc-usercontent.com/ff31ad68-341e-015e-fb52-24df7a00ecea/a502ba5a-29ff-4236-981f-2adc7b9c26e1/Terms%20and%20Conditions%20VUFP%2027-28.pdf",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11237,7 +11237,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-02-01",
     "gratuidade": "Isenção total da anuidade",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/bolsas-integrais-de-mestrado-amsterdam/",
+    "fonte": "https://assets-eu-01.kc-usercontent.com/ff31ad68-341e-015e-fb52-24df7a00ecea/a502ba5a-29ff-4236-981f-2adc7b9c26e1/Terms%20and%20Conditions%20VUFP%2027-28.pdf",
     "seo": {
       "titulo": "Mestrado em Amsterdã sem anuidade: VU Fellowship",
       "descricao": "VU Amsterdam isenta 100% da anuidade de mestrados em inglês por mérito, com chance de bolsa extra para custo de vida. Prazo 01/02/2027."
@@ -11246,13 +11246,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.utwente.nl/en/education/master/application-admission/application/",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11272,7 +11272,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-04-01",
     "gratuidade": "Bolsa parcial",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/bolsa-mestrado-holanda-universidade-twente/",
+    "fonte": "https://www.utwente.nl/en/education/master/application-admission/application/",
     "seo": {
       "titulo": "Bolsas de mestrado na Holanda: University of Twente",
       "descricao": "University of Twente oferece de € 3 mil a € 22 mil a alunos de fora da UE em cerca de 30 mestrados. Prazo até 01/04/2027."
@@ -11316,13 +11316,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://master-international-law-erasmusmundus.eu/",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11342,7 +11342,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-04",
     "gratuidade": "Bolsa integral Erasmus Mundus",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/ilgspd-mestrado-em-direito-internacional/",
+    "fonte": "https://master-international-law-erasmusmundus.eu/",
     "seo": {
       "titulo": "Mestrado em Direito Internacional na Europa com bolsa",
       "descricao": "Erasmus Mundus ILGSPD paga anuidade, seguro e ajuda mensal no mestrado em Direito Internacional entre Alemanha e outros países. Prazo 04/01."
@@ -11351,13 +11351,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://masterlive-vaccinology.eu/apply-now/",
+    "siteOficial": "https://masterlive-vaccinology.eu/apply-now/",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11377,7 +11377,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-21",
     "gratuidade": "Bolsa integral Erasmus Mundus",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/live-mestrado-em-vacinologia/",
+    "fonte": "https://masterlive-vaccinology.eu/apply-now/",
     "seo": {
       "titulo": "Mestrado em Vacinologia na Europa com bolsa (Erasmus)",
       "descricao": "Erasmus Mundus LIVE paga € 1.400 por mês, anuidade, seguro e viagem no mestrado em Vacinologia na Espanha, França e Bélgica. Prazo 21/01."
@@ -11386,13 +11386,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.space-med.eu/",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11412,7 +11412,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-21",
     "gratuidade": "Bolsa integral Erasmus Mundus",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/spacemed-medicina-em-ambientes-extremos/",
+    "fonte": "https://www.space-med.eu/",
     "seo": {
       "titulo": "Mestrado em medicina espacial na Europa com bolsa",
       "descricao": "Erasmus Mundus SPACEMED paga € 1.400 por mês, anuidade e seguro no mestrado em medicina em ambientes extremos. Inscrições até 21/01/2027."
@@ -11421,13 +11421,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
-    "linkEdital": "",
+    "linkEdital": "https://si.se/app/uploads/2026/11/tillganglighetsanpassad-eligible-master-programmes-sgp-2027_2028-3.pdf",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://si.se/",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11447,7 +11447,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-02-24",
     "gratuidade": "Bolsa integral",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/sisgp-bolsa-para-fazer-mestrado-na-suecia-do-swedish-institute/",
+    "fonte": "https://si.se/app/uploads/2026/11/tillganglighetsanpassad-eligible-master-programmes-sgp-2027_2028-3.pdf",
     "seo": {
       "titulo": "Bolsa SISGP 2027: mestrado na Suécia com tudo pago",
       "descricao": "Swedish Institute paga anuidade, SEK 12 mil por mês e viagem no mestrado na Suécia. Inscrição no curso até 15/01; na bolsa, até 24/02/2027."
@@ -11456,13 +11456,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://ccd-stede.eu/",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11482,7 +11482,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-02-15",
     "gratuidade": "Bolsa Erasmus Mundus",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/mestrado-desenvolvimento-sustentavel-europa/",
+    "fonte": "https://ccd-stede.eu/",
     "seo": {
       "titulo": "Mestrado em clima e desenvolvimento com bolsa Erasmus",
       "descricao": "Erasmus Mundus SteDe paga anuidade, seguro e € 600 por mês em mestrado entre Itália, Portugal e outros países. Português conta. Prazo 15/02."
@@ -11596,13 +11596,13 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-11-30",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada.",
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.lse.ac.uk/study-at-lse/graduate/fees-and-funding/phd-studentships",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Não se aplica.",
@@ -11622,7 +11622,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-13",
     "gratuidade": "Bolsa integral",
     "certificacao": "Diploma de doutorado (PhD)",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/doutorado-london-school-of-economics/",
+    "fonte": "https://www.lse.ac.uk/study-at-lse/graduate/fees-and-funding/phd-studentships",
     "seo": {
       "titulo": "Doutorado na LSE com bolsa de £ 22 mil por ano",
       "descricao": "London School of Economics oferece bolsas que cobrem anuidade e pagam £ 22 mil por ano no doutorado. Prazo final 13/01/2027, conforme o curso."
@@ -12756,12 +12756,12 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-2-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://concursos.furb.br/concurso/591-prefeitura-municipal-de-porto-belo-processo-seletivo-edital",
+    "siteOficial": "https://portobelo.sc.gov.br/concursos-publicos/",
+    "fonte": "https://portobelo.sc.gov.br/concursos-publicos/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-03",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -12792,11 +12792,11 @@ window.SNAPSHOT = [
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-2-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://passosmaia.sc.gov.br/concurso/processo-seletivo-01-2026/",
+    "fonte": "https://passosmaia.sc.gov.br/concurso/processo-seletivo-01-2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-03",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -12826,12 +12826,12 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-1-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://concursos.furb.br/concurso/589-prefeitura-municipal-de-major-gercino-concurso-publico",
+    "siteOficial": "https://majorgercino.sc.gov.br/concurso/concurso-publicoedital-n-o-001-2026/",
+    "fonte": "https://majorgercino.sc.gov.br/concurso/concurso-publicoedital-n-o-001-2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-03",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -12861,12 +12861,12 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-2-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://institutoindec.org.br/concursos/publicacoes/PREFEITURA+DO+MUNIC%C3%8DPIO+DE+JABOTICABAL/188",
+    "siteOficial": "https://www.jaboticabal.sp.gov.br/portal/editais/0/3/168",
+    "fonte": "https://www.jaboticabal.sp.gov.br/portal/editais/0/3/168",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-03",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13001,12 +13001,12 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-2-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://portal.editais.legalleconcursos.com.br/edital/ver/2580",
+    "siteOficial": "https://www.tapes.rs.gov.br/portal/editais/0/3/23974/",
+    "fonte": "https://www.tapes.rs.gov.br/portal/editais/0/3/23974/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-03",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13071,12 +13071,12 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://www.gamaconsult.com.br/informacoes/44/",
     "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-2-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.gamaconsult.com.br/informacoes/44/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-03",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13141,12 +13141,12 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-2-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://www.igecs.org.br/concursos/publicacoes/NDI=/OTY=",
+    "siteOficial": "https://www.montemor.sp.gov.br/portal/servicos/1111/concurso-publico-cppmmm-0012026/",
+    "fonte": "https://www.montemor.sp.gov.br/portal/servicos/1111/concurso-publico-cppmmm-0012026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-03",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13176,12 +13176,12 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://igeduc.org.br/informacoes/190/",
     "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-1-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://igeduc.org.br/informacoes/190/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-03",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13211,12 +13211,12 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-1-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://portal.institutoibepp.com.br/edital/ver/70",
+    "siteOficial": "https://www.veracruz.sp.gov.br/portal/editais/3",
+    "fonte": "https://www.veracruz.sp.gov.br/portal/editais/3",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-03",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13246,12 +13246,12 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://www.fundacaofafipa.org.br/concurso/4237-concurso-publico-da-camara-municipal-de-paranagua-pr",
     "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-1-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.fundacaofafipa.org.br/concurso/4237-concurso-publico-da-camara-municipal-de-paranagua-pr",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-03",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13703,7 +13703,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://apply.un-ihe.org/application-process/master-of-science-erasmus",
     "siteOficial": "https://www.groundwatermaster.eu",
-    "fonte": "https://msingermany.com/scholarships/erasmus-mundus-groundwatch",
+    "fonte": "https://www.groundwatermaster.eu",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-04",
@@ -14000,10 +14000,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.divinolandia.sp.gov.br/concurso",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14023,7 +14023,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-04",
     "encerramento": "2027-01-04",
     "taxa": "R$ 25 (fundamental), R$ 30 (médio/técnico) ou R$ 35 (superior)",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-4-dezembro-2026/",
+    "fonte": "https://www.divinolandia.sp.gov.br/concurso",
     "seo": {
       "titulo": "Seletivo Divinolândia SP 2026: 46 funções e cadastro reserva"
     }
@@ -14035,10 +14035,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.saopedro.sp.gov.br/portal/editais/3",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14058,7 +14058,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2026-12-27",
     "taxa": "R$ 40",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-4-dezembro-2026/",
+    "fonte": "https://www.saopedro.sp.gov.br/portal/editais/3",
     "seo": {
       "titulo": "Seletivo professores São Pedro SP 2026: 31 vagas"
     }
@@ -14093,7 +14093,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-04T13:00",
     "encerramento": "2026-12-21T13:00",
     "taxa": "Informação não confirmada. Consulte o edital.",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-4-dezembro-2026/",
+    "fonte": "",
     "seo": {
       "titulo": "Seletivo professores Luiz Antônio SP 2026: PEB I e II"
     }
@@ -14104,11 +14104,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://educapb.selecao.net.br/informacoes/9/",
+    "siteOficial": "https://santaluzia.pb.gov.br/acesso-a-informacao/concurso_publico/p16_sectionid/173",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14128,7 +14128,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-08",
     "encerramento": "2027-01-10",
     "taxa": "De R$ 70 a R$ 110, conforme o nível",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://santaluzia.pb.gov.br/acesso-a-informacao/concurso_publico/p16_sectionid/173",
     "seo": {
       "titulo": "Concurso Santa Luzia PB 2026: 168 vagas"
     }
@@ -14163,7 +14163,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-03",
     "encerramento": "2027-01-08",
     "taxa": "De R$ 65 a R$ 125, conforme o nível",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Duartina SP 2026: 55 vagas e salários até R$ 12,8 mil"
     }
@@ -14174,11 +14174,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://institutoavancasp.org.br/concursos/299",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14198,7 +14198,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-02",
     "encerramento": "2027-01-04",
     "taxa": "De R$ 50 a R$ 90, conforme o nível",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://institutoavancasp.org.br/concursos/299",
     "seo": {
       "titulo": "Concurso e seletivo Taiúva SP 2026: 30 vagas"
     }
@@ -14209,11 +14209,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://avancasp.org.br/informacoes/296/",
+    "siteOficial": "https://www.osasco.sp.leg.br/concursos-publicos-e-processos-seletivos",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14233,7 +14233,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-02",
     "encerramento": "2027-01-04",
     "taxa": "De R$ 67 a R$ 95, conforme o nível",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://www.osasco.sp.leg.br/concursos-publicos-e-processos-seletivos",
     "seo": {
       "titulo": "Concurso Câmara de Osasco SP 2026: até R$ 14 mil"
     }
@@ -14279,11 +14279,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://access.selecao.net.br/informacoes/194/",
+    "siteOficial": "https://www.santateresa.es.gov.br/noticias-individual/2250/prefeitura-de-santa-teresa-divulga-edital-de-concurso-publico-com-356-vagas",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14303,7 +14303,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-09T14:00",
     "encerramento": "2027-01-14T23:59",
     "taxa": "R$ 42, R$ 46 ou R$ 57, conforme o cargo",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://www.santateresa.es.gov.br/noticias-individual/2250/prefeitura-de-santa-teresa-divulga-edital-de-concurso-publico-com-356-vagas",
     "seo": {
       "titulo": "Concurso Santa Teresa ES 2026: 356 vagas e ticket de R$ 800"
     }
@@ -14315,10 +14315,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.passaquatro.mg.gov.br/portal/editais/3",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14338,7 +14338,7 @@ window.SNAPSHOT = [
     "abertura": "2027-02-04",
     "encerramento": "2027-03-08",
     "taxa": "R$ 74,60, R$ 94,60 ou R$ 114,60, conforme o cargo",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://www.passaquatro.mg.gov.br/portal/editais/3",
     "seo": {
       "titulo": "Concurso Passa-Quatro MG 2026: 101 vagas (inscrições em fevereiro)"
     }
@@ -14350,10 +14350,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://belmonte.sc.gov.br/concurso/concurso-publico-no-004-2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14373,7 +14373,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-02",
     "encerramento": "2027-01-04",
     "taxa": "De R$ 80 a R$ 150, conforme o edital e o nível",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://belmonte.sc.gov.br/concurso/concurso-publico-no-004-2026/",
     "seo": {
       "titulo": "Concurso Belmonte SC 2026: efetivos e seletivo da Saúde"
     }
@@ -14385,10 +14385,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://schroeder.sc.gov.br/concurso/edital-n-01-2026-esf-semsa-pms/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14408,7 +14408,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-18",
     "encerramento": "2026-12-27",
     "taxa": "Gratuita",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://schroeder.sc.gov.br/concurso/edital-n-01-2026-esf-semsa-pms/",
     "seo": {
       "titulo": "Seletivo Saúde Schroeder SC 2026: médico até R$ 22,8 mil"
     }
@@ -14524,11 +14524,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://portal.versatilsolucoesadm.com.br/edital/ver/52",
+    "siteOficial": "https://saofranciscodegoias.go.gov.br/aviso/concurso-publico-no-001-2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14548,7 +14548,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2027-01-07",
     "taxa": "Informação não confirmada. Consulte o edital.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-20-orgaos-comecam-a-inscrever-de-7-a-11-de-dezembro-95144",
+    "fonte": "https://saofranciscodegoias.go.gov.br/aviso/concurso-publico-no-001-2026/",
     "seo": {
       "titulo": "Concurso São Francisco de Goiás 2026: 86 vagas"
     }
@@ -14653,7 +14653,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-08",
     "encerramento": "2026-12-17",
     "taxa": "Gratuita",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-20-orgaos-comecam-a-inscrever-de-7-a-11-de-dezembro-95144",
+    "fonte": "",
     "seo": {
       "titulo": "Seletivo Educação Rosário do Catete SE 2026: 67 vagas"
     }
@@ -14664,11 +14664,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://www.cotec.fadenor.com.br/informacoes/37/",
+    "siteOficial": "https://www.luislandia.mg.gov.br/publicacoes/edital-01-2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14688,7 +14688,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-10",
     "encerramento": "2027-01-06",
     "taxa": "Informação não confirmada. Consulte o edital.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-20-orgaos-comecam-a-inscrever-de-7-a-11-de-dezembro-95144",
+    "fonte": "https://www.luislandia.mg.gov.br/publicacoes/edital-01-2026/",
     "seo": {
       "titulo": "Concurso Luislândia MG 2026: 88 vagas"
     }
@@ -14699,11 +14699,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://portal.fenix.selecao.site/edital/ver/135",
+    "siteOficial": "https://uniaopaulista.sp.gov.br/portal/editais/1",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14723,7 +14723,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-05",
     "encerramento": "2026-12-28",
     "taxa": "R$ 60, R$ 80 ou R$ 100, conforme o cargo",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-4-dezembro-2026/",
+    "fonte": "https://uniaopaulista.sp.gov.br/portal/editais/1",
     "seo": {
       "titulo": "Concurso União Paulista SP 2026: 14 vagas"
     }
@@ -14735,10 +14735,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.balnearioaguasdelindoia.com.br/edital/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14758,7 +14758,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-04",
     "encerramento": "2027-01-07",
     "taxa": "R$ 48",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-4-dezembro-2026/",
+    "fonte": "https://www.balnearioaguasdelindoia.com.br/edital/",
     "seo": {
       "titulo": "Concurso Balneário de Águas de Lindóia SP 2026: 9 vagas"
     }
@@ -14769,11 +14769,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://app.inepam.org.br/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14793,7 +14793,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-17",
     "encerramento": "2027-01-06",
     "taxa": "R$ 85",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://app.inepam.org.br/",
     "seo": {
       "titulo": "Concurso GCM Charqueada SP 2026: guarda municipal"
     }
@@ -14803,12 +14803,12 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "",
-    "linkInscricao": "",
+    "linkEdital": "https://cdnsite.institutoconsulplan.org.br/concursos/1351/ab88de5d31c143b7ab6ab5e62f90ca25.pdf",
+    "linkInscricao": "https://www.institutoconsulplan.org.br/cmsf2026",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14828,7 +14828,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-09",
     "encerramento": "2027-01-14",
     "taxa": "R$ 76 ou R$ 96, conforme o nível",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://cdnsite.institutoconsulplan.org.br/concursos/1351/ab88de5d31c143b7ab6ab5e62f90ca25.pdf",
     "seo": {
       "titulo": "Concurso Câmara de Simões Filho BA 2026"
     }
@@ -14839,11 +14839,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://www.institutoconsulplan.org.br/cmcaratinga2026",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-07",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14863,7 +14863,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07T16:00",
     "encerramento": "2027-01-05T16:00",
     "taxa": "R$ 150",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-20-orgaos-comecam-a-inscrever-de-7-a-11-de-dezembro-95144",
+    "fonte": "https://www.institutoconsulplan.org.br/cmcaratinga2026",
     "seo": {
       "titulo": "Concurso Câmara de Caratinga MG 2026: contador"
     }
@@ -15429,7 +15429,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "https://www.ciadeestagios.com.br/programas/scania-servicos-financeiros-brasil",
+    "linkInscricao": "",
     "siteOficial": "",
     "fonteTipo": "secundaria",
     "verificado": true,
@@ -15453,7 +15453,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Bolsa-auxílio e benefícios",
     "certificacao": "Não se aplica",
-    "fonte": "https://www.guairanews.com/2026/12/04/vagas-estagio-aprendiz-trainee-2027-scania-corteva-vylor/",
+    "fonte": "",
     "seo": {
       "titulo": "Estágio Scania Serviços Financeiros 2027: até 22/12"
     }
@@ -17072,7 +17072,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-09",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-09",
     "parceiro": false,
     "id": "campo-limpo-de-goias-concurso-01-2026",
@@ -17095,11 +17095,11 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Pedido de 21 a 27/12/2026, para inscritos no CadÚnico.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkEdital": "",
-    "linkInscricao": "",
+    "linkEdital": "https://campolimpodegoias.go.gov.br/wp-content/uploads/2026/11/EDITAL-CONCURSO-PUBLICO.pdf",
+    "linkInscricao": "https://itame.selecao.net.br/informacoes/39/",
     "siteOficial": "",
-    "fonte": "https://www.aprovaconcursos.com.br/noticias/?p=168772",
-    "fonteTipo": "secundaria",
+    "fonte": "https://campolimpodegoias.go.gov.br/wp-content/uploads/2026/11/EDITAL-CONCURSO-PUBLICO.pdf",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Campo Limpo de Goiás 2027: 105 vagas até R$ 4 mil"
     }
@@ -17427,7 +17427,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17437,9 +17437,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://www.ifsudestemg.edu.br/editais/reitoria/concurso-servidor-efetivo/edital-no-10-2026-tecnico-administrativo-em-educacao",
+    "siteOficial": "https://www.ifsudestemg.edu.br/noticias/reitoria/2026/12/if-sudeste-mg-lanca-concurso-publico-para-28-vagas-para-tecnicos-administrativos-em-educacao",
+    "fonteTipo": "oficial",
     "id": "if-sudeste-mg-concurso-tae-2026",
     "titulo": "Concurso do IF Sudeste MG para técnico-administrativo (28 vagas)",
     "subtipo": "Concurso público federal",
@@ -17453,8 +17453,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-21",
     "encerramento": "2027-02-04",
     "taxa": "R$ 130 (nível D) ou R$ 180 (nível E)",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09024134/concurso-ifsudeste-mg-edital-publicado-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://www.ifsudestemg.edu.br/noticias/reitoria/2026/12/if-sudeste-mg-lanca-concurso-publico-para-28-vagas-para-tecnicos-administrativos-em-educacao",
     "seo": {
       "titulo": "Concurso IF Sudeste MG 2026: 28 vagas de técnico-administrativo"
     }
@@ -17462,7 +17462,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17473,8 +17473,8 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://transparencia.guarantadonorte.mt.gov.br/Legislacao/Editais/",
+    "fonteTipo": "oficial",
     "id": "guaranta-do-norte-mt-seletivo-educacao-2026",
     "titulo": "Processo seletivo da Educação de Guarantã do Norte (MT), sem taxa",
     "subtipo": "Processo seletivo municipal",
@@ -17488,8 +17488,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-21",
     "encerramento": "2026-12-29",
     "taxa": "Gratuita",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09104610/Edital-PS-SME-Guaranta-do-Norte-MT-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://transparencia.guarantadonorte.mt.gov.br/Legislacao/Editais/",
     "seo": {
       "titulo": "Seletivo Educação Guarantã do Norte MT 2026: sem taxa"
     }
@@ -17497,7 +17497,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17508,8 +17508,8 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.juruaia.mg.gov.br/noticias/ver/2485/processo-seletivo-n-001-2026",
+    "fonteTipo": "oficial",
     "id": "juruaia-mg-seletivo-apoio-escolar-2026",
     "titulo": "Processo seletivo de Juruaia (MG) para profissional de apoio escolar",
     "subtipo": "Processo seletivo municipal",
@@ -17523,8 +17523,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-14",
     "encerramento": "2026-12-29",
     "taxa": "R$ 60",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09104813/Edital-PS-SME-Juruaia-MG-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://www.juruaia.mg.gov.br/noticias/ver/2485/processo-seletivo-n-001-2026",
     "seo": {
       "titulo": "Seletivo Juruaia MG 2026: profissional de apoio escolar"
     }
@@ -17532,7 +17532,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17543,8 +17543,8 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://bocaina.sc.gov.br/concurso/processo-seletivo-simplificado-006-2026/",
+    "fonteTipo": "oficial",
     "id": "bocaina-do-sul-sc-seletivo-2026",
     "titulo": "Processo seletivo da Prefeitura de Bocaina do Sul (SC) 2026",
     "subtipo": "Processo seletivo municipal",
@@ -17558,8 +17558,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-08",
     "encerramento": "2026-12-27",
     "taxa": "R$ 60, R$ 80 ou R$ 100",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09111558/Edital-Bocaina-do-Sul-SC-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://bocaina.sc.gov.br/concurso/processo-seletivo-simplificado-006-2026/",
     "seo": {
       "titulo": "Processo seletivo Bocaina do Sul SC 2026"
     }
@@ -17567,7 +17567,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17577,9 +17577,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://concursos.unioeste.br/concursos/publicacoes/PREFEITURA+MUNICIPAL+DE+SAUDADES/180",
+    "siteOficial": "https://saudades.atende.net/cidadao/pagina/concurso-publico-edital-n-282026",
+    "fonteTipo": "oficial",
     "id": "saudades-sc-concurso-2026",
     "titulo": "Concurso da Prefeitura de Saudades (SC) 2026",
     "subtipo": "Concurso público municipal",
@@ -17593,8 +17593,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-15",
     "encerramento": "2027-01-12",
     "taxa": "R$ 80 a R$ 150",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09110456/Edital-Saudades-SC-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://saudades.atende.net/cidadao/pagina/concurso-publico-edital-n-282026",
     "seo": {
       "titulo": "Concurso Prefeitura de Saudades SC 2026"
     }
@@ -17602,7 +17602,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17613,8 +17613,8 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.vitoriadasmissoes.rs.gov.br/noticias/concurso-publico-no-01-2026",
+    "fonteTipo": "oficial",
     "id": "vitoria-das-missoes-rs-concurso-2026",
     "titulo": "Concurso da Prefeitura de Vitória das Missões (RS) 2026: 24 vagas",
     "subtipo": "Concurso público municipal",
@@ -17628,8 +17628,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-15",
     "encerramento": "2026-12-30",
     "taxa": "R$ 120 a R$ 180",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09110840/Edital-Vitoria-das-Missoes-RS-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://www.vitoriadasmissoes.rs.gov.br/noticias/concurso-publico-no-01-2026",
     "seo": {
       "titulo": "Concurso Vitória das Missões RS 2026: 24 vagas"
     }
@@ -17637,7 +17637,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17647,9 +17647,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
+    "linkInscricao": "https://universidadepatativa.com.br/site/concurso-publico-prefeitura-municipal-de-quiterianopolis-ce-edital-001-2026/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "quiterianopolis-ce-concurso-2026",
     "titulo": "Concurso da Prefeitura de Quiterianópolis (CE) 2026: 67 vagas",
     "subtipo": "Concurso público municipal",
@@ -17663,8 +17663,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-11",
     "encerramento": "2027-01-10",
     "taxa": "R$ 100 a R$ 150",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09111856/Edital-Quiterianopolis-CE-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "https://arquivos.universidadepatativa.com.br/concursos/ce/quiterianopolis/001.2026/EDITAL.pdf",
+    "fonte": "https://arquivos.universidadepatativa.com.br/concursos/ce/quiterianopolis/001.2026/EDITAL.pdf",
     "seo": {
       "titulo": "Concurso Quiterianópolis CE 2026: 67 vagas"
     }
@@ -17672,7 +17672,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17682,9 +17682,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
+    "linkInscricao": "https://institutoconsulplan.org.br/pref-extrema2026",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "extrema-mg-concurso-2026",
     "titulo": "Concurso da Prefeitura de Extrema (MG) 2026: 474 vagas",
     "subtipo": "Concurso público municipal",
@@ -17698,8 +17698,8 @@ window.SNAPSHOT = [
     "abertura": "2027-02-10",
     "encerramento": "2027-03-11",
     "taxa": "R$ 65 a R$ 100",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09112230/Edital-Extrema-MG-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://institutoconsulplan.org.br/pref-extrema2026",
     "seo": {
       "titulo": "Concurso Prefeitura de Extrema MG 2026: 474 vagas"
     }
@@ -17707,7 +17707,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17717,9 +17717,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
+    "linkInscricao": "https://www.vunesp.com.br/PMRC2601",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "rio-claro-sp-concurso-educacao-2026",
     "titulo": "Concurso da Educação de Rio Claro (SP) 2026: 47 vagas (Vunesp)",
     "subtipo": "Concurso público municipal",
@@ -17733,8 +17733,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-10",
     "encerramento": "2027-01-14",
     "taxa": "R$ 87 a R$ 125",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09112612/Edital-SME-Rio-Claro-SP-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://www.vunesp.com.br/PMRC2601",
     "seo": {
       "titulo": "Concurso Educação Rio Claro SP 2026: 47 vagas"
     }
@@ -17742,7 +17742,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17752,9 +17752,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
+    "linkInscricao": "https://concursos.inqc.org.br/informacoes/12/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "gcm-sapucaia-do-sul-rs-concurso-2026",
     "titulo": "Concurso da Guarda Municipal de Sapucaia do Sul (RS) 2026",
     "subtipo": "Concurso público municipal",
@@ -17768,8 +17768,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-16",
     "encerramento": "2027-01-17",
     "taxa": "R$ 110",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09112842/Edital-GCM-Sapucaia-do-Sul-RS-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "https://www.sapucaiadosul.rs.gov.br/wp-content/uploads/2026/12/EDITAL-DE-ABERTURA-01-2026-1.pdf",
+    "fonte": "https://www.sapucaiadosul.rs.gov.br/wp-content/uploads/2026/12/EDITAL-DE-ABERTURA-01-2026-1.pdf",
     "seo": {
       "titulo": "Concurso GCM Sapucaia do Sul RS 2026: 15 vagas"
     }
@@ -17777,7 +17777,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17788,8 +17788,8 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.santanadaboavista.rs.gov.br/concurso/id/200/",
+    "fonteTipo": "oficial",
     "id": "santana-da-boa-vista-rs-concurso-2026",
     "titulo": "Concurso da Prefeitura de Santana da Boa Vista (RS) 2026",
     "subtipo": "Concurso público municipal",
@@ -17803,8 +17803,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-10",
     "encerramento": "2027-01-10",
     "taxa": "R$ 87,02 a R$ 348,08",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09113340/Edital-Santana-da-Boa-Vista-RS-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "https://sis.consesp.com.br/imagens_arquivos/concursos/arquivos/5056_santanadaboavistacp0012026.pdf",
+    "fonte": "https://sis.consesp.com.br/imagens_arquivos/concursos/arquivos/5056_santanadaboavistacp0012026.pdf",
     "seo": {
       "titulo": "Concurso Santana da Boa Vista RS 2026: 25 vagas"
     }
@@ -17873,8 +17873,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2027-01-06T23:59",
     "taxa": "R$ 50, R$ 100 ou R$ 150",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09151306/Edital-Santa-Terezinha-SC-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Santa Terezinha SC 2026: 41 vagas"
     }
@@ -17908,8 +17908,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-08",
     "encerramento": "2026-12-27",
     "taxa": "R$ 50, R$ 60 ou R$ 80",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09151928/Edital-Florida-Paulista-SP-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Flórida Paulista SP 2026"
     }
@@ -17943,8 +17943,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-10",
     "encerramento": "2027-01-08",
     "taxa": "R$ 172,40",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09152653/Edital-SME-Extremoz-RN-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Educação Extremoz RN 2026: 474 vagas"
     }
@@ -17952,7 +17952,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17963,8 +17963,8 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://progep.furg.br/bin/edital/",
+    "fonteTipo": "oficial",
     "id": "furg-concurso-tae-saude-07-2026",
     "titulo": "Concurso da FURG para técnico-administrativo da saúde (Edital 7/2026)",
     "subtipo": "Concurso público federal",
@@ -17978,8 +17978,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-14",
     "encerramento": "2027-01-04",
     "taxa": "R$ 90 (nível D) ou R$ 140 (nível E)",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08085001/Edital-FURG-TAE-7-de-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://progep.furg.br/bin/edital/",
     "seo": {
       "titulo": "Concurso FURG 2026: técnico-administrativo na saúde"
     }
@@ -17987,7 +17987,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -17997,9 +17997,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://www.ibptec.org.br/concursos/publicacoes/PREFEITURA+MUNICIPAL+DE+CAPELA/21",
+    "siteOficial": "https://capela.se.gov.br/concursos-e-processos-seletivos",
+    "fonteTipo": "oficial",
     "id": "capela-se-seletivo-professores-2026",
     "titulo": "Processo seletivo de professores de Capela (SE) 2026",
     "subtipo": "Processo seletivo municipal",
@@ -18013,8 +18013,8 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "",
     "taxa": "R$ 75",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08110353/Edital-PS-SME-Capela-SE-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://capela.se.gov.br/concursos-e-processos-seletivos",
     "seo": {
       "titulo": "Seletivo professores Capela SE 2026"
     }
@@ -18048,8 +18048,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2026-12-18",
     "taxa": "R$ 50",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08110530/Edital-PS-SMS-Sao-Jose-dos-Ramos-PB-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Seletivo São José dos Ramos PB 2026: ACS e ACE"
     }
@@ -18057,7 +18057,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18067,9 +18067,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
+    "linkInscricao": "https://processoseletivo.terraroxa.sp.gov.br/editais/5/edital",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "terra-roxa-sp-seletivo-docentes-2026",
     "titulo": "Processo seletivo de professores temporários de Terra Roxa (SP)",
     "subtipo": "Processo seletivo municipal",
@@ -18083,8 +18083,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-10",
     "encerramento": "2027-01-10",
     "taxa": "R$ 48,50",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08110955/Edital-PS-SME-Terra-Roxa-SP-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://processoseletivo.terraroxa.sp.gov.br/editais/5/edital",
     "seo": {
       "titulo": "Seletivo professores Terra Roxa SP 2026"
     }
@@ -18118,8 +18118,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-10",
     "encerramento": "2026-12-20",
     "taxa": "R$ 90",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08111120/Edital-PS-SME-Pederneiras-SP-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Seletivo professores Pederneiras SP 2027"
     }
@@ -18162,7 +18162,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18173,8 +18173,8 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.pereiras.sp.gov.br/concurso/categoria/24/processo-seletivo/",
+    "fonteTipo": "oficial",
     "id": "pereiras-sp-seletivo-educacao-2026",
     "titulo": "Processo seletivo da Educação de Pereiras (SP) 2026",
     "subtipo": "Processo seletivo municipal",
@@ -18188,8 +18188,8 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "",
     "taxa": "R$ 60",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08111834/Edital-PS-SME-Pereiras-SP-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://www.pereiras.sp.gov.br/concurso/categoria/24/processo-seletivo/",
     "seo": {
       "titulo": "Seletivo Educação Pereiras SP 2026"
     }
@@ -18197,7 +18197,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18207,9 +18207,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://ps-adm-728.selecao.net.br/concurso/212-concurso-publico-0012026-municipio-de-uniao-do-oeste",
+    "siteOficial": "https://uniaodooeste.sc.gov.br/concursos-publicos/",
+    "fonteTipo": "oficial",
     "id": "uniao-do-oeste-sc-concurso-2026",
     "titulo": "Concurso da Prefeitura de União do Oeste (SC) 2026",
     "subtipo": "Concurso público municipal",
@@ -18223,8 +18223,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-08",
     "encerramento": "2027-01-07",
     "taxa": "R$ 80 a R$ 150",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08141351/Edital-Uniao-do-Oeste-SC-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://uniaodooeste.sc.gov.br/concursos-publicos/",
     "seo": {
       "titulo": "Concurso União do Oeste SC 2026"
     }
@@ -18232,7 +18232,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18242,9 +18242,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
+    "linkInscricao": "https://www.legatus.org.br/concursos/165/municipio-de-elesbao-veloso-pi/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "elesbao-veloso-pi-concurso-2026",
     "titulo": "Concurso da Prefeitura de Elesbão Veloso (PI) 2026: 91 vagas",
     "subtipo": "Concurso público municipal",
@@ -18258,8 +18258,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2027-01-11",
     "taxa": "R$ 85 a R$ 135",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08141757/Edital-Elesbao-Veloso-PI-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://www.legatus.org.br/concursos/165/municipio-de-elesbao-veloso-pi/",
     "seo": {
       "titulo": "Concurso Elesbão Veloso PI 2026: 91 vagas"
     }
@@ -18267,7 +18267,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18277,9 +18277,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
+    "linkInscricao": "https://www.legatus.org.br/concursos/167/municipio-de-angical-do-piaui-concurso-publico/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "angical-do-piaui-concurso-2026",
     "titulo": "Concurso da Prefeitura de Angical do Piauí (PI) 2026: 31 vagas",
     "subtipo": "Concurso público municipal",
@@ -18293,8 +18293,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2027-01-08",
     "taxa": "R$ 80 a R$ 140",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08142405/Edital-Angical-do-Piaui-PI-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://www.legatus.org.br/concursos/167/municipio-de-angical-do-piaui-concurso-publico/",
     "seo": {
       "titulo": "Concurso Angical do Piauí PI 2026: 31 vagas"
     }
@@ -18302,7 +18302,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18312,9 +18312,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
+    "linkInscricao": "https://www.legatus.org.br/concursos/152/municipio-de-angical-do-piaui-pi/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "angical-do-piaui-seletivo-educacao-2026",
     "titulo": "Processo seletivo da Educação de Angical do Piauí (PI) 2026",
     "subtipo": "Processo seletivo municipal",
@@ -18328,8 +18328,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2027-01-04",
     "taxa": "R$ 90 ou R$ 120",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08142614/Edital-PS-SME-Angical-do-Piaui-PI-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://www.legatus.org.br/concursos/152/municipio-de-angical-do-piaui-pi/",
     "seo": {
       "titulo": "Seletivo Educação Angical do Piauí PI 2026"
     }
@@ -18363,8 +18363,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-08",
     "encerramento": "2026-12-17",
     "taxa": "R$ 60, R$ 90 ou R$ 130",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08144943/Edital-Tacuru-MS-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Tacuru MS 2026: 154 vagas"
     }
@@ -18372,7 +18372,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18382,9 +18382,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://www.institutomais.org.br/Concursos/Detalhe/10649",
+    "siteOficial": "https://itapira.sp.gov.br/concursos",
+    "fonteTipo": "oficial",
     "id": "itapira-sp-concurso-2026",
     "titulo": "Concurso da Prefeitura de Itapira (SP) 2026",
     "subtipo": "Concurso público municipal",
@@ -18398,8 +18398,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-09",
     "encerramento": "2027-01-07",
     "taxa": "R$ 51 a R$ 75",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08145935/Edital-Itapira-SP-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://itapira.sp.gov.br/concursos",
     "seo": {
       "titulo": "Concurso Prefeitura de Itapira SP 2026"
     }
@@ -18433,8 +18433,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-08",
     "encerramento": "2026-12-22",
     "taxa": "R$ 90",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08150720/Edital-SME-Santa-Maria-da-Vitoria-BA-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Educação Santa Maria da Vitória BA: 100 vagas"
     }
@@ -18468,8 +18468,8 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "2026-12-18T12:00",
     "taxa": "R$ 50, R$ 80 ou R$ 100",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07120603/Edital-PS-Turvo-SC-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Processo seletivo Turvo SC 2026"
     }
@@ -18503,8 +18503,8 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "2026-12-23",
     "taxa": "R$ 60 a R$ 100",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07120730/Edital-PS-01-Planalto-Alegre-SC-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Processo seletivo Planalto Alegre SC 2026"
     }
@@ -18538,8 +18538,8 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "2026-12-21T17:00",
     "taxa": "R$ 70, R$ 90 ou R$ 120",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07120838/Edital-PS-Alfredo-Wagner-SC-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Processo seletivo Alfredo Wagner SC 2026"
     }
@@ -18547,7 +18547,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18558,8 +18558,8 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://saobernardino.sc.gov.br/concurso/edital-de-chamada-publica-06-2026/",
+    "fonteTipo": "oficial",
     "id": "sao-bernardino-sc-seletivo-2026",
     "titulo": "Processo seletivo de São Bernardino (SC) 2026: professores e monitor",
     "subtipo": "Processo seletivo municipal",
@@ -18573,8 +18573,8 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "2026-12-29T23:59",
     "taxa": "Informação não confirmada. Consulte o edital.",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07121032/Edital-PS-Sao-Bernardino-SC-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://saobernardino.sc.gov.br/concurso/edital-de-chamada-publica-06-2026/",
     "seo": {
       "titulo": "Seletivo São Bernardino SC 2026: professores"
     }
@@ -18582,7 +18582,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18593,8 +18593,8 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://lavrinhas.sp.gov.br/processo-seletivo-n-0012026",
+    "fonteTipo": "oficial",
     "id": "lavrinhas-sp-seletivo-educacao-2026",
     "titulo": "Processo seletivo da Educação de Lavrinhas (SP) 2026",
     "subtipo": "Processo seletivo municipal",
@@ -18608,8 +18608,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-09",
     "encerramento": "2027-01-07",
     "taxa": "R$ 80 (monitor) ou R$ 95 (professores)",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07121137/Edital-PS-SME-Lavrinhas-SP-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://lavrinhas.sp.gov.br/processo-seletivo-n-0012026",
     "seo": {
       "titulo": "Seletivo Educação Lavrinhas SP 2026"
     }
@@ -18617,7 +18617,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18628,8 +18628,8 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.anchieta.sc.gov.br/concurso/processo-seletivo-001-2026/",
+    "fonteTipo": "oficial",
     "id": "anchieta-sc-seletivo-2026",
     "titulo": "Processo seletivo da Prefeitura de Anchieta (SC) 2026",
     "subtipo": "Processo seletivo municipal",
@@ -18643,8 +18643,8 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "",
     "taxa": "R$ 80, R$ 100 ou R$ 130",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07121240/Edital-PS-Anchieta-SC-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://www.anchieta.sc.gov.br/concurso/processo-seletivo-001-2026/",
     "seo": {
       "titulo": "Processo seletivo Anchieta SC 2026"
     }
@@ -18678,8 +18678,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-10",
     "encerramento": "2026-12-28",
     "taxa": "Gratuita",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07121459/Edital-PS-Abatia-PR-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Seletivo Abatiá PR 2026: sem taxa"
     }
@@ -18722,7 +18722,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18732,9 +18732,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
+    "linkInscricao": "https://selecon-mt.selecao.net.br/informacoes/108/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "guiratinga-mt-concurso-2026",
     "titulo": "Concurso da Prefeitura de Guiratinga (MT) 2026: 45 vagas",
     "subtipo": "Concurso público municipal",
@@ -18748,8 +18748,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-10",
     "encerramento": "2027-01-20",
     "taxa": "R$ 75 a R$ 120",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07152842/Edital-01-Guiratinga-MT-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://selecon-mt.selecao.net.br/informacoes/108/",
     "seo": {
       "titulo": "Concurso Guiratinga MT 2026: 45 vagas"
     }
@@ -18757,7 +18757,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18768,8 +18768,8 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://pinhais.atende.net/cidadao/pagina/concurso-publico-n-0022026",
+    "fonteTipo": "oficial",
     "id": "pinhais-pr-concurso-2026",
     "titulo": "Concurso da Prefeitura de Pinhais (PR) 2026: 47 vagas",
     "subtipo": "Concurso público municipal",
@@ -18783,8 +18783,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2027-01-07",
     "taxa": "R$ 100 a R$ 150",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07153407/Edital-01-Pinhais-PR-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://pinhais.atende.net/cidadao/pagina/concurso-publico-n-0022026",
     "seo": {
       "titulo": "Concurso Prefeitura de Pinhais PR 2026: 47 vagas"
     }
@@ -18792,7 +18792,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18802,9 +18802,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://portal.actio.srv.br/edital/ver/119",
+    "siteOficial": "https://imbuia.sc.gov.br/concurso/",
+    "fonteTipo": "oficial",
     "id": "imbuia-sc-concurso-2026",
     "titulo": "Concurso da Prefeitura de Imbuia (SC) 2026",
     "subtipo": "Concurso público municipal",
@@ -18818,8 +18818,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-04",
     "encerramento": "2027-01-04",
     "taxa": "R$ 50, R$ 70 ou R$ 90",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07153730/Edital-Imbuia-SC-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://imbuia.sc.gov.br/concurso/",
     "seo": {
       "titulo": "Concurso Prefeitura de Imbuia SC 2026"
     }
@@ -18827,7 +18827,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-10",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18837,9 +18837,9 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "",
+    "linkInscricao": "https://consulpam.com.br/index.php",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "mucambo-ce-concurso-educacao-gcm-2026",
     "titulo": "Concurso de Mucambo (CE) 2026: Educação e Guarda Municipal",
     "subtipo": "Concurso público municipal",
@@ -18853,8 +18853,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2026-12-28",
     "taxa": "R$ 70 a R$ 130",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07172804/Edital-SME-Mucambo-CE-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://consulpam.com.br/index.php",
     "seo": {
       "titulo": "Concurso Mucambo CE 2026: Educação e GCM"
     }
@@ -18888,8 +18888,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2027-01-08",
     "taxa": "R$ 80, R$ 100 ou R$ 130",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07173635/Edital-Jurema-PE-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Prefeitura de Jurema PE 2026: 113 vagas"
     }
@@ -19371,16 +19371,16 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/10111140/Edital-01-Riqueza-SC-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-10-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://riqueza.atende.net/cidadao/pagina/processo-seletivo-simplificado-n-012026",
+    "fonte": "https://riqueza.atende.net/cidadao/pagina/processo-seletivo-simplificado-n-012026",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Seleção Riqueza SC 2026: técnico em enfermagem e enfermeira"
     },
     "verificado": true,
-    "verificadoEm": "2026-12-11",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-11",
     "parceiro": false
   },
@@ -19406,16 +19406,16 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/10111137/Edital-02-Riqueza-SC-2026.pdf",
-    "linkInscricao": "",
+    "linkEdital": "",
+    "linkInscricao": "https://concursos.fundacaofafipa.org.br/concurso/4244-processo-seletivo-simplificado-do-municipio-de-riqueza-sc",
     "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-10-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://concursos.fundacaofafipa.org.br/concurso/4244-processo-seletivo-simplificado-do-municipio-de-riqueza-sc",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Seleção professores Riqueza SC 2026: R$ 3.202,76"
     },
     "verificado": true,
-    "verificadoEm": "2026-12-11",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-11",
     "parceiro": false
   },
@@ -19441,10 +19441,10 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/10111315/Edital-SME-Mineiros-do-Tiete-SP-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-10-dezembro-2026/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Seletivo professores Mineiros do Tietê SP: inscrições até 20/12"
@@ -19476,10 +19476,10 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/10112020/Edital-Marema-SC-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-10-dezembro-2026/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Seleção Marema SC 2026: salários até R$ 8,4 mil"
@@ -19616,10 +19616,10 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Pedidos encerrados em 26/11/2026.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkEdital": "https://www.acheconcursos.com.br/imagens/anexo/65367/edital.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.aprovaconcursos.com.br/noticias/?p=169196",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Concurso São Miguel dos Milagres AL 2026: 232 vagas"
@@ -19949,11 +19949,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://portal.glconsultoria.com.br/edital/ver/352",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -19974,7 +19974,7 @@ window.SNAPSHOT = [
     "municipio": "Piacatu",
     "vagas": "Conforme o edital",
     "descricao": "Concurso com cargos de todos os níveis de escolaridade e salários de R$ 1.735,14 a R$ 4.419,35. As inscrições ficam abertas de 2 a 29 de dezembro de 2026.",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-1-dezembro-2026/",
+    "fonte": "https://portal.glconsultoria.com.br/edital/ver/352",
     "seo": {
       "titulo": "Concurso Prefeitura de Piacatu SP 2026: inscrições até 29/12"
     }
@@ -19985,10 +19985,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.lagoasanta.mg.gov.br/concursos-e-processos-seletivos/12776-concurso-publico-001-2026",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20009,7 +20009,7 @@ window.SNAPSHOT = [
     "municipio": "Lagoa Santa",
     "vagas": "79",
     "descricao": "Concurso com 79 vagas e salários de até R$ 8.860,79, organizado pelo IBGP. As inscrições vão de 16 de dezembro de 2026 a 18 de janeiro de 2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://www.lagoasanta.mg.gov.br/concursos-e-processos-seletivos/12776-concurso-publico-001-2026",
     "seo": {
       "titulo": "Concurso Prefeitura de Lagoa Santa MG 2026: 79 vagas (IBGP)"
     }
@@ -20044,7 +20044,7 @@ window.SNAPSHOT = [
     "municipio": "São Tomás de Aquino",
     "vagas": "10 (Edital 005) + 4 (desenvolvimento social)",
     "descricao": "Dois processos seletivos da prefeitura: um com 10 vagas (Edital 005/2026) e outro com 4 vagas para a área de desenvolvimento social. As inscrições começam em 21 de dezembro de 2026; o prazo final ainda não foi confirmado.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "",
     "seo": {
       "titulo": "Processo seletivo São Tomás de Aquino MG 2026: 14 vagas"
     }
@@ -20079,7 +20079,7 @@ window.SNAPSHOT = [
     "municipio": "Santa Rita de Jacutinga",
     "vagas": "73",
     "descricao": "Concurso com 73 vagas, organizado pelo IBGP. As inscrições começam em 22 de dezembro de 2026; o prazo final ainda não foi confirmado.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Santa Rita de Jacutinga MG 2026: 73 vagas (IBGP)"
     }
@@ -20114,7 +20114,7 @@ window.SNAPSHOT = [
     "municipio": "Resende Costa",
     "vagas": "2",
     "descricao": "Concurso da Câmara com 2 vagas e salário de até R$ 2.617,43, organizado pela JCM Concursos. Inscrições a partir de 22 de dezembro de 2026; prazo final ainda não confirmado.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Câmara de Resende Costa MG 2026: 2 vagas"
     }
@@ -20124,11 +20124,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20149,7 +20149,7 @@ window.SNAPSHOT = [
     "municipio": "Santana dos Montes",
     "vagas": "43",
     "descricao": "Concurso com 43 vagas, organizado pela ELO Assessoria. As inscrições começam em 23 de dezembro de 2026; o prazo final ainda não foi confirmado.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
     "seo": {
       "titulo": "Concurso Santana dos Montes MG 2026: 43 vagas"
     }
@@ -20160,10 +20160,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://camaralaranjal.mg.gov.br/concurso-publico-edital-no-01-2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20184,7 +20184,7 @@ window.SNAPSHOT = [
     "municipio": "Laranjal",
     "vagas": "4",
     "descricao": "Concurso da Câmara de Laranjal com 4 vagas, organizado pelo IBGP. As inscrições começam em 6 de janeiro de 2027; o prazo final ainda não foi confirmado.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://camaralaranjal.mg.gov.br/concurso-publico-edital-no-01-2026/",
     "seo": {
       "titulo": "Concurso Câmara de Laranjal MG 2026: 4 vagas (IBGP)"
     }
@@ -20254,7 +20254,7 @@ window.SNAPSHOT = [
     "municipio": "Amajari",
     "vagas": "8",
     "descricao": "Seleção com 8 vagas e salário de até R$ 3.500,00. Inscrições de 14 a 18 de dezembro de 2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Prefeitura de Amajari RR 2026: 8 vagas"
     }
@@ -20289,7 +20289,7 @@ window.SNAPSHOT = [
     "municipio": "Cerro Azul",
     "vagas": "14",
     "descricao": "Seleção com 14 vagas e salário de até R$ 3.206,64. Inscrições de 14 a 22 de dezembro de 2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Prefeitura de Cerro Azul PR 2026: 14 vagas"
     }
@@ -20300,10 +20300,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.costarica.ms.gov.br/portal/editais/3",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20324,7 +20324,7 @@ window.SNAPSHOT = [
     "municipio": "Costa Rica",
     "vagas": "80",
     "descricao": "Seleção com 80 vagas e salário de até R$ 1.700,00. Inscrições de 14 de dezembro de 2026 a 10 de janeiro de 2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://www.costarica.ms.gov.br/portal/editais/3",
     "seo": {
       "titulo": "Seleção Prefeitura de Costa Rica MS 2026: 80 vagas"
     }
@@ -20335,10 +20335,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://irapua.sp.gov.br/publicacoes/processo-seletivo-1490940521",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20359,7 +20359,7 @@ window.SNAPSHOT = [
     "municipio": "Irapuã",
     "vagas": "2",
     "descricao": "Concurso com 2 vagas e salário de até R$ 2.299,00. Inscrições de 14 de dezembro de 2026 a 3 de janeiro de 2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://irapua.sp.gov.br/publicacoes/processo-seletivo-1490940521",
     "seo": {
       "titulo": "Concurso Prefeitura de Irapuã SP 2026: 2 vagas"
     }
@@ -20440,10 +20440,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://site.sorriso.mt.gov.br/pages/pss-002-2026",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20464,7 +20464,7 @@ window.SNAPSHOT = [
     "municipio": "Sorriso",
     "vagas": "64",
     "descricao": "Seleção com 64 vagas e salário de até R$ 8.424,82. Inscrições de 14 a 29 de dezembro de 2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://site.sorriso.mt.gov.br/pages/pss-002-2026",
     "seo": {
       "titulo": "Seleção Prefeitura de Sorriso MT 2026: 64 vagas"
     }
@@ -20475,10 +20475,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.ufca.edu.br/noticias/ufca-publica-edital-de-concurso-publico-com-10-vagas-para-professores-do-magisterio-superior-inscricoes-iniciam-em-14-de-dezembro/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20499,7 +20499,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "10",
     "descricao": "A Universidade Federal do Cariri abriu seleção com 10 vagas e salário de até R$ 14.945,96. Inscrições de 14 a 30 de dezembro de 2026; os cargos estão no edital.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://www.ufca.edu.br/noticias/ufca-publica-edital-de-concurso-publico-com-10-vagas-para-professores-do-magisterio-superior-inscricoes-iniciam-em-14-de-dezembro/",
     "seo": {
       "titulo": "UFCA 2026: 10 vagas com salário de até R$ 14,9 mil"
     }
@@ -20510,10 +20510,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://transparencia.coloradodooeste.ro.gov.br/transparencia/aplicacoes/testeseletivo/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20534,7 +20534,7 @@ window.SNAPSHOT = [
     "municipio": "Colorado do Oeste",
     "vagas": "20",
     "descricao": "Seleção com 20 vagas e salário de até R$ 3.968,98. Inscrições de 15 a 30 de dezembro de 2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://transparencia.coloradodooeste.ro.gov.br/transparencia/aplicacoes/testeseletivo/",
     "seo": {
       "titulo": "Seleção Colorado do Oeste RO 2026: 20 vagas"
     }
@@ -20578,12 +20578,12 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "",
+    "linkEdital": "https://www.unifesspa.edu.br/images/documentos/Institucionais/Edital_52_2026_PSS_Prof_Substituto.pdf",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.unifesspa.edu.br/noticias/7671-unifesspa-abre-processo-seletivo-para-professor-substituto.html",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20604,7 +20604,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "23",
     "descricao": "A Unifesspa abriu seleção para professor substituto com 23 vagas e remuneração de até R$ 8.340,33. Inscrições até 10 de janeiro de 2027; áreas e campi estão no edital.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://www.unifesspa.edu.br/images/documentos/Institucionais/Edital_52_2026_PSS_Prof_Substituto.pdf",
     "seo": {
       "titulo": "Seleção Unifesspa 2026: 20 vagas, até R$ 8,3 mil"
     }
@@ -20639,7 +20639,7 @@ window.SNAPSHOT = [
     "municipio": "Juti",
     "vagas": "38",
     "descricao": "Seleção com 38 vagas e salário de até R$ 3.030,21. Inscrições só em 16 e 17 de dezembro de 2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Prefeitura de Juti MS 2026: 38 vagas"
     }
@@ -20650,10 +20650,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.portoesperidiao.mt.gov.br/Publicacoes/Processo-Seletivo/1/1/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20674,7 +20674,7 @@ window.SNAPSHOT = [
     "municipio": "Porto Esperidião",
     "vagas": "72",
     "descricao": "Seleção com 72 vagas e salário de até R$ 2.909,20. Inscrições de 16 a 24 de dezembro de 2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://www.portoesperidiao.mt.gov.br/Publicacoes/Processo-Seletivo/1/1/",
     "seo": {
       "titulo": "Seleção Porto Esperidião MT 2026: 72 vagas"
     }
@@ -20709,7 +20709,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "3",
     "descricao": "Concurso da Unesp com 3 vagas e salário de até R$ 6.537,74. Inscrições de 16 de dezembro de 2026 a 26 de janeiro de 2027; provas objetiva e de redação previstas para março de 2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Unesp 2026: 3 vagas com prova em março"
     }
@@ -20744,7 +20744,7 @@ window.SNAPSHOT = [
     "municipio": "Fronteiras",
     "vagas": "164",
     "descricao": "Seleção com 164 vagas e salário de até R$ 2.565,31. Inscrições pela internet de 17 a 28 de dezembro de 2026 (até 23h59); avaliação escrita em 13 de janeiro de 2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Prefeitura de Fronteiras PI 2026: 164 vagas"
     }
@@ -20779,7 +20779,7 @@ window.SNAPSHOT = [
     "municipio": "Paraí",
     "vagas": "55",
     "descricao": "Concurso com 55 vagas e salário de até R$ 7.354,84. Inscrições de 14 a 23 de dezembro de 2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Prefeitura de Paraí RS 2026: 55 vagas"
     }
@@ -20789,11 +20789,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://www.institutoaocp.org.br/concursos/725",
+    "siteOficial": "https://editaisconcursos.sjp.pr.gov.br/servicos/editaisconcursos/concurso_index.php",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20814,7 +20814,7 @@ window.SNAPSHOT = [
     "municipio": "São José dos Pinhais",
     "vagas": "83 + cadastro reserva",
     "descricao": "Concurso com 83 vagas nas áreas administrativa, saúde, educação, jurídica e contábil, com salários de R$ 3.091,15 a R$ 11.666,28. A banca é a AOCP; inscrições de 14 de dezembro de 2026 a 11 de fevereiro de 2027 e prova em 4 de abril de 2027.",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-14-dezembro-2026/",
+    "fonte": "https://editaisconcursos.sjp.pr.gov.br/servicos/editaisconcursos/concurso_index.php",
     "seo": {
       "titulo": "Concurso São José dos Pinhais PR 2026: 83 vagas (AOCP)"
     }
@@ -20825,10 +20825,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://novamamore.ro.gov.br/processo-seletivo-001-2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20849,7 +20849,7 @@ window.SNAPSHOT = [
     "municipio": "Nova Mamoré",
     "vagas": "87",
     "descricao": "Concurso conjunto da prefeitura e da câmara com 87 vagas e salários de até R$ 6.500,00. Inscrições de 14 de dezembro de 2026 a 15 de janeiro de 2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://novamamore.ro.gov.br/processo-seletivo-001-2026/",
     "seo": {
       "titulo": "Concurso Nova Mamoré RO 2026: 87 vagas"
     }
@@ -20858,12 +20858,12 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkEdital": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/scgas0022026/documentos/edital_20261211_164702.pdf",
+    "linkInscricao": "https://scgas2026.ieses.org/",
+    "siteOficial": "https://www.scgas.com.br/scgas/site/concursos-publicos/concursos-publicos-2026",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20884,7 +20884,7 @@ window.SNAPSHOT = [
     "municipio": "Florianópolis",
     "vagas": "3",
     "descricao": "A companhia de gás de Santa Catarina abriu concurso com 3 vagas e salário de até R$ 10.256,51. Inscrições de 14 de dezembro de 2026 a 15 de janeiro de 2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/scgas0022026/documentos/edital_20261211_164702.pdf",
     "seo": {
       "titulo": "Concurso SCGÁS 2026: 3 vagas, até R$ 10,2 mil"
     }
@@ -20919,7 +20919,7 @@ window.SNAPSHOT = [
     "municipio": "Pontalina",
     "vagas": "57",
     "descricao": "Seleção com 57 vagas e salário de até R$ 2.400,00. Inscrições de 16 a 18 de dezembro de 2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Prefeitura de Pontalina GO 2026: 57 vagas"
     }
@@ -20930,10 +20930,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.penapolis.sp.gov.br/portal/editais/3",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20954,7 +20954,7 @@ window.SNAPSHOT = [
     "municipio": "Penápolis",
     "vagas": "36",
     "descricao": "Concurso com 36 vagas e salário de até R$ 3.955,18. Inscrições de 17 de dezembro de 2026 a 13 de janeiro de 2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://www.penapolis.sp.gov.br/portal/editais/3",
     "seo": {
       "titulo": "Concurso Prefeitura de Penápolis SP 2026: 36 vagas"
     }
@@ -20964,11 +20964,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://cpcon.uepb.edu.br/pmsousa2026/",
+    "siteOficial": "https://www.sousa.pb.gov.br/concursos",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -20989,7 +20989,7 @@ window.SNAPSHOT = [
     "municipio": "Sousa",
     "vagas": "45",
     "descricao": "Concurso com 45 vagas e salário de até R$ 5.387,16. Inscrições de 18 de dezembro de 2026 a 14 de janeiro de 2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://www.sousa.pb.gov.br/concursos",
     "seo": {
       "titulo": "Concurso Prefeitura de Sousa PB 2026: 45 vagas"
     }
@@ -20999,11 +20999,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://www.institutoaocp.org.br/concursos/731",
+    "siteOficial": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21024,7 +21024,7 @@ window.SNAPSHOT = [
     "municipio": "Campi do IFF (consulte o edital)",
     "vagas": "40",
     "descricao": "Concurso para professor do ensino básico, técnico e tecnológico com 40 vagas e salários de R$ 6.397,19 a R$ 13.753,96. Banca: Instituto AOCP. Inscrições de 15 de dezembro de 2026 a 18 de janeiro de 2027; prova em 14 de março de 2027.",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-14-dezembro-2026/",
+    "fonte": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo",
     "seo": {
       "titulo": "Concurso IFF professor 2026: 40 vagas, até R$ 13,7 mil"
     }
@@ -21034,11 +21034,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://www.institutoaocp.org.br/concursos/732",
+    "siteOficial": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21059,7 +21059,7 @@ window.SNAPSHOT = [
     "municipio": "Campi do IFF (consulte o edital)",
     "vagas": "91",
     "descricao": "Concurso com 91 vagas de técnico-administrativo em educação, nas áreas administrativa, contábil, educacional, saúde e TI, com salários de R$ 2.607,70 a R$ 5.215,39. Banca: Instituto AOCP. Inscrições de 15/12/2026 a 18/01/2027; prova em 04/04/2027.",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-14-dezembro-2026/",
+    "fonte": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo",
     "seo": {
       "titulo": "Concurso IFF técnico-administrativo 2026: 91 vagas"
     }
@@ -21068,12 +21068,12 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "",
-    "linkInscricao": "",
+    "linkEdital": "https://lucasdorioverde.mt.gov.br/arquivos/concursos_novo/52/edital_concurso_publico_lucas_do_rio_verde.pdf",
+    "linkInscricao": "https://selecon-mt.selecao.net.br/informacoes/109/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21094,7 +21094,7 @@ window.SNAPSHOT = [
     "municipio": "Lucas do Rio Verde",
     "vagas": "Cadastro reserva",
     "descricao": "Concurso para cadastro reserva nas áreas de saúde, educação, contabilidade e administração, com salários de R$ 2.746,65 a R$ 22.671,56. Banca: Selecon. Inscrições de 16/12/2026 a 20/01/2027; prova em 14/02/2027.",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-14-dezembro-2026/",
+    "fonte": "https://lucasdorioverde.mt.gov.br/arquivos/concursos_novo/52/edital_concurso_publico_lucas_do_rio_verde.pdf",
     "seo": {
       "titulo": "Concurso Lucas do Rio Verde MT 2026: até R$ 22,6 mil"
     }
@@ -21103,12 +21103,12 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "",
+    "linkEdital": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins_vf.pdf",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21129,7 +21129,7 @@ window.SNAPSHOT = [
     "municipio": "Parintins",
     "vagas": "301",
     "descricao": "Concurso com 301 vagas nas áreas administrativa, educação e saúde, organizado pela FGV. Inscrições de 21 de dezembro de 2026 (16h) a 21 de janeiro de 2027 (16h); prova em 9 de maio de 2027.",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-14-dezembro-2026/",
+    "fonte": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins_vf.pdf",
     "seo": {
       "titulo": "Concurso Prefeitura de Parintins AM 2026: 301 vagas (FGV)"
     }
@@ -21139,11 +21139,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://portal.glconsultoria.com.br/edital/ver/356",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21164,7 +21164,7 @@ window.SNAPSHOT = [
     "municipio": "Oeste Paulista",
     "vagas": "Cadastro reserva",
     "descricao": "Consórcio de resíduos sólidos do Oeste Paulista abriu concurso para cadastro reserva com salários de até R$ 9.000,00. Inscrições de 14 de dezembro de 2026 a 14 de janeiro de 2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "https://portal.glconsultoria.com.br/edital/ver/356",
     "seo": {
       "titulo": "Concurso CIRSOP SP 2026: salários de até R$ 9 mil"
     }
@@ -21199,7 +21199,7 @@ window.SNAPSHOT = [
     "municipio": "Capela Nova",
     "vagas": "3",
     "descricao": "Concurso da Câmara com 3 vagas e salário de até R$ 3.076,92. Inscrições de 14 de dezembro de 2026 a 14 de janeiro de 2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Câmara de Capela Nova MG 2026: 3 vagas"
     }
@@ -21208,12 +21208,12 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "",
+    "linkEdital": "https://laranjal.pr.gov.br/anexoEducacao/arquivos/EDITAL.pdf",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21234,7 +21234,7 @@ window.SNAPSHOT = [
     "municipio": "Laranjal",
     "vagas": "27",
     "descricao": "Processo seletivo com 27 vagas para professor e salário de até R$ 2.637,83. Inscrições de 15 a 24 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://laranjal.pr.gov.br/anexoEducacao/arquivos/EDITAL.pdf",
     "seo": {
       "titulo": "Seleção professores Laranjal PR 2026: 27 vagas"
     }
@@ -21269,7 +21269,7 @@ window.SNAPSHOT = [
     "municipio": "Brasília",
     "vagas": "Cadastro reserva",
     "descricao": "O IGESDF anunciou oito seleções para cadastro reserva, com vagas para médicos, carregador e analista, entre outros, e salários de até R$ 18.115,68. Inscrições até 23 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "IGESDF 2026: seleções para médicos, até R$ 18 mil"
     }
@@ -21280,10 +21280,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.colina.sp.gov.br/transparencia/processos-seletivos",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21304,7 +21304,7 @@ window.SNAPSHOT = [
     "municipio": "Colina",
     "vagas": "1",
     "descricao": "Processo seletivo com 1 vaga de monitor da Casa da Criança e do Adolescente, com salário de R$ 1.621,00. Inscrições de 16 a 27 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/concursos/",
+    "fonte": "https://www.colina.sp.gov.br/transparencia/processos-seletivos",
     "seo": {
       "titulo": "Seleção Prefeitura de Colina SP 2026: monitor"
     }
@@ -21339,7 +21339,7 @@ window.SNAPSHOT = [
     "municipio": "Cruzeiro",
     "vagas": "3",
     "descricao": "Seleção com 3 vagas para neuropsicopedagogo e tradutor intérprete de Libras, com salário de até R$ 5.852,32. Inscrições de 16 a 21 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/concursos/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Educação Cruzeiro SP 2026: Libras e neuropsicopedagogo"
     }
@@ -21350,10 +21350,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.paraiso.sp.gov.br/concursos",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21374,7 +21374,7 @@ window.SNAPSHOT = [
     "municipio": "Paraíso",
     "vagas": "57",
     "descricao": "Concurso com 57 vagas em vários cargos e salários de até R$ 13.951,68, organizado pela GL Consultoria. Inscrições de 15 a 29 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www.paraiso.sp.gov.br/concursos",
     "seo": {
       "titulo": "Concurso Prefeitura de Paraíso SP 2026: 57 vagas"
     }
@@ -21385,10 +21385,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.ifnmg.edu.br/mais-noticias-portal/735-portal-noticias-2026/41985-ifnmg-abre-selecoes-de-professores-substitutos-e-professor-visitante",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21409,7 +21409,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "1",
     "descricao": "Processo seletivo simplificado com 1 vaga de professor substituto no IFNMG. Inscrições de 15 de dezembro de 2026 a 4 de janeiro de 2027; área e campus estão no edital.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www.ifnmg.edu.br/mais-noticias-portal/735-portal-noticias-2026/41985-ifnmg-abre-selecoes-de-professores-substitutos-e-professor-visitante",
     "seo": {
       "titulo": "IFNMG professor substituto: inscrições até 04/01/2027"
     }
@@ -21420,10 +21420,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://agrolandia.sc.gov.br/concurso/edital-processo-seletivo-no-003-2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21444,7 +21444,7 @@ window.SNAPSHOT = [
     "municipio": "Agrolândia",
     "vagas": "Conforme o edital",
     "descricao": "Seleção para agente de serviços gerais, monitor escolar e professor, com salários de até R$ 4.945,65. Inscrições de 15 de dezembro de 2026 a 8 de janeiro de 2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://agrolandia.sc.gov.br/concurso/edital-processo-seletivo-no-003-2026/",
     "seo": {
       "titulo": "Seleção Prefeitura de Agrolândia SC 2026: professor e monitor"
     }
@@ -21479,7 +21479,7 @@ window.SNAPSHOT = [
     "municipio": "Vila Valério",
     "vagas": "Conforme o edital",
     "descricao": "Seleção para vários cargos com salários de até R$ 6.353,42. Inscrições de 15 a 18 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Prefeitura de Vila Valério ES 2026"
     }
@@ -21514,7 +21514,7 @@ window.SNAPSHOT = [
     "municipio": "Luisburgo",
     "vagas": "114",
     "descricao": "Seleção com 114 vagas em vários cargos e salários de até R$ 6.943,99. Inscrições de 15 a 20 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Prefeitura de Luisburgo MG 2026: 114 vagas"
     }
@@ -21549,7 +21549,7 @@ window.SNAPSHOT = [
     "municipio": "Viana",
     "vagas": "Conforme o edital",
     "descricao": "Seleção da Educação de Viana para vários cargos de nível superior, com salário de até R$ 3.344,00. Inscrições de 15 a 21 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Educação Viana ES 2026: inscrições até 21/12"
     }
@@ -21584,7 +21584,7 @@ window.SNAPSHOT = [
     "municipio": "Valença",
     "vagas": "Conforme o edital",
     "descricao": "Seleção para vários cargos com salário de até R$ 4.733,03. Inscrições de 15 a 18 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Prefeitura de Valença RJ 2026"
     }
@@ -21595,10 +21595,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://concursos.ufpel.edu.br/wp/2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21619,7 +21619,7 @@ window.SNAPSHOT = [
     "municipio": "Pelotas",
     "vagas": "1",
     "descricao": "A UFPel abriu vários editais para professor visitante, com remuneração de até R$ 24.802,62 e prazos até 30/01 e 15/02/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://concursos.ufpel.edu.br/wp/2026/",
     "seo": {
       "titulo": "UFPel professor visitante: até R$ 24,8 mil"
     }
@@ -21654,7 +21654,7 @@ window.SNAPSHOT = [
     "municipio": "Barra Bonita",
     "vagas": "1",
     "descricao": "Seleção com 1 vaga de farmacêutico e salário de R$ 6.240,38. Inscrições de 15 a 17 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção farmacêutico Barra Bonita SC 2026"
     }
@@ -21794,7 +21794,7 @@ window.SNAPSHOT = [
     "municipio": "Auriflama",
     "vagas": "5",
     "descricao": "Concurso (Edital 001/2026) para a área do magistério, com 5 vagas e salários de R$ 3.637,31 a R$ 4.946,74. As datas de inscrição estão no edital.",
-    "fonte": "https://www.prefeituradesp.org/editais-de-concursos-publicos-publicados-em-14-12/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso magistério Auriflama SP 2026: 5 vagas"
     }
@@ -21829,7 +21829,7 @@ window.SNAPSHOT = [
     "municipio": "Ponte Nova",
     "vagas": "Cadastro reserva",
     "descricao": "Concurso para cadastro reserva com salários de até R$ 4.193,92. Inscrições a partir de 16 de dezembro de 2026; prazo final no edital.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Prefeitura de Ponte Nova MG 2026"
     }
@@ -21839,11 +21839,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://cotec.fadenor.com.br/informacoes/35/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21864,7 +21864,7 @@ window.SNAPSHOT = [
     "municipio": "Patis",
     "vagas": "155",
     "descricao": "Concurso com 155 vagas e salários de até R$ 13.500,00, organizado pela Cotec/Fadenor. Inscrições a partir de 18 de dezembro de 2026; prazo final no edital.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://cotec.fadenor.com.br/informacoes/35/",
     "seo": {
       "titulo": "Concurso Prefeitura de Patis MG 2026: 155 vagas"
     }
@@ -21874,11 +21874,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "http://institutoideap.org.br/concursos/36",
+    "siteOficial": "https://www.santaritadosapucai.mg.leg.br/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21899,7 +21899,7 @@ window.SNAPSHOT = [
     "municipio": "Santa Rita do Sapucaí",
     "vagas": "12",
     "descricao": "Concurso da Câmara com 12 vagas, organizado pelo IDEAP. Inscrições a partir de 28 de dezembro de 2026; prazo final no edital.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://www.santaritadosapucai.mg.leg.br/",
     "seo": {
       "titulo": "Concurso Câmara Santa Rita do Sapucaí MG: 12 vagas"
     }
@@ -21908,12 +21908,12 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkEdital": "https://cdnsite.institutoconsulplan.org.br/concursos/1340/45fc482c65f949ae8acb18031fde1514.pdf",
+    "linkInscricao": "https://www.institutoconsulplan.org.br/cmc2026",
+    "siteOficial": "https://camaracaxambu.mg.gov.br/v2/concurso-publico-de-provas-e-titulos/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21934,7 +21934,7 @@ window.SNAPSHOT = [
     "municipio": "Caxambu",
     "vagas": "5",
     "descricao": "Concurso da Câmara com 5 vagas, organizado pela Consulplan. Inscrições a partir de 28 de dezembro de 2026; prazo final no edital.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://cdnsite.institutoconsulplan.org.br/concursos/1340/45fc482c65f949ae8acb18031fde1514.pdf",
     "seo": {
       "titulo": "Concurso Câmara de Caxambu MG 2026: 5 vagas"
     }
@@ -21944,11 +21944,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://institutoindec.org.br/concursos/publicacoes/C%C3%82MARA+MUNICIPAL+DE+JACUTINGA/186",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -21969,7 +21969,7 @@ window.SNAPSHOT = [
     "municipio": "Jacutinga",
     "vagas": "4",
     "descricao": "Concurso da Câmara com 4 vagas, organizado pelo INDEC. Inscrições a partir de 28 de dezembro de 2026; prazo final no edital.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://institutoindec.org.br/concursos/publicacoes/C%C3%82MARA+MUNICIPAL+DE+JACUTINGA/186",
     "seo": {
       "titulo": "Concurso Câmara de Jacutinga MG 2026: 4 vagas"
     }
@@ -21979,11 +21979,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://concurso.jmsbhz.com.br/concurso-publico/camara-municipal-de-curral-de-dentro/edital/001-2026/",
+    "siteOficial": "https://camaradecurraldedentro.mg.gov.br/transparencia/concursos/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -22004,7 +22004,7 @@ window.SNAPSHOT = [
     "municipio": "Curral de Dentro",
     "vagas": "5",
     "descricao": "Concurso da Câmara com 5 vagas, organizado pela JMS. Inscrições a partir de 31 de dezembro de 2026; prazo final no edital.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://camaradecurraldedentro.mg.gov.br/transparencia/concursos/",
     "seo": {
       "titulo": "Concurso Câmara de Curral de Dentro MG: 5 vagas"
     }
@@ -22039,7 +22039,7 @@ window.SNAPSHOT = [
     "municipio": "Pains",
     "vagas": "14",
     "descricao": "Concurso com 14 vagas, organizado pelo IBGP. Inscrições a partir de 6 de janeiro de 2027; prazo final no edital.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Prefeitura de Pains MG 2026: 14 vagas"
     }
@@ -22048,12 +22048,12 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "",
+    "linkEdital": "https://camaracxc.mg.gov.br/site/wp-content/uploads/2026/10/EDITAL-No-01-2026-CONCURSO_CAM-CEL-XAVIER-CHAVES-MG.pdf",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://camaracxc.mg.gov.br/site/concurso-publico/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -22074,7 +22074,7 @@ window.SNAPSHOT = [
     "municipio": "Coronel Xavier Chaves",
     "vagas": "3",
     "descricao": "Concurso da Câmara com 3 vagas e salário de até R$ 3.569,14, organizado pelo IDEPI. Inscrições a partir de 6 de janeiro de 2027.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://camaracxc.mg.gov.br/site/wp-content/uploads/2026/10/EDITAL-No-01-2026-CONCURSO_CAM-CEL-XAVIER-CHAVES-MG.pdf",
     "seo": {
       "titulo": "Concurso Câmara Coronel Xavier Chaves MG: 3 vagas"
     }
@@ -22109,7 +22109,7 @@ window.SNAPSHOT = [
     "municipio": "São José do Alegre",
     "vagas": "1",
     "descricao": "Concurso da Câmara com 1 vaga e salário de até R$ 3.131,31, organizado pelo Instituto Frank Duarte. Inscrições a partir de 9 de janeiro de 2027.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Câmara de São José do Alegre MG: 1 vaga"
     }
@@ -22120,10 +22120,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://aguaboa.mt.gov.br/licitacoes/concurso/concurso-ano-2026",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -22144,7 +22144,7 @@ window.SNAPSHOT = [
     "municipio": "Água Boa",
     "vagas": "91",
     "descricao": "Concurso com 91 vagas e salários de até R$ 13.945,21, organizado pelo IBGP. Inscrições a partir de 11 de janeiro de 2027; prazo final no edital.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://aguaboa.mt.gov.br/licitacoes/concurso/concurso-ano-2026",
     "seo": {
       "titulo": "Concurso Prefeitura de Água Boa MT 2026: 91 vagas"
     }
@@ -22155,10 +22155,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://saojosedodivino.mg.gov.br/noticias/concurso-publico-no0012026",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -22179,7 +22179,7 @@ window.SNAPSHOT = [
     "municipio": "São José do Divino",
     "vagas": "64",
     "descricao": "Concurso com 64 vagas e salários de até R$ 3.242,00, organizado pelo IDEAP. Inscrições a partir de 11 de janeiro de 2027.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://saojosedodivino.mg.gov.br/noticias/concurso-publico-no0012026",
     "seo": {
       "titulo": "Concurso São José do Divino MG 2026: 64 vagas"
     }
@@ -22189,11 +22189,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://portal.versatilsolucoesadm.com.br/edital/ver/53",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -22214,7 +22214,7 @@ window.SNAPSHOT = [
     "municipio": "Estrela do Sul",
     "vagas": "7",
     "descricao": "Concurso da Câmara com 7 vagas e salário de até R$ 2.250,00, organizado pela Versátil. Inscrições a partir de 11 de janeiro de 2027.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://portal.versatilsolucoesadm.com.br/edital/ver/53",
     "seo": {
       "titulo": "Concurso Câmara de Estrela do Sul MG: 7 vagas"
     }
@@ -22223,12 +22223,12 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "",
+    "linkEdital": "https://www.novaponte.mg.gov.br/media/documentos/CONCURSO_P%C3%9ABLICO_02-2026.pdf",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -22249,7 +22249,7 @@ window.SNAPSHOT = [
     "municipio": "Nova Ponte",
     "vagas": "89",
     "descricao": "Concurso com 89 vagas e salários de até R$ 2.862,85. Inscrições a partir de 18 de janeiro de 2027; prazo final no edital.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://www.novaponte.mg.gov.br/media/documentos/CONCURSO_P%C3%9ABLICO_02-2026.pdf",
     "seo": {
       "titulo": "Concurso Prefeitura de Nova Ponte MG 2026: 89 vagas"
     }
@@ -22260,10 +22260,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.itauna.mg.gov.br/portal/editais/0/3/8228/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-15",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -22284,7 +22284,7 @@ window.SNAPSHOT = [
     "municipio": "Itaúna",
     "vagas": "6",
     "descricao": "Concurso com 6 vagas de agente de trânsito e salário de até R$ 3.697,06, organizado pelo IBGP. Inscrições a partir de 26 de janeiro de 2027.",
-    "fonte": "https://sosconcursos.com.br/concursos-abertos/",
+    "fonte": "https://www.itauna.mg.gov.br/portal/editais/0/3/8228/",
     "seo": {
       "titulo": "Concurso agente de trânsito Itaúna MG: 6 vagas"
     }
@@ -22844,7 +22844,7 @@ window.SNAPSHOT = [
     "municipio": "Carazinho",
     "vagas": "Cadastro reserva",
     "descricao": "Auxiliar de consultório dentário e motorista. Cadastro reserva, com salário de até R$ 2.339,33. Inscrições até 21/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Prefeitura de Carazinho (RS) 2026"
     }
@@ -22879,7 +22879,7 @@ window.SNAPSHOT = [
     "municipio": "Japaraíba",
     "vagas": "1",
     "descricao": "Farmacêutico. 1 vaga, com salário de até R$ 3.492,02. Inscrições até 18/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de farmacêutico da Prefeitura de Japaraíba (MG)"
     }
@@ -22890,10 +22890,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.cruzeirodosul.ac.gov.br/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -22914,7 +22914,7 @@ window.SNAPSHOT = [
     "municipio": "Cruzeiro do Sul",
     "vagas": "Cadastro reserva",
     "descricao": "Vários cargos. Cadastro reserva, com salário de até R$ 5.130,63. Inscrições de 04/01/2027 a 11/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www.cruzeirodosul.ac.gov.br/",
     "seo": {
       "titulo": "Seleção da Prefeitura de Cruzeiro do Sul (AC) 2027"
     }
@@ -22949,7 +22949,7 @@ window.SNAPSHOT = [
     "municipio": "São Félix de Minas",
     "vagas": "Conforme o edital",
     "descricao": "Vários cargos. Número de vagas no edital, com salário de até R$ 3.328,28. Inscrições de 17/12/2026 a 23/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Prefeitura de São Félix de Minas (MG) 2026"
     }
@@ -22959,11 +22959,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://portal.fenix.selecao.site/edital/ver/124",
+    "siteOficial": "https://www.nipoa.sp.gov.br/portal/editais/0/3/610/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -22984,7 +22984,7 @@ window.SNAPSHOT = [
     "municipio": "Nipoã",
     "vagas": "9",
     "descricao": "Vários cargos. 9 vagas, com salário de até R$ 5.331,62. Inscrições de 19/12/2026 a 17/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www.nipoa.sp.gov.br/portal/editais/0/3/610/",
     "seo": {
       "titulo": "Concurso da Prefeitura de Nipoã (SP) 2026"
     }
@@ -22994,11 +22994,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-itaguaje-pr",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23019,7 +23019,7 @@ window.SNAPSHOT = [
     "municipio": "Itaguajé",
     "vagas": "10",
     "descricao": "Vários cargos. 10 vagas, com salário de até R$ 5.656,41. Inscrições de 18/12/2026 a 14/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-itaguaje-pr",
     "seo": {
       "titulo": "Concurso da Prefeitura de Itaguajé (PR) 2026"
     }
@@ -23054,7 +23054,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "Conforme o edital",
     "descricao": "Técnico agropecuário e fiscal sanitário de inspeção. Número de vagas no edital, com salário de até R$ 5.800,00. Inscrições até 18/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "CIMERP (MG): seleção para técnico agropecuário e fiscal sanitário"
     }
@@ -23064,11 +23064,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-paicandu-pr/edital-n-001-2026-psp-edital-de-abertura-paicandu-completo-com-anexos",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23089,7 +23089,7 @@ window.SNAPSHOT = [
     "municipio": "Paiçandu",
     "vagas": "37",
     "descricao": "Vários cargos. 37 vagas, com salário de até R$ 7.643,58. Inscrições de 23/12/2026 a 08/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-paicandu-pr/edital-n-001-2026-psp-edital-de-abertura-paicandu-completo-com-anexos",
     "seo": {
       "titulo": "Concurso da Prefeitura de Paiçandu (PR) 2026"
     }
@@ -23124,7 +23124,7 @@ window.SNAPSHOT = [
     "municipio": "Prudente de Morais",
     "vagas": "Cadastro reserva",
     "descricao": "Vários cargos. Cadastro reserva, com salário de até R$ 3.361,55. Inscrições até 18/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Prefeitura de Prudente de Morais (MG) 2026"
     }
@@ -23159,7 +23159,7 @@ window.SNAPSHOT = [
     "municipio": "Santos Dumont",
     "vagas": "Cadastro reserva",
     "descricao": "Vários cargos. Cadastro reserva. Inscrições até 18/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Prefeitura de Santos Dumont (MG) 2026"
     }
@@ -23194,7 +23194,7 @@ window.SNAPSHOT = [
     "municipio": "Boa Vista da Aparecida",
     "vagas": "35",
     "descricao": "Duas seleções da educação: 20 vagas de professor temporário (até R$ 2.565,31, nível superior) e 15 de agente de apoio educacional (R$ 1.783,10, nível médio). Inscrições até 18/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Educação de Boa Vista da Aparecida (PR) 2026"
     }
@@ -23205,10 +23205,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.uemasul.edu.br/publicacoes/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23229,7 +23229,7 @@ window.SNAPSHOT = [
     "municipio": "Imperatriz e outros campi",
     "vagas": "Conforme o edital",
     "descricao": "Professor substituto. Número de vagas no edital, com salário de até R$ 4.216,81. Inscrições até 03/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www.uemasul.edu.br/publicacoes/",
     "seo": {
       "titulo": "UEMASUL (MA): seleção de professor substituto"
     }
@@ -23239,11 +23239,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://www.pssanapu.com.br/",
+    "siteOficial": "https://anapu.pa.gov.br/portal-da-transparencia/despesas-com-pessoal/concursos-e-processos-seletivos/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23264,7 +23264,7 @@ window.SNAPSHOT = [
     "municipio": "Anapu",
     "vagas": "370",
     "descricao": "Vários cargos da educação. 370 vagas, com salário de até R$ 2.565,31. Inscrições de 18/12/2026 a 27/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://anapu.pa.gov.br/portal-da-transparencia/despesas-com-pessoal/concursos-e-processos-seletivos/",
     "seo": {
       "titulo": "Seleção da Secretaria de Educação de Anapu (PA) 2026"
     }
@@ -23299,7 +23299,7 @@ window.SNAPSHOT = [
     "municipio": "Carmo do Rio Claro",
     "vagas": "6",
     "descricao": "Diretor(a) escolar. 6 vagas, com salário de até R$ 7.587,70. Inscrições até 21/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de diretor escolar em Carmo do Rio Claro (MG)"
     }
@@ -23334,7 +23334,7 @@ window.SNAPSHOT = [
     "municipio": "Arambaré",
     "vagas": "28",
     "descricao": "Duas seleções: 27 vagas em vários cargos (até R$ 1.766,83), com inscrições até 23/12/2026, e 1 vaga de fiscal ambiental (R$ 2.063,86), com inscrições até 18/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleções da Prefeitura de Arambaré (RS) 2026"
     }
@@ -23345,10 +23345,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://ifpr.edu.br/uniao-da-vitoria/selecao-cuidador-2027/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23369,7 +23369,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "Cadastro reserva",
     "descricao": "Tradutor e intérprete de Libras e cuidador. Cadastro reserva, com salário de até R$ 36,00 por hora. Inscrições até 30/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://ifpr.edu.br/uniao-da-vitoria/selecao-cuidador-2027/",
     "seo": {
       "titulo": "IFPR: seleção de tradutor e intérprete de Libras e cuidador"
     }
@@ -23380,10 +23380,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://ifpr.edu.br/palmas/campus-palmas-abre-processos-seletivos-para-contratacao-de-professores-substitutos/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23404,7 +23404,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "Conforme o edital",
     "descricao": "Professor substituto. Número de vagas no edital, com salário de até R$ 8.340,33. Inscrições de 04/01/2027 a 25/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://ifpr.edu.br/palmas/campus-palmas-abre-processos-seletivos-para-contratacao-de-professores-substitutos/",
     "seo": {
       "titulo": "IFPR: seleção de professor substituto (janeiro de 2027)"
     }
@@ -23439,7 +23439,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "10",
     "descricao": "Médico e médico especialista. 10 vagas, com salário de até R$ 7.040,85. Inscrições de 16/12/2026 a 22/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Fhemig (MG): seleção de médicos"
     }
@@ -23450,10 +23450,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://guarai.to.gov.br/transparencia/prefeitura-de-guarai-lanca-edital-de-concurso-publico-com-104-vagas-na-educacao/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23474,7 +23474,7 @@ window.SNAPSHOT = [
     "municipio": "Guaraí",
     "vagas": "104",
     "descricao": "Professor de nível superior. 104 vagas, com salário de até R$ 5.130,00. Inscrições de 16/12/2026 a 08/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://guarai.to.gov.br/transparencia/prefeitura-de-guarai-lanca-edital-de-concurso-publico-com-104-vagas-na-educacao/",
     "seo": {
       "titulo": "Concurso de professor da Prefeitura de Guaraí (TO) 2026"
     }
@@ -23484,11 +23484,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://concursos.furb.br/concurso/595-prefeitura-municipal-de-balneario-camboriu-concurso-publico",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23509,7 +23509,7 @@ window.SNAPSHOT = [
     "municipio": "Balneário Camboriú",
     "vagas": "90",
     "descricao": "Guarda municipal. 90 vagas, com salário de até R$ 3.768,23. Inscrições de 05/01/2027 a 03/02/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://concursos.furb.br/concurso/595-prefeitura-municipal-de-balneario-camboriu-concurso-publico",
     "seo": {
       "titulo": "Concurso da Guarda Municipal de Balneário Camboriú (SC)"
     }
@@ -23519,11 +23519,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://portal.concursos.ifmg.edu.br/edital",
+    "siteOficial": "https://www.ifmg.edu.br/portal/noticias/ifmg-recebe-inscricoes-para-professor-substituto-e-visitante",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23544,7 +23544,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "1",
     "descricao": "Professor substituto. 1 vaga, com salário de até R$ 15.964,45. Inscrições de 17/12/2026 a 08/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www.ifmg.edu.br/portal/noticias/ifmg-recebe-inscricoes-para-professor-substituto-e-visitante",
     "seo": {
       "titulo": "IFMG: seleção de professor substituto (dezembro de 2026)"
     }
@@ -23579,7 +23579,7 @@ window.SNAPSHOT = [
     "municipio": "Camapuã",
     "vagas": "9",
     "descricao": "Vários cargos. 9 vagas, com salário de até R$ 8.103,96. Inscrições até 21/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Prefeitura de Camapuã (MS) 2026"
     }
@@ -23614,7 +23614,7 @@ window.SNAPSHOT = [
     "municipio": "Iguatemi",
     "vagas": "20",
     "descricao": "Auxiliar de desenvolvimento infantil. 20 vagas, com salário de até R$ 1.753,62. Inscrições de 16/12/2026 a 17/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de auxiliar de desenvolvimento infantil em Iguatemi (MS)"
     }
@@ -23649,7 +23649,7 @@ window.SNAPSHOT = [
     "municipio": "Fernando Prestes",
     "vagas": "Conforme o edital",
     "descricao": "Vários cargos. Número de vagas no edital, com salário de até R$ 2.500,00. Inscrições até 21/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Prefeitura de Fernando Prestes (SP) 2026"
     }
@@ -23684,7 +23684,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "49",
     "descricao": "Vários cargos. 49 vagas, com salário de até R$ 5.960,63. Inscrições até 19/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "CMTC (RJ): seleção com 49 vagas"
     }
@@ -23695,10 +23695,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.pmsaltogrande.sp.gov.br/licitacoes/processo-seletivo",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23719,7 +23719,7 @@ window.SNAPSHOT = [
     "municipio": "Salto Grande",
     "vagas": "12",
     "descricao": "Vários cargos. 12 vagas, com salário de até R$ 3.870,00. Inscrições até 11/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www.pmsaltogrande.sp.gov.br/licitacoes/processo-seletivo",
     "seo": {
       "titulo": "Seleção da Prefeitura de Salto Grande (SP) 2026"
     }
@@ -23754,7 +23754,7 @@ window.SNAPSHOT = [
     "municipio": "Vale do Sol",
     "vagas": "Conforme o edital",
     "descricao": "Monitor social. Número de vagas no edital, com salário de até R$ 1.978,83. Inscrições até 17/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de monitor social em Vale do Sol (RS)"
     }
@@ -23764,11 +23764,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://prossim.uerj.br/",
+    "siteOficial": "https://prossim.uerj.br/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23789,7 +23789,7 @@ window.SNAPSHOT = [
     "municipio": "Rio de Janeiro",
     "vagas": "3",
     "descricao": "Editais para professor adjunto (R$ 7.341,48, inscrições de 20/12/2026 a 20/01/2027) e professor assistente (R$ 5.530,48, prazos até 11/01 e 29/01/2027), uma vaga cada.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://prossim.uerj.br/",
     "seo": {
       "titulo": "UERJ: concursos para professor adjunto e assistente (dezembro de 2026)"
     }
@@ -23800,10 +23800,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://nitae.ufpa.br/edital-no-05-2026-nitae-pss-coordenador-de-mediacao-pedagogica/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23824,7 +23824,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "21",
     "descricao": "Duas seleções da UFPA com remuneração de R$ 1.850,00: 20 vagas de professor regente (inscrições até 23/12/2026) e 1 de coordenador de mediação pedagógica (até 08/01/2027).",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://nitae.ufpa.br/edital-no-05-2026-nitae-pss-coordenador-de-mediacao-pedagogica/",
     "seo": {
       "titulo": "UFPA: seleções de professor regente e coordenador de mediação pedagógi"
     }
@@ -23835,10 +23835,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://jaguaretama.ce.gov.br/processoseletivo.php",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23859,7 +23859,7 @@ window.SNAPSHOT = [
     "municipio": "Jaguaretama",
     "vagas": "65",
     "descricao": "Professor alfabetizador, assistente educacional, professor e coordenador escolar. 65 vagas, com salário de até R$ 4.500,00. Inscrições de 21/12/2026 a 29/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://jaguaretama.ce.gov.br/processoseletivo.php",
     "seo": {
       "titulo": "Seleção da Educação de Jaguaretama (CE) 2026"
     }
@@ -23870,10 +23870,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://diario.brochier.rs.gov.br/documento/view/62024",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23894,7 +23894,7 @@ window.SNAPSHOT = [
     "municipio": "Brochier",
     "vagas": "6",
     "descricao": "Auxiliar de serviços escolares. 6 vagas, com salário de até R$ 2.387,20. Inscrições até 06/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://diario.brochier.rs.gov.br/documento/view/62024",
     "seo": {
       "titulo": "Seleção de auxiliar de serviços escolares em Brochier (RS)"
     }
@@ -23904,11 +23904,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://inscricoes.unesp.br/concurso/inscricao-aberta",
+    "siteOficial": "https://inscricoes.unesp.br/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -23929,7 +23929,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "4",
     "descricao": "Vários editais da Unesp: professor titular (R$ 25.261,98, de 21/12/2026 a 04/02/2027), professor colaborador (R$ 16.994,01, de 11 a 15/01/2027) e 2 vagas de professor substituto (R$ 3.511,90, prorrogado até 18/12/2026).",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://inscricoes.unesp.br/",
     "seo": {
       "titulo": "Unesp: concursos para professor titular, colaborador e substituto"
     }
@@ -23964,7 +23964,7 @@ window.SNAPSHOT = [
     "municipio": "São Paulo e São Carlos",
     "vagas": "2",
     "descricao": "Professor titular. 2 vagas, com salário de até R$ 25.261,98. Inscrições de 17/12/2026 a 14/06/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "USP: concursos para professor titular (dezembro de 2026)"
     }
@@ -23999,7 +23999,7 @@ window.SNAPSHOT = [
     "municipio": "São Domingos do Norte",
     "vagas": "Cadastro reserva",
     "descricao": "Professor e pedagogo. Cadastro reserva. Inscrições de 16/12/2026 a 22/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de professor e pedagogo em São Domingos do Norte (ES)"
     }
@@ -24034,7 +24034,7 @@ window.SNAPSHOT = [
     "municipio": "Itamarandiba",
     "vagas": "4",
     "descricao": "Duas seleções: enfermeiro e cuidador social (até R$ 3.295,80), com inscrições até 18/12/2026, e motorista (R$ 1.647,90), até 17/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleções da Prefeitura de Itamarandiba (MG) 2026"
     }
@@ -24069,7 +24069,7 @@ window.SNAPSHOT = [
     "municipio": "Feliz",
     "vagas": "Conforme o edital",
     "descricao": "Agente comunitário de saúde e psicólogo. Número de vagas no edital, com salário de até R$ 3.242,40. Inscrições até 20/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Prefeitura de Feliz (RS) 2026"
     }
@@ -24104,7 +24104,7 @@ window.SNAPSHOT = [
     "municipio": "Serra",
     "vagas": "Conforme o edital",
     "descricao": "Professor MaPA e MaPB. Número de vagas no edital, com salário de até R$ 4.978,74. Inscrições de 16/12/2026 a 21/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de professores da SEDU Serra (ES) 2026"
     }
@@ -24115,10 +24115,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.sooretama.es.gov.br/pagina/ler/3588/processos-seletivos-e-concursos",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24139,7 +24139,7 @@ window.SNAPSHOT = [
     "municipio": "Sooretama",
     "vagas": "4",
     "descricao": "Analista ambiental. 4 vagas, com salário de até R$ 5.175,00. Inscrições de 18/12/2026 a 29/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www.sooretama.es.gov.br/pagina/ler/3588/processos-seletivos-e-concursos",
     "seo": {
       "titulo": "Seleção de analista ambiental em Sooretama (ES)"
     }
@@ -24150,10 +24150,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.agenciasus.org.br/trabalhe-conosco/edital-no-81-2026-edital-de-processo-seletivo-simplificado-dsei-leste-de-roraima/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24174,7 +24174,7 @@ window.SNAPSHOT = [
     "municipio": "Roraima",
     "vagas": "12",
     "descricao": "Vários cargos. 12 vagas, com salário de até R$ 17.348,37. Inscrições de 30/12/2026 a 08/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www.agenciasus.org.br/trabalhe-conosco/edital-no-81-2026-edital-de-processo-seletivo-simplificado-dsei-leste-de-roraima/",
     "seo": {
       "titulo": "AgSUS: seleção em Roraima com salários de até R$ 17,3 mil"
     }
@@ -24185,10 +24185,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://mallet.pr.gov.br/concursos/index.php",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24209,7 +24209,7 @@ window.SNAPSHOT = [
     "municipio": "Mallet",
     "vagas": "1",
     "descricao": "Assistente social. 1 vaga, com salário de até R$ 5.501,10. Inscrições de 05/01/2027 a 12/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://mallet.pr.gov.br/concursos/index.php",
     "seo": {
       "titulo": "Seleção de assistente social em Mallet (PR)"
     }
@@ -24244,7 +24244,7 @@ window.SNAPSHOT = [
     "municipio": "Natividade da Serra",
     "vagas": "1",
     "descricao": "Controlador(a) interno(a). 1 vaga, com salário de até R$ 2.889,00. Inscrições até 05/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso da Câmara de Natividade da Serra (SP): controlador interno"
     }
@@ -24279,7 +24279,7 @@ window.SNAPSHOT = [
     "municipio": "Jacinto Machado",
     "vagas": "94",
     "descricao": "Vários cargos. 94 vagas, com salário de até R$ 16.707,51. Inscrições até 27/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso da Prefeitura de Jacinto Machado (SC) 2026"
     }
@@ -24290,10 +24290,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://muriae.atende.net/cidadao/pagina/editais",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24314,7 +24314,7 @@ window.SNAPSHOT = [
     "municipio": "Muriaé",
     "vagas": "1",
     "descricao": "Vários cargos de nível superior. 1 vaga, com salário de até R$ 2.849,65. Inscrições de 22/12/2026 a 08/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://muriae.atende.net/cidadao/pagina/editais",
     "seo": {
       "titulo": "Seleção da Saúde de Muriaé (MG) 2026"
     }
@@ -24325,10 +24325,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www2.ufjf.br/concursos/processos-seletivos-simplificados/selecao-docentes-temporarios/ano-2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24349,7 +24349,7 @@ window.SNAPSHOT = [
     "municipio": "Juiz de Fora",
     "vagas": "1",
     "descricao": "Professor substituto. 1 vaga, com salário de até R$ 5.949,08. Inscrições de 17/12/2026 a 04/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www2.ufjf.br/concursos/processos-seletivos-simplificados/selecao-docentes-temporarios/ano-2026/",
     "seo": {
       "titulo": "UFJF: seleção de professor substituto (dezembro de 2026)"
     }
@@ -24359,11 +24359,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
+    "linkInscricao": "https://concursos.furb.br/informacoes/579/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24384,7 +24384,7 @@ window.SNAPSHOT = [
     "municipio": "Blumenau",
     "vagas": "Conforme o edital",
     "descricao": "Contador. Número de vagas no edital, com salário de até R$ 7.761,60. Inscrições de 26/12/2026 a 11/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://concursos.furb.br/informacoes/579/",
     "seo": {
       "titulo": "FURB (SC): seleção de contador"
     }
@@ -24395,10 +24395,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://portal.unila.edu.br/concursos",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24419,7 +24419,7 @@ window.SNAPSHOT = [
     "municipio": "Foz do Iguaçu",
     "vagas": "3",
     "descricao": "Professor do magistério superior. 3 vagas, com salário de até R$ 13.288,85. Inscrições até 14/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://portal.unila.edu.br/concursos",
     "seo": {
       "titulo": "UNILA: concurso para professor do magistério superior"
     }
@@ -24454,7 +24454,7 @@ window.SNAPSHOT = [
     "municipio": "Panelas",
     "vagas": "284",
     "descricao": "Vários cargos. 284 vagas, com salário de até R$ 3.847,97. Inscrições até 20/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Prefeitura de Panelas (PE) 2026"
     }
@@ -24465,10 +24465,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://taiacu.sp.gov.br/concursos",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24489,7 +24489,7 @@ window.SNAPSHOT = [
     "municipio": "Taiaçu",
     "vagas": "25",
     "descricao": "Vários cargos. 25 vagas, com salário de até R$ 7.020,00. Inscrições até 06/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://taiacu.sp.gov.br/concursos",
     "seo": {
       "titulo": "Concurso da Prefeitura de Taiaçu (SP) 2026"
     }
@@ -24559,7 +24559,7 @@ window.SNAPSHOT = [
     "municipio": "Poá",
     "vagas": "Cadastro reserva",
     "descricao": "Professor de educação básica I e II e de educação especial. Cadastro reserva, com salário de até R$ 31,66 por hora. Inscrições até 17/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de professores da Prefeitura de Poá (SP)"
     }
@@ -24570,10 +24570,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://sead.ufes.br/editais/28-2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24594,7 +24594,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "9",
     "descricao": "Professor regente. 9 vagas, com salário de até R$ 1.850,00. Inscrições até 27/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://sead.ufes.br/editais/28-2026/",
     "seo": {
       "titulo": "Ufes: seleção de professor regente"
     }
@@ -24603,12 +24603,12 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "",
+    "linkEdital": "https://diariooficialdasprefeituras.org/piaui/doc/seletivo-educacao-dom-expedito-lopes-211425",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://domexpeditolopes.pi.gov.br/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24629,7 +24629,7 @@ window.SNAPSHOT = [
     "municipio": "Dom Expedito Lopes",
     "vagas": "27",
     "descricao": "Vários cargos. 27 vagas, com salário de até R$ 5.130,63. Inscrições até 28/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://diariooficialdasprefeituras.org/piaui/doc/seletivo-educacao-dom-expedito-lopes-211425",
     "seo": {
       "titulo": "Seleção da Educação de Dom Expedito Lopes (PI)"
     }
@@ -24664,7 +24664,7 @@ window.SNAPSHOT = [
     "municipio": "Santa Cruz de Goiás",
     "vagas": "6",
     "descricao": "Professor nível II e cuidador infantil. 6 vagas, com salário de até R$ 3.701,34. Inscrições até 18/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de professor e cuidador infantil em Santa Cruz de Goiás (GO)"
     }
@@ -24699,7 +24699,7 @@ window.SNAPSHOT = [
     "municipio": "Anhumas",
     "vagas": "Conforme o edital",
     "descricao": "Agente de desenvolvimento infantil. Número de vagas no edital, com salário de até R$ 2.039,66. Inscrições de 16/12/2026 a 27/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de agente de desenvolvimento infantil em Anhumas (SP)"
     }
@@ -24734,7 +24734,7 @@ window.SNAPSHOT = [
     "municipio": "Luziânia",
     "vagas": "41",
     "descricao": "Professor II. 41 vagas, com salário de até R$ 5.130,63. Inscrições até 18/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de professor da Secretaria de Educação de Luziânia (GO)"
     }
@@ -24769,7 +24769,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "Conforme o edital",
     "descricao": "Professor substituto. Número de vagas no edital, com salário de até R$ 8.992,93. Inscrições até 22/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "IFTO: seleção de professor substituto (dezembro de 2026)"
     }
@@ -24804,7 +24804,7 @@ window.SNAPSHOT = [
     "municipio": "Leoberto Leal",
     "vagas": "1",
     "descricao": "Vários cargos. 1 vaga, com salário de até R$ 7.352,95. Inscrições até 18/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Prefeitura de Leoberto Leal (SC) 2026"
     }
@@ -24839,7 +24839,7 @@ window.SNAPSHOT = [
     "municipio": "Herveiras",
     "vagas": "27",
     "descricao": "Auxiliar de educação e professor. 27 vagas, com salário de até R$ 2.657,31. Inscrições até 21/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de professor e auxiliar de educação em Herveiras (RS)"
     }
@@ -24885,10 +24885,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.pequi.mg.gov.br/contratacao",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24909,7 +24909,7 @@ window.SNAPSHOT = [
     "municipio": "Pequi",
     "vagas": "37",
     "descricao": "Vários cargos. 37 vagas, com salário de até R$ 3.078,38. Inscrições de 04/01/2027 a 07/01/2027.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www.pequi.mg.gov.br/contratacao",
     "seo": {
       "titulo": "Seleção da Prefeitura de Pequi (MG) 2027"
     }
@@ -24944,7 +24944,7 @@ window.SNAPSHOT = [
     "municipio": "Rochedo",
     "vagas": "39",
     "descricao": "Professor e atendente de educação infantil. 39 vagas, com salário de até R$ 3.167,07. Inscrições até 18/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de professor e atendente de educação infantil em Rochedo (MS)"
     }
@@ -24979,7 +24979,7 @@ window.SNAPSHOT = [
     "municipio": "Campo do Meio",
     "vagas": "Conforme o edital",
     "descricao": "Diretor escolar. Número de vagas no edital. Inscrições até 17/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção de diretor escolar em Campo do Meio (MG)"
     }
@@ -24989,11 +24989,11 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "linkInscricao": "https://editais.uff.br/tipo/sele%C3%A7%C3%A3o-simplificada",
+    "siteOficial": "https://www.uff.br/servico/selecao-simplificada-para-professor-substituto/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -25014,7 +25014,7 @@ window.SNAPSHOT = [
     "municipio": "Niterói e outros campi",
     "vagas": "3",
     "descricao": "Três editais de professor substituto, uma vaga cada: de 21/12/2026 a 14/01/2027 (R$ 6.157,29), de 04/01 a 04/02/2027 (R$ 4.478,03) e de 15 a 24/02/2027 (R$ 6.157,29).",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "https://www.uff.br/servico/selecao-simplificada-para-professor-substituto/",
     "seo": {
       "titulo": "UFF: seleções de professor substituto (dezembro de 2026)"
     }
@@ -25049,7 +25049,7 @@ window.SNAPSHOT = [
     "municipio": "Rio de Janeiro",
     "vagas": "100 + cadastro reserva",
     "descricao": "Concurso para o Curso de Formação de Oficiais da PM do Rio, com 100 vagas e cadastro reserva. Banca Cesgranrio; remuneração de R$ 4.604,13 como cadete e R$ 11.544,00 como 2º tenente. Inscrições de 16/12/2026 a 12/01/2027 e prova objetiva em 20/02/2027. Exige nível superior (o edital detalha a graduação exigida).",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-15-dezembro-2026/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso PMERJ 2027: Curso de Formação de Oficiais"
     }
@@ -25084,7 +25084,7 @@ window.SNAPSHOT = [
     "municipio": "Guaratinguetá (SP) para o curso",
     "vagas": "173",
     "descricao": "Exame de admissão ao Estágio de Adaptação à Graduação de Sargento da Aeronáutica, com 173 vagas para quem tem nível técnico (especialidades no edital). Remuneração de R$ 5.200,00. Inscrições de 15/12/2026 a 05/01/2027 e prova em 11/04/2027.",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-15-dezembro-2026/",
+    "fonte": "",
     "seo": {
       "titulo": "EAGS 2028 (Aeronáutica): 173 vagas para sargento"
     }
@@ -25270,10 +25270,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://lajeadogrande.sc.gov.br/concurso/edital-001-2026/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -25294,7 +25294,7 @@ window.SNAPSHOT = [
     "municipio": "Lajeado Grande",
     "vagas": "17",
     "descricao": "Vários cargos. 17 vagas, com salário de até R$ 8.770,89. Inscrições de 16/12/2026 a 17/01/2027.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-de-hoje-16-12-policia-civil-pe-e-mais-20-editais-abrem-ou-fecham-inscricoes-95393",
+    "fonte": "https://lajeadogrande.sc.gov.br/concurso/edital-001-2026/",
     "seo": {
       "titulo": "Concurso da Prefeitura de Lajeado Grande (SC) 2026"
     }
@@ -25399,7 +25399,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "prerequisitos": "Conforme o cargo, no edital.",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://blog.grancursosonline.com.br/concursos-2027/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso da PM do Paraná (previsto para janeiro de 2027)"
     }
@@ -25434,7 +25434,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "prerequisitos": "Conforme o cargo, no edital.",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://www.novaconcursos.com.br/portal/noticias/concursos-previstos-abertos/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso da PM da Bahia (previsto para 2027): 2.700 vagas"
     }
@@ -25515,10 +25515,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-seleciona-cebraspe-para-organizar-1o-concurso-publico-da-agencia",
+    "fonteTipo": "oficial",
     "verificado": false,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -25539,7 +25539,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "prerequisitos": "Conforme o cargo, no edital.",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://concursos.estrategia.com/portal/concursos-federais/",
+    "fonte": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-seleciona-cebraspe-para-organizar-1o-concurso-publico-da-agencia",
     "seo": {
       "titulo": "Concurso da ANPD (primeiro concurso da agência)"
     }
@@ -25574,7 +25574,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "prerequisitos": "Conforme o cargo, no edital.",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://www.novaconcursos.com.br/portal/noticias/concursos-previstos-abertos/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso da Polícia Civil do RJ (previsto): 414 vagas"
     }
@@ -25609,7 +25609,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "prerequisitos": "Conforme o cargo, no edital.",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://www.novaconcursos.com.br/portal/noticias/concursos-previstos-abertos/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso da PCDF para agente de custódia (previsto)"
     }
@@ -25644,7 +25644,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "prerequisitos": "Conforme o cargo, no edital.",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://www.novaconcursos.com.br/portal/noticias/concursos-previstos-abertos/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso da Polícia Científica de SP (previsto): 397 vagas"
     }
@@ -25860,10 +25860,10 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "siteOficial": "https://ctec.ufal.br/posgraduacao/ppgeq/edital-01-2026-ppgeq-cpg-propep-ufal/",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "stricto",
@@ -25883,7 +25883,7 @@ window.SNAPSHOT = [
     "taxa": "Informação não confirmada. Consulte o edital.",
     "gratuidade": "Curso gratuito",
     "certificacao": "Título de mestre ou doutor",
-    "fonte": "https://conectaprofessores.com/2026/11/23/ufal-abre-inscricoes-para-mestrado-e-doutorado-2027-confira-as-vagas/",
+    "fonte": "https://ctec.ufal.br/posgraduacao/ppgeq/edital-01-2026-ppgeq-cpg-propep-ufal/",
     "seo": {
       "titulo": "Mestrado e doutorado Engenharia Química UFAL 2027"
     }
@@ -25892,12 +25892,12 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "",
+    "linkEdital": "https://ibqm.bioqmed.ufrj.br/wp-content/uploads/2026/09/selecao-de-doutorado-20271-edital.pdf",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-16",
+    "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "stricto",
@@ -25917,7 +25917,7 @@ window.SNAPSHOT = [
     "taxa": "Informação não confirmada. Consulte o edital.",
     "gratuidade": "Curso gratuito",
     "certificacao": "Título de doutor",
-    "fonte": "https://atlaspublico.com.br/concursos/rj/universidade-federal-do-rio-de-janeiro-2921",
+    "fonte": "https://ibqm.bioqmed.ufrj.br/wp-content/uploads/2026/09/selecao-de-doutorado-20271-edital.pdf",
     "seo": {
       "titulo": "Doutorado UFRJ Química Biológica 2027"
     }

@@ -227,8 +227,6 @@ window.GUIAS = [
   fontes: [
     ["Itaú Unibanco: abertura do Trainee 2027", "https://www.itau.com.br/media/dam/m/598491adc41f7647/original/itau-unibanco-abre-inscricoes-para-programa-trainee-2027-com-foco-na-formacao-de-lideres-e-salario-acima-de-9-mil-03-08-26.pdf"],
     ["Lei do Estágio (Lei nº 11.788/2008)", "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm"],
-    ["Seja Trainee: programas abertos em 2026", "https://sejatrainee.com.br/tag/trainee-2026/"],
-    ["EstágioTrainee: Grant Thornton 2027", "https://www.estagiotrainee.com/post/programa-trainee-grant-thornton-2027"],
   ]
 },
 {
@@ -413,7 +411,6 @@ window.GUIAS = [
   fontes: [
     ["Outlier: português (Brasil)", "https://outlier.ai/languages/pt-br"],
     ["DataAnnotation: treinador de IA em português", "https://dataannotation.tech/portuguese-br-pt"],
-    ["BP Money: Handshake AI abre vaga para brasileiros", "https://bpmoney.com.br/?p=428924"],
     ["OpenTrain: vagas de treinamento de IA em português", "https://www.opentrain.ai/jobs/language/pt/"],
     ["gov.br: Apurar Carnê-Leão", "https://www.gov.br/pt-br/servicos/apurar-carne-leao"],
   ]
@@ -489,11 +486,7 @@ window.GUIAS = [
     ["MPF: 31º Concurso de Procurador da República", "https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/edital-do-31o-concurso-para-procurador-da-republica-esta-assinado-e-sera-publicado-em-breve"],
     ["TRF2: estrutura remuneratória da magistratura federal (2026)", "https://static.trf2.jus.br/nas-internet/documento/transparencia/gestao-de-pessoas/estrutura-remuneratoria/trf2/2026/estrutura-remuneratoria-trf2-2026-07.pdf"],
     ["Cebraspe: edital de Diplomata (IRBr)", "https://www.cebraspe.org.br/irbr-publicado-edital-do-concurso-publico-para-a-carreira-de-diplomata/"],
-    ["Qconcursos Folha Dirigida: maiores salários do Executivo federal em 2026", "https://folha.qconcursos.com/n/maiores-salarios-de-concursos"],
-    ["Estratégia Concursos: salários do concurso Senado", "https://www.estrategiaconcursos.com.br/blog/concurso-senado-salarios-iniciais/amp/"],
-    ["Estratégia Concursos: remuneração do Auditor do TCU", "https://www.estrategiaconcursos.com.br/blog/?p=1636560"],
     ["Cebraspe: edital de Delegado da PCDF (requisitos)", "https://cdn.cebraspe.org.br/concursos/pc_df_26_delegado/arquivos/AB33269BAEE85A8B5F2B677143253D9A0AA14CBCF0AD38B51483D17B62084C6B.pdf"],
-    ["Magistrar: maiores salários de concursos fiscais", "https://magistrarcursos.com.br/blog/?p=47341"],
   ]
 },
 {
@@ -537,7 +530,6 @@ window.GUIAS = [
   fontes: [
     ["IFRS: Cursos EaD 2026 da Plataforma Aprenda Mais", "https://estude.ifrs.edu.br/inscricoes-abertas/cursos-ead-2025-plataforma-aprenda/"],
     ["IFMS: Edital 74/2026 (cursos de idiomas FIC/CENID)", "https://selecao.ifms.edu.br/edital/files/edital-74-2026-fic-cenid-2027-1-edital-74-2026-fic-cenid-2027-1-retificado-29-10-2026.pdf"],
-    ["F5 Cariri: cursos livres EaD do IFRJ", "https://www.f5cariri.com.br/2026/09/instituto-federal-oferece-cursos-ead.html"],
   ]
 },
 {
@@ -610,9 +602,6 @@ window.GUIAS = [
 `,
   fontes: [
     ["Planalto: Lei nº 14.965/2024 (normas gerais de concursos)", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14965.htm"],
-    ["Você Concursado: como o Cebraspe corrige a discursiva (CGM Porto Velho 2026)", "https://voceconcursado.com.br/?p=491598"],
-    ["Você Concursado: redação Vunesp no TJ-SP 2026", "https://voceconcursado.com.br/concurso/concurso-tj-sp-2026/"],
-    ["Gran Cursos: prova discursiva do CNU 2025 (FGV)", "https://blog.grancursosonline.com.br/cnu-2025-prova-discursiva/amp/"],
     ["Edital FCC: critérios de conteúdo, estrutura e expressão", "https://eticaconcursos.com.br/provas/arquivos/prova/fcc-2018-fcria-ap-educador-social-nivel-medio-discursiva-prova.pdf"],
   ]
 },
@@ -921,8 +910,7 @@ window.GUIAS = [
 <p class="aviso">Valores e regras de bolsas mudam por portaria. Confirme sempre no site da CAPES, do CNPq ou da fundação do seu estado, e no edital do programa.</p>
 `,
   fontes: [
-    ["Metrópoles: CNPq publica tabela com novos valores de bolsas (2023)", "https://www.metropoles.com/brasil/educacao-br/cnpq-publica-tabela-com-novos-valores-mensais-de-bolsas-veja"],
-    ["Correio Braziliense: reajuste das bolsas CAPES e CNPq", "https://www.correiobraziliense.com.br/politica/2023/02/amp/5074372-reajuste-nas-bolsas-de-pesquisa-comeca-a-vigorar-em-marco-diz-lula.html"],
+    ["CNPq: site oficial", "https://www.gov.br/cnpq/"],
     ["Plataforma Lattes (CNPq)", "https://lattes.cnpq.br/"],
   ]
 },
@@ -1065,10 +1053,10 @@ window.GUIAS = [
   fontes: [
     ["Chevening in Brazil", "https://www.chevening.org/brazil"],
     ["UNIRIO: chamadas DAAD e MEXT 2026", "https://www.unirio.br/relacoesinternacionais/portugues/noticias/oportunidades-de-bolsas"],
-    ["PEBSP: Fulbright doutorado-sanduíche 2027–2028", "https://www.pebsp.com/?p=48453"],
-    ["Universidade do Intercâmbio: GKS-U 2027", "https://www.universidadedointercambio.com/gks-bolsa-governo-coreano-graduacao/"],
+    ["Comissão Fulbright Brasil: bolsas para brasileiros", "https://fulbright.org.br/bolsas-para-brasileiros/"],
+    ["Study in Korea: Global Korea Scholarship (site oficial)", "https://www.studyinkorea.go.kr/"],
     ["UFMG: convocatória Stipendium Hungaricum (MEC)", "https://www.ufmg.br/dri/wp-content/uploads/2022/12/ConvocatriaBolsasHngria.pdf"],
-    ["Catraca Livre / Estudar Fora: bolsas do governo da Turquia", "https://catracalivre.com.br/educacao/turquia-bolsas-estudos-brasileiros/"],
+    ["Türkiye Bursları: site oficial das bolsas do governo da Turquia", "https://www.turkiyeburslari.gov.tr/"],
   ]
 },
 {
@@ -1356,8 +1344,7 @@ window.GUIAS = [
     ["BOE: Real Decreto 126/2026, salário mínimo da Espanha em 2026", "https://www.boe.es/eli/es/rd/2026/02/18/126/con"],
     ["BOE: Real Decreto 1013/2026, salário mínimo da Espanha em 2027", "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf"],
     ["Plano Espanha: visto de nômade digital para brasileiros (2026)", "https://planoespanha.com/pt/blog/visto-nomade-digital-espanha-2026-guia-brasileiros/"],
-    ["Cidadania e Visto: entrada de brasileiros em Portugal em 2026", "https://www.cidadaniaevisto.com.br/blog/entrada-de-brasileiros-em-portugal-2026"],
-    ["Cidadania e Visto: visto D8 em 2026", "https://www.cidadaniaevisto.com.br/blog/visto-nomade-digital-portugal-requisitos-2026"],
+    ["Ministério dos Negócios Estrangeiros de Portugal: vistos", "https://vistos.mne.gov.pt/"],
     ["Mundial Vistos: Geórgia, regras para brasileiros", "https://mundialvistos.com.br/guia_vistos/georgia/"],
     ["Espero.ge: o que o Ministério do Trabalho georgiano esclareceu sobre as regras de 2026", "https://espero.ge/articles/en/new-rules-for-labor-migration-in-georgia-from-2026.html"],
     ["Itamaraty: Uruguai, residência Mercosul", "http://www.portalconsular.itamaraty.gov.br/seu-destino/uruguai"],
