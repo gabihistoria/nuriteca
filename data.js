@@ -25,7 +25,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.univali.br/concursos",
     "siteOficial": "https://www.tijucas.sc.gov.br/",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concurso-publico-com-vagas-para-a-educacao",
+    "fonte": "https://www.univali.br/concursos",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -59,7 +59,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://concursos.furb.br",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-blumenau-sc-abre-concurso-publico-para-a-area-da-educacao",
+    "fonte": "https://concursos.furb.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-07",
@@ -93,7 +93,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passo-de-torres-sc-abre-processo-seletivo-para-diversos-cargos-na-educacao",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -127,7 +127,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-chapeco-sc-abre-processo-seletivo-para-professores",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -161,7 +161,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.acheconcursos.com.br/concursos-espirito-santo/prefeitura-de-rio-bananal-es-abre-concurso-com-120-vagas-94434",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -195,7 +195,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ufms.br",
-    "fonte": "https://www.pebsp.com/universidade-federal-abre-56-mil-vagas-em-131-cursos-gratuitos-presenciais-e-ead/",
+    "fonte": "https://www.ufms.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -229,7 +229,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-068-2026-curso-presencial-de-especializacao-em-docencia-para-a-epct-dos-campi-campo-grande-navirai-nova-andradina-e-ponta-pora-turma-2027-1o-semestre",
     "linkInscricao": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-068-2026-curso-presencial-de-especializacao-em-docencia-para-a-epct-dos-campi-campo-grande-navirai-nova-andradina-e-ponta-pora-turma-2027-1o-semestre",
     "siteOficial": "",
-    "fonte": "https://www.pebsp.com/6-editais-de-especializacao-ead-em-universidades-e-institutos-federais/",
+    "fonte": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-068-2026-curso-presencial-de-especializacao-em-docencia-para-a-epct-dos-campi-campo-grande-navirai-nova-andradina-e-ponta-pora-turma-2027-1o-semestre",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-08",
@@ -266,7 +266,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-070-2026-curso-presencial-de-especializacao-em-ensino-de-ciencias-e-matematica-do-campus-campo-grande-turma-2027-1o-semestre",
     "linkInscricao": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-070-2026-curso-presencial-de-especializacao-em-ensino-de-ciencias-e-matematica-do-campus-campo-grande-turma-2027-1o-semestre",
     "siteOficial": "",
-    "fonte": "https://www.pebsp.com/6-editais-de-especializacao-ead-em-universidades-e-institutos-federais/",
+    "fonte": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-070-2026-curso-presencial-de-especializacao-em-ensino-de-ciencias-e-matematica-do-campus-campo-grande-turma-2027-1o-semestre",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-08",
@@ -303,7 +303,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://portal.ifsuldeminas.edu.br/index.php/pos-graduacao-ead2/pos-graduacao-abertos-ead/7679-edital-229-2026-ingresso-de-discentes-em-cursos-de-pos-graduacao-ingresso-por-meio-de-sorteio",
     "linkInscricao": "https://vestibular.ifsuldeminas.edu.br/",
     "siteOficial": "https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/6146-pos-graduacoes-do-ifsuldeminas",
-    "fonte": "https://www.pebsp.com/6-editais-de-especializacao-ead-em-universidades-e-institutos-federais/",
+    "fonte": "https://portal.ifsuldeminas.edu.br/index.php/pos-graduacao-ead2/pos-graduacao-abertos-ead/7679-edital-229-2026-ingresso-de-discentes-em-cursos-de-pos-graduacao-ingresso-por-meio-de-sorteio",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-01",
@@ -337,10 +337,10 @@ window.SNAPSHOT = [
     "gratuidade": "Gratuito",
     "isencao": "Informação não confirmada.",
     "certificacao": "Diploma de mestrado",
-    "linkEdital": "https://econrio.com.br/index.php/course/mestrado-profissional-em-ensino-de-historia-profhistoria-2027/",
-    "linkInscricao": "https://econrio.com.br/index.php/course/mestrado-profissional-em-ensino-de-historia-profhistoria-2027/",
+    "linkEdital": "",
+    "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://econrio.com.br/index.php/course/mestrado-profissional-em-ensino-de-historia-profhistoria-2027/",
+    "fonte": "",
     "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -476,8 +476,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://avamec.mec.gov.br/",
     "siteOficial": "https://avamec.mec.gov.br/",
-    "fonte": "https://www.diariodepernambuco.com.br/brasil/2026/10/11726760-mec-libera-novas-formacoes-online-para-professores.html",
-    "fonteTipo": "secundaria",
+    "fonte": "https://avamec.mec.gov.br/",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-06",
@@ -612,7 +612,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.novaconcursos.com.br/portal/noticias/concursos-2026/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-23",
@@ -680,7 +680,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.novaconcursos.com.br/portal/noticias/concursos-2026/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -714,7 +714,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pebsp.com/universidade-federal-libera-329-vagas-em-especializacoes-ead/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -748,7 +748,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pebsp.com/universidade-federal-libera-329-vagas-em-especializacoes-ead/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -782,7 +782,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pebsp.com/ufpel-abre-150-vagas-gratuitas-em-especializacao-ead-sobre-politica-e-relacoes-internacionais-dcs/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -850,7 +850,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.f5cariri.com.br/2026/10/instituto-federal-abre-3255-vagas-em.html",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -884,7 +884,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.horabrasil.com.br/2026/11/05/ifpi-cursos-tecnicos-gratuitos/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -918,7 +918,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://clickpetroleoegas.com.br/791-vagas-de-curso-tecnico-gratuito-sem-prova-por-sorteio-instituto-federal-de-sergipe-abre-selecao-para-2027-e-o-de-petroleo-e-gas-tem-30-vagas-em-aracaju-btl96-mhbb01/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1054,7 +1054,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-viagem-ce-abre-concurso-publico-com-vagas-para-diversas-areas-de-atuacao",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-07",
@@ -1088,7 +1088,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/ufc-ce-abre-concurso-com-vagas-para-professores-de-ensino-basico-tecnico-e-tecnologico",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1122,7 +1122,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/uema-abre-9-processos-seletivos-para-professores-substitutos",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1156,7 +1156,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/tjpb-retifica-concurso-publico-para-analistas-judiciarios",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1190,7 +1190,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luis-eduardo-magalhaes-ba-abre-processo-seletivo-para-diversos-cargos",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1225,7 +1225,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-velho-ro-retifica-concurso-com-vagas-imediatas-e-cadastro-de-reserva",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1259,7 +1259,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bujaru-pa-abre-concurso-publico-com-salarios-de-ate-4543",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1293,7 +1293,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/ipam-de-porto-velho-ro-abre-concurso-publico-com-salarios-de-ate-5000",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-16",
@@ -1327,7 +1327,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-area-da-educacao",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-09",
@@ -1361,7 +1361,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-varzea-grande-mt-retifica-processo-seletivo-com-vagas-para-a-educacao",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1395,7 +1395,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/ufms-abre-concurso-publico-para-cargos-tecnico-administrativos-em-educacao",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1429,7 +1429,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/ufj-go-abre-concurso-publico-para-professores-do-magisterio-superior",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-24",
@@ -1463,7 +1463,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/ufrrj-abre-concurso-publico-para-professores-do-magisterio-superior",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1497,7 +1497,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/uerj-abre-concurso-publico-para-professor-adjunto-de-historia",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1531,7 +1531,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-contagem-mg-retifica-edital-de-concurso-publico",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1566,7 +1566,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/pmmg-abre-concurso-com-90-vagas-para-o-curso-de-formacao-de-oficiais",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-07",
@@ -1601,7 +1601,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/ufcspa-rs-abre-concurso-publico-com-vagas-para-professores-do-magisterio-superior",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1635,7 +1635,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/ufsm-rs-abre-concurso-para-professores-do-magisterio-superior",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1669,7 +1669,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/trt4-rs-abre-concurso-publico-para-analistas-e-tecnicos-judiciarios",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-25",
@@ -1703,7 +1703,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/prefeitura-de-canoas-rs-abre-concurso-publico-para-a-area-da-educacao",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1737,7 +1737,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.pciconcursos.com.br/noticias/utfpr-pr-abre-processo-seletivo-para-professores-substitutos-no-campus-pato-branco",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1771,7 +1771,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://graduacaomacapa.grupointegrado.br/passo/319257",
     "siteOficial": "",
-    "fonte": "https://selesnafes.com/2026/11/faculdade-integrado-oferece-bolsas-de-ate-100-em-macapa-veja-como-concorrer/",
+    "fonte": "https://graduacaomacapa.grupointegrado.br/passo/319257",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1806,7 +1806,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/premio-viva-o-seu-sonho-da-bolsas-de-estudo-para-mulheres/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1841,7 +1841,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/mestrado-economia-do-desenvolvimento/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
@@ -1949,7 +1949,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
     "siteOficial": "https://ethz.ch",
-    "fonte": "https://scholarshipportal.eu/scholarships/9049/eth-zurich-excellence-scholarship.html",
+    "fonte": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-08",
@@ -2026,7 +2026,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.reachcambridge.com",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/",
+    "fonte": "https://www.reachcambridge.com",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-07",
@@ -2061,8 +2061,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://globalscholars.yale.edu",
-    "fonte": "https://www.scholarshiptab.com/scholarships/yale-young-global-scholars-2027",
-    "fonteTipo": "secundaria",
+    "fonte": "https://globalscholars.yale.edu",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-07",
@@ -2096,8 +2096,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.gla.ac.uk/postgraduate/erasmusmundus/clmce/",
-    "fonte": "https://www.scholarshipsads.com/erasmus-mundus-clmce-scholarship-in-europe",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.gla.ac.uk/postgraduate/erasmusmundus/clmce/",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-07",
@@ -2131,8 +2131,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.tcd.ie/study/international/scholarships/postgraduate/abeihaddadfellow.php",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo-2026-intercambio-gratuito/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.tcd.ie/study/international/scholarships/postgraduate/abeihaddadfellow.php",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-07",
@@ -2166,7 +2166,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.cargill.com.br",
-    "fonte": "https://www.paginarural.com.br/noticia/341321/cargill-abre-inscricoes-para-o-programa-de-trainee-2027",
+    "fonte": "https://www.cargill.com.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-07",
@@ -2201,7 +2201,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.grantthornton.com.br",
-    "fonte": "https://www.estagiotrainee.com/post/programa-trainee-grant-thornton-2027",
+    "fonte": "https://www.grantthornton.com.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-07",
@@ -2269,7 +2269,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "certificacao": "Não se aplica",
     "linkEdital": "",
-    "linkInscricao": "https://www.ciadeestagios.com.br/vagas/votorantimcimentos/",
+    "linkInscricao": "",
     "siteOficial": "https://www.votorantimcimentos.com.br",
     "fonte": "https://www.votorantimcimentos.com.br/noticia/inscricoes-abertas-para-nosso-programa-de-estagio-de-ultimo-ano-2027/",
     "fonteTipo": "oficial",
@@ -2306,7 +2306,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.voeazul.com.br",
-    "fonte": "https://catracalivre.com.br/educacao/azul-prorroga-inscricoes-do-programa-de-estagio-2027-ate-8-de-novembro/",
+    "fonte": "https://www.voeazul.com.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-07",
@@ -2341,7 +2341,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ingredion.com/sa/pt-br.html",
-    "fonte": "https://www.estagiotrainee.com/post/programa-estagio-ingredion-2027",
+    "fonte": "https://www.ingredion.com/sa/pt-br.html",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-07",
@@ -2444,7 +2444,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://conhecimento.fgv.br/concursos",
     "siteOficial": "",
-    "fonte": "https://magistrarcursos.com.br/blog/?p=51162",
+    "fonte": "https://conhecimento.fgv.br/concursos",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-08",
@@ -2478,7 +2478,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.concursosfcc.com.br",
     "siteOficial": "",
-    "fonte": "https://tribunadejundiai.com.br/economia/concursos/concurso-dpe-sp-inscricoes-vagas/",
+    "fonte": "https://www.concursosfcc.com.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-08",
@@ -2512,7 +2512,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.institutoaocp.org.br",
     "siteOficial": "",
-    "fonte": "https://www.direcaoconcursos.com.br/noticias/concurso-pm-sc-inscricoes-abertas",
+    "fonte": "https://www.institutoaocp.org.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-08",
@@ -2580,7 +2580,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.cecierj.edu.br/consorcio-cederj/vestibular/2027-1/",
     "siteOficial": "",
-    "fonte": "https://www.pebsp.com/?p=51742",
+    "fonte": "https://www.cecierj.edu.br/consorcio-cederj/vestibular/2027-1/",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-08",
@@ -2615,7 +2615,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://portal.uern.br",
     "siteOficial": "",
-    "fonte": "https://www.pebsp.com/?p=51510",
+    "fonte": "https://portal.uern.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-08",
@@ -2649,7 +2649,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.ifsc.edu.br/editais-com-inscricoes-abertas",
     "siteOficial": "",
-    "fonte": "https://conectaprofessores.com/2026/11/08/ifsc-abre-inscricoes-para-cinco-especializacoes-gratuitas-uma-delas-e-100-ead/",
+    "fonte": "https://www.ifsc.edu.br/editais-com-inscricoes-abertas",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-08",
@@ -2683,7 +2683,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://qselecao.ifce.edu.br",
     "siteOficial": "",
-    "fonte": "https://www.pebsp.com/ifce-tem-100-vagas-abertas-para-cursos-tecnicos-de-saneamento-libras-e-desenvolvimento/",
+    "fonte": "https://qselecao.ifce.edu.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-08",
@@ -2717,7 +2717,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://ead.mds.gov.br/cursos",
     "siteOficial": "",
-    "fonte": "https://infoeducacao.com.br/ministerio-do-desenvolvimento-e-assistencia-social-recebe-inscricoes-para-mais-de-100-cursos-gratuitos-online-e-oferece-certificado",
+    "fonte": "https://ead.mds.gov.br/cursos",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-07",
@@ -2785,7 +2785,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://selecao.ifms.edu.br/edital/files/edital-74-2026-fic-cenid-2027-1-edital-74-2026-fic-cenid-2027-1-retificado-29-10-2026.pdf",
     "linkInscricao": "https://selecao.ifms.edu.br",
     "siteOficial": "",
-    "fonte": "https://conectaprofessores.com/2026/11/08/ifms-abre-inscricoes-para-cursos-gratuitos-de-ingles-espanhol-e-libras-com-vagas-em-diversos-campi/",
+    "fonte": "https://selecao.ifms.edu.br/edital/files/edital-74-2026-fic-cenid-2027-1-edital-74-2026-fic-cenid-2027-1-retificado-29-10-2026.pdf",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-09",
@@ -2853,7 +2853,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://ingresso.ifbaiano.edu.br/",
-    "fonte": "https://www.correio24horas.com.br/minha-bahia/if-baiano-abre-160-vagas-em-cursos-tecnicos-gratuitos-a-distancia-1126",
+    "fonte": "https://ingresso.ifbaiano.edu.br/",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-09",
@@ -2888,7 +2888,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://folha.qconcursos.com/noticias-de-concursos?page=53",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-07",
@@ -2958,8 +2958,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ibgpconcursos.com.br/",
-    "fonte": "https://concursosnobrasil.com/concursos/mt/2026/10/28/concurso-prefeitura-de-novo-sao-joaquim-mt-abre-266-vagas-em-edital/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.ibgpconcursos.com.br/",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-09",
@@ -2993,8 +2993,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.educacao.df.gov.br/",
-    "fonte": "https://blog.grancursosonline.com.br/?p=79970172",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.educacao.df.gov.br/",
+    "fonteTipo": "oficial",
     "verificado": false,
     "verificadoEm": "2026-11-09",
     "criadoEm": "2026-11-09",
@@ -3012,7 +3012,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.vunesp.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "categoria": "concursos",
     "modalidade": "Presencial",
     "certificacao": "Não se aplica (concurso público)",
@@ -3033,7 +3033,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-09T10:00",
     "encerramento": "2027-01-07T23:59",
     "taxa": "R$ 110,00",
-    "fonte": "https://folha.qconcursos.com/n/concurso-pm-sp-2026-inclui-vagas-pcd",
+    "fonte": "https://www.vunesp.com.br",
     "seo": {
       "titulo": "Concurso PM SP 2026 Soldado: inscrições prorrogadas até 07/01"
     }
@@ -3044,7 +3044,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-10",
     "parceiro": false,
-    "linkEdital": "https://dhg1h5j42swfq.cloudfront.net/2026/11/06104024/edital-pc-ac-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.idecan.org.br",
     "fonteTipo": "secundaria",
@@ -3068,7 +3068,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-11",
     "encerramento": "2026-12-14",
     "taxa": "R$ 105,00 a R$ 133,00",
-    "fonte": "https://concursos.estrategia.com/portal/concurso-pc-ac-2026-edital-publicado/",
+    "fonte": "https://www.idecan.org.br",
     "seo": {
       "titulo": "Concurso PC AC 2026: 139 vagas, salários e inscrições"
     }
@@ -3103,7 +3103,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-05",
     "encerramento": "2026-12-04",
     "taxa": "R$ 19,90 (fundamental), R$ 109,09 (técnico) ou R$ 146,46 (superior), boleto até 07/12/2026",
-    "fonte": "https://www.aprovaconcursos.com.br/noticias/?p=168715",
+    "fonte": "https://www.fundatec.org.br",
     "seo": {
       "titulo": "Concurso GHC 2026: edital, inscrições, vagas e salários",
       "descricao": "Concurso GHC 2026 (Hospital Conceição, Porto Alegre): edital 03/2026 da Fundatec, 52 cargos, salários de R$ 2.010 a R$ 12.974 e inscrições até 4/12.",
@@ -3181,7 +3181,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-09",
     "encerramento": "2026-11-22",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://acheconcursos.com.br/concursos-minas-gerais/unifei-mg-publica-edital-61-2026-com-5-vagas-para-professores-94483",
+    "fonte": "https://unifei.edu.br",
     "seo": {
       "titulo": "Concurso Unifei 2026 professor: 5 vagas e inscrições"
     }
@@ -3216,7 +3216,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-06",
     "encerramento": "2026-12-05T17:00",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://www.acheconcursos.com.br/concursos-santa-catarina/edital-rio-rufino-sc-2026-prefeitura-abre-vagas-5-339-94491",
+    "fonte": "",
     "seo": {
       "titulo": "Processo seletivo Rio Rufino SC 2026: cargos e inscrições"
     }
@@ -3251,7 +3251,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-06",
     "encerramento": "2026-12-07",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://acheconcursos.com.br/concursos-sao-paulo/concurso-cerquilho-sp-2026-prefeitura-abre-35-vagas-94509",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Cerquilho SP 2026: 35 vagas e inscrições"
     }
@@ -3262,7 +3262,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-10",
     "criadoEm": "2026-11-10",
     "parceiro": false,
-    "linkEdital": "https://blog-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/04153201/Edital-Caxias-do-Sul-RS-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.fundatec.org.br",
     "fonteTipo": "secundaria",
@@ -3286,7 +3286,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-04",
     "encerramento": "2026-11-29",
     "taxa": "R$ 120, R$ 180 ou R$ 230",
-    "fonte": "https://blog.grancursosonline.com.br/concursos-rio-grande-do-sul-rs/",
+    "fonte": "https://www.fundatec.org.br",
     "seo": {
       "titulo": "Concurso Prefeitura de Caxias do Sul 2026: inscrições",
       "descricao": "Concurso Prefeitura de Caxias do Sul 2026: vagas de nível médio e superior pela Fundatec, inscrições até 29/11, taxa de R$ 120 a R$ 230 e prova em 24/1/2027."
@@ -3298,7 +3298,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-10",
     "criadoEm": "2026-11-10",
     "parceiro": false,
-    "linkEdital": "https://blog-static.infra.grancursosonline.com.br/wp-content/uploads/2026/10/26104640/Edital-Ijui-RS-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.fundatec.org.br",
     "fonteTipo": "secundaria",
@@ -3322,7 +3322,7 @@ window.SNAPSHOT = [
     "abertura": "2026-10-23",
     "encerramento": "2026-11-19T17:00",
     "taxa": "R$ 53,45 a R$ 267,23",
-    "fonte": "https://blog.grancursosonline.com.br/concursos-rio-grande-do-sul-rs/",
+    "fonte": "https://www.fundatec.org.br",
     "seo": {
       "titulo": "Concurso Ijuí RS 2026: 157 vagas e inscrições"
     }
@@ -3333,7 +3333,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-10",
     "parceiro": false,
-    "linkEdital": "https://blog-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/09075354/concurso-liberato-rs-extrato-de-edital.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
     "fonteTipo": "secundaria",
@@ -3357,7 +3357,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-09",
     "encerramento": "2026-12-08",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-novembro-2026/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Fundação Liberato 2026: edital e inscrições",
       "descricao": "Concurso Fundação Liberato 2026 (Novo Hamburgo, RS): vagas de professor, analista e agente administrativo, banca Legalle, inscrições até 8/12 e prova em 7/3."
@@ -3369,7 +3369,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-10",
     "criadoEm": "2026-11-10",
     "parceiro": false,
-    "linkEdital": "https://blog-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/09093558/edital-unespar-pr-edital51.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://unespar.edu.br",
     "fonteTipo": "secundaria",
@@ -3393,7 +3393,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-16",
     "encerramento": "2026-11-30",
     "taxa": "R$ 150,00 ou R$ 200,00",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-novembro-2026/",
+    "fonte": "https://unespar.edu.br",
     "seo": {
       "titulo": "Concurso Unespar 2026: 18 vagas, salários e inscrições"
     }
@@ -3439,7 +3439,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-10",
     "criadoEm": "2026-11-10",
     "parceiro": false,
-    "linkEdital": "https://blog-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/09154003/Edital-SME-IPERO-SP-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
     "fonteTipo": "secundaria",
@@ -3463,7 +3463,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-09",
     "encerramento": "2026-11-19",
     "taxa": "R$ 39,00, R$ 49,00 ou R$ 59,00",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-novembro-2026/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Iperó SP 2026: 40 vagas e inscrições"
     }
@@ -3498,7 +3498,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-07",
     "encerramento": "2026-12-07",
     "taxa": "R$ 100,00 a R$ 150,00",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-novembro-2026/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Faxinal dos Guedes SC 2026: vagas e inscrições"
     }
@@ -3512,7 +3512,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.sed.ms.gov.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "categoria": "concursos",
     "modalidade": "Presencial",
     "certificacao": "Não se aplica (concurso público)",
@@ -3533,7 +3533,7 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://www.novaconcursos.com.br/portal/?p=318475",
+    "fonte": "https://www.sed.ms.gov.br",
     "seo": {
       "titulo": "Concurso SED MS professor: edital atrasado, 2 mil vagas previstas"
     }
@@ -3547,7 +3547,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.gov.br/receitafederal",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "categoria": "concursos",
     "modalidade": "Presencial",
     "certificacao": "Não se aplica (concurso público)",
@@ -3568,7 +3568,7 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://concursos.estrategia.com/portal/concursos-federais/",
+    "fonte": "https://www.gov.br/receitafederal",
     "seo": {
       "titulo": "Concurso Receita Federal 2026: edital previsto para dezembro"
     }
@@ -3582,7 +3582,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.acciona.com.br/trabalhe-conosco/talento-jovem/programa-ixpa",
     "siteOficial": "https://www.acciona.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "trainee-acciona-ixpa-2027",
     "titulo": "Programa de Trainee ACCIONA iXPA 2027",
     "categoria": "carreira",
@@ -3603,7 +3603,7 @@ window.SNAPSHOT = [
     "gratuidade": "Salário CLT, benefícios e pós-graduação",
     "isencao": "Não se aplica.",
     "certificacao": "Especialização USP/UPM",
-    "fonte": "https://catracalivre.com.br/educacao/acciona-abre-inscricoes-para-trainee-2027-com-formacao-internacional/",
+    "fonte": "https://www.acciona.com.br",
     "seo": {
       "titulo": "Trainee ACCIONA iXPA 2027: requisitos e inscrições"
     }
@@ -3638,7 +3638,7 @@ window.SNAPSHOT = [
     "gratuidade": "Salário de aprendiz e benefícios",
     "isencao": "Não se aplica.",
     "certificacao": "Certificado de aprendizagem",
-    "fonte": "https://jcconcursos.com.br/noticia/empregos/usiminas-abre-processo-seletivo-para-preencher-300-vagas-146278",
+    "fonte": "https://www.usiminas.com",
     "seo": {
       "titulo": "Jovem Aprendiz Usiminas 2027: 300 vagas e inscrições"
     }
@@ -3743,7 +3743,7 @@ window.SNAPSHOT = [
     "abertura": "2026-10-26",
     "encerramento": "2026-11-15",
     "taxa": "R$ 80,00",
-    "fonte": "https://www.pebsp.com/5-especializacoes-lato-sensu-com-inscricoes-ate-15-de-novembro-de-2026/",
+    "fonte": "https://processoseletivo.ifrn.edu.br",
     "seo": {
       "titulo": "Especialização Produção Cultural na Educação IFRN 2027"
     }
@@ -3778,7 +3778,7 @@ window.SNAPSHOT = [
     "abertura": "2026-10-27",
     "encerramento": "2026-11-12",
     "taxa": "Gratuita",
-    "fonte": "https://www.pebsp.com/5-especializacoes-lato-sensu-com-inscricoes-ate-15-de-novembro-de-2026/",
+    "fonte": "https://ifbaiano.edu.br/portal/wp-content/uploads/2026/10/Edital-No.-203-de-22-de-outubro-de-2026.pdf",
     "seo": {
       "titulo": "Especialização Cacau e Chocolate IF Baiano: gratuita e EaD"
     }
@@ -3813,7 +3813,7 @@ window.SNAPSHOT = [
     "abertura": "2026-10-24",
     "encerramento": "2026-11-15",
     "taxa": "Gratuita",
-    "fonte": "https://conectaprofessores.com/2026/11/08/instituto-federal-abre-235-vagas-em-especializacoes-gratuitas-para-professores-inscricoes-vao-ate-novembro/",
+    "fonte": "https://www.ifms.edu.br",
     "seo": {
       "titulo": "Especialização em Docência IFMS 2027: Corumbá e Três Lagoas"
     }
@@ -3862,7 +3862,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://unipampa.edu.br/portal/sites/default/files/documentos/edital_289-2026_-_edital_do_processo_seletivo_para_ingresso_nos_cursos_presenciais_de_pos-graduacao_stricto_sensu_da_unipampa_em_2027.pdf",
     "linkInscricao": "https://guri.unipampa.edu.br/psa/processos/",
     "siteOficial": "https://unipampa.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Informação não confirmada.",
     "documentos": "Lista completa no edital.",
     "categoria": "stricto",
@@ -3883,7 +3883,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-17",
     "taxa": "Gratuita",
     "certificacao": "Diploma de mestre ou doutor",
-    "fonte": "https://www.pebsp.com/5-mestrados-e-doutorados-abertos-na-unipampa-inscricoes-encerram-segunda/",
+    "fonte": "https://unipampa.edu.br/portal/sites/default/files/documentos/edital_289-2026_-_edital_do_processo_seletivo_para_ingresso_nos_cursos_presenciais_de_pos-graduacao_stricto_sensu_da_unipampa_em_2027.pdf",
     "seo": {
       "titulo": "Mestrado e doutorado em Engenharia Unipampa 2027"
     }
@@ -3918,7 +3918,7 @@ window.SNAPSHOT = [
     "encerramento": "2026-11-23",
     "taxa": "Gratuita",
     "certificacao": "Diploma de mestre",
-    "fonte": "https://www.pebsp.com/5-mestrados-e-doutorados-abertos-na-unipampa-inscricoes-encerram-segunda/",
+    "fonte": "https://unipampa.edu.br/portal/sites/default/files/documentos/edital_289-2026_-_edital_do_processo_seletivo_para_ingresso_nos_cursos_presenciais_de_pos-graduacao_stricto_sensu_da_unipampa_em_2027.pdf",
     "seo": {
       "titulo": "Mestrado Computação Aplicada Unipampa 2027"
     }
@@ -3953,7 +3953,7 @@ window.SNAPSHOT = [
     "encerramento": "2026-11-27",
     "taxa": "Gratuita",
     "certificacao": "Diploma de mestre",
-    "fonte": "https://www.pebsp.com/5-mestrados-e-doutorados-abertos-na-unipampa-inscricoes-encerram-segunda/",
+    "fonte": "https://unipampa.edu.br/portal/sites/default/files/documentos/edital_289-2026_-_edital_do_processo_seletivo_para_ingresso_nos_cursos_presenciais_de_pos-graduacao_stricto_sensu_da_unipampa_em_2027.pdf",
     "seo": {
       "titulo": "Mestrado Engenharia Elétrica Unipampa 2027"
     }
@@ -4143,7 +4143,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://avamec.mec.gov.br/v2/#/instituicao/secadi/curso/25758/informacoes",
     "siteOficial": "https://avamec.mec.gov.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "estado": "Nacional",
     "municipio": "Online",
     "modalidade": "EAD",
@@ -4163,7 +4163,7 @@ window.SNAPSHOT = [
     "encerramento": "",
     "vagas": "Ilimitadas",
     "certificacao": "Certificado gratuito do MEC (80 horas por curso)",
-    "fonte": "https://conectaprofessores.com/2026/11/09/mec-disponibiliza-quatro-novos-cursos-gratuitos-para-professores-da-eja-inscricoes-estao-abertas/",
+    "fonte": "https://avamec.mec.gov.br",
     "seo": {
       "titulo": "Cursos gratuitos do MEC para professores da EJA: 80 horas"
     }
@@ -4198,7 +4198,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Nenhum. Aberto a participantes de toda a América Latina.",
     "encerramento": "2026-11-22",
     "certificacao": "Certificado gratuito com selo digital (nota mínima de 70%)",
-    "fonte": "https://dropsdejogos.uai.com.br/developer/tecnologia/cisco-esta-com-inscricoes-abertas-para-7-cursos-gratuitos-em-ti-e-ia/",
+    "fonte": "https://cs.co/MTD2026br",
     "seo": {
       "titulo": "Cursos gratuitos Cisco 2026: IA e inglês para TI"
     }
@@ -4233,7 +4233,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Nenhum.",
     "encerramento": "2026-11-30",
     "certificacao": "Certificado gratuito de conclusão",
-    "fonte": "https://www.folhauberaba.com.br/startup-sediada-na-unicamp-tem-15-cursos-gratuitos-com-certificado-em-ia-lean-e-gestao/",
+    "fonte": "https://www.fm2s.com.br/cursos/gratuitos",
     "seo": {
       "titulo": "FM2S cursos gratuitos com certificado: 15 opções",
       "descricao": "FM2S cursos gratuitos com certificado: 15 cursos online de IA, Lean Seis Sigma, gestão de projetos, dados e liderança. Inscrições até 30/11. Veja a lista."
@@ -4284,7 +4284,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.escolavirtual.gov.br",
     "siteOficial": "https://www.escolavirtual.gov.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "estado": "Nacional",
     "municipio": "Online",
     "modalidade": "EAD",
@@ -4304,7 +4304,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Conta gov.br.",
     "encerramento": "",
     "certificacao": "Certificado gratuito da Escola Virtual de Governo",
-    "fonte": "https://revistaamazonia.com.br/cursos-gratuitos-ministerio-meio-ambiente-certificado",
+    "fonte": "https://www.escolavirtual.gov.br",
     "seo": {
       "titulo": "Cursos gratuitos do Ministério do Meio Ambiente com certificado"
     }
@@ -4339,7 +4339,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-12",
     "encerramento": "2026-12-14",
     "taxa": "R$ 60,00 (médio e técnico) ou R$ 90,00 (superior)",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-10-novembro-2026/",
+    "fonte": "https://cetesb.sp.gov.br",
     "seo": {
       "titulo": "Concurso Cetesb 2026: 107 vagas, salários e inscrições"
     }
@@ -4409,7 +4409,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-09",
     "encerramento": "2026-12-09",
     "taxa": "R$ 64,00 (médio) ou R$ 66,00 (superior)",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-10-novembro-2026/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso CAU-SC 2026: cargos, salários e inscrições"
     }
@@ -4444,7 +4444,7 @@ window.SNAPSHOT = [
     "abertura": "2026-10-19",
     "encerramento": "2026-11-17T23:59",
     "taxa": "R$ 67,00",
-    "fonte": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-banestes-publicado",
+    "fonte": "https://www.banestes.com.br",
     "seo": {
       "titulo": "Concurso Banestes 2026: 936 vagas e inscrições até 17/11"
     }
@@ -4458,7 +4458,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ifsp.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Informação não confirmada.",
     "documentos": "Lista completa no edital.",
     "categoria": "concursos",
@@ -4479,7 +4479,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-17",
     "encerramento": "2027-01-04",
     "taxa": "R$ 120,00 (nível D) ou R$ 150,00 (nível E)",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-10-novembro-2026/",
+    "fonte": "https://www.ifsp.edu.br",
     "seo": {
       "titulo": "Concurso IFSP técnicos-administrativos 2026: vagas e inscrições"
     }
@@ -4514,7 +4514,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-17",
     "encerramento": "2026-12-16",
     "taxa": "R$ 70,00 a R$ 110,00",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-10-novembro-2026/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Baía da Traição PB 2026: 94 vagas"
     }
@@ -4549,7 +4549,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-10",
     "encerramento": "2026-12-09",
     "taxa": "R$ 60,00, R$ 80,00 ou R$ 150,00",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-10-novembro-2026/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Antônio Prado RS 2026: vagas e inscrições"
     }
@@ -4563,7 +4563,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.concursosfcc.com.br",
     "siteOficial": "https://www.concursosfcc.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Pedido das 10h de 14/12 às 23h59 de 16/12/2026, nos casos previstos no edital.",
     "documentos": "Inscrição pela internet no site da FCC; taxa paga por DARE até 01/02/2027.",
     "categoria": "concursos",
@@ -4584,7 +4584,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-14T10:00",
     "encerramento": "2027-01-29T23:59",
     "taxa": "R$ 60 a R$ 250",
-    "fonte": "https://arquivos.qconcursos.com/f/concurso-unificado-ma-2026-primeiro-edital.pdf",
+    "fonte": "https://www.concursosfcc.com.br",
     "seo": {
       "titulo": "Concurso Unificado MA 2026: edital com 2.317 vagas"
     }
@@ -4692,7 +4692,7 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "2026-11-15",
     "taxa": "Gratuita",
-    "fonte": "https://conectaprofessores.com/2026/11/05/ifb-abre-inscricoes-para-especializacao-gratuita-em-ensino-de-ciencias-e-matematica-sao-40-vagas/",
+    "fonte": "https://www.ifb.edu.br",
     "seo": {
       "titulo": "Especialização gratuita Ensino de Ciências e Matemática IFB 2027"
     }
@@ -4727,7 +4727,7 @@ window.SNAPSHOT = [
     "abertura": "2026-08-11",
     "encerramento": "2026-11-29",
     "taxa": "Gratuita",
-    "fonte": "https://www.pebsp.com/instituto-federal-abre-inscricoes-para-a-especializacao-em-gestao-de-projetos-totalmente-gratuita-dcs/",
+    "fonte": "https://ptb.ifsp.edu.br",
     "seo": {
       "titulo": "Especialização gratuita em Gestão de Projetos IFSP 2027"
     }
@@ -5042,7 +5042,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Curso e certificado gratuitos",
     "certificacao": "Certificado gratuito (20 horas)",
-    "fonte": "https://www.horabrasil.com.br/2026/11/11/curso-gratuito-avaliacao-economica-ministerio-da-saude",
+    "fonte": "",
     "seo": {
       "titulo": "Curso gratuito do Ministério da Saúde: avaliações econômicas"
     }
@@ -5077,7 +5077,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Curso e certificado gratuitos",
     "certificacao": "Certificado para quem cumprir os requisitos",
-    "fonte": "https://www.horabrasil.com.br/2026/11/11/instituto-butantan-cursos-gratuitos-online",
+    "fonte": "https://butantan.gov.br",
     "seo": {
       "titulo": "Cursos gratuitos online do Instituto Butantan com certificado"
     }
@@ -5112,7 +5112,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Bolsa-auxílio a partir de R$ 1.800",
     "certificacao": "Não se aplica",
-    "fonte": "https://www.correio24horas.com.br/economia/empregos/ype-abre-vagas-para-programa-de-estagio-2027-com-oportunidades-na-bahia-1126",
+    "fonte": "https://www.ciadetalentos.com.br/estagioconstrutoratenda/",
     "seo": {
       "titulo": "Estágio Construtora Tenda 2027: 45 vagas"
     }
@@ -5126,7 +5126,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.emle.org",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Não se aplica.",
     "documentos": "Candidatura online no site do EMLE.",
     "categoria": "intercambio",
@@ -5147,7 +5147,7 @@ window.SNAPSHOT = [
     "taxa": "Informação não confirmada.",
     "gratuidade": "Bolsa Erasmus Mundus",
     "certificacao": "Diploma de mestrado europeu",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo-2026-intercambio-gratuito/",
+    "fonte": "https://www.emle.org",
     "seo": {
       "titulo": "Bolsa Erasmus Mundus EMLE: mestrado em Direito e Economia"
     }
@@ -5182,7 +5182,7 @@ window.SNAPSHOT = [
     "encerramento": "2026-12-14T23:59",
     "taxa": "R$ 100 (técnico) e R$ 160 (superior)",
     "isencao": "Pedidos de isenção de 13 a 19/11/2026, conforme o edital.",
-    "fonte": "https://www.pciconcursos.com.br/noticias/ima-sc-abre-concurso-publico-com-salarios-de-ate-12300",
+    "fonte": "https://concursos.furb.br",
     "seo": {
       "titulo": "Concurso IMA SC 2026: 18 vagas e salário até R$ 12,3 mil"
     }
@@ -5217,7 +5217,7 @@ window.SNAPSHOT = [
     "encerramento": "2026-12-03T23:59",
     "taxa": "R$ 77 a R$ 118",
     "isencao": "O prazo de isenção já terminou (29 e 30/10).",
-    "fonte": "https://folha.qconcursos.com/n/prefeitura-de-cubatao-sp-retifica-concurso-e-oferta-19-vagas-para-niveis-medio-e-superior",
+    "fonte": "https://www.ibamsp-concursos.org.br",
     "seo": {
       "titulo": "Concurso Prefeitura de Cubatão SP 2026: Editais 03 e 04"
     }
@@ -5252,7 +5252,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Estágio: conclusão prevista entre jul/2027 e jan/2029. Residência: formado entre dez/2025 e dez/2026.",
     "encerramento": "2026-11-17",
     "gratuidade": "Bolsa de R$ 5.200 (estágio) ou R$ 7.000 (residência)",
-    "fonte": "https://diariodopara.com.br/cotidiano/bolsas-de-ate-r-7-mil-ifood-abre-vagas-para-programa-de-inteligencia-artificial/",
+    "fonte": "https://carreiras.ifood.com.br/gen-ai",
     "seo": {
       "titulo": "Estágio iFood GEN IA 2027: bolsa de até R$ 7 mil"
     }
@@ -5287,7 +5287,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Conforme a vaga, no site do programa.",
     "encerramento": "2026-11-16",
     "gratuidade": "Bolsa-auxílio compatível com o mercado",
-    "fonte": "https://catracalivre.com.br/educacao/gerdau-abre-150-vagas-para-programa-de-estagio-em-varias-cidades/",
+    "fonte": "",
     "seo": {
       "titulo": "Estágio Gerdau 2027 G.Start: 150 vagas em 12 estados",
       "descricao": "Estágio Gerdau 2027 (G.Start): 150 vagas em 12 estados, 110 delas para Engenharia. Inscrições encerradas em 16/11. Veja como funciona o programa."
@@ -5323,7 +5323,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Estar em curso superior, conforme o edital do programa.",
     "encerramento": "2026-11-20",
     "gratuidade": "Bolsa-auxílio de até R$ 2,1 mil",
-    "fonte": "https://catracalivre.com.br/educacao/cpqd-abre-inscricoes-para-programa-de-estagio-na-area-de-tecnologia/",
+    "fonte": "",
     "seo": {
       "titulo": "Estágio CPQD 2027: 40 vagas em tecnologia"
     }
@@ -5358,7 +5358,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Conforme a vaga, no site do programa.",
     "encerramento": "2026-11-30",
     "gratuidade": "Bolsa-auxílio",
-    "fonte": "https://napratica.org.br/noticias/btg-boeing-honda-e-azul-as-melhores-vagas-de-novembro-de-2026",
+    "fonte": "",
     "seo": {
       "titulo": "Estágio Blip 2027: mais de 30 vagas em tecnologia e IA",
       "descricao": "Programa de estágio Blip 2027: mais de 30 vagas em tecnologia e inteligência artificial para universitários de todo o Brasil. Inscrições até 30/11."
@@ -5394,7 +5394,7 @@ window.SNAPSHOT = [
     "prerequisitos": "A partir do 4º período dos cursos aceitos e 6 horas diárias disponíveis.",
     "encerramento": "2026-11-30",
     "gratuidade": "Bolsa a combinar",
-    "fonte": "https://clickpetroleoegas.com.br/24-meses-de-estagio-com-plano-de-saude-numa-empresa-de-navios-que-atendem-plataformas-de-petroleo-bram-offshore-abre-programa-de-estagio-com-inscricoes-ate-30-de-novembro-de-btl96-mhbb01/",
+    "fonte": "https://www.bramoffshore.com.br",
     "seo": {
       "titulo": "Estágio e trainee offshore 2027: programa Bram Offshore",
       "descricao": "Estágio Bram Offshore 2027 no Rio, São Gonçalo e Porto do Açu: Administração, Contábeis, Economia e Engenharias, com plano de saúde. Inscrições até 30/11.",
@@ -5467,7 +5467,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Estar no penúltimo ou no último ano da graduação.",
     "encerramento": "2026-11-13",
     "gratuidade": "Bolsa de R$ 1.690 a R$ 1.830",
-    "fonte": "https://tribunadejundiai.com.br/economia/empregos/estagio-schneider-electric-cajamar-sao-paulo/",
+    "fonte": "",
     "seo": {
       "titulo": "Estágio Schneider Electric: bolsa até R$ 1.830"
     }
@@ -5537,7 +5537,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "gratuidade": "Curso gratuito (universidade federal)",
     "certificacao": "Diploma de mestrado ou doutorado",
-    "fonte": "https://www.pebsp.com/?p=52094",
+    "fonte": "https://cursos.unipampa.edu.br/cursos/pmpgcf/",
     "seo": {
       "titulo": "Mestrado e doutorado Ciências Fisiológicas Unipampa"
     }
@@ -5572,7 +5572,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "gratuidade": "Curso gratuito",
     "certificacao": "Certificado de especialização (lato sensu)",
-    "fonte": "https://www.pebsp.com/?p=49990",
+    "fonte": "",
     "seo": {
       "titulo": "Pós gratuita em Logística IFSP Suzano 2027"
     }
@@ -5607,7 +5607,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "gratuidade": "Curso e certificado gratuitos",
     "certificacao": "Certificado emitido na plataforma",
-    "fonte": "https://midiamax.com.br/cotidiano/2026/modelagem-3d-desenvolvimento-jogos-ifms-oferta-47-opcoes-cursos-gratuitos/",
+    "fonte": "",
     "seo": {
       "titulo": "Cursos gratuitos online do IFMS com certificado"
     }
@@ -5636,7 +5636,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://estudante.ifpb.edu.br/processoseletivo/processo/9/edicao/481/",
     "linkInscricao": "https://concursos.ifpb.edu.br/",
     "siteOficial": "https://www.ifpb.edu.br",
-    "fonte": "https://querobolsa.com.br/revista/ifpb-pos-graduacao-ead-gratuita",
+    "fonte": "https://estudante.ifpb.edu.br/processoseletivo/processo/9/edicao/481/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Pós gratuita EaD IFPB 2026: Gestão na Educação Profissional"
@@ -5671,7 +5671,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://guri.unipampa.edu.br/psa/processos/downloadAnexo/33513/SEI_2184060_Edital_GR_311.pdf",
     "linkInscricao": "https://guri.unipampa.edu.br/psa/processos/listar/32",
     "siteOficial": "https://www.unipampa.edu.br/",
-    "fonte": "https://www.pebsp.com/unipampa-lanca-editais-com-especializacoes-em-pratica-docente-e-desenvolvimento-sustentavel-dcs/",
+    "fonte": "https://guri.unipampa.edu.br/psa/processos/downloadAnexo/33513/SEI_2184060_Edital_GR_311.pdf",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Pós gratuita EaD Unipampa 2027: Inovação e Prática Docente"
@@ -5706,7 +5706,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://guri.unipampa.edu.br/psa/processos/downloadAnexo/33509/SEI_2184078_Edital_GR_312.pdf",
     "linkInscricao": "https://guri.unipampa.edu.br/psa/processos/listar/32",
     "siteOficial": "https://www.unipampa.edu.br/",
-    "fonte": "https://www.pebsp.com/unipampa-lanca-editais-com-especializacoes-em-pratica-docente-e-desenvolvimento-sustentavel-dcs/",
+    "fonte": "https://guri.unipampa.edu.br/psa/processos/downloadAnexo/33509/SEI_2184078_Edital_GR_312.pdf",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Pós gratuita Unipampa 2027: Desenvolvimento Sustentável"
@@ -5741,7 +5741,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://dippg.cefet-rj.br/ppges/",
     "linkInscricao": "https://processoseletivo.cefet-rj.br",
     "siteOficial": "https://cefet-rj.br",
-    "fonte": "https://www.pebsp.com/?p=50427",
+    "fonte": "https://dippg.cefet-rj.br/ppges/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Mestrado EaD CEFET-RJ 2027: Energia e Sociedade"
@@ -5811,7 +5811,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.hornby-trust.org.uk/ma-tesol-scholarships/",
     "linkInscricao": "https://www.hornby-trust.org.uk/ma-tesol-scholarships/",
     "siteOficial": "https://www.hornby-trust.org.uk",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/bolsa-de-mestrado-para-professores-de-ingles-na-inglaterra-hornby/",
+    "fonte": "https://www.hornby-trust.org.uk/ma-tesol-scholarships/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Bolsa Hornby 2027: mestrado no Reino Unido para professor de inglês"
@@ -5852,7 +5852,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.institutoconsulplan.org.br/pref-alvinopolis2026",
     "linkInscricao": "https://www.institutoconsulplan.org.br/pref-alvinopolis2026",
     "siteOficial": "https://www.institutoconsulplan.org.br",
-    "fonte": "https://concursosnobrasil.com/concursos/mg/2026/09/10/concurso-prefeitura-de-alvinopolis-mg-abre-mais-de-170-vagas/",
+    "fonte": "https://www.institutoconsulplan.org.br/pref-alvinopolis2026",
     "seo": {
       "titulo": "Concurso Alvinópolis MG 2026: 172 vagas e inscrições"
     }
@@ -5887,7 +5887,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://app.ganzaroliassessoria.com.br/concurso_detalhes.aspx?conid=76",
     "linkInscricao": "https://app.ganzaroliassessoria.com.br/concurso_detalhes.aspx?conid=76",
     "siteOficial": "https://app.ganzaroliassessoria.com.br",
-    "fonte": "https://concursosnobrasil.com/concursos/go/2026/09/24/concurso-prefeitura-de-uirapuru-go-abre-84-vagas-em-edital/",
+    "fonte": "https://app.ganzaroliassessoria.com.br/concurso_detalhes.aspx?conid=76",
     "seo": {
       "titulo": "Concurso Uirapuru GO 2026: 84 vagas, salários e inscrições"
     }
@@ -5922,7 +5922,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://institutoverbena.ufg.br/",
     "linkInscricao": "https://institutoverbena.ufg.br/",
     "siteOficial": "https://institutoverbena.ufg.br/",
-    "fonte": "https://concursosnobrasil.com/concursos/go/2026/09/14/concurso-prefeitura-de-sao-luis-dos-montes-belos-go-divulga-novo-edital/",
+    "fonte": "https://institutoverbena.ufg.br/",
     "seo": {
       "titulo": "Concurso São Luís de Montes Belos 2026: edital",
       "descricao": "Concurso Prefeitura de São Luís de Montes Belos (GO) 2026: 17 cargos, incluindo professor pedagogo, pelo Instituto Verbena. Inscrições encerradas em 25/11."
@@ -5958,7 +5958,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.fozdojordao.pr.gov.br/",
     "linkInscricao": "https://www.fozdojordao.pr.gov.br/",
     "siteOficial": "https://www.fozdojordao.pr.gov.br/",
-    "fonte": "https://folha.qconcursos.com/n/prefeitura-de-foz-do-jordao-pr-abre-concurso-para-13-vagas-de-professor",
+    "fonte": "https://www.fozdojordao.pr.gov.br/",
     "seo": {
       "titulo": "Seletivo professor Foz do Jordão PR 2026: 13 vagas"
     }
@@ -5993,7 +5993,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.diariomunicipal.com.br/amm-mg/",
     "linkInscricao": "https://prata.mg.gov.br/",
     "siteOficial": "https://prata.mg.gov.br/",
-    "fonte": "https://concursosnobrasil.com/concursos/mg/2026/09/09/prefeitura-de-prata-mg-anuncia-selecao-na-area-da-educacao/",
+    "fonte": "https://www.diariomunicipal.com.br/amm-mg/",
     "seo": {
       "titulo": "Seletivo professor Prata MG 2026: inscrições e PND"
     }
@@ -6028,7 +6028,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://bri.ifsp.edu.br/index.php/pos-graduacao/pos-graduacao-lato-sensu-em-ensino-de-ciencias-da-natureza-e-matematica",
     "linkInscricao": "https://bri.ifsp.edu.br/index.php/pos-graduacao/pos-graduacao-lato-sensu-em-ensino-de-ciencias-da-natureza-e-matematica",
     "siteOficial": "https://bri.ifsp.edu.br/",
-    "fonte": "https://www.pebsp.com/ifsp-abre-inscricoes-para-especializacao-gratuita-em-ciencias-da-natureza/",
+    "fonte": "https://bri.ifsp.edu.br/index.php/pos-graduacao/pos-graduacao-lato-sensu-em-ensino-de-ciencias-da-natureza-e-matematica",
     "seo": {
       "titulo": "Pós gratuita IFSP Birigui 2027: Ensino de Ciências e Matemática"
     }
@@ -6063,7 +6063,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://bra.ifsp.edu.br/documentos/category/272-2026?download=6233:edital-n-68-2026-drg-bra-ifsp",
     "linkInscricao": "https://sites.bra.ifsp.edu.br/geti-inscricao/",
     "siteOficial": "https://bra.ifsp.edu.br/",
-    "fonte": "https://www.pebsp.com/?p=51623",
+    "fonte": "https://bra.ifsp.edu.br/documentos/category/272-2026?download=6233:edital-n-68-2026-drg-bra-ifsp",
     "seo": {
       "titulo": "Pós gratuita IFSP Bragança 2027: Gestão Estratégica de TI"
     }
@@ -6109,7 +6109,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-16",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "ifrs-mestrado-profissional-educacao-basica-2027",
     "titulo": "Mestrado Profissional em Educação Básica do IFRS Farroupilha (2027)",
     "categoria": "stricto",
@@ -6133,7 +6133,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://ifrs.edu.br/farroupilha/wp-content/uploads/sites/12/2026/10/EDITAL-No-47_2026-PROCESSO-SELETIVO-PARA-O-MESTRADO-PROFISSIONAL-EM-EDUCACAO-BASICA-INGRESSO-2027.pdf",
     "linkInscricao": "https://ifrs.edu.br/farroupilha/editais/edital-no-47-2026-processo-seletivo-para-o-mestrado-profissional-em-educacao-basica-ingresso-2027/",
     "siteOficial": "https://ifrs.edu.br/farroupilha/",
-    "fonte": "https://www.pebsp.com/?p=51828",
+    "fonte": "https://ifrs.edu.br/farroupilha/wp-content/uploads/sites/12/2026/10/EDITAL-No-47_2026-PROCESSO-SELETIVO-PARA-O-MESTRADO-PROFISSIONAL-EM-EDUCACAO-BASICA-INGRESSO-2027.pdf",
     "seo": {
       "titulo": "Mestrado em Educação Básica IFRS 2027: vagas e inscrição"
     }
@@ -6168,7 +6168,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.diariomunicipal.com.br/femurn/materia/A034A545",
     "linkInscricao": "https://www2.rn.iel.org.br/processos-seletivos/",
     "siteOficial": "https://www2.rn.iel.org.br/",
-    "fonte": "https://concursosnobrasil.com/concursos/rn/2026/11/13/prefeitura-de-upanema-no-rn-abre-92-vagas-na-educacao-com-salarios-de-ate-r-36-mil/",
+    "fonte": "https://www.diariomunicipal.com.br/femurn/materia/A034A545",
     "seo": {
       "titulo": "Seletivo Educação Upanema RN 2026: 92 vagas"
     }
@@ -6179,7 +6179,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-17",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "concurso-prefeitura-porto-firme-mg-2026-educacao",
     "titulo": "Concurso da Prefeitura de Porto Firme (MG), com vagas para professor e monitor de Educação Infantil",
     "categoria": "concursos",
@@ -6203,7 +6203,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.institutoconsulplan.org.br/",
     "linkInscricao": "https://www.institutoconsulplan.org.br/",
     "siteOficial": "https://www.institutoconsulplan.org.br/",
-    "fonte": "https://www.editorasolucao.com.br/blog/?p=54699",
+    "fonte": "https://www.institutoconsulplan.org.br/",
     "seo": {
       "titulo": "Concurso Porto Firme MG 2026: 19 vagas na Educação"
     }
@@ -6238,7 +6238,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.acciona.com.br/trabalhe-conosco/talento-jovem/programa-de-estagio",
     "siteOficial": "https://www.acciona.com.br/",
-    "fonte": "https://diariodotransporte.com.br/2026/11/12/acciona-abre-inscricoes-para-programa-de-estagio-em-2027/",
+    "fonte": "https://www.acciona.com.br/trabalhe-conosco/talento-jovem/programa-de-estagio",
     "seo": {
       "titulo": "Estágio ACCIONA 2027: cursos, requisitos e inscrição"
     }
@@ -6273,7 +6273,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://pp.ciee.org.br/",
     "linkInscricao": "https://pp.ciee.org.br/",
     "siteOficial": "https://www.tre-ms.jus.br/",
-    "fonte": "https://acritica.net/cidades/estagio-tre-ms-2026/",
+    "fonte": "https://pp.ciee.org.br/",
     "seo": {
       "titulo": "Estágio TRE-MS 2026: bolsa de R$ 1.224 e inscrições",
       "descricao": "Estágio TRE-MS 2026 em Campo Grande: bolsa de R$ 1.224 mais auxílio-transporte, 25 horas por semana, prova online pelo CIEE. Inscrições até 2/12, ao meio-dia."
@@ -6309,7 +6309,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.hydro.com/pt-BR/",
     "siteOficial": "https://www.hydro.com/pt-BR/",
-    "fonte": "https://diariodopara.com.br/concursos-e-empregos/hydro-abre-inscricoes-para-programa-talento-infinito-com-37-vagas-de-estagio-veja/",
+    "fonte": "https://www.hydro.com/pt-BR/",
     "seo": {
       "titulo": "Estágio Hydro Talento Infinito 2027: 37 vagas no Pará"
     }
@@ -6344,7 +6344,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://institutoindec.org.br/concursos/publicacoes/PREFEITURA+MUNICIPAL+DE+COSM%C3%93POLIS/187",
     "linkInscricao": "https://institutoindec.org.br/concursos/publicacoes/PREFEITURA+MUNICIPAL+DE+COSM%C3%93POLIS/187",
     "siteOficial": "https://institutoindec.org.br/",
-    "fonte": "https://concursosnobrasil.com/concursos/sp/2026/11/04/sp-concurso-prefeitura-de-cosmopolis-divulga-edital-de-nivel-superior/",
+    "fonte": "https://institutoindec.org.br/concursos/publicacoes/PREFEITURA+MUNICIPAL+DE+COSM%C3%93POLIS/187",
     "seo": {
       "titulo": "Concurso Cosmópolis SP 2026: professores e inscrições"
     }
@@ -6379,7 +6379,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.ibamsp-concursos.org.br/informacoes/212/",
     "linkInscricao": "https://www.ibamsp-concursos.org.br/informacoes/212/",
     "siteOficial": "https://www.ibamsp-concursos.org.br/",
-    "fonte": "https://concursosnobrasil.com/concursos/sp/2026/11/12/sao-paulo-concurso-prefeitura-de-praia-grande-oferta-salarios-de-ate-r-65-mil/",
+    "fonte": "https://www.ibamsp-concursos.org.br/informacoes/212/",
     "seo": {
       "titulo": "Concurso professor Praia Grande SP 2026: até R$ 6,5 mil"
     }
@@ -6414,7 +6414,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.seeduc.rj.gov.br/",
     "linkInscricao": "https://www.seeduc.rj.gov.br/",
     "siteOficial": "https://www.seeduc.rj.gov.br/",
-    "fonte": "https://www.novaconcursos.com.br/portal/concursos/concurso-seeduc-rj/",
+    "fonte": "https://www.seeduc.rj.gov.br/",
     "seo": {
       "titulo": "Professor temporário Seeduc RJ: 1.750 vagas e inscrição"
     }
@@ -6449,7 +6449,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://enap.gov.br/busca/?q=&tipo=cursos&ordenacao=recentes&inscricoes=Aberta&temas=Educa%C3%A7%C3%A3o%20e%20Doc%C3%AAncia&page=1",
     "siteOficial": "https://enap.gov.br/",
-    "fonte": "https://www.pebsp.com/?p=52402",
+    "fonte": "https://enap.gov.br/busca/?q=&tipo=cursos&ordenacao=recentes&inscricoes=Aberta&temas=Educa%C3%A7%C3%A3o%20e%20Doc%C3%AAncia&page=1",
     "seo": {
       "titulo": "Cursos gratuitos Enap para professores: Libras e mais"
     }
@@ -6484,7 +6484,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://estudante.ifpb.edu.br/editais/444/view",
     "linkInscricao": "https://concursos.ifpb.edu.br/",
     "siteOficial": "https://www.ifpb.edu.br",
-    "fonte": "https://www.pebsp.com/?p=52308",
+    "fonte": "https://estudante.ifpb.edu.br/editais/444/view",
     "seo": {
       "titulo": "Pós gratuita IFPB Picuí 2027: Recursos Ambientais do Semiárido"
     }
@@ -6519,7 +6519,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://seletivoflorianopolis.selecao.net.br/informacoes/3/",
     "linkInscricao": "https://seletivoflorianopolis.selecao.net.br/informacoes/3/",
     "siteOficial": "https://www.pmf.sc.gov.br/",
-    "fonte": "https://concursosnobrasil.com/concursos/sc/2026/11/13/sc-prefeitura-de-florianopolis-abre-nova-selecao-para-docentes/",
+    "fonte": "https://seletivoflorianopolis.selecao.net.br/informacoes/3/",
     "seo": {
       "titulo": "Processo seletivo Florianópolis 2027: professores",
       "descricao": "Processo seletivo Florianópolis 2027 para professores temporários: salários de R$ 1.431 a R$ 6.493, prova prevista para 13/12. Inscrições encerradas em 26/11.",
@@ -6592,7 +6592,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://portal.editais.legalleconcursos.com.br/",
     "linkInscricao": "https://portal.editais.legalleconcursos.com.br/",
     "siteOficial": "https://portal.editais.legalleconcursos.com.br/",
-    "fonte": "https://folha.qconcursos.com/n/prefeitura-municipal-de-correia-pinto-sc-publica-edital-do-concurso-com-29-vagas-na-educacao",
+    "fonte": "https://portal.editais.legalleconcursos.com.br/",
     "seo": {
       "titulo": "Concurso Correia Pinto SC 2026: 29 vagas na Educação"
     }
@@ -6627,7 +6627,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://concursos.furb.br",
     "linkInscricao": "https://concursos.furb.br",
     "siteOficial": "https://concursos.furb.br",
-    "fonte": "https://folha.qconcursos.com/n/prefeitura-de-canelinha-sc-abre-concurso-com-27-vagas-efetivas-e-cadastro-de-reserva",
+    "fonte": "https://concursos.furb.br",
     "seo": {
       "titulo": "Concurso Canelinha SC 2026: 27 vagas e inscrições"
     }
@@ -6662,7 +6662,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://portal.editais.legalleconcursos.com.br/edital/ver/2574",
     "linkInscricao": "https://portal.editais.legalleconcursos.com.br/edital/ver/2574",
     "siteOficial": "https://portal.editais.legalleconcursos.com.br/",
-    "fonte": "https://concursosnobrasil.com/concursos/sc/2026/11/16/prefeitura-de-vidal-ramos-sc-abre-edital-com-vagas-de-ate-r-43-mil/",
+    "fonte": "https://portal.editais.legalleconcursos.com.br/edital/ver/2574",
     "seo": {
       "titulo": "Seletivo Educação Vidal Ramos SC 2026: inscrições"
     }
@@ -6697,7 +6697,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://portal.editais.hcassessoriaadm.com.br/edital/ver/67",
     "linkInscricao": "https://portal.editais.hcassessoriaadm.com.br/edital/ver/67",
     "siteOficial": "https://portal.editais.hcassessoriaadm.com.br/",
-    "fonte": "https://concursosnobrasil.com/concursos/sc/2026/11/06/concurso-prefeitura-de-ibirama-sc-abre-vagas-com-ate-r-20-364-de-salario/",
+    "fonte": "https://portal.editais.hcassessoriaadm.com.br/edital/ver/67",
     "seo": {
       "titulo": "Concurso Ibirama SC 2026: professor e mais cargos"
     }
@@ -6732,7 +6732,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.institutoaocp.org.br",
     "linkInscricao": "https://www.institutoaocp.org.br",
     "siteOficial": "https://www.ifg.edu.br",
-    "fonte": "https://dhg1h5j42swfq.cloudfront.net/2026/10/16061110/diariooficial-6-30-45.pdf",
+    "fonte": "https://www.institutoaocp.org.br",
     "seo": {
       "titulo": "Concurso IFG 2026: 36 vagas, edital e inscrições",
       "descricao": "Concurso IFG 2026 para técnico-administrativo: 36 vagas, salários de R$ 2.607 a R$ 5.215 mais auxílio-alimentação, inscrições até 23/12 e prova em 14/2/2027."
@@ -6798,8 +6798,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.access.org.br",
     "siteOficial": "https://www.defensoria.df.gov.br",
-    "fonte": "https://www.novaconcursos.com.br/portal/noticias/concurso-dpdf-edital-publicado-700-vagas/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.defensoria.df.gov.br",
+    "fonteTipo": "oficial",
     "id": "dpdf-concurso-analista-2026",
     "titulo": "Concurso da Defensoria Pública do DF (DPDF) para Analista de Apoio à Assistência Judiciária",
     "categoria": "concursos",
@@ -6900,7 +6900,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://folha.qconcursos.com/n/prefeitura-municipal-de-nova-guataporanga-sp-publica-edital-para-processo-seletivo-de-cadastro-de-reserva-de-professores",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "id": "nova-guataporanga-sp-pss-professores-2026",
     "titulo": "Processo seletivo de professores da Prefeitura de Nova Guataporanga (SP)",
@@ -6934,7 +6934,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://tribunadejundiai.com.br/economia/concursos/confira-o-edital-francisco-morato-abre-processo-para-agentes-auxiliares-e-professores-com-salario-ate-r-4-mil/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "id": "francisco-morato-sp-pss-educacao-2026",
     "titulo": "Processo seletivo da Educação da Prefeitura de Francisco Morato (SP): professores e agentes",
@@ -6968,7 +6968,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://concursosnobrasil.com/concursos/rs/2026/11/17/prefeitura-de-sao-jose-do-inhacora-rs-anuncia-edital-com-salarios-de-ate-r-35-mil",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "id": "sao-jose-do-inhacora-rs-selecao-educacao-2026",
     "titulo": "Seleção da Educação da Prefeitura de São José do Inhacorá (RS)",
@@ -7036,8 +7036,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.vunesp.com.br",
     "siteOficial": "",
-    "fonte": "https://www.novaconcursos.com.br/portal/?p=318372",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.vunesp.com.br",
+    "fonteTipo": "oficial",
     "id": "guarda-municipal-campinas-2026",
     "titulo": "Concurso da Guarda Municipal de Campinas (SP)",
     "categoria": "concursos",
@@ -7139,7 +7139,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://ifrs.edu.br/riogrande/",
-    "fonte": "https://www.pebsp.com/?p=52500",
+    "fonte": "https://ifrs.edu.br/riogrande/",
     "fonteTipo": "secundaria",
     "id": "ifrs-rio-grande-especializacao-tecnologias-educacao-51-2026",
     "titulo": "Especialização gratuita em Tecnologias Aplicadas à Educação – IFRS Campus Rio Grande (Edital 51/2026)",
@@ -7173,8 +7173,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.euroculturemaster.eu",
-    "fonte": "https://crispng.com/?p=60143",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.euroculturemaster.eu",
+    "fonteTipo": "oficial",
     "id": "euroculture-erasmus-mundus-2027",
     "titulo": "Mestrado Erasmus Mundus Euroculture com bolsa integral (2027–2029)",
     "categoria": "intercambio",
@@ -7207,8 +7207,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://vytautasmagnus.dreamapply.com",
     "siteOficial": "https://www.choreomundus.org",
-    "fonte": "https://www.scholarshiptab.com/scholarships/choreomundus-erasmus-mundus-scholarship-2027",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.choreomundus.org",
+    "fonteTipo": "oficial",
     "id": "choreomundus-erasmus-mundus-2027",
     "titulo": "Mestrado Erasmus Mundus Choreomundus em dança e patrimônio cultural imaterial (2027)",
     "categoria": "intercambio",
@@ -7241,7 +7241,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://terrabrasilnoticias.com/?p=502845",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "id": "flex-global-2027-2028",
     "titulo": "FLEX Global 2027–2028: um ano de ensino médio nos EUA de graça",
@@ -7275,8 +7275,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ifsc.edu.br",
-    "fonte": "https://www.pebsp.com/?p=51453",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.ifsc.edu.br",
+    "fonteTipo": "oficial",
     "id": "ifsc-qualificacao-idiomas-2027-1",
     "titulo": "Cursos gratuitos de qualificação profissional e idiomas do IFSC (ingresso 2027)",
     "categoria": "cursos",
@@ -7309,7 +7309,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ifs.edu.br",
-    "fonte": "https://www.pebsp.com/?p=52122",
+    "fonte": "https://www.ifs.edu.br",
     "fonteTipo": "secundaria",
     "id": "ifs-graduacao-2027-1",
     "titulo": "Graduação gratuita no Instituto Federal de Sergipe (IFS) 2027.1 com a nota do Enem",
@@ -7343,8 +7343,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://ingresso.iffarroupilha.edu.br/",
     "siteOficial": "https://www.iffarroupilha.edu.br",
-    "fonte": "https://www.pebsp.com/?p=51292",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.iffarroupilha.edu.br",
+    "fonteTipo": "oficial",
     "id": "iffar-graduacao-2027",
     "titulo": "Graduação gratuita no Instituto Federal Farroupilha (IFFar) 2027 com a nota do Enem",
     "categoria": "graduacao",
@@ -7377,7 +7377,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://novo.ufra.edu.br",
-    "fonte": "https://diariodopara.com.br/concursos-e-empregos/quer-mudar-de-universidade-ufra-oferece-344-vagas-para-ingresso-em-2027/",
+    "fonte": "https://novo.ufra.edu.br",
     "fonteTipo": "secundaria",
     "id": "ufra-vestibulinho-2027",
     "titulo": "Vestibulinho da UFRA 2027: vagas gratuitas de graduação no Pará",
@@ -7519,8 +7519,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.univali.br/concursos",
     "siteOficial": "https://www.tijucas.sc.gov.br/",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-18-novembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.tijucas.sc.gov.br/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Prefeitura de Tijucas SC 2026: 97 vagas"
     }
@@ -7589,7 +7589,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://blog.pensarcursos.com.br/estagio-icatu-2027-recebe-inscricoes-ate-30-de-novembro-para-a-turma-de-fevereiro-bolsa-de-r-2-100/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio Icatu 2027: bolsa de R$ 2.100 no Rio de Janeiro"
@@ -7623,8 +7623,8 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "isencao": "Não se aplica.",
     "gratuidade": "Bolsa de R$ 2.920 (Agro) ou R$ 2.200 (Corporativo)",
-    "linkInscricao": "https://www.ciadeestagios.com.br/vagas/vylor/",
-    "fonte": "https://napratica.org.br/noticias/mercedes-btg-olx-eneva-e-mais-as-novas-vagas-de-estagio-e-trainee-de-novembro-de-2026",
+    "linkInscricao": "",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio Vylor 2027: bolsa de até R$ 2.920"
@@ -7658,8 +7658,8 @@ window.SNAPSHOT = [
     "certificacao": "Não se aplica",
     "linkEdital": "",
     "linkInscricao": "https://tempo.gupy.io/jobs/12794439",
-    "siteOficial": "https://tempo.com.vc/programadeestagio",
-    "fonte": "https://www.juventudebm.com/2026/11/tempo-abre-inscricoes-para-o-programa.html",
+    "siteOficial": "",
+    "fonte": "https://tempo.gupy.io/jobs/12794439",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio Tempo 2027 em Barueri: inscrições até 30/11"
@@ -7694,7 +7694,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://traineeslcagricola.gupy.io/",
     "siteOficial": "https://www.slcagricola.com.br/",
-    "fonte": "https://omaranhense.com/slc-agricola-anuncia-abertura-de-vagas-para-o-programa-de-trainee-2027-1/",
+    "fonte": "https://traineeslcagricola.gupy.io/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Trainee SLC Agrícola 2027: inscrições até 3 de dezembro"
@@ -7729,7 +7729,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://metodo.gupy.io/",
     "siteOficial": "",
-    "fonte": "https://www.estagiotrainee.com/post/programa-trainee-metodo-grupo-2027",
+    "fonte": "https://metodo.gupy.io/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Trainee Método Grupo 2027 para engenheiros e arquitetos"
@@ -7762,7 +7762,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "certificacao": "Certificação Senai",
     "linkEdital": "",
-    "linkInscricao": "https://materiais.pado.com.br/programa-jovem-aprendiz-2027",
+    "linkInscricao": "",
     "siteOficial": "",
     "fonte": "https://www.cambe.pr.gov.br/index.php/oportunidade-profissional-empresa-de-cambe-abre-40-vagas-de-jovem-aprendiz/",
     "fonteTipo": "oficial",
@@ -7975,9 +7975,9 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "certificacao": "Não se aplica",
     "linkEdital": "",
-    "linkInscricao": "https://www.ciadeestagios.com.br/vagas/iff/",
+    "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://www.estagiotrainee.com/post/programa-estagio-iff-2027",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio IFF 2027: vagas em 6 cidades, inscrições até 13/12"
@@ -8012,7 +8012,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://estagiogrupofleury.eureca.me/",
     "siteOficial": "",
-    "fonte": "https://www.estagiotrainee.com/post/programa-estagio-grupo-fleury-2027",
+    "fonte": "https://estagiogrupofleury.eureca.me/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio Grupo Fleury 2027: inscrições até 7 de dezembro"
@@ -8047,8 +8047,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://app.eureca.me/vagas/01a1d59f-a2e9-71f3-8219-1cd52bbe8003",
     "siteOficial": "",
-    "fonte": "https://otrainee.com.br/2026/11/16/trainee-sotreq-2027/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://app.eureca.me/vagas/01a1d59f-a2e9-71f3-8219-1cd52bbe8003",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Trainee Sotreq 2027: inscrições até 21 de dezembro"
     }
@@ -8322,11 +8322,11 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Pedidos de isenção de 19/11 a 24/11/2026, conforme o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkEdital": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/11/edital-406-2026-do-if-farroupilha-rs.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://www.fundatec.org.br",
     "siteOficial": "https://www.iffarroupilha.edu.br",
-    "fonte": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/11/edital-406-2026-do-if-farroupilha-rs.pdf",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.iffarroupilha.edu.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-23",
     "criadoEm": "2026-11-23",
@@ -8357,11 +8357,11 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Pedidos de isenção encerrados em 18/11/2026.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkEdital": "https://www.acheconcursos.com.br/imagens/anexo/65213/edital-concurso-crp-5-01-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://conhecimento.fgv.br/crp05",
     "siteOficial": "https://www.crprj.org.br",
-    "fonte": "https://www.acheconcursos.com.br/imagens/anexo/65213/edital-concurso-crp-5-01-2026.pdf",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.crprj.org.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-23",
     "criadoEm": "2026-11-23",
@@ -8395,7 +8395,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.santanadeparnaiba.sp.gov.br",
-    "fonte": "https://folha.qconcursos.com/n/prefeitura-de-santana-de-parnaiba-sp-publica-concurso-com-76-vagas",
+    "fonte": "https://www.santanadeparnaiba.sp.gov.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-23",
@@ -8574,7 +8574,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "gratuidade": "Bolsa-auxílio compatível com o mercado",
     "linkInscricao": "https://www.eneva.com.br/carreiras/estagio/",
-    "fonte": "https://napratica.org.br/noticias/mercedes-btg-olx-eneva-e-mais-as-novas-vagas-de-estagio-e-trainee-de-novembro-de-2026",
+    "fonte": "https://www.eneva.com.br/carreiras/estagio/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio Eneva 2027 no Rio: todos os cursos"
@@ -8609,7 +8609,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "gratuidade": "Contrato CLT com benefícios (salário não informado)",
     "linkInscricao": "https://vagas.academiadouniversitario.com.br/programas/pre-inscricao-next-ai-programa-de-trainee-em-ia-do-grupo-olx",
-    "fonte": "https://napratica.org.br/noticias/mercedes-btg-olx-eneva-e-mais-as-novas-vagas-de-estagio-e-trainee-de-novembro-de-2026",
+    "fonte": "https://vagas.academiadouniversitario.com.br/programas/pre-inscricao-next-ai-programa-de-trainee-em-ia-do-grupo-olx",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Trainee em IA do Grupo OLX (Next AI) 2027"
@@ -8675,8 +8675,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://documento.vunesp.com.br/documento/stream/ODAxNjM0Mg%3d%3d",
     "linkInscricao": "https://www.vunesp.com.br",
     "siteOficial": "https://www.vunesp.com.br",
-    "fonte": "https://dhg1h5j42swfq.cloudfront.net/2026/11/06143213/edital-concurso-prefeitura-jandira-01-2026-estrategia-concursos.pdf",
-    "fonteTipo": "secundaria",
+    "fonte": "https://documento.vunesp.com.br/documento/stream/ODAxNjM0Mg%3d%3d",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-24",
     "criadoEm": "2026-11-24",
@@ -8707,11 +8707,11 @@ window.SNAPSHOT = [
     "gratuidade": "Pago com isenção possível",
     "isencao": "Isenção para pessoas de baixa renda inscritas no CadÚnico, com pedido entre 17/11 (8h) e 19/11/2026 (18h) (prazo já encerrado).",
     "certificacao": "Não se aplica.",
-    "linkEdital": "https://dhg1h5j42swfq.cloudfront.net/2026/11/10175003/concurso-saquarema-saude.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://www.ibam-concursos.org.br",
     "siteOficial": "https://www.saquarema.rj.gov.br",
-    "fonte": "https://dhg1h5j42swfq.cloudfront.net/2026/11/10175003/concurso-saquarema-saude.pdf",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.saquarema.rj.gov.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-24",
     "criadoEm": "2026-11-24",
@@ -8955,8 +8955,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://supergasbras.across.jobs/",
     "linkInscricao": "https://supergasbras.across.jobs/",
     "siteOficial": "https://www.supergasbras.com.br/supergasbras/trabalhe-na-supergasbras",
-    "fonte": "https://www.estagiotrainee.com/post/programa-estagio-supergasbras-2027",
-    "fonteTipo": "secundaria",
+    "fonte": "https://supergasbras.across.jobs/",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-24",
     "criadoEm": "2026-11-24",
@@ -9098,8 +9098,8 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "isencao": "Não se aplica.",
     "gratuidade": "Bolsa de R$ 1.800 (R$ 1.999 no último ano)",
-    "linkInscricao": "https://www.ciadeestagios.com.br/vagas/mbdobrasil/",
-    "fonte": "https://www.ciadeestagios.com.br/vagas/mbdobrasil/",
+    "linkInscricao": "",
+    "fonte": "",
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio Mercedes-Benz 2027 em São Bernardo (SP)"
@@ -9134,7 +9134,7 @@ window.SNAPSHOT = [
     "gratuidade": "Não",
     "isencao": "Prevista no edital para quem se enquadra nos critérios.",
     "linkInscricao": "https://2026cpeducaaguasdechapeco.fepese.org.br/",
-    "fonte": "https://concursosnobrasil.com/concursos/sc/2026/11/18/concurso-prefeitura-de-aguas-de-chapeco-sc-oferece-salarios-de-ate-r-51-mil/",
+    "fonte": "https://2026cpeducaaguasdechapeco.fepese.org.br/?go=edital&mn=1151b3eab3b069d5112ccae1943307c4&edital=1",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Concurso Águas de Chapecó (SC) 2026: professor R$ 5,1 mil"
@@ -9169,8 +9169,8 @@ window.SNAPSHOT = [
     "gratuidade": "Curso gratuito",
     "isencao": "Prazo de isenção já encerrado (até 06/11).",
     "linkInscricao": "https://vestibular.ifsuldeminas.edu.br/edital/405",
-    "fonte": "https://www.pebsp.com/?p=50218",
-    "fonteTipo": "secundaria",
+    "fonte": "https://portal.ifsuldeminas.edu.br/attachments/article/7616/Edital%20212_2026_Subsequentes_2027_1.pdf",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Cursos técnicos IFSULDEMINAS 2027 por sorteio, sem prova"
     }
@@ -9344,7 +9344,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.ifsc.edu.br/documents/d/ingresso/edital_25_gestao_publica_ead_2027_1_florianopolis_centro",
     "linkInscricao": "https://sistemadeingresso.ifsc.edu.br/inicio.php",
     "siteOficial": "https://www.ifsc.edu.br/",
-    "fonte": "https://www.pebsp.com/com-selecao-por-sorteio-ifsc-abre-280-vagas-de-especializacao-em-gestao-publica-ead-dcs/",
+    "fonte": "https://www.ifsc.edu.br/documents/d/ingresso/edital_25_gestao_publica_ead_2027_1_florianopolis_centro",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Pós EaD gratuita em Gestão Pública IFSC 2027"
@@ -9379,8 +9379,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://bra.ifsp.edu.br/documentos/category/272-2026?download=6257:edital-n-72-2026-drg-bra-ifsp",
     "linkInscricao": "https://bra.ifsp.edu.br/emai-inscricao/",
     "siteOficial": "https://bra.ifsp.edu.br/",
-    "fonte": "https://www.pebsp.com/?p=52426",
-    "fonteTipo": "secundaria",
+    "fonte": "https://bra.ifsp.edu.br/documentos/category/272-2026?download=6257:edital-n-72-2026-drg-bra-ifsp",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Pós gratuita em ensino de Matemática IFSP Bragança"
     }
@@ -9449,8 +9449,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.vunesp.com.br",
     "siteOficial": "https://www.vunesp.com.br",
-    "fonte": "https://cdn.medblog.estrategiaeducacional.com.br/wp-content/uploads/2026/11/osasco_edital2026.pdf",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.vunesp.com.br",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Prefeitura de Osasco 2026: 107 vagas pela Vunesp"
     }
@@ -9587,9 +9587,9 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica",
     "certificacao": "Não se aplica",
     "linkEdital": "",
-    "linkInscricao": "https://www.ciadeestagios.com.br/vagas/brainfarma/",
-    "siteOficial": "https://www.ciadeestagios.com.br/vagas/brainfarma/",
-    "fonte": "https://www.ciadeestagios.com.br/vagas/brainfarma/",
+    "linkInscricao": "",
+    "siteOficial": "",
+    "fonte": "",
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio Brainfarma 2027: bolsa de até R$ 2.600"
@@ -9624,7 +9624,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.raizen.com/programas-de-talentos/aprendiz",
     "siteOficial": "https://www.raizen.com.br/programas-de-talentos",
-    "fonte": "https://www.acidadeon.com/campinas/economia/programa-jovem-aprendiz-oferece-mais-de-340-vagas-veja-como-se-inscrever/",
+    "fonte": "https://www.raizen.com/programas-de-talentos/aprendiz",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Jovem Aprendiz Raízen 2027: mais de 340 vagas"
@@ -9797,9 +9797,9 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica",
     "certificacao": "Não se aplica",
     "linkEdital": "",
-    "linkInscricao": "https://www.ciadeestagios.com.br/vagas/hyperapharma/",
-    "siteOficial": "https://www.ciadeestagios.com.br/vagas/hyperapharma/",
-    "fonte": "https://www.ciadeestagios.com.br/vagas/hyperapharma/",
+    "linkInscricao": "",
+    "siteOficial": "",
+    "fonte": "",
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio Hypera Pharma 2027: bolsa de até R$ 2.600"
@@ -9832,9 +9832,9 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica",
     "certificacao": "Não se aplica",
     "linkEdital": "",
-    "linkInscricao": "https://www.ciadeestagios.com.br/vagas/tokio-marine/",
+    "linkInscricao": "",
     "siteOficial": "https://www.tokiomarine.com.br",
-    "fonte": "https://cqcs.com.br/noticia/tokio-marine-entra-nas-ultimas-semanas-de-inscricoes-para-programa-de-estagio-tokio-millennium/",
+    "fonte": "https://www.tokiomarine.com.br",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio Tokio Marine 2027: bolsa de R$ 3 mil em SP"
@@ -9869,8 +9869,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://app.eureca.me/programas/01a1ea4a-d107-7a23-a8ba-6a2043be6471",
     "siteOficial": "https://pagbank.com.br/carreiras",
-    "fonte": "https://www.estagiotrainee.com/post/programa-trainee-pagbank-2027",
-    "fonteTipo": "secundaria",
+    "fonte": "https://pagbank.com.br/carreiras",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Trainee PagBank 2027 em IA: 10 vagas em São Paulo"
     }
@@ -9904,7 +9904,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://cieers.org.br/portal/processos-seletivos/estagio/1846",
     "siteOficial": "https://www.camarapoa.rs.gov.br",
-    "fonte": "https://www.jornaldocomercio.com/ge2/noticias/2026/11/1271498-vagas.html",
+    "fonte": "https://cieers.org.br/portal/processos-seletivos/estagio/1846",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio na Câmara de Porto Alegre 2026: bolsa até R$ 1,7 mil"
@@ -9975,8 +9975,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://portal.coren-sp.gov.br/wp-content/uploads/2026/11/Edital-Concurso-2026.pdf",
     "linkInscricao": "https://quadrix.org.br/informacoes/3075/",
     "siteOficial": "https://portal.coren-sp.gov.br",
-    "fonte": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-coren-sp-publicado",
-    "fonteTipo": "secundaria",
+    "fonte": "https://portal.coren-sp.gov.br/wp-content/uploads/2026/11/Edital-Concurso-2026.pdf",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Coren-SP 2026: 280 vagas e salários até R$ 10,6 mil",
       "intro": "O Coren-SP publicou edital com 76 vagas imediatas e 204 de cadastro reserva, para nível médio e superior. As inscrições vão de 26 de novembro de 2026 a 11 de janeiro de 2027 no site do Instituto Quadrix."
@@ -10218,10 +10218,10 @@ window.SNAPSHOT = [
     "gratuidade": "Pago",
     "isencao": "O prazo para pedir redução da taxa já terminou.",
     "certificacao": "Não se aplica.",
-    "linkEdital": "https://arquivos.qconcursos.com/f/tj-sp-edital-escrevente-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://www.vunesp.com.br",
     "siteOficial": "https://www.tjsp.jus.br",
-    "fonte": "https://arquivos.qconcursos.com/f/tj-sp-edital-escrevente-2026.pdf",
+    "fonte": "https://www.vunesp.com.br",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Concurso TJSP Escrevente 2026: salário de R$ 6,7 mil",
@@ -10254,7 +10254,7 @@ window.SNAPSHOT = [
     "gratuidade": "Pago",
     "isencao": "O prazo de pedido de isenção (6 e 7/11) já terminou.",
     "certificacao": "Não se aplica.",
-    "linkEdital": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/10/edital-01-2026-do-idaf-es.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://www.idcap.org.br",
     "siteOficial": "https://idaf.es.gov.br",
     "fonte": "https://www.es.gov.br/concurso-publico-do-idaf-edital-publicado-nesta-quarta-feira-28",
@@ -10292,7 +10292,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://uergs.edu.br/upload/arquivos/202611/12110458-edital-1-ingresso-enem-2027.pdf",
     "linkInscricao": "https://academico.uergs.edu.br/candidato",
     "siteOficial": "https://uergs.edu.br/ingresso2027",
-    "fonte": "https://www.pebsp.com",
+    "fonte": "https://uergs.edu.br/upload/arquivos/202611/12110458-edital-1-ingresso-enem-2027.pdf",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "UERGS 2027: seleção pela nota do Enem até 7/12"
@@ -10642,7 +10642,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://estagioeurochem.gupy.io/jobs/12746871",
     "siteOficial": "https://estagioeurochem.gupy.io/",
-    "fonte": "https://otrainee.com.br/2026/11/16/estagio-eurochem-2027/",
+    "fonte": "https://estagioeurochem.gupy.io/jobs/12746871",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio EuroChem 2027: 16 vagas em São Paulo"
@@ -10677,7 +10677,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://vagaseldoradobrasil.gupy.io/jobs/12933187",
     "siteOficial": "https://vagaseldoradobrasil.gupy.io/",
-    "fonte": "https://www.radiocacula.com.br/eldorado-brasil-abre-inscricoes-para-programa-jovem-aprendiz-2027-e-reforca-trilha-de-desenvolvimento-profissional/",
+    "fonte": "https://vagaseldoradobrasil.gupy.io/jobs/12933187",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Jovem Aprendiz Eldorado Brasil 2027: 30 vagas em Três Lagoas"
@@ -10689,7 +10689,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-30",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada. Consulte o edital.",
-    "linkEdital": "https://www.acheconcursos.com.br/imagens/anexo/65092/edital.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
     "fonteTipo": "secundaria",
@@ -10712,7 +10712,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Pedidos de isenção encerrados em 20/11/2026.",
     "certificacao": "Não se aplica (concurso público)",
-    "fonte": "https://www.aprovaconcursos.com.br/noticias/?p=168558",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Guaratinguetá SP 2026: 107 vagas, até R$ 18,5 mil",
       "descricao": "Concurso da Prefeitura de Guaratinguetá (SP) pela Vunesp: 107 vagas em 86 cargos, salários de até R$ 18.540,71 e inscrições até 15/12/2026."
@@ -11307,7 +11307,7 @@ window.SNAPSHOT = [
     "encerramento": "2026-12-15",
     "gratuidade": "Bolsa mensal e moradia",
     "certificacao": "Diploma da ENS",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/bolsa-para-mestrado-em-paris-ens/",
+    "fonte": "",
     "seo": {
       "titulo": "Bolsa ENS Paris 2027: € 1.000 por mês e moradia",
       "descricao": "ENS Paris seleciona cerca de 20 estudantes internacionais de até 25 anos, com € 1.000 por mês e moradia por três anos. Prazo 15/12/2026."
@@ -11517,7 +11517,7 @@ window.SNAPSHOT = [
     "encerramento": "2026-12-01",
     "gratuidade": "Bolsa integral Erasmus Mundus",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/mestrado-em-neurociencia-erasmus/",
+    "fonte": "",
     "seo": {
       "titulo": "Mestrado em Neurociência na Europa com bolsa Erasmus",
       "descricao": "Neurasmus paga anuidade e cerca de € 1.400 por mês no mestrado em Neurociência entre cinco países. Inscrições até 01/12/2026."
@@ -11552,7 +11552,7 @@ window.SNAPSHOT = [
     "encerramento": "2026-12-10",
     "gratuidade": "Bolsa integral",
     "certificacao": "Diploma de doutorado (PhD)",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/doutorado-na-inglaterra-warwick/",
+    "fonte": "",
     "seo": {
       "titulo": "Doutorado na Inglaterra com bolsa: Warwick 2027",
       "descricao": "Bolsa Chancellor's cobre anuidade e manutenção por até 3,5 anos de doutorado em Warwick. Candidatura ao PhD até 07/12; bolsa até 10/12."
@@ -11587,7 +11587,7 @@ window.SNAPSHOT = [
     "encerramento": "2026-12-10",
     "gratuidade": "Isenção de anuidade e bolsa mensal",
     "certificacao": "Diploma de doutorado (PhD)",
-    "fonte": "https://partiuintercambio.org/bolsas-de-estudo/doutorado-em-politicas-publicas-singapura/",
+    "fonte": "",
     "seo": {
       "titulo": "Doutorado em Singapura com bolsa: LKY School 2027",
       "descricao": "Lee Kuan Yew School (NUS) oferece doutorado em Políticas Públicas sem anuidade e bolsa de até SGD 3.400 por mês. Inscrições até 10/12/2026."
@@ -11692,7 +11692,7 @@ window.SNAPSHOT = [
     "encerramento": "2026-12-01T20:00",
     "gratuidade": "Inscrição e curso gratuitos",
     "certificacao": "Diploma de graduação",
-    "fonte": "https://www.blogdovestibular.com/vestibular/vestibular-exato-2027-uft.html",
+    "fonte": "",
     "seo": {
       "titulo": "Vestibular UFT 2027: 726 vagas e inscrição gratuita",
       "descricao": "Vestibular Exato 2027 da Universidade Federal do Tocantins: 726 vagas em 38 cursos, inscrição gratuita até 01/12/2026, às 20h."
@@ -11719,7 +11719,7 @@ window.SNAPSHOT = [
     "modalidade": "Informação não confirmada.",
     "gratuidade": "Curso gratuito (universidade pública federal)",
     "prerequisitos": "Graduação (mestrado) ou mestrado (doutorado), conforme o edital do programa.",
-    "fonte": "https://conectaprofessores.com/2026/11/23/ufrn-abre-inscricoes-para-mestrado-e-doutorado-2027-confira-as-vagas/",
+    "fonte": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "id": "ufrn-biologia-estrutural-mestrado-2027",
     "titulo": "Mestrado em Biologia Estrutural e Funcional da UFRN 2027",
     "subtipo": "Mestrado acadêmico",
@@ -11754,7 +11754,7 @@ window.SNAPSHOT = [
     "modalidade": "Informação não confirmada.",
     "gratuidade": "Curso gratuito (universidade pública federal)",
     "prerequisitos": "Graduação (mestrado) ou mestrado (doutorado), conforme o edital do programa.",
-    "fonte": "https://conectaprofessores.com/2026/11/23/ufrn-abre-inscricoes-para-mestrado-e-doutorado-2027-confira-as-vagas/",
+    "fonte": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "id": "ufrn-materiais-mestrado-doutorado-2027",
     "titulo": "Mestrado e doutorado em Ciência e Engenharia de Materiais da UFRN 2027",
     "subtipo": "Mestrado e doutorado acadêmicos",
@@ -11789,7 +11789,7 @@ window.SNAPSHOT = [
     "modalidade": "Informação não confirmada.",
     "gratuidade": "Curso gratuito (universidade pública federal)",
     "prerequisitos": "Graduação (mestrado) ou mestrado (doutorado), conforme o edital do programa.",
-    "fonte": "https://conectaprofessores.com/2026/11/23/ufrn-abre-inscricoes-para-mestrado-e-doutorado-2027-confira-as-vagas/",
+    "fonte": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "id": "ufrn-engenharia-mecatronica-mestrado-2027",
     "titulo": "Mestrado em Engenharia Mecatrônica da UFRN 2027",
     "subtipo": "Mestrado acadêmico",
@@ -11824,7 +11824,7 @@ window.SNAPSHOT = [
     "modalidade": "Informação não confirmada.",
     "gratuidade": "Curso gratuito (universidade pública federal)",
     "prerequisitos": "Atuar como preceptor ou docente nos vínculos previstos no edital, ou ser egresso de residência.",
-    "fonte": "https://conectaprofessores.com/2026/11/23/ufrn-abre-inscricoes-para-mestrado-e-doutorado-2027-confira-as-vagas/",
+    "fonte": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "id": "ufrn-ensino-na-saude-mestrado-profissional-2027",
     "titulo": "Mestrado Profissional em Ensino na Saúde da UFRN 2027",
     "subtipo": "Mestrado profissional",
@@ -11847,7 +11847,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "siteOficial": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Informação não confirmada.",
@@ -11859,7 +11859,7 @@ window.SNAPSHOT = [
     "modalidade": "Informação não confirmada.",
     "gratuidade": "Curso gratuito (universidade pública federal)",
     "prerequisitos": "Graduação (mestrado) ou mestrado (doutorado), conforme o edital do programa.",
-    "fonte": "https://conectaprofessores.com/2026/11/23/ufrn-abre-inscricoes-para-mestrado-e-doutorado-2027-confira-as-vagas/",
+    "fonte": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "id": "ufrn-ciencias-da-saude-mestrado-doutorado-2027",
     "titulo": "Mestrado e doutorado em Ciências da Saúde da UFRN 2027",
     "subtipo": "Mestrado e doutorado acadêmicos",
@@ -11882,7 +11882,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "siteOficial": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "2026-12-09",
     "taxa": "Informação não confirmada.",
     "isencao": "Informação não confirmada.",
@@ -11894,7 +11894,7 @@ window.SNAPSHOT = [
     "modalidade": "Informação não confirmada.",
     "gratuidade": "Curso gratuito (universidade pública federal)",
     "prerequisitos": "Graduação (mestrado) ou mestrado (doutorado), conforme o edital do programa.",
-    "fonte": "https://conectaprofessores.com/2026/11/23/ufrn-abre-inscricoes-para-mestrado-e-doutorado-2027-confira-as-vagas/",
+    "fonte": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "id": "ufrn-bioquimica-mestrado-doutorado-2027",
     "titulo": "Mestrado e doutorado em Bioquímica e Biologia Molecular da UFRN 2027",
     "subtipo": "Mestrado e doutorado acadêmicos",
@@ -11917,7 +11917,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "siteOficial": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "2026-12-09",
     "taxa": "Informação não confirmada.",
     "isencao": "Informação não confirmada.",
@@ -11929,7 +11929,7 @@ window.SNAPSHOT = [
     "modalidade": "Informação não confirmada.",
     "gratuidade": "Curso gratuito (universidade pública federal)",
     "prerequisitos": "Graduação (mestrado) ou mestrado (doutorado), conforme o edital do programa.",
-    "fonte": "https://conectaprofessores.com/2026/11/23/ufrn-abre-inscricoes-para-mestrado-e-doutorado-2027-confira-as-vagas/",
+    "fonte": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "id": "ufrn-nutricao-mestrado-doutorado-2027",
     "titulo": "Mestrado e doutorado em Nutrição da UFRN 2027",
     "subtipo": "Mestrado e doutorado acadêmicos",
@@ -11972,7 +11972,7 @@ window.SNAPSHOT = [
     "encerramento": "2026-12-11",
     "gratuidade": "Gratuito",
     "certificacao": "Certificado do IFRJ após cumprir os requisitos de cada curso",
-    "fonte": "https://conectaprofessores.com/2026/10/25/ifrj-oferece-10-cursos-gratuitos-100-online-com-certificado-inscricoes-vao-ate-dezembro-de-2026/",
+    "fonte": "https://moodle.ifrj.edu.br/",
     "seo": {
       "titulo": "10 cursos grátis do IFRJ online com certificado",
       "descricao": "IFRJ oferece 10 cursos livres gratuitos e on-line com certificado, de educação inclusiva a videoaula e educação financeira. Inscrições até 11/12."
@@ -12007,7 +12007,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.vunesp.com.br",
     "siteOficial": "https://www.tjsp.jus.br",
-    "fonte": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-tj-sp-publicado",
+    "fonte": "https://www.vunesp.com.br",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Concurso TJSP Oficial de Justiça 2026: 132 vagas, R$ 9,8 mil",
@@ -12108,8 +12108,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://quadrix.org.br/informacoes/3077/",
     "linkInscricao": "https://quadrix.org.br/informacoes/3077/",
     "siteOficial": "https://quadrix.org.br/informacoes/3077/",
-    "fonte": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
-    "fonteTipo": "secundaria",
+    "fonte": "https://quadrix.org.br/informacoes/3077/",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-02",
     "criadoEm": "2026-12-02",
@@ -12139,11 +12139,11 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Novo prazo de pedido de 02/12 a 03/12/2026, nas hipóteses do edital (CadÚnico, doadores de sangue, medula ou leite materno, jurados, mulheres vítimas de violência doméstica, entre outras).",
     "certificacao": "Não se aplica (concurso público)",
-    "linkEdital": "https://jcconcursos.com.br/media/uploads/anexos/concurso-dpe-pb-edital-1-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
     "siteOficial": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
-    "fonte": "https://www.pciconcursos.com.br/noticias/dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-02",
     "criadoEm": "2026-12-02",
@@ -12173,11 +12173,11 @@ window.SNAPSHOT = [
     "gratuidade": "Gratuita",
     "isencao": "Não se aplica (inscrição gratuita).",
     "certificacao": "Não se aplica (concurso público)",
-    "linkEdital": "https://arquivos.qconcursos.com/regulamento/arquivo/103347/tce-es-2026-edital-n-2-edital.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://www.tcees.tc.br/processoseletivo/",
     "siteOficial": "https://www.tcees.tc.br/processoseletivo/",
-    "fonte": "https://arquivos.qconcursos.com/regulamento/arquivo/103347/tce-es-2026-edital-n-2-edital.pdf",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.tcees.tc.br/processoseletivo/",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-02",
     "criadoEm": "2026-12-02",
@@ -12210,7 +12210,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.institutoaocp.org.br",
     "linkInscricao": "https://www.institutoaocp.org.br",
     "siteOficial": "https://www.institutoaocp.org.br",
-    "fonte": "https://www.pciconcursos.com.br/noticias/pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937",
+    "fonte": "https://www.institutoaocp.org.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-02",
@@ -12278,7 +12278,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.uepa.br/sites/default/files/editais/edital1682026.pdf",
     "linkInscricao": "https://sistemas.uepa.br/sps/selecao/",
     "siteOficial": "https://prosel.uepa.br/uabpg26",
-    "fonte": "https://www.pebsp.com/uepa-abre-150-vagas-em-especializacao-em-educacao-especial-aee-a-distancia/",
+    "fonte": "https://www.uepa.br/sites/default/files/editais/edital1682026.pdf",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-02",
@@ -12584,8 +12584,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://crownembalagens.gupy.io/",
     "linkInscricao": "https://crownembalagens.gupy.io/job/eyJqb2JJZCI6MTI5MzkxMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
     "siteOficial": "https://crownembalagens.gupy.io/",
-    "fonte": "https://sejatrainee.com.br/trainee-crown-vagas-abertas/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://crownembalagens.gupy.io/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Trainee Crown Embalagens: inscrições até 23/01"
     },
@@ -12653,8 +12653,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.institutoaocp.org.br",
-    "fonte": "https://www.acheconcursos.com.br/concursos-goias/edital-ifg-02-2026-concurso-63-vagas-95089",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.institutoaocp.org.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -12688,8 +12688,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.concursosfcc.com.br",
     "siteOficial": "https://www.concursosfcc.com.br",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-1-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.concursosfcc.com.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -12723,8 +12723,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.cebraspe.org.br/concursos",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-1-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.cebraspe.org.br/concursos",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -12898,8 +12898,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ibgpconcursos.com.br",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-2-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.ibgpconcursos.com.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -12933,8 +12933,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.ibamsp-concursos.org.br/",
     "siteOficial": "https://www.ibamsp-concursos.org.br/",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-2-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.ibamsp-concursos.org.br/",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -12968,8 +12968,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.fundatec.org.br",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-2-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.fundatec.org.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -13038,7 +13038,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.fundatec.org.br",
-    "fonte": "https://www.acheconcursos.com.br/concursos-rio-grande-do-sul/concurso-prefeitura-de-campinas-do-sul-rs-2026-edital-95094",
+    "fonte": "https://www.fundatec.org.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-03",
@@ -13108,8 +13108,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.vunesp.com.br",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-2-dezembro-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.vunesp.com.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -13283,7 +13283,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-1-dezembro-2026/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-03",
@@ -13353,8 +13353,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://avamec.mec.gov.br/v2/#/instituicao/seb/curso/27584/informacoes",
     "siteOficial": "https://avamec.mec.gov.br",
-    "fonte": "https://conectaprofessores.com/2026/12/02/mec-lanca-curso-gratuito-de-inteligencia-artificial-na-educacao-com-certificado-de-45-horas-e-5-mil-vagas/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://avamec.mec.gov.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -13388,8 +13388,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.unasus.gov.br/cursos/oferta/420361",
     "siteOficial": "https://www.unasus.gov.br",
-    "fonte": "https://infoeducacao.com.br/sus-e-fiocruz-abrem-inscricoes-para-a-nova-cursos-deo-curso-gratuito-online-de-180-hora-com-certificado",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.unasus.gov.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -13423,8 +13423,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://cefor.ifes.edu.br/index.php/processo-seletivo/alunos/17727-edital-unificado-n-102-2026-cursos-de-especializacao-do-cefor",
     "linkInscricao": "",
     "siteOficial": "https://cefor.ifes.edu.br",
-    "fonte": "https://www.horabrasil.com.br/2026/12/03/ifes-abre-inscricoes-para-tres-especializacoes-gratuitas-ead-para-2027",
-    "fonteTipo": "secundaria",
+    "fonte": "https://cefor.ifes.edu.br/index.php/processo-seletivo/alunos/17727-edital-unificado-n-102-2026-cursos-de-especializacao-do-cefor",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -13458,7 +13458,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ifrr.edu.br",
-    "fonte": "https://www.horabrasil.com.br/2026/12/03/ifrr-seleciona-325-alunos-para-cursos-de-especializacao-gratuitos-a-distancia-inscricoes-abertas",
+    "fonte": "https://www.ifrr.edu.br",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-03",
@@ -13562,8 +13562,8 @@ window.SNAPSHOT = [
     "certificacao": "Não se aplica",
     "linkEdital": "",
     "linkInscricao": "https://docs.google.com/forms/d/e/1FAIpQLSfM0QpyWE-sibiQAhyr5UX7stVeu0Kyj-y7i_ST_bBuGMlKZw/viewform",
-    "siteOficial": "https://imirante.com",
-    "fonte": "https://m.imirante.com/noticias/sao-luis/2026/12/01/grupo-mirante-abre-inscricoes-programa-estagio-2027",
+    "siteOficial": "",
+    "fonte": "https://docs.google.com/forms/d/e/1FAIpQLSfM0QpyWE-sibiQAhyr5UX7stVeu0Kyj-y7i_ST_bBuGMlKZw/viewform",
     "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
@@ -13598,8 +13598,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.ciadetalentos.com.br/traineegrupoboticario2027/",
     "siteOficial": "https://www.grupoboticario.com.br",
-    "fonte": "https://faculdade.grancursosonline.com.br/blog/trainee-grupo-boticario-2027/amp/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.grupoboticario.com.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -13633,8 +13633,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.uems.br",
-    "fonte": "https://acritica.net/educacao/uems-20-vagas-mestrado-profissional-professores-ciencias-matematica-inscricoes/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.uems.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-04",
     "criadoEm": "2026-12-04",
@@ -13668,8 +13668,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://apply.un-ihe.org/application-process/master-of-science-erasmus",
     "siteOficial": "https://www.floodriskmaster.org/",
-    "fonte": "https://www.cameroondesks.com/2026/09/erasmus-mundus-flood-risk-management-scholarship-bou.html",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.floodriskmaster.org/",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-04",
     "criadoEm": "2026-12-04",
@@ -13738,8 +13738,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.solvi.com/programa-trainee",
     "siteOficial": "https://www.solvi.com",
-    "fonte": "https://sejatrainee.com.br/grupo-solvi-vagas-abertas/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.solvi.com",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-04",
     "criadoEm": "2026-12-04",
@@ -13773,8 +13773,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.institutoobjetiva.com.br",
     "siteOficial": "",
-    "fonte": "https://folha.qconcursos.com/n/prefeitura-de-santana-do-acarau-ce-abre-concurso-com-10-vagas-para-agente-comunitario-de-saude",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.institutoobjetiva.com.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-04",
     "criadoEm": "2026-12-04",
@@ -13808,8 +13808,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.legalleconcursos.com.br",
     "siteOficial": "",
-    "fonte": "https://fdr.com.br/concursos/prefeitura-de-chapadao-do-lageado-2026-edital-7/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.legalleconcursos.com.br",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-04",
     "criadoEm": "2026-12-04",
@@ -13843,7 +13843,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://folha.qconcursos.com/n/prefeitura-municipal-de-agua-doce-do-norte-es-publica-concurso-para-selecao-de-professores",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-04",
@@ -13878,8 +13878,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.br.emb-japan.go.jp",
-    "fonte": "https://atlaspublico.com.br/noticias/brasil-e-japao-criam-programa-de-visto-ferias-trabalho-a-75946",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.br.emb-japan.go.jp",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-04",
     "criadoEm": "2026-12-04",
@@ -13896,7 +13896,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.furb.br",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -13918,7 +13918,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-15",
     "encerramento": "2027-01-21",
     "taxa": "De R$ 60 a R$ 150, conforme o nível",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://www.furb.br",
     "seo": {
       "titulo": "Concurso Prefeitura de Itapema SC 2026: 75 vagas pela FURB"
     }
@@ -13931,7 +13931,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.fafipa.org",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -13953,7 +13953,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-09",
     "encerramento": "2027-01-10",
     "taxa": "R$ 60, R$ 80 ou R$ 100, conforme o cargo",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://www.fafipa.org",
     "seo": {
       "titulo": "Concurso São Jorge do Ivaí PR 2026: salários até R$ 10,3 mil"
     }
@@ -13966,7 +13966,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.fafipa.org",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -13988,7 +13988,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2026-12-21",
     "taxa": "R$ 100",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-4-dezembro-2026/",
+    "fonte": "https://www.fafipa.org",
     "seo": {
       "titulo": "Seletivo Educação Lajeado Grande SC 2026: professores"
     }
@@ -14246,7 +14246,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.legalleconcursos.com.br",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -14268,7 +14268,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-03",
     "encerramento": "2027-01-02",
     "taxa": "R$ 87,48, R$ 134,58 ou R$ 201,87, conforme o cargo",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-3-dezembro-2026/",
+    "fonte": "https://www.legalleconcursos.com.br",
     "seo": {
       "titulo": "Concurso Vila Flores RS 2026: saúde, educação e administração"
     }
@@ -14421,7 +14421,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://concursos.objetivas.com.br/informacoes/2650/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -14443,7 +14443,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07T13:00",
     "encerramento": "2027-01-07T13:00",
     "taxa": "R$ 100 (alfabetizado), R$ 120 (médio e técnico) ou R$ 150 (superior)",
-    "fonte": "https://www.acheconcursos.com.br/concursos-santa-catarina/concurso-chapeco-sc-2026-edital-inscricao-94918",
+    "fonte": "https://concursos.objetivas.com.br/informacoes/2650/",
     "seo": {
       "titulo": "Concurso Prefeitura de Chapecó SC 2026: 91 vagas"
     }
@@ -14456,7 +14456,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.institutoobjetiva.com.br",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -14478,7 +14478,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2027-01-07",
     "taxa": "De R$ 65 a R$ 115, conforme o nível",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-20-orgaos-comecam-a-inscrever-de-7-a-11-de-dezembro-95144",
+    "fonte": "https://www.institutoobjetiva.com.br",
     "seo": {
       "titulo": "Concurso Gurjão PB 2026: 41 vagas e até R$ 14 mil"
     }
@@ -14513,7 +14513,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2026-12-11T16:30",
     "taxa": "Gratuita",
-    "fonte": "https://www.acheconcursos.com.br/concursos-goias/prefeitura-de-abadia-de-goias-go-700-vagas-95129",
+    "fonte": "",
     "seo": {
       "titulo": "Seletivo Abadia de Goiás 2026: 681 vagas sem taxa"
     }
@@ -14583,7 +14583,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2026-12-11",
     "taxa": "Informação não confirmada. Consulte o edital.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-20-orgaos-comecam-a-inscrever-de-7-a-11-de-dezembro-95144",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Doutor Ulysses PR 2026: 69 vagas"
     }
@@ -14618,7 +14618,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2026-12-11",
     "taxa": "Gratuita",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-20-orgaos-comecam-a-inscrever-de-7-a-11-de-dezembro-95144",
+    "fonte": "",
     "seo": {
       "titulo": "Seletivo Educação Leopoldo de Bulhões GO 2026: 141 vagas"
     }
@@ -14876,7 +14876,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://quadrix.org.br/informacoes/3074/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -14898,7 +14898,7 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "2027-01-19T23:00",
     "taxa": "R$ 70 (médio) ou R$ 75 (superior)",
-    "fonte": "https://concursosnobrasil.com/concursos/pe/2026/12/07/concurso-crc-pe-publicado-edital-para-selecao-de-servidores",
+    "fonte": "https://quadrix.org.br/informacoes/3074/",
     "seo": {
       "titulo": "Concurso CRC-PE 2026: técnico e analistas pela Quadrix"
     }
@@ -14911,7 +14911,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://ufdpar.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -14933,7 +14933,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "2027-01-06",
     "taxa": "Informação não confirmada. Consulte o edital.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-20-orgaos-comecam-a-inscrever-de-7-a-11-de-dezembro-95144",
+    "fonte": "https://ufdpar.edu.br",
     "seo": {
       "titulo": "Concurso professor UFDPar 2026: até R$ 13,7 mil"
     }
@@ -14946,7 +14946,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ufes.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -14968,7 +14968,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-07",
     "encerramento": "",
     "taxa": "Informação não confirmada. Consulte o edital.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-20-orgaos-comecam-a-inscrever-de-7-a-11-de-dezembro-95144",
+    "fonte": "https://www.ufes.br",
     "seo": {
       "titulo": "UFES professor substituto 2026: 23 vagas"
     }
@@ -14981,7 +14981,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.unirio.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -15003,7 +15003,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-11",
     "encerramento": "2027-01-04",
     "taxa": "R$ 60",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-20-orgaos-comecam-a-inscrever-de-7-a-11-de-dezembro-95144",
+    "fonte": "https://www.unirio.br",
     "seo": {
       "titulo": "UNIRIO professor substituto de Psicologia 2026"
     }
@@ -15016,7 +15016,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://orango.senac.br/inicio/cursos/?filter-category%5B0%5D=305",
     "siteOficial": "https://www.senac.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -15038,7 +15038,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuito",
     "gratuidade": "Curso e certificado gratuitos",
     "certificacao": "Certificado gratuito para aprovados",
-    "fonte": "https://www.horabrasil.com.br/2026/12/06/inscricoes-abertas-para-os-cursos-gratuitos-online-do-senac-de-inteligencia-artificial",
+    "fonte": "https://www.senac.br",
     "seo": {
       "titulo": "Cursos gratuitos de IA do Senac com certificado"
     }
@@ -15051,7 +15051,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://ead.senar.org.br/cursos/informatica-e-internet-intermediario",
     "siteOficial": "https://ead.senar.org.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -15073,7 +15073,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuito",
     "gratuidade": "Curso e certificado gratuitos",
     "certificacao": "Certificado de 20 horas para aprovados",
-    "fonte": "https://www.horabrasil.com.br/2026/12/07/senar-abre-inscricoes-para-curso-gratuito-online-de-informatica-e-internet-e-oferece-certificado",
+    "fonte": "https://ead.senar.org.br",
     "seo": {
       "titulo": "Curso gratuito de Informática e Internet do Senar (20h)"
     }
@@ -15086,7 +15086,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ifsc.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -15108,7 +15108,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuito",
     "gratuidade": "Curso e certificado gratuitos",
     "certificacao": "Certificado de 24 horas para aprovados",
-    "fonte": "https://www.horabrasil.com.br/2026/12/06/ifsc-recebe-inscricoes-para-cursos-gratuito-totalmente-online-e-com-certificado",
+    "fonte": "https://www.ifsc.edu.br",
     "seo": {
       "titulo": "Curso gratuito de IA generativa na educação do IFSC (24h)"
     }
@@ -15143,7 +15143,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuito",
     "gratuidade": "Curso e certificado gratuitos",
     "certificacao": "Certificado de 85 horas para aprovados",
-    "fonte": "https://infoeducacao.com.br/fiocruz-e-sus-abrem-50-mil-vagas-em-curso-online-gratuito-de-85-horas-oferecem-certificado-e-recebem-inscricoes-ate-10-12",
+    "fonte": "https://www.unasus.gov.br/cursos/oferta/420267",
     "seo": {
       "titulo": "Curso gratuito Fiocruz sobre agrotóxicos: 85h e 50 mil vagas"
     }
@@ -15156,7 +15156,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://ifmt.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -15178,7 +15178,7 @@ window.SNAPSHOT = [
     "taxa": "R$ 50 (com possibilidade de isenção)",
     "gratuidade": "Curso gratuito (instituição pública)",
     "certificacao": "Certificado de especialista",
-    "fonte": "https://www.horabrasil.com.br/2026/12/03/ifmt-abre-150-vagas-em-cursos-de-especializacao-gratuitos-2027/",
+    "fonte": "https://ifmt.edu.br",
     "seo": {
       "titulo": "Pós gratuita IFMT 2027: Metodologias Ativas e IA"
     }
@@ -15191,7 +15191,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://profept.ifes.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -15213,7 +15213,7 @@ window.SNAPSHOT = [
     "taxa": "R$ 160 (boleto até 01/02/2027)",
     "gratuidade": "Curso gratuito (instituições públicas)",
     "certificacao": "Diploma de mestre",
-    "fonte": "https://www.pebsp.com/?p=53079",
+    "fonte": "https://profept.ifes.edu.br",
     "seo": {
       "titulo": "ProfEPT 2027: mestrado gratuito com 815 vagas"
     }
@@ -15226,7 +15226,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://ps.ifgoiano.edu.br/",
     "siteOficial": "https://www.ifgoiano.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -15247,7 +15247,7 @@ window.SNAPSHOT = [
     "taxa": "Informação não confirmada. Consulte o edital.",
     "gratuidade": "Curso gratuito (instituição pública)",
     "certificacao": "Diploma de mestre ou doutor",
-    "fonte": "https://www.blogdovestibular.com/pos-graduacao/mestrado-e-doutorado-if-goiano-2027.html",
+    "fonte": "https://www.ifgoiano.edu.br",
     "seo": {
       "titulo": "Mestrado e doutorado IF Goiano 2027: 163 vagas"
     }
@@ -15260,7 +15260,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ffclrp.usp.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -15281,7 +15281,7 @@ window.SNAPSHOT = [
     "taxa": "Informação não confirmada. Consulte o edital.",
     "gratuidade": "Curso gratuito (universidade pública)",
     "certificacao": "Diploma de mestre ou doutor",
-    "fonte": "https://www.pebsp.com/usp-abre-selecao-para-mestrado-e-doutorado-em-educacao-com-ingresso-em-2027/",
+    "fonte": "https://www.ffclrp.usp.br",
     "seo": {
       "titulo": "Mestrado e doutorado em Educação USP Ribeirão Preto 2027"
     }
@@ -15362,7 +15362,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.unifesspa.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -15384,7 +15384,7 @@ window.SNAPSHOT = [
     "taxa": "Informação não confirmada. Consulte o edital.",
     "gratuidade": "Curso gratuito (universidade pública)",
     "certificacao": "Diploma de graduação",
-    "fonte": "https://www.sisu.pro.br/vestibular/vestibular-unifesspa-2027-inscricoes-vagas.html",
+    "fonte": "https://www.unifesspa.edu.br",
     "seo": {
       "titulo": "Vestibular Unifesspa 2027: 1.360 vagas com nota do Enem"
     }
@@ -15397,7 +15397,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.procon.sp.gov.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -15418,7 +15418,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Bolsa-auxílio e auxílio-transporte",
     "certificacao": "Não se aplica",
-    "fonte": "https://www.acheconcursos.com.br/concursos-sao-paulo/procon-sp-abre-selecao-para-vagas-de-estagio-em-nivel-superior-95024",
+    "fonte": "https://www.procon.sp.gov.br",
     "seo": {
       "titulo": "Estágio Procon-SP 2027: inscrições até 11/01"
     }
@@ -15464,7 +15464,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "https://www.ciadeestagios.com.br/vagas/borabrasil/",
+    "linkInscricao": "",
     "siteOficial": "",
     "fonteTipo": "secundaria",
     "verificado": true,
@@ -15488,7 +15488,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Salário e benefícios",
     "certificacao": "Não se aplica",
-    "fonte": "https://www.guairanews.com/2026/12/04/vagas-estagio-aprendiz-trainee-2027-scania-corteva-vylor/",
+    "fonte": "",
     "seo": {
       "titulo": "Trainee Bora Brasil 2027 (Skala): inscrições até 09/12"
     }
@@ -15535,7 +15535,7 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "https://www.nohanet.org",
+    "siteOficial": "",
     "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-12-07",
@@ -15558,7 +15558,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Taxas do curso e bolsa mensal de 1.400 euros",
     "certificacao": "Diploma conjunto de mestrado europeu",
-    "fonte": "https://www.scholarshipscentral.com/blog/noha-erasmus-mundus-scholarship",
+    "fonte": "",
     "seo": {
       "titulo": "Bolsa Erasmus Mundus NOHA 2027: ação humanitária"
     }
@@ -16537,7 +16537,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://juazeirodonorte.ce.gov.br/",
-    "fonte": "https://www.aprovaconcursos.com.br/noticias/?p=169240",
+    "fonte": "https://juazeirodonorte.ce.gov.br/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Seletivo Saúde Juazeiro do Norte 2026: 672 vagas até R$ 12 mil"
@@ -16572,7 +16572,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://ifpr.edu.br/foz-do-iguacu/pss-professor-substituto/professor-substituto-2026/",
     "siteOficial": "https://ifpr.edu.br/foz-do-iguacu/",
-    "fonte": "https://folha.qconcursos.com/n/instituto-federal-do-parana-abre-processo-seletivo-para-cadastro-de-reserva-de-professor-substituto-de-historia",
+    "fonte": "https://ifpr.edu.br/foz-do-iguacu/pss-professor-substituto/professor-substituto-2026/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "IFPR Foz do Iguaçu: professor substituto, inscrições até 14/12"
@@ -16607,7 +16607,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://selecao.ifg.edu.br/",
-    "fonte": "https://www.acheconcursos.com.br/concursos-goias/ifg-vagas-professor-substituto-edital-24-2026-94959",
+    "fonte": "https://selecao.ifg.edu.br/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "IFG professor substituto 2026 (Edital 24): inscrições até 12/12"
@@ -16642,7 +16642,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://linhares.ifes.edu.br/",
-    "fonte": "https://folha.qconcursos.com/n/instituto-federal-do-espirito-santo-abre-processo-seletivo-para-professor-substituto-de-letras-em-linhares",
+    "fonte": "https://linhares.ifes.edu.br/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Ifes Linhares: professor substituto de Português até 10/12"
@@ -16712,7 +16712,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://folha.qconcursos.com/n/prefeitura-de-taiacu-sp-abre-concurso-para-cadastro-de-reserva-na-educacao",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Seletivo Educação Taiaçu SP 2026: professores, até 10/12"
@@ -16747,8 +16747,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://novo.ibgpconcursos.com.br/inscricoes_abertas.jsp",
     "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/?p=79973255",
-    "fonteTipo": "secundaria",
+    "fonte": "https://novo.ibgpconcursos.com.br/inscricoes_abertas.jsp",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Câmara de Lajinha MG 2026: controlador interno"
     }
@@ -16817,8 +16817,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://ifpr.edu.br/foz-do-iguacu/wp-content/uploads/sites/12/2026/12/SEI_4513842_Edital_161.pdf",
     "linkInscricao": "https://docs.google.com/forms/d/e/1FAIpQLSeSyvSg_kA4RbzXkZoAr3L7ku3q0RwU_3A6X09k3laRIvjI4w/viewform",
     "siteOficial": "https://ifpr.edu.br/foz-do-iguacu/",
-    "fonte": "https://www.pebsp.com/?p=53026",
-    "fonteTipo": "secundaria",
+    "fonte": "https://ifpr.edu.br/foz-do-iguacu/wp-content/uploads/sites/12/2026/12/SEI_4513842_Edital_161.pdf",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Pós gratuita IFPR Foz: Ensino de Ciências e Matemática"
     }
@@ -16887,7 +16887,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://selecao.ifms.edu.br/edital/files/edital-no-080-2026-cursos-de-formacao-inicial-e-continuada-de-idiomas-ead-semipresencial-2027-semestres-1-e-2-edital-080-2026-cursos-fic-idiomas-1o-e-2o-semestres-de-2027.pdf",
     "linkInscricao": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-080-2026-cursos-de-formacao-inicial-e-continuada-de-idiomas-ead-semipresencial-2027-semestres-1-e-2",
     "siteOficial": "https://www.ifms.edu.br/",
-    "fonte": "https://www.pebsp.com/?p=52778",
+    "fonte": "https://selecao.ifms.edu.br/edital/files/edital-no-080-2026-cursos-de-formacao-inicial-e-continuada-de-idiomas-ead-semipresencial-2027-semestres-1-e-2-edital-080-2026-cursos-fic-idiomas-1o-e-2o-semestres-de-2027.pdf",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Curso gratuito de inglês e espanhol IFMS 2027: até 16/12"
@@ -16922,8 +16922,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://inscricao.escoladanuvem.org/dados-pessoais/passo-1",
     "siteOficial": "https://escoladanuvem.org/",
-    "fonte": "https://www.baguete.com.br/noticias/escola-da-nuvem-tem-curso-gratis-de-aws-ai-practitioner",
-    "fonteTipo": "secundaria",
+    "fonte": "https://escoladanuvem.org/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Curso gratuito de IA AWS AI Practitioner (Escola da Nuvem)"
     }
@@ -16957,7 +16957,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.foresea.com/",
-    "fonte": "https://cenarioenergia.com.br/2026/12/01/foresea-abre-49-vagas-para-estagio-e-jovem-aprendiz-no-rio-de-janeiro-e-em-macae/",
+    "fonte": "https://www.foresea.com/",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio e Jovem Aprendiz Foresea 2027: 49 vagas no RJ"
@@ -16992,8 +16992,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://accamargo.org.br/",
-    "fonte": "https://bpmoney.com.br/?p=439678",
-    "fonteTipo": "secundaria",
+    "fonte": "https://accamargo.org.br/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio Enfermagem A.C.Camargo: 30 vagas até 23/12"
     }
@@ -17027,8 +17027,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://qitech.com.br/",
-    "fonte": "https://bpmoney.com.br/?p=439678",
-    "fonteTipo": "secundaria",
+    "fonte": "https://qitech.com.br/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio QI Tech: Jurídico e Employer Branding até 23/12"
     }
@@ -17133,7 +17133,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://folha.qconcursos.com/n/camara-municipal-de-vereadores-de-arvoredo-sc-abre-concurso-para-contabilista",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Concurso Câmara de Arvoredo SC 2026: contabilista"
@@ -17313,8 +17313,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.prefeitura.sp.gov.br/cidade/secretarias/educacao/",
-    "fonte": "https://www.portaltela.com/noticias/educacao/2026/03/10/sao-paulo-abre-inscricoes-para-curso-gratuito-de-portugues-para-imigrantes/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.prefeitura.sp.gov.br/cidade/secretarias/educacao/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Curso gratuito de português para imigrantes em São Paulo"
     }
@@ -17824,7 +17824,7 @@ window.SNAPSHOT = [
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "",
     "siteOficial": "https://www.veracruz.rs.gov.br/portal/editais/0/3/6739/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "vera-cruz-rs-concurso-417-2026",
     "titulo": "Concurso da Prefeitura e da Câmara de Vera Cruz (RS) 2026",
     "subtipo": "Concurso público municipal",
@@ -17838,8 +17838,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-09",
     "encerramento": "2027-01-07",
     "taxa": "R$ 100 a R$ 160",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/09150635/Edital-Vera-Cruz-RS-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "https://www.veracruz.rs.gov.br/portal/editais/0/3/6739/",
     "seo": {
       "titulo": "Concurso Vera Cruz RS 2026: Prefeitura e Câmara"
     }
@@ -18153,8 +18153,8 @@ window.SNAPSHOT = [
     "abertura": "2026-11-30",
     "encerramento": "2026-12-12",
     "taxa": "R$ 90 (médio) ou R$ 110 (superior)",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/08111354/Edital-Varzea-Branca-PI-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-8-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Seletivo Várzea Branca PI 2026: professores"
     }
@@ -18713,8 +18713,8 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "2026-12-16",
     "taxa": "R$ 120",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/07121626/Edital-PS-SME-Sidrolandia-MS-2026.pdf",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-7-de-dezembro-2026/",
+    "linkEdital": "",
+    "fonte": "",
     "seo": {
       "titulo": "Seletivo professores Sidrolândia MS 2026"
     }
@@ -18924,7 +18924,7 @@ window.SNAPSHOT = [
     "certificacao": "Certificado para quem cumprir as atividades avaliativas",
     "linkInscricao": "https://eventos.ifmt.edu.br/eventos/1615/CURSODEVERAOSVC2027-1/",
     "siteOficial": "https://ifmt.edu.br",
-    "fonte": "https://www.horabrasil.com.br/2026/12/09/ifmt-oferece-cinco-cursos-gratuitos-online-com-certificado-para-fazer-nas-ferias",
+    "fonte": "https://eventos.ifmt.edu.br/eventos/1615/CURSODEVERAOSVC2027-1/",
     "seo": {
       "titulo": "Cursos de verão gratuitos IFMT 2027: 5 cursos on-line"
     }
@@ -18959,7 +18959,7 @@ window.SNAPSHOT = [
     "certificacao": "Certificado de formação continuada (75% de frequência e média 6)",
     "linkInscricao": "https://docs.google.com/forms/d/e/1FAIpQLSfeQbzrkF3YOyDMQF5x0XCUmen1Czc-JPgR8YAXhmc0J13few/viewform",
     "siteOficial": "https://portal.ifto.edu.br/noticias/ifto-oferece-curso-gratuito-e-100-on-line-sobre-inteligencia-artificial-na-educacao",
-    "fonte": "https://www.horabrasil.com.br/2026/12/09/instituto-federal-oferece-curso-gratuito-online-de-inteligencia-artificial-com-certificado-de-280-horas",
+    "fonte": "https://docs.google.com/forms/d/e/1FAIpQLSfeQbzrkF3YOyDMQF5x0XCUmen1Czc-JPgR8YAXhmc0J13few/viewform",
     "seo": {
       "titulo": "Curso gratuito IA na Sala de Aula (IFTO): 280 h on-line"
     }
@@ -18994,7 +18994,7 @@ window.SNAPSHOT = [
     "certificacao": "Certificado eletrônico para quem concluir",
     "linkInscricao": "https://ead.mds.gov.br/cursos",
     "siteOficial": "https://ead.mds.gov.br",
-    "fonte": "https://www.horabrasil.com.br/2026/12/10/governo-federal-oferece-cursos-gratuitos-online-com-certificado-inscricoes-terminam-em-15-12",
+    "fonte": "https://ead.mds.gov.br/cursos",
     "seo": {
       "titulo": "Cursos gratuitos Capacita MDS: Excel e mais, com certificado"
     }
@@ -19005,7 +19005,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-10",
     "criadoEm": "2026-12-10",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Não se aplica.",
     "taxa": "Gratuito",
@@ -19029,7 +19029,7 @@ window.SNAPSHOT = [
     "certificacao": "Certificado USP/Esalq mediante participação e avaliação",
     "linkInscricao": "https://mbauspesalq.com/minicursos/python-para-analise-de-dados",
     "siteOficial": "https://mbauspesalq.com",
-    "fonte": "https://www.horabrasil.com.br/2026/12/08/usp-recebe-inscricoes-para-6-cursos-gratuitos-totalmente-online-e-com-certificado/",
+    "fonte": "https://mbauspesalq.com",
     "seo": {
       "titulo": "Minicursos gratuitos USP/Esalq 2027 com certificado"
     }
@@ -19040,7 +19040,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-10",
     "criadoEm": "2026-12-10",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Pedidos encerrados em 27/11/2026.",
     "taxa": "R$ 65 (isenção pelo CadÚnico já encerrada)",
@@ -19064,7 +19064,7 @@ window.SNAPSHOT = [
     "certificacao": "Certificado de especialista",
     "linkInscricao": "https://sigs.ifmg.edu.br/p/pos-graduacao",
     "siteOficial": "https://www.ifmg.edu.br/saojoaoevangelista",
-    "fonte": "https://www.pebsp.com/ifmg-abre-vagas-de-especializacao-ead-em-tecnologias-educacionais-e-meio-ambiente-dcs/",
+    "fonte": "https://www.ifmg.edu.br/saojoaoevangelista",
     "seo": {
       "titulo": "Pós gratuita EAD IFMG 2027: Tecnologias Educacionais"
     }
@@ -19110,7 +19110,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-10",
     "criadoEm": "2026-12-10",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Não se aplica.",
     "taxa": "Gratuita",
@@ -19134,7 +19134,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-07",
     "linkInscricao": "",
     "siteOficial": "https://www.mondelezinternational.com/brazil/",
-    "fonte": "https://www.gazetadopovo.com.br/vozes/parana-sa/estagio-na-mondelez-curitiba/",
+    "fonte": "https://www.mondelezinternational.com/brazil/",
     "seo": {
       "titulo": "Estágio Mondelēz 2027: vagas em SP, PR e PE"
     }
@@ -19145,7 +19145,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-10",
     "criadoEm": "2026-12-10",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Não se aplica.",
     "taxa": "Gratuita",
@@ -19169,7 +19169,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-04",
     "linkInscricao": "",
     "siteOficial": "https://www.dex.co",
-    "fonte": "https://www.estagiotrainee.com/post/programa-estagio-dexco-2027",
+    "fonte": "https://www.dex.co",
     "seo": {
       "titulo": "Estágio Dexco 2027 (Geração D): inscrições até 4/1"
     }
@@ -19180,7 +19180,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-10",
     "criadoEm": "2026-12-10",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Não se aplica.",
     "taxa": "Gratuita",
@@ -19204,7 +19204,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-31",
     "linkInscricao": "",
     "siteOficial": "https://www.solvi.com",
-    "fonte": "https://clickpetroleoegas.com.br/grupo-solvi-reune-32-oportunidades-de-estagio-para-2027-em-oito-estados-com-bolsa-e-inscricoes-ate-31-de-janeiro-nmb91/",
+    "fonte": "https://www.solvi.com",
     "seo": {
       "titulo": "Estágio Grupo Solví 2027: 32 vagas, inscrições até 31/1"
     }
@@ -19231,7 +19231,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkEdital": "https://jcconcursos.com.br/media/uploads/anexos/concurso-iprejun-sp-edital-15-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://www.vunesp.com.br",
     "siteOficial": "https://jundiai.sp.gov.br/noticias/2026/10/29/iprejun-abre-concurso-publico-para-cargos-de-niveis-medio-e-superior-inscricoes-comecam-em-16-de-novembro/",
     "fonte": "https://jundiai.sp.gov.br/noticias/2026/10/29/iprejun-abre-concurso-publico-para-cargos-de-niveis-medio-e-superior-inscricoes-comecam-em-16-de-novembro/",
@@ -19266,10 +19266,10 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkEdital": "https://www.acheconcursos.com.br/imagens/anexo/65348/edital-vargem-grande-do-sul-sp-02-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "http://www.aplicativa.net.br",
     "siteOficial": "",
-    "fonte": "https://www.aprovaconcursos.com.br/noticias/?p=169206",
+    "fonte": "http://www.aplicativa.net.br",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Concurso Vargem Grande do Sul SP 2026: inscrições até 15/12"
@@ -19301,11 +19301,11 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Pedidos de isenção encerrados em 11/11/2026.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkEdital": "https://dhg1h5j42swfq.cloudfront.net/2026/11/05115526/edital-concurso-cachoeiro-de-itapemirim-2026-estrategia-concursos.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://access.selecao.net.br/index/abertos/",
     "siteOficial": "",
-    "fonte": "https://folha.qconcursos.com/n/camara-municipal-de-cachoeiro-de-itapemirim-es-publica-concurso-com-15-vagas-para-nivel-superior",
-    "fonteTipo": "secundaria",
+    "fonte": "https://access.selecao.net.br/index/abertos/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Câmara de Cachoeiro de Itapemirim 2026: 15 vagas até R$ 7 mil"
     },
@@ -19336,10 +19336,10 @@ window.SNAPSHOT = [
     "gratuidade": "Informação não confirmada.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica",
-    "linkEdital": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/10110859/Edital-SME-Teixeira-de-Freitas-BA-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonte": "https://blog.grancursosonline.com.br/concurso-publico-10-dezembro-2026/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Seleção diretor escolar Teixeira de Freitas BA: 62 vagas"
@@ -19514,8 +19514,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.ibdoprojetos.org.br",
     "siteOficial": "",
-    "fonte": "https://www.aprovaconcursos.com.br/noticias/?p=167711",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.ibdoprojetos.org.br",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Paraguaçu MG 2026: 100 vagas e até R$ 20,1 mil"
     },
@@ -19546,11 +19546,11 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Pedidos de 14 a 16/12/2026 para inscritos no CadÚnico.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkEdital": "https://arquivos.qconcursos.com/regulamento/arquivo/102194/prefeitura-de-santa-luzia-mg-2026-edital-n-1-edital.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://www.cotec.fadenor.com.br",
     "siteOficial": "",
-    "fonte": "https://folha.qconcursos.com/n/prefeitura-de-santa-luzia-mg-publica-concurso-com-447-vagas",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.cotec.fadenor.com.br",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Santa Luzia MG 2026: 454 vagas, inscrições de 17/12 a 15/1"
     },
@@ -19581,11 +19581,11 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Pedidos encerrados em 26/11/2026.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkEdital": "https://www.acheconcursos.com.br/imagens/anexo/64448/edital.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://www.cotec.fadenor.com.br",
     "siteOficial": "",
-    "fonte": "https://www.aprovaconcursos.com.br/noticias/?p=168665",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.cotec.fadenor.com.br",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Hospital Gil Alves Bocaiúva 2026: 183 vagas"
     },
@@ -19654,8 +19654,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://vestibular.ifsuldeminas.edu.br/",
     "linkInscricao": "https://vestibular.ifsuldeminas.edu.br/",
     "siteOficial": "https://portal.ifsuldeminas.edu.br/",
-    "fonte": "https://www.pebsp.com/ifsuldeminas-abre-400-vagas-para-tecnico-em-marketing-a-distancia/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://vestibular.ifsuldeminas.edu.br/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Técnico em Marketing EaD gratuito IFSULDEMINAS: 400 vagas"
     },
@@ -19689,7 +19689,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.ifsc.edu.br/documents/d/ingresso/edital_26_educacao_surdos_2027_1_palhoca_bilingue",
     "linkInscricao": "https://sistemadeingresso.ifsc.edu.br/inicio.php",
     "siteOficial": "https://www.ifsc.edu.br/",
-    "fonte": "https://www.pebsp.com/ifsc-anuncia-vagas-para-pos-graduacao-em-educacao-de-surdos-gratuita/",
+    "fonte": "https://www.ifsc.edu.br/documents/d/ingresso/edital_26_educacao_surdos_2027_1_palhoca_bilingue",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Pós gratuita em Educação de Surdos IFSC Palhoça: inscrições até 14/12"
@@ -19724,8 +19724,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://acesso.fiocruz.br/componente-digital/download/AC708960-B918-4583-90EC-03E10180F9AA/chamada_de_sele%C3%A7%C3%A3o.pdf",
     "linkInscricao": "https://acesso.fiocruz.br",
     "siteOficial": "https://portal.fiocruz.br/",
-    "fonte": "https://www.pebsp.com/fiocruz-abre-1-030-vagas-gratuitas-em-especializacao-100-ead-e-mestrado/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://acesso.fiocruz.br/componente-digital/download/AC708960-B918-4583-90EC-03E10180F9AA/chamada_de_sele%C3%A7%C3%A3o.pdf",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Mestrado Fiocruz: violência contra mulheres em periferias"
     },
@@ -19759,8 +19759,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://acesso.fiocruz.br",
     "siteOficial": "https://portal.fiocruz.br/",
-    "fonte": "https://www.pebsp.com/fiocruz-abre-1-030-vagas-gratuitas-em-especializacao-100-ead-e-mestrado/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://portal.fiocruz.br/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Pós EaD gratuita Fiocruz: prevenção da violência contra mulheres"
     },
@@ -19794,8 +19794,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://drive.google.com/file/d/1mGHL30CMhShicoHHqdMG5ztObHvGqvws/view?usp=sharing",
     "linkInscricao": "",
     "siteOficial": "https://ufam.edu.br/",
-    "fonte": "https://www.pebsp.com/universidade-federal-abre-selecao-para-pos-graduacao-em-sociologia-e-direito-dcs/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://drive.google.com/file/d/1mGHL30CMhShicoHHqdMG5ztObHvGqvws/view?usp=sharing",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Pós gratuita em Sociologia e Direito UFAM: inscrições até 8/1"
     },
@@ -19829,8 +19829,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://portal.ufgd.edu.br/vestibular/pstpr/pstpr-2027-1",
     "linkInscricao": "https://selecao.app.ufgd.edu.br/",
     "siteOficial": "https://portal.ufgd.edu.br/vestibular/pstpr/pstpr-2027-1",
-    "fonte": "https://www.pebsp.com/ufgd-abre-293-vagas-para-portador-de-diploma-e-transferencia/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://portal.ufgd.edu.br/vestibular/pstpr/pstpr-2027-1",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "UFGD 2027: 293 vagas para transferência e portador de diploma"
     },
@@ -20219,7 +20219,7 @@ window.SNAPSHOT = [
     "municipio": "Inúbia Paulista",
     "vagas": "Cadastro reserva",
     "descricao": "Concurso para formação de cadastro reserva em 14 cargos de todos os níveis, com salários de até R$ 7.723,65. Inscrições até 16 de dezembro de 2026.",
-    "fonte": "https://www.acheconcursos.com.br/concursos-abertos",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso Inúbia Paulista SP 2026: 14 cargos, até R$ 7,7 mil"
     }
@@ -20394,7 +20394,7 @@ window.SNAPSHOT = [
     "municipio": "Matutina",
     "vagas": "Cadastro reserva",
     "descricao": "Seleção para cadastro reserva com salário de até R$ 4.015,90. Inscrições de 14 a 16 de dezembro de 2026, prazo curto.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Prefeitura de Matutina MG 2026: inscrições até 16/12"
     }
@@ -20429,7 +20429,7 @@ window.SNAPSHOT = [
     "municipio": "Pimenta",
     "vagas": "101",
     "descricao": "Seleção com 101 vagas e salário de até R$ 2.372,48, feita por títulos e experiência. As inscrições são presenciais, na Secretaria Municipal de Educação, nos dias 14 e 15 de dezembro de 2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção Educação Pimenta MG 2026: 101 vagas"
     }
@@ -20569,7 +20569,7 @@ window.SNAPSHOT = [
     "municipio": "São José de Mipibu",
     "vagas": "178",
     "descricao": "Seleção com 178 vagas para professores da Educação Básica e coordenação pedagógica. As inscrições são presenciais, nos dias 15 e 16 de dezembro de 2026, das 8h às 15h.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção professores São José de Mipibu RN: 178 vagas"
     }
@@ -21689,7 +21689,7 @@ window.SNAPSHOT = [
     "municipio": "Ipueiras",
     "vagas": "85",
     "descricao": "Seleção com 85 vagas para professor de Educação Infantil e da Educação Básica, com remuneração de R$ 26,20 por hora-aula. Inscrições até 15 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção professores Ipueiras CE 2026: 85 vagas"
     }
@@ -21724,7 +21724,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "32",
     "descricao": "Seleção com 32 vagas para auxiliar de sala e professor. Inscrições até 15 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Fundação InoversaSul SC: 32 vagas de professor"
     }
@@ -21759,7 +21759,7 @@ window.SNAPSHOT = [
     "municipio": "Flor do Sertão",
     "vagas": "Conforme o edital",
     "descricao": "Processo seletivo para professor com salário de até R$ 5.132,00. Inscrições até 15 de dezembro de 2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção professor Flor do Sertão SC 2026"
     }
@@ -22296,7 +22296,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://forms.gle/MsYXuFhG9fB5iZ479",
     "siteOficial": "https://portal.ifba.edu.br/seabra/ifba-seabra-oferece-cursos-de-verao-gratuitos-edicao-2027/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-15",
     "criadoEm": "2026-12-15",
@@ -22319,7 +22319,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Curso e certificado gratuitos",
     "certificacao": "Certificado de 40 h (média 6 e 75% de frequência) ou parcial de 20 h",
-    "fonte": "https://www.horabrasil.com.br/2026/12/14/instituto-federal-abre-260-vagas-em-cursos-gratuitos-online-de-ingles-espanhol-e-outras-areas",
+    "fonte": "https://portal.ifba.edu.br/seabra/ifba-seabra-oferece-cursos-de-verao-gratuitos-edicao-2027/",
     "seo": {
       "titulo": "IFBA cursos de verão 2027: 11 cursos grátis on-line"
     }
@@ -22331,7 +22331,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://escult.cultura.gov.br/course/",
     "siteOficial": "https://escult.cultura.gov.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-15",
     "criadoEm": "2026-12-15",
@@ -22354,7 +22354,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Curso e certificado gratuitos",
     "certificacao": "Certificado gratuito para quem conclui",
-    "fonte": "https://infoeducacao.com.br/ministerio-da-cultura-abre-inscricoes-para-13-cursos-gratuitos-com-certificado-e-totalmente-online",
+    "fonte": "https://escult.cultura.gov.br/",
     "seo": {
       "titulo": "Cursos grátis do Ministério da Cultura com certificado"
     }
@@ -22366,7 +22366,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://unisa.br/cursos/",
     "siteOficial": "https://unisa.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-15",
     "criadoEm": "2026-12-15",
@@ -22389,7 +22389,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Curso e certificado digital gratuitos",
     "certificacao": "Certificado digital após concluir as atividades",
-    "fonte": "https://abcdoabc.com.br/cursos-gratuitos-da-unisa-inscricoes-terca/",
+    "fonte": "https://unisa.br/",
     "seo": {
       "titulo": "Cursos gratuitos Unisa: +200 cursos on-line com certificado"
     }
@@ -22401,7 +22401,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.fortaleza.ce.gov.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-15",
     "criadoEm": "2026-12-15",
@@ -22424,7 +22424,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Curso gratuito",
     "certificacao": "Informação não confirmada. Consulte o edital.",
-    "fonte": "https://blogdoeliomar.com/prefeitura-oferta-cursos-gratuitos-de-capacitacao-profissional/",
+    "fonte": "https://www.fortaleza.ce.gov.br/",
     "seo": {
       "titulo": "Cursos gratuitos Prefeitura de Fortaleza 2027"
     }
@@ -22436,7 +22436,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://qselecao.ifce.edu.br/concurso.aspx?cod_concurso=9642",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-15",
     "criadoEm": "2026-12-15",
@@ -22459,7 +22459,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Curso e inscrição gratuitos",
     "certificacao": "Diploma de técnico",
-    "fonte": "https://blog.pensarcursos.com.br/selecoes-de-institutos-federais/",
+    "fonte": "https://qselecao.ifce.edu.br/concurso.aspx?cod_concurso=9642",
     "seo": {
       "titulo": "IFCE 2027.1: vagas em 57 cursos técnicos gratuitos"
     }
@@ -22471,7 +22471,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://ifbaiano.edu.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-15",
     "criadoEm": "2026-12-15",
@@ -22494,7 +22494,7 @@ window.SNAPSHOT = [
     "taxa": "Informação não confirmada. Consulte o edital.",
     "gratuidade": "Curso gratuito",
     "certificacao": "Diploma de técnico",
-    "fonte": "https://blog.pensarcursos.com.br/selecoes-de-institutos-federais/",
+    "fonte": "https://ifbaiano.edu.br/",
     "seo": {
       "titulo": "IF Baiano Uruçuca: cursos técnicos EaD gratuitos 2027"
     }
@@ -22506,7 +22506,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://ingresso.ifbaiano.edu.br/concursos/subsequentes-ead-teixeira-de-freitas-dezembro-2026/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-15",
     "criadoEm": "2026-12-15",
@@ -22529,7 +22529,7 @@ window.SNAPSHOT = [
     "taxa": "Informação não confirmada. Consulte o edital.",
     "gratuidade": "Curso gratuito",
     "certificacao": "Diploma de técnico",
-    "fonte": "https://blog.pensarcursos.com.br/selecoes-de-institutos-federais/",
+    "fonte": "https://ingresso.ifbaiano.edu.br/concursos/subsequentes-ead-teixeira-de-freitas-dezembro-2026/",
     "seo": {
       "titulo": "IF Baiano Teixeira de Freitas: técnicos EaD grátis 2027"
     }
@@ -22541,7 +22541,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://acessounico.mec.gov.br/sisu",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-15",
     "criadoEm": "2026-12-15",
@@ -22564,7 +22564,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Inscrição e curso gratuitos",
     "certificacao": "Diploma de graduação",
-    "fonte": "https://www.educamaisbrasil.com.br/educacao/sisu/quando-comecam-as-inscricoes-do-sisu-2027",
+    "fonte": "https://acessounico.mec.gov.br/sisu",
     "seo": {
       "titulo": "Sisu 2027: datas, notas aceitas e como se inscrever"
     }
@@ -22611,7 +22611,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ifsudestemg.edu.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-15",
     "criadoEm": "2026-12-15",
@@ -22634,7 +22634,7 @@ window.SNAPSHOT = [
     "taxa": "Gratuita",
     "gratuidade": "Bolsa parcial (auxílio mensal)",
     "certificacao": "Aproveitamento de estudos conforme o edital",
-    "fonte": "https://blog.pensarcursos.com.br/if-sudeste-mg-oferece-cinco-bolsas-para-estudantes-de-graduacao-estudarem-no-exterior-em-2027/",
+    "fonte": "https://www.ifsudestemg.edu.br/",
     "seo": {
       "titulo": "IF Sudeste MG: bolsas de € 5.200 para estudar em Portugal"
     }
@@ -22681,7 +22681,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.bresil.campusfrance.org/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-15",
     "criadoEm": "2026-12-15",
@@ -22704,7 +22704,7 @@ window.SNAPSHOT = [
     "taxa": "Taxa da plataforma Études en France (valor no site do Campus France)",
     "gratuidade": "Sem bolsa automática; há bolsas à parte (como a Eiffel)",
     "certificacao": "Diploma francês",
-    "fonte": "https://eshoje.com.br/?p=909865",
+    "fonte": "https://www.bresil.campusfrance.org/",
     "seo": {
       "titulo": "Estudar na França 2027: prazo do Campus France até 17/01"
     }
@@ -22738,8 +22738,8 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-12",
     "gratuidade": "Salário de R$ 10.000 + PLR",
     "linkInscricao": "https://www.ciadetalentos.com.br/traineemotiva2027/",
-    "fonte": "https://www.estagiotrainee.com/post/programa-trainee-motiva-2027",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.ciadetalentos.com.br/traineemotiva2027/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Trainee Motiva 2027: R$ 10 mil + PLR, inscrições até 12/01"
     }
@@ -22773,8 +22773,8 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-22",
     "gratuidade": "Bolsa-auxílio e benefícios",
     "linkInscricao": "",
-    "fonte": "https://energialimpa.live/engie-e-tag-abrem-programa-estagio-2027-inscricoes-ate-22-janeiro-em-10-estados/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.engie.com.br/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio ENGIE e TAG 2027: inscrições até 22/01"
     }
@@ -22808,8 +22808,8 @@ window.SNAPSHOT = [
     "encerramento": "2026-12-31",
     "gratuidade": "Salário de aprendiz e benefícios",
     "linkInscricao": "https://recordtv.gupy.io/",
-    "fonte": "https://infocarreira.com.br/empregos/jovem-aprendiz/record-recebe-inscricoes-para-banco-de-talentos-do-programa-jovem-aprendiz-2026/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://recordtv.gupy.io/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Jovem Aprendiz Record: cadastro até 31/12"
     }
@@ -24524,7 +24524,7 @@ window.SNAPSHOT = [
     "municipio": "Dianópolis",
     "vagas": "84",
     "descricao": "Vários cargos de nível superior. 84 vagas, com salário de até R$ 5.130,63. Inscrições até 16/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Secretaria de Educação de Dianópolis (TO)"
     }
@@ -24874,7 +24874,7 @@ window.SNAPSHOT = [
     "municipio": "Porto Velho",
     "vagas": "Conforme o edital",
     "descricao": "Analista técnico I. Número de vagas no edital, com salário de até R$ 6.992,29. Inscrições até 16/12/2026.",
-    "fonte": "https://www.pciconcursos.com.br/ultimas/",
+    "fonte": "",
     "seo": {
       "titulo": "Sebrae-RO: seleção de analista técnico I"
     }
@@ -25096,7 +25096,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.sarah.br/rh",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -25119,7 +25119,7 @@ window.SNAPSHOT = [
     "municipio": "Brasília, Rio de Janeiro, Salvador, São Luís e Fortaleza",
     "vagas": "13",
     "descricao": "Editais 13 e 14/2026 da Rede Sarah: 11 vagas de analista de TI (R$ 14.972,56) e 2 de estatístico (R$ 14.700,93), em regime CLT e 40 horas presenciais. Inscrições de 23/11 a 17/12/2026 pelo site da Rede Sarah.",
-    "fonte": "https://www.aprovaconcursos.com.br/noticias/?p=168944",
+    "fonte": "https://www.sarah.br/rh",
     "seo": {
       "titulo": "Rede Sarah: seleção para analista de TI e estatístico"
     }
@@ -25154,7 +25154,7 @@ window.SNAPSHOT = [
     "municipio": "Italva",
     "vagas": "137 + cadastro reserva",
     "descricao": "53 cargos, entre eles professor, guarda municipal e técnico em enfermagem. 137 + cadastro reserva vagas, com salário de até R$ 12.132,37. Inscrições de 16/11/2026 a 16/12/2026.",
-    "fonte": "https://www.aprovaconcursos.com.br/noticias/concurso-prefeitura-italva-rj/",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso da Prefeitura de Italva (RJ) 2026"
     }
@@ -25189,7 +25189,7 @@ window.SNAPSHOT = [
     "municipio": "Rio Claro",
     "vagas": "Cadastro reserva",
     "descricao": "Cargos da educação. Cadastro reserva, com salário de até R$ 3.170,03. Inscrições de 30/11/2026 a 16/12/2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-de-hoje-16-12-policia-civil-pe-e-mais-20-editais-abrem-ou-fecham-inscricoes-95393",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Educação de Rio Claro (RJ) 2026"
     }
@@ -25224,7 +25224,7 @@ window.SNAPSHOT = [
     "municipio": "Pinheiro Machado",
     "vagas": "2",
     "descricao": "Dois cargos. 2 vagas, com salário de até R$ 1.816,88. Inscrições de 17/11/2026 a 16/12/2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-de-hoje-16-12-policia-civil-pe-e-mais-20-editais-abrem-ou-fecham-inscricoes-95393",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso da Câmara de Pinheiro Machado (RS) 2026"
     }
@@ -25259,7 +25259,7 @@ window.SNAPSHOT = [
     "municipio": "Manicoré",
     "vagas": "613",
     "descricao": "Vários cargos. 613 vagas, com salário de até R$ 2.950,54. Inscrições de 10/12/2026 a 16/12/2026.",
-    "fonte": "https://www.acheconcursos.com.br/noticias/concursos-de-hoje-16-12-policia-civil-pe-e-mais-20-editais-abrem-ou-fecham-inscricoes-95393",
+    "fonte": "",
     "seo": {
       "titulo": "Seleção da Prefeitura de Manicoré (AM) 2026"
     }
@@ -25306,7 +25306,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.ufabc.edu.br/concursos/docentes/inscricoes-abertas",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -25329,7 +25329,7 @@ window.SNAPSHOT = [
     "municipio": "Santo André e São Bernardo do Campo",
     "vagas": "79",
     "descricao": "79 vagas de professor assistente em 58 áreas, com exigência de doutorado e dedicação exclusiva. Remuneração de R$ 13.753,96. Inscrições de 30/11/2026 a 28/01/2027 no site da UFABC; a seleção tem prova escrita, didática, de títulos e defesa de projeto.",
-    "fonte": "https://folha.qconcursos.com/n/fundacao-universidade-federal-do-abc-abre-concurso-com-79-vagas-para-professor-assistente",
+    "fonte": "https://www.ufabc.edu.br/concursos/docentes/inscricoes-abertas",
     "seo": {
       "titulo": "Concurso UFABC: 79 vagas de professor (Edital 53/2026)"
     }
@@ -25341,7 +25341,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.bcb.gov.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": false,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -25364,7 +25364,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "prerequisitos": "Conforme o cargo, no edital.",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://concursos.estrategia.com/portal/concursos-federais/",
+    "fonte": "https://www.bcb.gov.br/",
     "seo": {
       "titulo": "Concurso do Banco Central (previsto para 2027)"
     }
@@ -25446,7 +25446,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ibge.gov.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": false,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -25469,7 +25469,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "prerequisitos": "Conforme o cargo, no edital.",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://teleducacao.com.br/concursos-previstos-2027/",
+    "fonte": "https://www.ibge.gov.br/",
     "seo": {
       "titulo": "Concurso do IBGE (previsto para 2027): 325 vagas"
     }
@@ -25481,7 +25481,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.bnb.gov.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": false,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -25504,7 +25504,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "prerequisitos": "Conforme o cargo, no edital.",
     "taxa": "Informação não confirmada.",
-    "fonte": "https://teleducacao.com.br/concursos-previstos-2027/",
+    "fonte": "https://www.bnb.gov.br/",
     "seo": {
       "titulo": "Concurso do Banco do Nordeste (previsto)"
     }
@@ -25656,7 +25656,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.vunesp.com.br/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -25679,7 +25679,7 @@ window.SNAPSHOT = [
     "taxa": "Conforme o edital (havia isenção e redução de 50%)",
     "gratuidade": "Curso gratuito (universidade pública)",
     "certificacao": "Diploma de graduação",
-    "fonte": "https://tvtnews.com.br/vestibular-unesp-enem-2027-inscricoes-abertas/",
+    "fonte": "https://www.vunesp.com.br/",
     "seo": {
       "titulo": "Unesp-Enem 2027: 726 vagas, inscrições até 14/01"
     }
@@ -25929,7 +25929,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.kth.se/en/studies/master/admission/scholarships",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -25952,7 +25952,7 @@ window.SNAPSHOT = [
     "taxa": "Taxa de candidatura sueca (consulte o site)",
     "gratuidade": "Anuidade paga pela bolsa",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://www.scholars4dev.com/",
+    "fonte": "https://www.kth.se/en/studies/master/admission/scholarships",
     "seo": {
       "titulo": "KTH Scholarship 2027: mestrado grátis na Suécia"
     }
@@ -25964,7 +25964,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.dtu.dk/english/education/msc/admission",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -25986,7 +25986,7 @@ window.SNAPSHOT = [
     "taxa": "Conforme o site",
     "gratuidade": "Isenção de anuidade (total ou parcial, conforme a seleção)",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://www.scholars4dev.com/",
+    "fonte": "https://www.dtu.dk/english/education/msc/admission",
     "seo": {
       "titulo": "DTU 2027: mestrado na Dinamarca sem anuidade"
     }
@@ -25998,7 +25998,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.unibocconi.eu/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -26020,7 +26020,7 @@ window.SNAPSHOT = [
     "taxa": "Taxa de candidatura da Bocconi",
     "gratuidade": "Bolsa por mérito (valor variável)",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://www.scholars4dev.com/",
+    "fonte": "https://www.unibocconi.eu/",
     "seo": {
       "titulo": "Bocconi 2027: bolsas para mestrado na Itália"
     }
@@ -26032,7 +26032,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://admission.kaist.ac.kr/intl-undergraduate/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -26054,7 +26054,7 @@ window.SNAPSHOT = [
     "taxa": "Conforme o site",
     "gratuidade": "Bolsa para estudantes internacionais",
     "certificacao": "Diploma de graduação",
-    "fonte": "https://www.scholars4dev.com/",
+    "fonte": "https://admission.kaist.ac.kr/intl-undergraduate/",
     "seo": {
       "titulo": "KAIST 2027: graduação na Coreia com bolsa"
     }
@@ -26066,7 +26066,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.dohainstitute.edu.qa/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -26088,7 +26088,7 @@ window.SNAPSHOT = [
     "taxa": "Conforme o site",
     "gratuidade": "Bolsa (cobertura no site oficial)",
     "certificacao": "Diploma de mestrado ou doutorado",
-    "fonte": "https://fullyscholarships.com/fully-funded-scholarships-2027-open-now/",
+    "fonte": "https://www.dohainstitute.edu.qa/",
     "seo": {
       "titulo": "Doha Institute 2027: mestrado no Catar com bolsa"
     }
@@ -26100,7 +26100,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.maastrichtuniversity.nl/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-16",
     "criadoEm": "2026-12-16",
@@ -26122,7 +26122,7 @@ window.SNAPSHOT = [
     "taxa": "Conforme o site",
     "gratuidade": "Anuidade e custo de vida pagos",
     "certificacao": "Diploma de mestrado",
-    "fonte": "https://insurab.com/fully-funded-scholarships-for-international-students-2027/",
+    "fonte": "https://www.maastrichtuniversity.nl/",
     "seo": {
       "titulo": "Maastricht NL-High Potential 2027: mestrado grátis"
     }
@@ -26225,8 +26225,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://selecao.ifg.edu.br/downloads/cod2999/edital%200472026.pdf",
     "linkInscricao": "https://www.ifg.edu.br/estude-no-ifg/selecoes-em-andamento/pos-graduacao",
     "siteOficial": "https://www.ifg.edu.br/",
-    "fonte": "https://www.pebsp.com/especializacao-em-docencia-do-ifg-tem-30-vagas-gratuitas/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://selecao.ifg.edu.br/downloads/cod2999/edital%200472026.pdf",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Pós gratuita em Docência EPT no IFG Senador Canedo"
     }
@@ -26260,8 +26260,8 @@ window.SNAPSHOT = [
     "linkEdital": "https://editais.unir.br/certame/exibir/768",
     "linkInscricao": "https://sistemas.unir.br/discente/",
     "siteOficial": "https://www.unir.br/",
-    "fonte": "https://concursosrondonia.com/unir-vestibular-medicina-40-vagas-inscricoes-20-janeiro-2027/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://editais.unir.br/certame/exibir/768",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "UNIR Medicina 2027: 40 vagas pelo Enem, inscrição grátis"
     }
@@ -26292,11 +26292,11 @@ window.SNAPSHOT = [
     "gratuidade": "Não se aplica.",
     "isencao": "Conforme o edital.",
     "certificacao": "Não se aplica",
-    "linkEdital": "https://www.acheconcursos.com.br/imagens/anexo/65256/edital.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://www.inepam.org.br",
     "siteOficial": "https://www.catigua.sp.gov.br",
-    "fonte": "https://www.acheconcursos.com.br/imagens/anexo/65256/edital.pdf",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.catigua.sp.gov.br",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Catiguá SP 2026: 36 vagas, até R$ 14,7 mil"
     }
@@ -26330,8 +26330,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://estagioequatorial.eureca.me/",
     "siteOficial": "",
-    "fonte": "https://cenarioenergia.com.br/2026/12/11/equatorial-abre-inscricoes-para-programa-de-estagio-2027-em-oito-estados-e-no-df/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://estagioequatorial.eureca.me/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio Grupo Equatorial 2027: inscrições até 07/01"
     }
@@ -26365,8 +26365,8 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://cursos.senaidf.org.br",
     "siteOficial": "https://cursos.senaidf.org.br",
-    "fonte": "https://soubrasilia.com/cursos-gratuitos-inteligencia-artificial-df-senai-senac/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://cursos.senaidf.org.br",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Curso grátis de Operador de Computador com IA no Senai-DF"
     }
@@ -26401,8 +26401,8 @@ window.SNAPSHOT = [
     "gratuidade": "Curso gratuito (sem bolsa)",
     "certificacao": "Diploma de graduação",
     "siteOficial": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/sobre",
-    "fonte": "https://www.lusocom.net/estao-abertas-as-inscricoes-para-estudar-gratuitamente-no-brasil-1-400-vagas-para-75-paises/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/sobre",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "PEC-G 2028: graduação grátis no Brasil para estrangeiros"
     }
@@ -26509,8 +26509,8 @@ window.SNAPSHOT = [
     "gratuidade": "Bolsa mensal e isenção de taxas",
     "certificacao": "Diploma de mestre ou doutor",
     "siteOficial": "https://www.gcub.org.br/",
-    "fonte": "https://intercarreira.com/bolsas-de-estudo-para-brasil-gcub-mob-inscricoes-abertas/",
-    "fonteTipo": "secundaria",
+    "fonte": "https://www.gcub.org.br/",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "GCUB-Mob: mestrado e doutorado no Brasil com bolsa"
     }
