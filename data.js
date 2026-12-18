@@ -341,7 +341,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "",
     "fonte": "",
-    "fonteTipo": "oficial",
+    "fonteTipo": "secundaria",
     "verificado": true,
     "verificadoEm": "2026-11-06",
     "criadoEm": "2026-11-06",
@@ -9100,7 +9100,7 @@ window.SNAPSHOT = [
     "gratuidade": "Bolsa de R$ 1.800 (R$ 1.999 no último ano)",
     "linkInscricao": "",
     "fonte": "",
-    "fonteTipo": "oficial",
+    "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio Mercedes-Benz 2027 em São Bernardo (SP)"
     }
@@ -9590,7 +9590,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "",
     "fonte": "",
-    "fonteTipo": "oficial",
+    "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio Brainfarma 2027: bolsa de até R$ 2.600"
     }
@@ -9800,7 +9800,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "",
     "fonte": "",
-    "fonteTipo": "oficial",
+    "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio Hypera Pharma 2027: bolsa de até R$ 2.600"
     }
@@ -29384,7 +29384,7 @@ window.SNAPSHOT = [
     "certificacao": "Não se aplica (trainee)",
     "linkInscricao": "https://www.ciadetalentos.com.br/traineehonda2027/",
     "siteOficial": "https://www.ciadetalentos.com.br/traineehonda2027/",
-    "fonte": "https://www.estagiotrainee.com/post/programa-trainee-honda-2027",
+    "fonte": "",
     "seo": {
       "titulo": "Trainee Honda 2027: inscrições até 18 de janeiro"
     }
@@ -29629,7 +29629,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.marinha.mil.br/com5dn/servi%C3%A7omilitar",
     "linkInscricao": "https://www.marinha.mil.br/com5dn/servi%C3%A7omilitar",
     "siteOficial": "https://www.marinha.mil.br/com5dn/servi%C3%A7omilitar",
-    "fonte": "https://www.acheconcursos.com.br/concursos-marinha/concurso-marinha-editais-abrem-mais-de-600-vagas-no-smv-para-temporarios-95304",
+    "fonte": "",
     "seo": {
       "titulo": "Marinha SMV 2027: 678 vagas para Cabo e Marinheiro"
     }
@@ -29661,10 +29661,10 @@ window.SNAPSHOT = [
     "taxa": "R$ 240,00 (PagTesouro, Pix ou cartão, até 04/01/2027)",
     "gratuidade": "Inscrição paga.",
     "certificacao": "Não se aplica",
-    "linkEdital": "https://www.acheconcursos.com.br/imagens/anexo/65366/edital-ufla-144-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://sig.ufla.br/modulos/publico/editais_servidores/index.php",
     "siteOficial": "https://sig.ufla.br/modulos/publico/editais_servidores/",
-    "fonte": "https://www.acheconcursos.com.br/concursos-minas-gerais/concurso-ufla-mg-edital-144-2026-abre-16-vagas-para-professores-94844",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso UFLA professor 2026: 16 vagas, até R$ 13,7 mil"
     }
@@ -29696,10 +29696,10 @@ window.SNAPSHOT = [
     "taxa": "R$ 120,00 por função (até 2 funções); boleto até 08/01/2027",
     "gratuidade": "Inscrição paga.",
     "certificacao": "Não se aplica",
-    "linkEdital": "https://jcconcursos.com.br/media/uploads/anexos/concurso-uscs-edital-3-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://www.imais.org.br",
     "siteOficial": "https://www.uscs.edu.br",
-    "fonte": "https://jcconcursos.com.br/noticia/concursos/concurso-da-uscs-edital-abre-515-vagas-em-sao-paulo-e-sao-caetano-do-sul-147035",
+    "fonte": "",
     "seo": {
       "titulo": "Concurso USCS 2026 professor: 515 vagas, inscrições"
     }
@@ -29804,7 +29804,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.ingresso.ufscar.br",
     "linkInscricao": "https://sagui.ufscar.br",
     "siteOficial": "https://www.ingresso.ufscar.br",
-    "fonte": "https://pebsp.com/ufscar-abre-290-vagas-para-segunda-graduacao-em-2027-inscricoes-abertas",
+    "fonte": "",
     "seo": {
       "titulo": "UFSCar segunda graduação 2027: 293 vagas sem prova"
     }
@@ -30048,7 +30048,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://iftm.edu.br/editais/ingresso/centro-idiomas/20261123/cursos-de-idiomas-nivel-iniciante-2027-1",
     "linkInscricao": "https://iftm.edu.br/copese/idiomas/",
     "siteOficial": "https://iftm.edu.br",
-    "fonte": "https://www.pebsp.com/iftm-abre-963-vagas-em-cursos-gratuitos-de-espanhol-frances-e-ingles-para-2027-dcs/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Cursos de idiomas IFTM 2027: inglês, espanhol e francês"
@@ -30080,10 +30080,10 @@ window.SNAPSHOT = [
     "taxa": "R$ 300",
     "gratuidade": "Taxa de inscrição",
     "isencao": "Doadores de medula óssea podiam pedir isenção de 11 a 15/12/2026.",
-    "linkEdital": "https://www.acheconcursos.com.br/imagens/anexo/65616/edital-ufma-400-2026.pdf",
+    "linkEdital": "",
     "linkInscricao": "https://sigrh.ufma.br/",
     "siteOficial": "https://portalpadrao.ufma.br/",
-    "fonte": "https://www.acheconcursos.com.br/concursos-maranhao/concurso-ufma-2026-sai-edital-com-40-vagas-para-professores-95257",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Concurso UFMA 2026: 40 vagas para professor efetivo"
@@ -30188,7 +30188,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.novaresende.mg.gov.br/transparencia/concurso_ver/65/processo-seletivo",
     "siteOficial": "https://www.novaresende.mg.gov.br/",
-    "fonte": "https://www.acheconcursos.com.br/concursos-minas-gerais/prefeitura-de-nova-resende-mg-abre-42-vagas-de-r-3-847-95290",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Seletivo Nova Resende MG: 42 vagas e inscrição grátis"
