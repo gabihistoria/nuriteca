@@ -33472,11 +33472,11 @@ window.SNAPSHOT = [
     "modalidade": "Presencial (no exterior)",
     "vagas": "Não informado pela instituição",
     "escolaridade": "Conforme o nível pretendido (graduação ou pós)",
-    "descricao": "Bolsa do governo da China para estudar em universidades chinesas no ano letivo 2027/2028, com candidatura pela Embaixada da China em Brasília. A inscrição é on-line, com o código de agência 0761 e a categoria Tipo A, até 29/01/2027 às 23h59. Quem mora nos países africanos de língua portuguesa ou em Timor-Leste não usa este código: a candidatura é feita pela embaixada da China no próprio país, com prazo próprio.",
+    "descricao": "Bolsa do governo da China para estudar em universidades chinesas no ano letivo 2027/2028, com candidatura pela Embaixada da China em Brasília. A inscrição é on-line, com o código de agência 0761 e a categoria Tipo A, até 29/01/2027 às 23h59. Quem mora nos países africanos de língua portuguesa ou em Timor-Leste não usa este código: procure a embaixada da China no seu país, porque cada uma publica o próprio aviso e prazo.",
     "prerequisitos": "Carta de pré-admissão ou de intenção de aceitação de uma universidade chinesa. Para graduação, passou a ser obrigatório o exame CSCA, anexado antes do envio. Documentos que não estejam em chinês ou inglês precisam de tradução para o inglês. Idade, escolaridade e idioma variam por nível: confira os critérios no site do programa.",
     "abertura": "",
     "encerramento": "2027-01-29T23:59",
-    "taxa": "Não informado pela instituição",
+    "taxa": "",
     "gratuidade": "Bolsa do governo chinês; confira no site do programa o que cada modalidade cobre. A passagem aérea não aparece no aviso da Embaixada",
     "certificacao": "Diploma da universidade chinesa",
     "siteOficial": "https://br.china-embassy.gov.cn/por/",
@@ -33484,7 +33484,7 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Bolsa do Governo Chinês 2027 para brasileiros (CSC)",
       "descricao": "Inscrições pela Embaixada da China no Brasil até 29/01/2027. Código 0761, carta de pré-admissão e exame CSCA para graduação: veja o que preparar.",
-      "intro": "A Embaixada da China no Brasil está recebendo candidaturas à bolsa do governo chinês para 2027/2028. A parte que mais derruba candidato é o calendário: a carta da universidade e, na graduação, o exame CSCA precisam estar prontos antes do envio."
+      "intro": "A Embaixada da China no Brasil está recebendo candidaturas à bolsa do governo chinês para 2027/2028. Comece pelo calendário: a carta da universidade e, na graduação, o exame CSCA precisam estar prontos antes do envio."
     }
   },
   {
@@ -33513,7 +33513,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Nacionalidade africana, menos de 45 anos, doutorado em ciências da vida e pesquisa em andamento num laboratório reconhecido na África. Autocandidatura não é aceita.",
     "abertura": "",
     "encerramento": "2027-03-15",
-    "taxa": "Não informado pela instituição",
+    "taxa": "",
     "gratuidade": "US$ 25 mil por bolsista (US$ 23 mil no início e US$ 2 mil após o relatório final)",
     "certificacao": "Não se aplica",
     "siteOficial": "https://www.unesco.org/en/fellowships",
@@ -33905,7 +33905,7 @@ window.SNAPSHOT = [
     "fonte": "https://sce.fflch.usp.br/evento-especial-de-verao-2027",
     "seo": {
       "titulo": "Cursos de Verão USP 2027: 100 cursos on-line gratuitos",
-      "intro": "A USP vai abrir 9 mil vagas em cursos de verão on-line e gratuitos, e não precisa ser aluno nem ter diploma. O detalhe que faz gente perder a vaga: cada curso tem a sua própria data de inscrição."
+      "intro": "A USP vai abrir 9 mil vagas em cursos de verão on-line e gratuitos, e não precisa ser aluno nem ter diploma. Atenção ao calendário: cada curso tem a sua própria data de inscrição."
     }
   },
   {
@@ -34109,7 +34109,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Pessoa física ou representante de coletivo ou grupo cultural sem CNPJ; no caso de proposta individual, morar em São Roque há pelo menos dois anos e ter atuação cultural compatível.",
     "abertura": "2026-11-30T08:00",
     "encerramento": "2027-01-13T23:59",
-    "taxa": "Não informado pela instituição",
+    "taxa": "",
     "gratuidade": "R$ 10 mil ou R$ 20 mil por projeto selecionado",
     "certificacao": "Não se aplica",
     "siteOficial": "https://www.saoroque.sp.gov.br",
@@ -34144,7 +34144,7 @@ window.SNAPSHOT = [
     "prerequisitos": "Somente pessoas físicas. Demais regras no edital.",
     "abertura": "2026-12-09",
     "encerramento": "2027-01-29",
-    "taxa": "Não informado pela instituição",
+    "taxa": "",
     "gratuidade": "R$ 10 mil por projeto selecionado",
     "certificacao": "Não se aplica",
     "siteOficial": "https://cultura.rj.gov.br/cultura-presente-ao-vivo-e-a-cores/",
