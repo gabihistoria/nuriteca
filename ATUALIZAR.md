@@ -91,3 +91,13 @@ Cada tela do app tem endereço próprio (/buscar/, /sobre/, /contato/, /termos/ 
 ## Números do site
 
 Os contadores (total de oportunidades, abertas e número por categoria) são calculados sozinhos a partir do `data.js`. O `gerar-paginas.js` coloca uma versão nova no endereço do `data.js` (`/data.js?v=...`) a cada execução, para que o navegador de quem visita baixe os dados novos na hora, em vez de mostrar números antigos guardados.
+
+## Editais de concurso: conferir em toda atualização
+
+Regra da Gabi (21/12/2026), vale todo dia:
+
+1. Revisar os concursos cadastrados sem edital (previstos, autorizados, com banca definida). Se o edital já saiu, atualizar a ficha inteira e preencher `linkEdital` com o PDF ou a página oficial do edital.
+2. Nos concursos já publicados com `linkEdital` vazio, achar o edital oficial e preencher. Começar pelos mais procurados e pelos que fecham antes.
+3. `linkInscricao` deve levar à página do concurso, não à página inicial da banca.
+4. Incluir os editais já publicados que ainda não estão no site.
+5. Só link oficial. Se não houver, deixar vazio e avisar no relatório.
