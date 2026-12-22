@@ -540,7 +540,7 @@ const DATA_V = new Date().toISOString().slice(0, 16).replace(/[-T:]/g, "");
   const ip = path.join(ROOT, "index.html");
   const src = fs.readFileSync(ip, "utf8");
   let out = src.replace(/<script src="\/data\.js(\?v=[0-9]+)?">/, `<script src="/data.js?v=${DATA_V}">`)
-    .replace(/<script src="\/curriculo\.js(\?v=[0-9]+)?">/, `<script src="/curriculo.js?v=${DATA_V}">`).replace(/<script src="\/banners\.js(\?v=[0-9]+)?">/, `<script src="/banners.js?v=${DATA_V}">`).replace(/<script defer src="\/popup\.js(\?v=[0-9]+)?">/, `<script defer src="/popup.js?v=${DATA_V}">`);
+    .replace(/<script src="\/estados-mapa\.js(\?v=[0-9]+)?">/, `<script src="/estados-mapa.js?v=${DATA_V}">`).replace(/<script src="\/curriculo\.js(\?v=[0-9]+)?">/, `<script src="/curriculo.js?v=${DATA_V}">`).replace(/<script src="\/banners\.js(\?v=[0-9]+)?">/, `<script src="/banners.js?v=${DATA_V}">`).replace(/<script defer src="\/popup\.js(\?v=[0-9]+)?">/, `<script defer src="/popup.js?v=${DATA_V}">`);
   out = out.replace(/tema-noite\.css\?v=[0-9a-z]+/, `tema-noite.css?v=${TEMA_V}`);
   if (out !== src) fs.writeFileSync(ip, out);
 }

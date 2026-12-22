@@ -395,7 +395,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   body.cv-print .cv{min-height:297mm}
 }
 </style>
-<link rel="stylesheet" href="/tema-noite.css?v=fd69d44f">
+<link rel="stylesheet" href="/tema-noite.css?v=d9f0904b">
 </head>
 <body>
 <header class="top">
@@ -432,10 +432,11 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612221617"></script>
-<script defer src="/popup.js?v=202612221617"></script>
-<script src="/banners.js?v=202612221617"></script>
-<script src="/curriculo.js?v=202612221617"></script>
+<script src="/data.js?v=202612221624"></script>
+<script defer src="/popup.js?v=202612221624"></script>
+<script src="/banners.js?v=202612221624"></script>
+<script src="/estados-mapa.js?v=202612221624"></script>
+<script src="/curriculo.js?v=202612221624"></script>
 <script src="/testes.js"></script>
 <script>
 (function(){
@@ -664,8 +665,9 @@ function listaUf(uf){
   const all = concAbertos(), nome = uf==="Nacional" ? "Brasil todo" : ESTADOS[uf];
   const l = nome ? all.filter(o=>o.estado===uf) : [];
   const linha = (o,b) => `<a href="${opHref(o.id)}">${b}<span><strong>${esc(o.titulo)}</strong><i>${esc(nome&&l.length ? o.instituicao : (o.estado==="Nacional"?"Brasil":ESTADOS[o.estado]||o.estado)+" · "+whenText(o))}</i></span></a>`;
+  if(nome && !l.length) return `<h3>${esc(nome)}</h3><p>Nenhum concurso aberto só para ${esc(nome)} agora. Veja também os do <a href="/concursos/#brasil">Brasil todo</a>.</p>`;
   if(!l.length){
-    const top = all.filter(o=>statusOf(o)==="aberta" && nVagas(o)).sort((a,b)=>nVagas(b)-nVagas(a)).slice(0,5);
+    const top = all.filter(o=>statusOf(o)==="aberta" && nVagas(o)).sort((a,b)=>nVagas(b)-nVagas(a)).slice(0,6);
     return `<h3>Com mais vagas no Brasil</h3>${top.map(o=>linha(o,`<b>${nVagas(o).toLocaleString("pt-BR")}<small>${nVagas(o)===1?"vaga":"vagas"}</small></b>`)).join("")}`;
   }
   const quando = o => { const st=statusOf(o); return (st==="embreve"?parseDate(o.abertura):st==="aberta"&&!o.fluxoContinuo?parseDate(o.encerramento,true):null) || Infinity; };
@@ -676,20 +678,21 @@ function listaUf(uf){
 }
 function secConcursos(){
   const list = concAbertos(); if(!list.length) return "";
-  const n = {}; list.forEach(o=>{ n[o.estado]=(n[o.estado]||0)+1; }); if(ufConc && !n[ufConc]) ufConc="";
-  const ufs = Object.keys(ESTADOS).filter(u=>n[u] && u!=="Nacional").sort((a,b)=>ESTADOS[a].localeCompare(ESTADOS[b],"pt"));
-  const bt = (u,rot,cls="") => `<button type="button"${cls} data-ufc="${u}" aria-pressed="${ufConc===u}" aria-label="${esc(u==="Nacional"?"Brasil todo":ESTADOS[u])}: ${n[u]}" title="${esc(u==="Nacional"?"Brasil todo":ESTADOS[u])}">${rot} <b>${n[u]}</b></button>`;
-  return `<section class="block cc-sec"><div class="block-head"><h2>Concursos por estado</h2><a href="/concursos/">Ver todos</a></div><div class="cc">
-    <div class="cc-uf"><h3>Escolha o seu estado</h3><div class="cc-ufs">${n.Nacional?bt("Nacional","Brasil todo",' class="br"'):""}${ufs.map(u=>bt(u,u)).join("")}</div></div>
+  const n = {}; list.forEach(o=>{ n[o.estado]=(n[o.estado]||0)+1; }); if(ufConc && ufConc!=="Nacional" && !ESTADOS[ufConc]) ufConc="";
+  const ufs = Object.keys(ESTADOS).filter(u=>u!=="Nacional" && (window.MAPA_UF||{})[u]).sort((a,b)=>ESTADOS[a].localeCompare(ESTADOS[b],"pt"));
+  /* contorno real do estado apoiado numa barra que passa um pouco das duas pontas laterais */
+  const bt = u => { const [d,w]=MAPA_UF[u], q=n[u]||0; return `<button type="button" class="uf${q?"":" zero"}" data-ufc="${u}" aria-pressed="${ufConc===u}" aria-label="${esc(ESTADOS[u])}: ${q}" title="${esc(ESTADOS[u])}"><svg viewBox="0 0 100 84" aria-hidden="true"><path d="${d}"/></svg><span class="uf-b" style="width:${Math.min(116,Math.max(w+14,74))}%">${u} <b>${q}</b></span></button>`; };
+  return `<section class="block cc-sec"><div class="block-head"><h2>Concursos por estado</h2><a href="/concursos/">Ver todos</a></div>
+    <div class="cc-uf"><div class="cc-cab"><h3>Escolha o seu estado</h3>${n.Nacional?`<button type="button" class="br" data-ufc="Nacional" aria-pressed="${ufConc==="Nacional"}">Brasil todo <b>${n.Nacional}</b></button>`:""}</div><div class="cc-ufs">${ufs.map(bt).join("")}</div></div>
     <div class="cc-top" id="cc-top" tabindex="-1" aria-live="polite">${listaUf(ufConc)}</div>
-  </div></section>`;
+  </section>`;
 }
 document.addEventListener("click", e=>{
   const b = e.target.closest && e.target.closest("[data-ufc]"); if(!b) return;
   ufConc = ufConc===b.dataset.ufc ? "" : b.dataset.ufc; try{ localStorage.setItem("uf-concursos",ufConc); }catch(_){}
   document.querySelectorAll("[data-ufc]").forEach(x=>x.setAttribute("aria-pressed", x.dataset.ufc===ufConc));
   const alvo = document.getElementById("cc-top"); alvo.innerHTML = listaUf(ufConc);
-  if(ufConc && matchMedia("(max-width:860px)").matches) alvo.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth", block:"start"});
+  if(ufConc) alvo.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth", block: innerWidth>860?"nearest":"start"});
 });
 function cardTeste(k){ const t=(window.TESTES||{})[k]; if(!t) return "";
   return `<a class="ad ad-teste" href="/${t.slug}/" style="--bn:${t.cor}"><span class="ad-img"><span><i aria-hidden="true">${ICO_AD[k]||ICO_AD.concurso}</i><b>${esc(t.titulo)}</b></span></span><span class="ad-body"><span class="ad-tag">Teste grátis · 10 perguntas</span><strong>${k==="graduacao"?"Descubra sua área de faculdade":"Descubra seu concurso ideal"}</strong><em>Fazer o teste →</em></span></a>`; }
