@@ -1922,7 +1922,8 @@ window.SNAPSHOT = [
     ],
     "seo": {
       "titulo": "Doutorado sanduíche PDSE CAPES 2026: requisitos e prazo"
-    }
+    },
+    "paises": []
   },
   {
     "id": "eth-esop-2027",
@@ -1961,7 +1962,10 @@ window.SNAPSHOT = [
     ],
     "seo": {
       "titulo": "Bolsa de mestrado ETH Zurich (ESOP) 2027: requisitos e prazo"
-    }
+    },
+    "paises": [
+      "CH"
+    ]
   },
   {
     "id": "yenching-2027",
@@ -1999,7 +2003,10 @@ window.SNAPSHOT = [
     ],
     "seo": {
       "titulo": "Yenching Academy 2027: mestrado com bolsa integral na China"
-    }
+    },
+    "paises": [
+      "CN"
+    ]
   },
   {
     "id": "reach-cambridge-2027",
@@ -2034,7 +2041,10 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Reach Cambridge 2027: curso de verão em Cambridge com bolsa"
-    }
+    },
+    "paises": [
+      "GB"
+    ]
   },
   {
     "id": "yygs-2027",
@@ -2069,7 +2079,10 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Yale Young Global Scholars 2027: bolsa para o verão em Yale"
-    }
+    },
+    "paises": [
+      "US"
+    ]
   },
   {
     "id": "erasmus-clmce-2027",
@@ -2104,7 +2117,14 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Erasmus Mundus 2027 em Literatura Infantil e Mídia: bolsa integral"
-    }
+    },
+    "paises": [
+      "GB",
+      "DK",
+      "NL",
+      "PL",
+      "FR"
+    ]
   },
   {
     "id": "abei-haddad-2027",
@@ -2139,7 +2159,10 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Bolsa ABEI/Haddad 2027: mestrado no Trinity College Dublin"
-    }
+    },
+    "paises": [
+      "IE"
+    ]
   },
   {
     "id": "trainee-cargill-2027",
@@ -3676,7 +3699,10 @@ window.SNAPSHOT = [
     "fonte": "https://ri.univ-pau.fr/en/news/eiffel-scholarship-program-of-excellence.html",
     "seo": {
       "titulo": "Bolsa Eiffel 2027: mestrado e doutorado na França"
-    }
+    },
+    "paises": [
+      "FR"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -3711,7 +3737,10 @@ window.SNAPSHOT = [
     "fonte": "https://www.afs.org.br/o-afs-encoraja-o-mundo-a-aprender-a-conviver-em-harmonia/bolsas-de-intercambio/",
     "seo": {
       "titulo": "AFS voluntariado na Alemanha 2027: bolsa parcial"
-    }
+    },
+    "paises": [
+      "DE"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -5150,7 +5179,18 @@ window.SNAPSHOT = [
     "fonte": "https://www.emle.org",
     "seo": {
       "titulo": "Bolsa Erasmus Mundus EMLE: mestrado em Direito e Economia"
-    }
+    },
+    "paises": [
+      "NL",
+      "BE",
+      "FR",
+      "ES",
+      "IT",
+      "DE",
+      "PL",
+      "IN",
+      "IL"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -5785,7 +5825,10 @@ window.SNAPSHOT = [
     "verificado": true,
     "verificadoEm": "2026-11-13",
     "criadoEm": "2026-11-13",
-    "parceiro": false
+    "parceiro": false,
+    "paises": [
+      "US"
+    ]
   },
   {
     "id": "hornby-mestrado-tesol-professores-ingles-2027",
@@ -5820,7 +5863,10 @@ window.SNAPSHOT = [
     "verificado": true,
     "verificadoEm": "2026-11-13",
     "criadoEm": "2026-11-13",
-    "parceiro": false
+    "parceiro": false,
+    "paises": [
+      "GB"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -6771,7 +6817,10 @@ window.SNAPSHOT = [
     "fonte": "https://www.gatescambridge.org/programme/the-scholarship/",
     "seo": {
       "titulo": "Bolsa Gates Cambridge 2027: pós com tudo pago"
-    }
+    },
+    "paises": [
+      "GB"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -7180,7 +7229,16 @@ window.SNAPSHOT = [
     "categoria": "intercambio",
     "seo": {
       "titulo": "Erasmus Mundus Euroculture 2027: mestrado com bolsa"
-    }
+    },
+    "paises": [
+      "DE",
+      "NL",
+      "IT",
+      "FR",
+      "CZ",
+      "PL",
+      "SE"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -7214,7 +7272,13 @@ window.SNAPSHOT = [
     "categoria": "intercambio",
     "seo": {
       "titulo": "Choreomundus 2027: mestrado em dança e patrimônio"
-    }
+    },
+    "paises": [
+      "LT",
+      "GR",
+      "FR",
+      "GB"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -7248,7 +7312,10 @@ window.SNAPSHOT = [
     "categoria": "intercambio",
     "seo": {
       "titulo": "FLEX Global 2027: ensino médio nos EUA grátis"
-    }
+    },
+    "paises": [
+      "US"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -8086,7 +8153,14 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Erasmus Mundus Journalism 2027: mestrado com bolsa na Europa"
-    }
+    },
+    "paises": [
+      "DK",
+      "NL",
+      "GB",
+      "DE",
+      "CZ"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -8543,7 +8617,10 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Bolsa de doutorado em Hong Kong 2027 (HKPFS)"
-    }
+    },
+    "paises": [
+      "HK"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -8998,7 +9075,13 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Bolsa Erasmus Mundus MAPP 2027: mestrado em políticas públicas"
-    }
+    },
+    "paises": [
+      "AT",
+      "NL",
+      "ES",
+      "GB"
+    ]
   },
   {
     "id": "emmir-erasmus-mundus-2027",
@@ -9033,7 +9116,17 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Bolsa Erasmus Mundus EMMIR 2027: mestrado em migração"
-    }
+    },
+    "paises": [
+      "DE",
+      "NO",
+      "CZ",
+      "SI",
+      "UG",
+      "GH",
+      "ZA",
+      "IN"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -9663,7 +9756,12 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Erasmus Mundus EU-CORE 2027: bolsa de €1.400 por mês"
-    }
+    },
+    "paises": [
+      "FR",
+      "HR",
+      "DE"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -9698,7 +9796,13 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Erasmus Mundus MESPOM 2027: bolsa de €1.400 por mês"
-    }
+    },
+    "paises": [
+      "AT",
+      "SE",
+      "GB",
+      "GR"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -9733,7 +9837,10 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Bolsa de mestrado na EPFL (Suíça): inscrição até 15/12"
-    }
+    },
+    "paises": [
+      "CH"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -10085,7 +10192,10 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Bolsa KAUST 2027: mestrado e doutorado pagos na Arábia Saudita"
-    }
+    },
+    "paises": [
+      "SA"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -10120,7 +10230,10 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Doutorado pago na Áustria (ISTA 2027): inscrição até 8/1"
-    }
+    },
+    "paises": [
+      "AT"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -10401,7 +10514,10 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Bolsas de Cambridge 2027 para mestrado e doutorado"
-    }
+    },
+    "paises": [
+      "GB"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -10436,7 +10552,16 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Mestrado em saúde pública na Europa com bolsa (Erasmus Mundus)"
-    }
+    },
+    "paises": [
+      "IE",
+      "FR",
+      "ES",
+      "BE",
+      "NL",
+      "PL",
+      "GB"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -10471,7 +10596,10 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Bolsa de mestrado na Suécia: Uppsala Global Scholarship 2027"
-    }
+    },
+    "paises": [
+      "SE"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -10506,7 +10634,10 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Bolsa de mestrado em Leiden (Holanda): prazo 1º/12"
-    }
+    },
+    "paises": [
+      "NL"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -10541,7 +10672,10 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Graduação na França com bolsa: Émile Boutmy (Sciences Po)"
-    }
+    },
+    "paises": [
+      "FR"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -10996,7 +11130,12 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "AFS Global STEM Academies 2027: bolsas integrais",
       "descricao": "AFS e bp oferecem 10 bolsas integrais para brasileiros de 15 a 17 anos em programa de STEM e sustentabilidade. Inscrições até 17/01/2027."
-    }
+    },
+    "paises": [
+      "EG",
+      "IN",
+      "BR"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11031,7 +11170,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Fulbright DAI 2027: professor de inglês nos EUA",
       "descricao": "Professores de inglês da rede pública podem passar cerca de cinco meses nos EUA com tudo pago. Prazo até 05/01/2027; alguns estados fecham antes."
-    }
+    },
+    "paises": [
+      "US"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11066,7 +11208,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Faculdade nos EUA de graça: bolsa American University",
       "descricao": "Bolsa cobre anuidade, moradia e alimentação na graduação da American University, em Washington. Sem SAT. Inscrições até 15/01/2027."
-    }
+    },
+    "paises": [
+      "US"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11101,7 +11246,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Bolsas para faculdade no Canadá: Humber Polytechnic",
       "descricao": "Bolsas parciais de CAD 1.500 a CAD 10.000 para brasileiros que entram na graduação do Humber, em Toronto. Prazo até 31/01/2027."
-    }
+    },
+    "paises": [
+      "CA"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11136,7 +11284,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Bolsa de CAD 10 mil para graduação no Canadá (USask)",
       "descricao": "University of Saskatchewan oferece CAD 10.000 a alunos internacionais em mais de 60 cursos de graduação. Prazo até 15/02/2027."
-    }
+    },
+    "paises": [
+      "CA"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11171,7 +11322,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Mestrado em Oxford com bolsa integral (Weidenfeld)",
       "descricao": "Bolsa Weidenfeld-Hoffmann cobre a anuidade e paga cerca de £ 21.805 de manutenção no mestrado em Oxford. Prazo até 09/01/2027."
-    }
+    },
+    "paises": [
+      "GB"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11206,7 +11360,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Bolsa Radboud 2027: mestrado na Holanda",
       "descricao": "Até 26 bolsas reduzem a anuidade do mestrado na Radboud University para € 2.711 e cobrem visto e seguro. Prazo até 31/01/2027."
-    }
+    },
+    "paises": [
+      "NL"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11241,7 +11398,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Mestrado em Amsterdã sem anuidade: VU Fellowship",
       "descricao": "VU Amsterdam isenta 100% da anuidade de mestrados em inglês por mérito, com chance de bolsa extra para custo de vida. Prazo 01/02/2027."
-    }
+    },
+    "paises": [
+      "NL"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11276,7 +11436,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Bolsas de mestrado na Holanda: University of Twente",
       "descricao": "University of Twente oferece de € 3 mil a € 22 mil a alunos de fora da UE em cerca de 30 mestrados. Prazo até 01/04/2027."
-    }
+    },
+    "paises": [
+      "NL"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11311,7 +11474,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Bolsa ENS Paris 2027: € 1.000 por mês e moradia",
       "descricao": "ENS Paris seleciona cerca de 20 estudantes internacionais de até 25 anos, com € 1.000 por mês e moradia por três anos. Prazo 15/12/2026."
-    }
+    },
+    "paises": [
+      "FR"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11346,7 +11512,14 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Mestrado em Direito Internacional na Europa com bolsa",
       "descricao": "Erasmus Mundus ILGSPD paga anuidade, seguro e ajuda mensal no mestrado em Direito Internacional entre Alemanha e outros países. Prazo 04/01."
-    }
+    },
+    "paises": [
+      "DE",
+      "GB",
+      "BE",
+      "PT",
+      "EE"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11381,7 +11554,12 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Mestrado em Vacinologia na Europa com bolsa (Erasmus)",
       "descricao": "Erasmus Mundus LIVE paga € 1.400 por mês, anuidade, seguro e viagem no mestrado em Vacinologia na Espanha, França e Bélgica. Prazo 21/01."
-    }
+    },
+    "paises": [
+      "ES",
+      "FR",
+      "BE"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11416,7 +11594,12 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Mestrado em medicina espacial na Europa com bolsa",
       "descricao": "Erasmus Mundus SPACEMED paga € 1.400 por mês, anuidade e seguro no mestrado em medicina em ambientes extremos. Inscrições até 21/01/2027."
-    }
+    },
+    "paises": [
+      "DE",
+      "SI",
+      "FR"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11451,7 +11634,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Bolsa SISGP 2027: mestrado na Suécia com tudo pago",
       "descricao": "Swedish Institute paga anuidade, SEK 12 mil por mês e viagem no mestrado na Suécia. Inscrição no curso até 15/01; na bolsa, até 24/02/2027."
-    }
+    },
+    "paises": [
+      "SE"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11486,7 +11672,14 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Mestrado em clima e desenvolvimento com bolsa Erasmus",
       "descricao": "Erasmus Mundus SteDe paga anuidade, seguro e € 600 por mês em mestrado entre Itália, Portugal e outros países. Português conta. Prazo 15/02."
-    }
+    },
+    "paises": [
+      "IT",
+      "PT",
+      "EC",
+      "ZA",
+      "BF"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11521,7 +11714,14 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Mestrado em Neurociência na Europa com bolsa Erasmus",
       "descricao": "Neurasmus paga anuidade e cerca de € 1.400 por mês no mestrado em Neurociência entre cinco países. Inscrições até 01/12/2026."
-    }
+    },
+    "paises": [
+      "FR",
+      "DE",
+      "PT",
+      "IE",
+      "CA"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11556,7 +11756,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Doutorado na Inglaterra com bolsa: Warwick 2027",
       "descricao": "Bolsa Chancellor's cobre anuidade e manutenção por até 3,5 anos de doutorado em Warwick. Candidatura ao PhD até 07/12; bolsa até 10/12."
-    }
+    },
+    "paises": [
+      "GB"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11591,7 +11794,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Doutorado em Singapura com bolsa: LKY School 2027",
       "descricao": "Lee Kuan Yew School (NUS) oferece doutorado em Políticas Públicas sem anuidade e bolsa de até SGD 3.400 por mês. Inscrições até 10/12/2026."
-    }
+    },
+    "paises": [
+      "SG"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -11626,7 +11832,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Doutorado na LSE com bolsa de £ 22 mil por ano",
       "descricao": "London School of Economics oferece bolsas que cobrem anuidade e pagam £ 22 mil por ano no doutorado. Prazo final 13/01/2027, conforme o curso."
-    }
+    },
+    "paises": [
+      "GB"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -12455,7 +12664,16 @@ window.SNAPSHOT = [
     },
     "verificado": true,
     "verificadoEm": "2026-12-02",
-    "criadoEm": "2026-12-02"
+    "criadoEm": "2026-12-02",
+    "paises": [
+      "GB",
+      "SE",
+      "ES",
+      "DE",
+      "NL",
+      "CO",
+      "JP"
+    ]
   },
   {
     "id": "fipdes-erasmus-mundus-2027",
@@ -12489,7 +12707,14 @@ window.SNAPSHOT = [
     },
     "verificado": true,
     "verificadoEm": "2026-12-02",
-    "criadoEm": "2026-12-02"
+    "criadoEm": "2026-12-02",
+    "paises": [
+      "FR",
+      "IE",
+      "IT",
+      "SE",
+      "GH"
+    ]
   },
   {
     "id": "geotech-erasmus-mundus-2027",
@@ -12523,7 +12748,12 @@ window.SNAPSHOT = [
     },
     "verificado": true,
     "verificadoEm": "2026-12-02",
-    "criadoEm": "2026-12-02"
+    "criadoEm": "2026-12-02",
+    "paises": [
+      "ES",
+      "DE",
+      "PT"
+    ]
   },
   {
     "id": "trainee-csu-digital-2027",
@@ -13501,7 +13731,14 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Bolsa Erasmus Mundus TELME 2027: mestrado em línguas"
-    }
+    },
+    "paises": [
+      "FR",
+      "FI",
+      "IE",
+      "ES",
+      "PL"
+    ]
   },
   {
     "id": "estagio-veracel-2027",
@@ -13676,7 +13913,13 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Bolsa Erasmus Mundus FloodRiskMaster 2027: prazo e valor"
-    }
+    },
+    "paises": [
+      "NL",
+      "DE",
+      "ES",
+      "SI"
+    ]
   },
   {
     "id": "groundwatch-erasmus-mundus-2027",
@@ -13711,7 +13954,12 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Bolsa Erasmus Mundus GroundwatCh 2027: Lisboa, Delft e Dresden"
-    }
+    },
+    "paises": [
+      "PT",
+      "NL",
+      "DE"
+    ]
   },
   {
     "id": "trainee-solvi-2027",
@@ -13886,7 +14134,10 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Working Holiday Japão: visto gratuito para brasileiros de 18 a 30 anos"
-    }
+    },
+    "paises": [
+      "JP"
+    ]
   },
   {
     "modalidade": "Presencial",
@@ -15561,7 +15812,8 @@ window.SNAPSHOT = [
     "fonte": "",
     "seo": {
       "titulo": "Bolsa Erasmus Mundus NOHA 2027: ação humanitária"
-    }
+    },
+    "paises": []
   },
   {
     "categoria": "stricto",
@@ -17067,7 +17319,8 @@ window.SNAPSHOT = [
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Programa Magalhães AUIP 2027: mobilidade na pós"
-    }
+    },
+    "paises": []
   },
   {
     "fluxoContinuo": false,
@@ -17352,7 +17605,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Mestrado na Bélgica com bolsa Master Mind de € 10.750 (KU Leuven)",
       "descricao": "Bolsa do governo de Flandres para mestrado na KU Leuven em 2027-2028, aberta a brasileiros. Inscrição até 15/01/2027."
-    }
+    },
+    "paises": [
+      "BE"
+    ]
   },
   {
     "categoria": "intercambio",
@@ -17387,7 +17643,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "NL Scholarship 2027: bolsa de € 5.000 para estudar na Holanda",
       "descricao": "Bolsa para brasileiros fazerem graduação ou mestrado na Holanda em 2027-2028. Prazo varia por universidade; em Groningen vai até 01/02/2027."
-    }
+    },
+    "paises": [
+      "NL"
+    ]
   },
   {
     "categoria": "intercambio",
@@ -17422,7 +17681,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Bolsa Clarendon 2027: mestrado e doutorado em Oxford com tudo pago",
       "descricao": "Quem se inscreve na pós de Oxford até o prazo de dezembro ou janeiro concorre sozinho à Clarendon. Vários cursos fecham em 06-08/01/2027."
-    }
+    },
+    "paises": [
+      "GB"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -19872,7 +20134,10 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Sciences Po: mestrado com bolsa integral para refugiados"
-    }
+    },
+    "paises": [
+      "FR"
+    ]
   },
   {
     "categoria": "cursos",
@@ -22637,7 +22902,10 @@ window.SNAPSHOT = [
     "fonte": "https://www.ifsudestemg.edu.br/",
     "seo": {
       "titulo": "IF Sudeste MG: bolsas de € 5.200 para estudar em Portugal"
-    }
+    },
+    "paises": [
+      "PT"
+    ]
   },
   {
     "documentos": "Formulário de inscrição e carta de referência até o prazo da sua região.",
@@ -22672,7 +22940,10 @@ window.SNAPSHOT = [
     "fonte": "https://www.lajf.org/faq-crs",
     "seo": {
       "titulo": "Camp Rising Sun 2027: verão nos EUA com bolsa integral"
-    }
+    },
+    "paises": [
+      "US"
+    ]
   },
   {
     "documentos": "Dossiê na plataforma Études en France.",
@@ -22707,7 +22978,10 @@ window.SNAPSHOT = [
     "fonte": "https://www.bresil.campusfrance.org/",
     "seo": {
       "titulo": "Estudar na França 2027: prazo do Campus France até 17/01"
-    }
+    },
+    "paises": [
+      "FR"
+    ]
   },
   {
     "documentos": "Informação não confirmada. Consulte o edital.",
@@ -25955,7 +26229,10 @@ window.SNAPSHOT = [
     "fonte": "https://www.kth.se/en/studies/master/admission/scholarships",
     "seo": {
       "titulo": "KTH Scholarship 2027: mestrado grátis na Suécia"
-    }
+    },
+    "paises": [
+      "SE"
+    ]
   },
   {
     "documentos": "Informação não confirmada. Consulte o edital.",
@@ -25989,7 +26266,10 @@ window.SNAPSHOT = [
     "fonte": "https://www.dtu.dk/english/education/msc/admission",
     "seo": {
       "titulo": "DTU 2027: mestrado na Dinamarca sem anuidade"
-    }
+    },
+    "paises": [
+      "DK"
+    ]
   },
   {
     "documentos": "Informação não confirmada. Consulte o edital.",
@@ -26023,7 +26303,10 @@ window.SNAPSHOT = [
     "fonte": "https://www.unibocconi.eu/",
     "seo": {
       "titulo": "Bocconi 2027: bolsas para mestrado na Itália"
-    }
+    },
+    "paises": [
+      "IT"
+    ]
   },
   {
     "documentos": "Informação não confirmada. Consulte o edital.",
@@ -26057,7 +26340,10 @@ window.SNAPSHOT = [
     "fonte": "https://admission.kaist.ac.kr/intl-undergraduate/",
     "seo": {
       "titulo": "KAIST 2027: graduação na Coreia com bolsa"
-    }
+    },
+    "paises": [
+      "KR"
+    ]
   },
   {
     "documentos": "Informação não confirmada. Consulte o edital.",
@@ -26091,7 +26377,10 @@ window.SNAPSHOT = [
     "fonte": "https://www.dohainstitute.edu.qa/",
     "seo": {
       "titulo": "Doha Institute 2027: mestrado no Catar com bolsa"
-    }
+    },
+    "paises": [
+      "QA"
+    ]
   },
   {
     "documentos": "Informação não confirmada. Consulte o edital.",
@@ -26125,7 +26414,10 @@ window.SNAPSHOT = [
     "fonte": "https://www.maastrichtuniversity.nl/",
     "seo": {
       "titulo": "Maastricht NL-High Potential 2027: mestrado grátis"
-    }
+    },
+    "paises": [
+      "NL"
+    ]
   },
   {
     "documentos": "Informação não confirmada. Consulte o edital.",
@@ -26549,7 +26841,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Bolsa UNESCO Grande Muralha 2027: estudar na China com tudo pago",
       "descricao": "Mestrado, doutorado ou um ano na China com anuidade, moradia, mesada e passagem pagas. Brasil convidado. Prazo na comissão nacional: 28/01/2027."
-    }
+    },
+    "paises": [
+      "CN"
+    ]
   },
   {
     "documentos": "Informação não confirmada. Consulte o edital.",
@@ -28930,7 +29225,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Stipendium Hungaricum 2027: bolsa para estudar na Hungria",
       "descricao": "Graduação, mestrado e doutorado na Hungria sem anuidade, com mesada e moradia. Angola, Moçambique e Guiné-Bissau elegíveis. Inscrições até 15/01/2027."
-    }
+    },
+    "paises": [
+      "HU"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -28966,7 +29264,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Bolsa Chalmers IPOET 2027: mestrado na Suécia com desconto",
       "descricao": "75% de desconto na anuidade de mestrado na Chalmers (Suécia) para quem é de fora da UE. Inscrição no mestrado e na bolsa até 15/01/2027."
-    }
+    },
+    "paises": [
+      "SE"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -29002,7 +29303,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Türkiye Bursları 2027: bolsa integral para estudar na Turquia",
       "descricao": "Graduação, mestrado e doutorado na Turquia com tudo pago. Inscrições previstas de 10/01 a 20/02/2027. Brasileiros podem se candidatar."
-    }
+    },
+    "paises": [
+      "TR"
+    ]
   },
   {
     "categoria": "intercambio",
@@ -29037,7 +29341,13 @@ window.SNAPSHOT = [
     "fonte": "https://planthealth.webs.upv.es/web/apply/calendar-deadlines",
     "seo": {
       "titulo": "Erasmus Mundus PlantHealth 2027: mestrado com bolsa"
-    }
+    },
+    "paises": [
+      "ES",
+      "IT",
+      "DE",
+      "FR"
+    ]
   },
   {
     "categoria": "intercambio",
@@ -29072,7 +29382,13 @@ window.SNAPSHOT = [
     "fonte": "https://study.fsv.cuni.cz/study-programs/master-programs/imsiss",
     "seo": {
       "titulo": "Erasmus Mundus IMSISS 2027: mestrado em segurança"
-    }
+    },
+    "paises": [
+      "GB",
+      "IE",
+      "IT",
+      "CZ"
+    ]
   },
   {
     "categoria": "intercambio",
@@ -29107,7 +29423,12 @@ window.SNAPSHOT = [
     "fonte": "https://dauphine.psl.eu/dauphine/media-et-communication/article/nouvel-appel-a-candidatures-erasmus-mundus-joint-master",
     "seo": {
       "titulo": "Erasmus Mundus GrEnFIn 2027: mestrado em finanças verdes"
-    }
+    },
+    "paises": [
+      "IT",
+      "DE",
+      "FR"
+    ]
   },
   {
     "categoria": "intercambio",
@@ -29142,7 +29463,16 @@ window.SNAPSHOT = [
     "fonte": "https://epog.eu/trust.txt",
     "seo": {
       "titulo": "Erasmus Mundus EPOG 2027: mestrado em economia com bolsa"
-    }
+    },
+    "paises": [
+      "FR",
+      "IT",
+      "DE",
+      "AT",
+      "CH",
+      "ZA",
+      "BR"
+    ]
   },
   {
     "categoria": "intercambio",
@@ -29177,7 +29507,16 @@ window.SNAPSHOT = [
     "fonte": "https://sites.uef.fi/europeanforestry/how-to-apply/",
     "seo": {
       "titulo": "Erasmus Mundus European Forestry 2027 com bolsa"
-    }
+    },
+    "paises": [
+      "FI",
+      "FR",
+      "DE",
+      "ES",
+      "AT",
+      "RO",
+      "NL"
+    ]
   },
   {
     "categoria": "carreira",
@@ -30227,7 +30566,10 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "Estágio de verão no CERN 2027 (openlab) com ajuda de custo"
-    }
+    },
+    "paises": [
+      "CH"
+    ]
   },
   {
     "id": "cnpq-cisb-saab-suecia-37-2026",
@@ -30262,7 +30604,10 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "CNPq Saab: doutorado-sanduíche e pós-doc na Suécia 2027"
-    }
+    },
+    "paises": [
+      "SE"
+    ]
   },
   {
     "id": "marinha-smv-oficiais-rm2-4dn-2027",
@@ -33413,7 +33758,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Voluntariado na França para brasileiros: € 1.450/mês",
       "descricao": "Vaga de voluntariado de 1 ano na França, só para brasileiros, em turismo sustentável. Ajuda de € 1.450/mês, passagem e visto pagos. Até 05/01/2027."
-    }
+    },
+    "paises": [
+      "FR"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -33449,7 +33797,10 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Voluntariado internacional em Salvador (PROT'AIR II)",
       "descricao": "Vaga de 12 meses na Sema-BA, em Salvador, com ajuda de € 1.100/mês. Turismo sustentável e economia circular. Até 05/01/2027."
-    }
+    },
+    "paises": [
+      "BR"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -33486,7 +33837,10 @@ window.SNAPSHOT = [
       "titulo": "Bolsa do Governo Chinês 2027 para brasileiros (CSC)",
       "descricao": "Inscrições pela Embaixada da China no Brasil até 29/01/2027. Código 0761, carta de pré-admissão e exame CSCA para graduação: veja o que preparar.",
       "intro": "A Embaixada da China no Brasil está recebendo candidaturas à bolsa do governo chinês para 2027/2028. Comece pelo calendário: a carta da universidade e, na graduação, o exame CSCA precisam estar prontos antes do envio."
-    }
+    },
+    "paises": [
+      "CN"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -38218,7 +38572,14 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "EMILDAI 2027: mestrado em Direito e IA com bolsa integral"
-    }
+    },
+    "paises": [
+      "IE",
+      "ES",
+      "FR",
+      "IT",
+      "NL"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -38253,7 +38614,10 @@ window.SNAPSHOT = [
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Mestrado MITRA 2027: migrações com bolsa Erasmus Mundus"
-    }
+    },
+    "paises": [
+      "FR"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -38463,7 +38827,10 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Bolsa Fulbright minerais críticos Ames Lab 2027"
-    }
+    },
+    "paises": [
+      "US"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -38498,7 +38865,10 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Brasillinois CAPES doutorado sanduíche Illinois 2027"
-    }
+    },
+    "paises": [
+      "US"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -38533,7 +38903,10 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Cátedra Chico Mendes CAPES Birmingham 2027"
-    }
+    },
+    "paises": [
+      "GB"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -38568,7 +38941,11 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Bolsa Banco Mundial Japão JJ/WBGSP 2027 PALOP"
-    }
+    },
+    "paises": [
+      "US",
+      "JP"
+    ]
   },
   {
     "fluxoContinuo": false,
@@ -39479,7 +39856,8 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Voluntariado online da ONU (UNV): como participar"
-    }
+    },
+    "paises": []
   },
   {
     "fluxoContinuo": false,

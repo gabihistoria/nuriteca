@@ -32,6 +32,7 @@ Copie um item parecido no `data.js` e troque os campos. O que importa:
 | `fluxoContinuo` | `true` quando a inscrição fica aberta sempre |
 | `linkInscricao`, `linkEdital`, `siteOficial` | Links oficiais. Prefira sempre o da instituição. |
 | `fonte`, `fonteTipo` | De onde veio a informação; `oficial` ou `secundaria` |
+| `paises` | Só em intercambio: códigos de 2 letras dos países onde a pessoa vai estudar, ex.: `["GB","IE"]`. É o que acende o país no mapa. Confira na fonte oficial; se for on-line ou não der para saber, use `[]`. |
 | `verificadoEm` | Data em que você conferiu na fonte. Aparece como "Última atualização" e vai para o sitemap. |
 
 Campo sem informação confirmada: escreva `"Informação não confirmada."` ou deixe vazio. O gerador esconde esses campos em vez de inventar texto.

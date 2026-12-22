@@ -24,6 +24,8 @@ for (const o of A) {
   for (const f of ["abertura", "encerramento", "verificadoEm", "criadoEm"]) if (o[f] && !dataOk(o[f])) erros.push(`${nome}: data inválida em "${f}" (${o[f]}). Use AAAA-MM-DD ou AAAA-MM-DDTHH:MM.`);
   if (o.abertura && o.encerramento && o.abertura.slice(0, 10) > o.encerramento.slice(0, 10)) erros.push(`${nome}: a abertura é depois do encerramento.`);
   if (vazio(o.linkInscricao) && vazio(o.siteOficial) && vazio(o.linkEdital)) semOficial.push(o.id);
+  if (o.categoria === "intercambio" && !Array.isArray(o.paises)) avisos.push(`${nome}: falta "paises" (ex.: ["GB","FR"]). É o que acende o país no mapa dos intercâmbios.`);
+  if (o.paises && (!Array.isArray(o.paises) || o.paises.some(p => !/^[A-Z]{2}$/.test(p)))) erros.push(`${nome}: "paises" deve ser uma lista de códigos de 2 letras, como ["GB","FR"].`);
   if (vazio(o.fonte)) avisos.push(`${nome}: sem fonte.`);
   for (const f of ["linkInscricao", "linkEdital", "siteOficial", "fonte"]) if (o[f] && !/^https?:\/\//.test(o[f])) erros.push(`${nome}: "${f}" não é um link válido.`);
   if (!o.seo || !o.seo.titulo) avisos.push(`${nome}: sem título para o Google (seo.titulo). Será usado o título normal.`);

@@ -395,7 +395,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   body.cv-print .cv{min-height:297mm}
 }
 </style>
-<link rel="stylesheet" href="/tema-noite.css?v=d9f0904b">
+<link rel="stylesheet" href="/tema-noite.css?v=b5398c2b">
 </head>
 <body>
 <header class="top">
@@ -432,11 +432,11 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612221624"></script>
-<script defer src="/popup.js?v=202612221624"></script>
-<script src="/banners.js?v=202612221624"></script>
-<script src="/estados-mapa.js?v=202612221624"></script>
-<script src="/curriculo.js?v=202612221624"></script>
+<script src="/data.js?v=202612221636"></script>
+<script defer src="/popup.js?v=202612221636"></script>
+<script src="/banners.js?v=202612221636"></script>
+<script src="/estados-mapa.js?v=202612221636"></script>
+<script src="/curriculo.js?v=202612221636"></script>
 <script src="/testes.js"></script>
 <script>
 (function(){
@@ -630,7 +630,7 @@ function card(o){
   return `<article class="card">
     <div class="top-arch" style="background:${c.cor}"></div>
     <div class="body">
-      <span class="kind">${esc(c.curto)} · ${esc(o.estado==="Nacional"?"Brasil":o.estado)}${o.parceiro?' · <span style="color:var(--terracota)">Parceria</span>':""}</span>
+      <span class="kind">${esc(c.curto)} · ${esc(localDe(o))}${o.parceiro?' · <span style="color:var(--terracota)">Parceria</span>':""}</span>
       <h3><a href="${opHref(o.id)}" style="color:inherit;text-decoration:none">${esc(o.titulo)}</a></h3>
       <span class="inst">${esc(o.instituicao)}</span>
       <div class="foot">
@@ -649,7 +649,7 @@ function janelaData(o){
   return `<span class="dq-jan${t?"":" sem-data"}" aria-hidden="true"><svg viewBox="0 0 100 124" preserveAspectRatio="none"><path d="M1 124V44C1 17.5 25.5 9 50 1C74.5 9 99 17.5 99 44V124" fill="none" stroke="#DDB967" stroke-width="1.4" vector-effect="non-scaling-stroke"/></svg><small>${t}</small><b>${a}</b><i>${b}</i></span>`;
 }
 const favBtn = o => `<button class="fav" data-fav="${esc(o.id)}" aria-pressed="${favs.has(o.id)}" aria-label="${favs.has(o.id)?"Remover dos favoritos":"Guardar nos favoritos"}">${heart}</button>`;
-const kindDe = o => `${esc((CATS[o.categoria]||CATS.cursos).curto)} · ${esc(o.estado==="Nacional"?"Brasil":o.estado)}${o.parceiro?" · Parceria":""}`;
+const kindDe = o => `${esc((CATS[o.categoria]||CATS.cursos).curto)} · ${esc(localDe(o))}${o.parceiro?" · Parceria":""}`;
 /* um destaque grande e o resto em lista: cara de revista, sem parede de cartões */
 function gridDestaque(list, lado){
   const [d,...resto]=list; if(!resto.length) return grid(list);
@@ -776,7 +776,7 @@ function viewInicio(){
   </div></div>
   <div class="wrap">
     <nav class="cats" aria-label="Categorias">
-      ${HOME_CATS.map(k=>[k,CATS[k]]).map(([k,c])=>`<a class="cat" ${k==="concursos"?`href="/concursos/"`:`href="/buscar/" data-cat="${k}"`}><span class="door"><svg class="jan" viewBox="0 0 100 124" preserveAspectRatio="none" aria-hidden="true"><path d="M0 124V44C0 16.7 25 8.4 50 0C75 8.4 100 16.7 100 44V124Z" fill="var(--surface)"/><path d="M5 124V44.6C5 20 27.5 12.5 50 5C72.5 12.5 95 20 95 44.6V124" fill="none" stroke="var(--dourado)" stroke-width="1.3" vector-effect="non-scaling-stroke"/></svg><span class="ic" aria-hidden="true">${ICONE_CAT[k]||""}</span><b>${count(k)}</b><small>abertas</small></span>${esc(c.curto)}</a>`).join("")}
+      ${HOME_CATS.map(k=>[k,CATS[k]]).map(([k,c])=>`<a class="cat" ${k==="concursos"?`href="/concursos/"`:k==="intercambio"?`href="/intercambios/"`:`href="/buscar/" data-cat="${k}"`}><span class="door"><svg class="jan" viewBox="0 0 100 124" preserveAspectRatio="none" aria-hidden="true"><path d="M0 124V44C0 16.7 25 8.4 50 0C75 8.4 100 16.7 100 44V124Z" fill="var(--surface)"/><path d="M5 124V44.6C5 20 27.5 12.5 50 5C72.5 12.5 95 20 95 44.6V124" fill="none" stroke="var(--dourado)" stroke-width="1.3" vector-effect="non-scaling-stroke"/></svg><span class="ic" aria-hidden="true">${ICONE_CAT[k]||""}</span><b>${count(k)}</b><small>abertas</small></span>${esc(c.curto)}</a>`).join("")}
     </nav>
     ${secConcursos()}
     ${sec("Encerrando em breve", encerrando, "/buscar/", 4)}
@@ -987,6 +987,53 @@ function viewDescontos(){
   </div>`;
 }
 
+/* ---------- mapa dos intercâmbios ---------- */
+const PAIS_NOME = {NL:"Holanda",CZ:"República Tcheca",HK:"Hong Kong",BF:"Burkina Faso"};
+const nomePais = k => { if(k==="--") return "On-line ou vários países"; if(PAIS_NOME[k]) return PAIS_NOME[k]; try{ return new Intl.DisplayNames(["pt-BR"],{type:"region"}).of(k); }catch(e){ return k; } };
+/* se a ficha ainda não tem "paises", procura o nome do país no local e no título */
+const PAIS_BUSCA = [["estados unidos|\\beua\\b","US"],["canada","CA"],["reino unido|inglaterra|escocia","GB"],["irlanda","IE"],["franca","FR"],["espanha","ES"],["portugal","PT"],["italia","IT"],["alemanha","DE"],["austria","AT"],["suica","CH"],["belgica","BE"],["holanda|paises baixos","NL"],["dinamarca","DK"],["suecia","SE"],["noruega","NO"],["finlandia","FI"],["polonia","PL"],["hungria","HU"],["grecia","GR"],["turquia","TR"],["tcheca|chequia","CZ"],["romenia","RO"],["japao","JP"],["china","CN"],["coreia do sul","KR"],["india","IN"],["singapura","SG"],["taiwan","TW"],["hong kong","HK"],["australia","AU"],["nova zelandia","NZ"],["arabia saudita","SA"],["catar","QA"],["emirados","AE"],["israel","IL"],["egito","EG"],["africa do sul","ZA"],["mexico","MX"],["argentina","AR"],["chile","CL"],["colombia","CO"],["uruguai","UY"],["peru","PE"]];
+const semAcento = t => String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function paisesDe(o){
+  if(Array.isArray(o.paises)) return o.paises.length?o.paises:["--"];
+  const t = semAcento(o.municipio+" "+o.titulo), l = PAIS_BUSCA.filter(([re])=>new RegExp(re).test(t)).map(x=>x[1]);
+  return l.length?l:["--"];
+}
+/* onde é: no intercâmbio, o país de destino; no resto, o estado */
+const localDe = o => { if(o.categoria!=="intercambio") return o.estado==="Nacional"?"Brasil":o.estado; const l=paisesDe(o); return l[0]==="--"?"Exterior":l.length>2?l.length+" países":l.map(nomePais).join(" e "); };
+let paisSel = "";
+const intercAbertos = () => { const now=new Date(); return DATA.filter(o=>o.categoria==="intercambio" && ["aberta","embreve"].includes(statusOf(o,now))).sort((a,b)=>((parseDate(a.encerramento,true)||Infinity)-(parseDate(b.encerramento,true)||Infinity))); };
+function painelMapa(){
+  const n={}; intercAbertos().forEach(o=>paisesDe(o).forEach(k=>{n[k]=(n[k]||0)+1;}));
+  const ks=Object.keys(n).sort((a,b)=>(a==="--")-(b==="--")||n[b]-n[a]||nomePais(a).localeCompare(nomePais(b),"pt"));
+  if(!ks.length) return "";
+  setTimeout(desenhaMapa,0);
+  return `<section class="mm" aria-label="Mapa dos intercâmbios"><div class="mm-cab"><h2>Para onde você quer ir?</h2><p>Em dourado, os ${ks.filter(k=>k!=="--").length} países com inscrição aberta ou marcada. Toque em um deles.</p></div>
+    <div class="mm-mapas" id="mm-mapas" aria-hidden="true"><figure class="mm-w"></figure><figure class="mm-e"></figure></div>
+    <div class="mm-l">${ks.map(k=>`<button type="button" data-pais="${k}" aria-pressed="${paisSel===k}">${esc(nomePais(k))} <b>${n[k]}</b></button>`).join("")}</div></section>
+    <div id="mm-res" tabindex="-1" aria-live="polite">${listaPais()}</div>`;
+}
+function listaPais(){
+  if(!paisSel) return "";
+  const l=intercAbertos().filter(o=>paisesDe(o).includes(paisSel));
+  return `<section class="block"><div class="block-head"><h2>${esc(nomePais(paisSel))}: ${l.length} ${l.length===1?"oportunidade":"oportunidades"}</h2><button type="button" class="mm-x" data-pais="${paisSel}">Ver todos os países</button></div>${grid(l)}</section>`;
+}
+function desenhaMapa(){
+  const box=document.getElementById("mm-mapas"); if(!box) return;
+  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612221636"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
+  const tem=new Set(intercAbertos().flatMap(paisesDe));
+  const svg=([w,h,p])=>{ const it=Object.entries(p), at=(k)=>tem.has(k)?` class="on${paisSel===k?" sel":""}" data-pais="${k}"`:""; it.sort((a,b)=>tem.has(a[0])-tem.has(b[0])); return `<svg viewBox="0 0 ${w} ${h}">${it.map(([k,d])=>`<path${at(k)} d="${d}">${tem.has(k)?`<title>${esc(nomePais(k))}</title>`:""}</path>`).join("")}</svg>`; };
+  box.querySelector(".mm-w").innerHTML=svg(MAPA_MUNDO.w); box.querySelector(".mm-e").innerHTML=svg(MAPA_MUNDO.e)+"<figcaption>Europa de perto</figcaption>";
+}
+document.addEventListener("click", e=>{
+  const b=e.target.closest && e.target.closest("[data-pais]"); if(!b) return;
+  paisSel = paisSel===b.dataset.pais ? "" : b.dataset.pais;
+  document.querySelectorAll(".mm-l [data-pais]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.pais===paisSel));
+  document.querySelectorAll(".mm-mapas [data-pais]").forEach(x=>x.classList.toggle("sel",x.dataset.pais===paisSel));
+  const r=document.getElementById("mm-res"); r.innerHTML=listaPais();
+  const t=document.getElementById("mm-todos"); if(t) t.hidden=!!paisSel;
+  const calmo=matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
+  (paisSel?r:document.querySelector(".mm")).scrollIntoView({behavior:calmo,block:"start"});
+});
 function viewIntercambios(){
   const now=new Date(), all=DATA.filter(o=>o.categoria==="intercambio");
   const byEnd=(a,b)=>((parseDate(a.encerramento,true)||Infinity)-(parseDate(b.encerramento,true)||Infinity));
@@ -994,8 +1041,9 @@ function viewIntercambios(){
   return `<div class="wrap" style="padding-top:18px">
     <h1 style="font-size:40px;margin-top:10px">Intercâmbios gratuitos e estudo no exterior</h1>
     <p class="note" style="max-width:64ch">Programas gratuitos ou com bolsa para estudar fora do Brasil. Cada um tem regras próprias: confira sempre o edital oficial.</p>
+    ${painelMapa()}
     ${banner("intercambios")}
-    <section class="block"><div class="block-head"><h2>Inscrições abertas</h2></div>${abertas.length?grid(abertas):`<div class="empty">Nenhum intercâmbio com inscrições abertas agora. Veja abaixo os programas que abrem todo ano.</div>`}</section>
+    <section class="block" id="mm-todos"${paisSel?" hidden":""}><div class="block-head"><h2>Inscrições abertas</h2></div>${abertas.length?grid(abertas):`<div class="empty">Nenhum intercâmbio com inscrições abertas agora. Veja abaixo os programas que abrem todo ano.</div>`}</section>
     <section class="block"><div class="block-head"><h2>Programas para ficar de olho</h2></div><p class="note">Programas que abrem todo ano. Quando abrir a próxima edição, aparece em "Inscrições abertas".</p>
       <div class="prog-grid">${PROGRAMAS_INTERCAMBIO.map(p=>`<article class="prog"><h3>${esc(p.nome)}</h3><p><b>Quem pode:</b> ${esc(p.quem)}</p><p><b>O que oferece:</b> ${esc(p.oque)}</p><p><b>Quando abre:</b> ${esc(p.quando)}</p><a href="${esc(p.link)}" target="_blank" rel="noopener">Site oficial ↗</a></article>`).join("")}</div>
     </section>
