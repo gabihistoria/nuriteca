@@ -337,6 +337,78 @@ function listItem(o){
   return `<li><a href="${itemUrl(o)}"><strong>${esc(o.titulo)}</strong><span>${esc([o.instituicao, where].filter(Boolean).join(" · "))} · ${esc(st.txt)}</span></a></li>`;
 }
 
+// ---------- concursos: organizados por estado, com filtros ----------
+const semAc = s => String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const tipoConc = o => /concurso/.test(semAc(o.subtipo) || semAc(o.titulo)) ? "concurso" : "seletivo";
+// níveis de escolaridade; vazio = o edital não detalha (aparece em todos os filtros)
+function niveis(o){
+  const t = semAc(o.escolaridade), n = new Set();
+  if (/todos os niveis/.test(t) || /(fundamental|alfabetizad\w*)[^,]* a superior/.test(t)) return ["f","m","t","s"];
+  if (/medio a superior/.test(t)) return ["m","t","s"];
+  if (/fundamental|alfabetiz/.test(t)) n.add("f"); if (/medio/.test(t)) n.add("m"); if (/tecnic/.test(t)) n.add("t");
+  if (/superior|gradua|licencia|mestrado|doutorado|bacharel/.test(t)) n.add("s");
+  return [...n];
+}
+function areasConc(o){
+  const t = semAc([o.area, o.titulo].join(" ")), n = [];
+  if (/varias areas|varios cargos|diversas|diversos cargos/.test(t)) return [];
+  if (/educa|profess|docen|pedagog|magisterio|ensino/.test(t)) n.push("educacao");
+  if (/saude|medic|enferm|farmac|odonto|psicol|endemia|fisioter|nutric/.test(t)) n.push("saude");
+  if (/admin|contab|jurid|direito|advoca|controle interno|fiscal|tribut|gestao/.test(t)) n.push("adm");
+  if (/seguranca|polic|guarda|militar|bombeir|marinha|exercito|aeronautica/.test(t)) n.push("seguranca");
+  return n.length ? n : ["outras"];
+}
+const NIVEL = { f: "fundamental", m: "médio", t: "técnico", s: "superior" };
+function vagasCurto(o){ const v = String(o.vagas||"").trim(), m = v.match(/^(\d[\d.]*)/); if (m) return `${m[1]} ${m[1] === "1" ? "vaga" : "vagas"}${/cadastro|\bcr\b/i.test(v) ? " + reserva" : ""}`; return /cadastro/i.test(v) ? "Cadastro reserva" : ""; }
+function linhaConc(o){
+  const st = status(o), ab = st.cls === "soon", d = ab ? o.abertura : o.encerramento, nv = niveis(o);
+  const data = o.fluxoContinuo || !d ? `<b>—</b><i>${o.fluxoContinuo ? "contínuo" : "sem data"}</i>` : `<small>${ab ? "abre" : "até"}</small><b>${d.slice(8,10)}</b><i>${MESES[+d.slice(5,7)-1]}</i>`;
+  const inf = [vagasCurto(o), nv.length ? "Nível " + nv.map(n => NIVEL[n]).join(", ").replace(/, ([^,]*)$/, " e $1") : ""].filter(Boolean);
+  return `<li data-uf="${esc(o.estado)}" data-t="${tipoConc(o)}" data-n="${nv.join("")}" data-a="${areasConc(o).join(" ")}" data-d="${esc(o.fluxoContinuo ? "" : d || "")}"${ab ? ' data-ab="1"' : ""}><a href="${itemUrl(o)}"><span class="cq-dt">${data}</span><span class="cq-tx"><strong>${esc(o.titulo)}</strong><span>${esc([o.instituicao, o.estado === "Nacional" ? "Brasil" : o.estado].filter(Boolean).join(" · "))}</span><span class="cq-inf"><em class="${tipoConc(o)}">${tipoConc(o) === "concurso" ? "Concurso" : "Processo seletivo"}</em>${inf.map(x => `<span>${esc(x)}</span>`).join("")}</span></span></a></li>`;
+}
+function listaConcursos(abertas, fechadas){
+  const ufs = [...new Set(abertas.map(o => o.estado))].filter(u => u !== "Nacional" && ESTADOS[u]).sort((a,b) => ESTADOS[a].localeCompare(ESTADOS[b], "pt"));
+  const nac = abertas.filter(o => o.estado === "Nacional" || !ESTADOS[o.estado]);
+  const grupo = (id, nome, l, aberto) => `<details class="cq-g" id="${id}"${aberto ? " open" : ""}><summary><h2>${esc(nome)}</h2><span class="cq-n">${l.length}</span></summary><ul>${l.map(linhaConc).join("")}</ul></details>`;
+  const sel = (id, rot, ops) => `<label>${rot}<select id="${id}">${ops.map(([v,t]) => `<option value="${v}">${esc(t)}</option>`).join("")}</select></label>`;
+  return `<form class="cq-f" id="cq-f">
+${sel("cq-uf", "Estado", [["", "Todos"], ...(nac.length ? [["Nacional", "Brasil todo"]] : []), ...ufs.map(u => [u, ESTADOS[u]])])}
+${sel("cq-n", "Escolaridade", [["", "Todas"], ["f", "Fundamental"], ["m", "Médio"], ["t", "Técnico"], ["s", "Superior"]])}
+${sel("cq-a", "Área", [["", "Todas"], ["educacao", "Educação"], ["saude", "Saúde"], ["adm", "Administrativa e jurídica"], ["seguranca", "Segurança"], ["outras", "Outras"]])}
+${sel("cq-t", "Tipo", [["", "Todos"], ["concurso", "Concurso"], ["seletivo", "Processo seletivo"]])}
+${sel("cq-o", "Organizar por", [["uf", "Estado"], ["prazo", "Prazo"]])}
+</form>
+<div class="cq-res"><span id="cq-res" role="status">${abertas.length} concursos e seleções, contando os previstos</span><button type="button" id="cq-x" hidden>Limpar filtros</button></div>
+<p class="cq-dica" id="cq-dica" hidden>Quando o edital não detalha a escolaridade ou a área, ele aparece em qualquer filtro.</p>
+<div id="cq-l">${nac.length ? grupo("brasil", "Brasil todo", nac, true) : ""}${ufs.map(u => grupo(u.toLowerCase(), ESTADOS[u], abertas.filter(o => o.estado === u))).join("")}</div>
+${fechadas.length ? `<details class="cq-g cq-fim"><summary><h2>Encerradas recentemente</h2><span class="cq-n">${fechadas.length}</span></summary><ul class="list">${fechadas.map(listItem).join("")}</ul></details>` : ""}
+<script>(function(){
+var $=function(i){return document.getElementById(i)},L=$("cq-l"),orig=[].slice.call(L.children),its=[].slice.call(L.querySelectorAll("li")),casa=its.map(function(li){return li.parentNode});
+var hoje=function(){return new Date(Date.now()-108e5).toISOString().slice(0,10)};
+function dias(d){return Math.round((Date.parse(d.slice(0,10))-Date.parse(hoje()))/864e5)}
+function novo(nome,l){var d=document.createElement("details");d.className="cq-g";d.innerHTML='<summary><h2></h2><span class="cq-n"></span></summary><ul></ul>';d.querySelector("h2").textContent=nome;l.forEach(function(x){d.querySelector("ul").appendChild(x)});return d}
+function aplica(){
+  var f={uf:$("cq-uf").value,n:$("cq-n").value,a:$("cq-a").value,t:$("cq-t").value},algum=f.uf||f.n||f.a||f.t,tot=0;
+  its.forEach(function(li){var s=li.dataset,ok=(!f.uf||s.uf===f.uf)&&(!f.n||!s.n||s.n.indexOf(f.n)>-1)&&(!f.a||!s.a||s.a.split(" ").indexOf(f.a)>-1)&&(!f.t||s.t===f.t);
+    if(ok&&s.d&&!s.ab&&Date.parse((s.d.length>10?s.d:s.d+"T23:59")+":00-03:00")<Date.now())ok=false;li.hidden=!ok;if(ok)tot++});
+  L.textContent="";
+  if($("cq-o").value==="prazo"){
+    var G=[["Terminam hoje",[]],["Terminam nos próximos 7 dias",[]],["Terminam nos próximos 30 dias",[]],["Terminam depois",[]],["Ainda vão abrir",[]],["Previstos, ainda sem data",[]]];
+    its.slice().sort(function(a,b){return (a.dataset.d||"9").localeCompare(b.dataset.d||"9")}).forEach(function(li){var s=li.dataset,k=!s.d?5:s.ab?4:dias(s.d)<=0?0:dias(s.d)<=7?1:dias(s.d)<=30?2:3;G[k][1].push(li)});
+    G.forEach(function(x){if(x[1].length)L.appendChild(novo(x[0],x[1]))});
+  }else{its.forEach(function(li,i){casa[i].appendChild(li)});orig.forEach(function(d){L.appendChild(d)})}
+  var gs=[].slice.call(L.children),vis=gs.filter(function(d){var n=d.querySelectorAll("li:not([hidden])").length;d.querySelector(".cq-n").textContent=n;d.hidden=!n;return n});
+  if(algum||$("cq-o").value==="prazo")vis.forEach(function(d,i){d.open=vis.length<4||i===0});
+  $("cq-res").textContent=tot?tot+(tot===1?" concurso ou seleção":" concursos e seleções")+(algum?"":", contando os previstos"):"Nenhum aberto com esses filtros agora";
+  $("cq-x").hidden=!algum;$("cq-dica").hidden=!(f.n||f.a);
+}
+function ancora(){var h=location.hash.slice(1).toLowerCase();if(!h)return;var d=orig.filter(function(x){return x.id===h})[0];if(d){$("cq-uf").value=h==="brasil"?"Nacional":h.toUpperCase();aplica();$("cq-f").scrollIntoView()}}
+$("cq-f").addEventListener("change",aplica);$("cq-f").addEventListener("submit",function(e){e.preventDefault()});
+$("cq-x").addEventListener("click",function(){["cq-uf","cq-n","cq-a","cq-t"].forEach(function(i){$(i).value=""});orig.forEach(function(d,i){d.open=i===0});aplica()});
+window.addEventListener("hashchange",ancora);aplica();ancora();
+})();</script>`;
+}
+
 function catPage(key){
   const c = CATS[key];
   const items = DATA.filter(o => o.categoria === key);
@@ -348,8 +420,8 @@ function catPage(key){
 <div class="arch" style="background:linear-gradient(180deg,${c.cor}cc,${c.cor})"></div>
 <h1>${esc(c.titulo)}</h1>
 ${c.intro || ""}<p class="meta">Lista conferida pela Nuriteca, com link para o site oficial de cada oportunidade. Atualizada em ${fmtDate(new Date(NOW.getTime()-3*3600e3).toISOString().slice(0,10))}.</p>
-${abertas.length ? `<ul class="list">${abertas.map(listItem).join("")}</ul>` : `<p class="note">Nenhuma oportunidade aberta nesta categoria agora. Volte em breve ou siga a <a href="https://www.instagram.com/nuriteca/">@nuriteca</a>.</p>`}
-${fechadas.length ? `<h2>Encerradas recentemente</h2><ul class="list">${fechadas.map(listItem).join("")}</ul>` : ""}
+${key === "concursos" && abertas.length ? listaConcursos(abertas, fechadas) : abertas.length ? `<ul class="list">${abertas.map(listItem).join("")}</ul>` : `<p class="note">Nenhuma oportunidade aberta nesta categoria agora. Volte em breve ou siga a <a href="https://www.instagram.com/nuriteca/">@nuriteca</a>.</p>`}
+${fechadas.length && key !== "concursos" ? `<h2>Encerradas recentemente</h2><ul class="list">${fechadas.map(listItem).join("")}</ul>` : ""}
 ${(() => { const gs = GUIAS.filter(g => guideCats(g).has(key)); return gs.length ? `<h2>Guias sobre ${esc(c.nome.toLowerCase())}</h2><ul class="list">${gs.map(g => `<li><a href="/guias/${g.slug}/"><strong>${esc(g.titulo)}</strong><span>${esc(cut(g.descricao, 120))}</span></a></li>`).join("")}</ul>` : ""; })()}
 <div class="btns"><a class="btn" href="/">Buscar no site da Nuriteca</a></div>`;
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: c.titulo, url: SITE + url, inLanguage: "pt-BR",
