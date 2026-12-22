@@ -39983,7 +39983,7 @@ window.SNAPSHOT = [
     "escolaridade": "Ensino médio completo",
     "descricao": "Processo de seleção internacional da UNILA (Edital 120/2026/PROINT) para estrangeiros de países do Mercosul, associados e México cursarem graduação gratuita no Brasil a partir de 2027. A seleção usa a média das notas do ensino médio e considera a diversidade de nacionalidades. Há cursos como Medicina, Relações Internacionais, Engenharias e Cinema.",
     "prerequisitos": "Cidadãos de países membros e associados do Mercosul e do México; brasileiros não podem participar. Ensino médio concluído.",
-    "documentos": "Formulário de declarações (Anexo I), documento de identidade ou passaporte, diploma ou certificado de ensino médio e histórico completo; documentos em espanhol, inglês ou francês dispensam tradução. Para auxílios, documentos do Anexo III.",
+    "documentos": "Formulário de declarações (Anexo I), documento de identidade ou passaporte, certidão de nascimento ou casamento, diploma ou certificado de ensino médio e histórico completo; documentos em espanhol, inglês ou francês dispensam tradução. Para auxílios, documentos do Anexo III.",
     "abertura": "2026-11-16",
     "encerramento": "2027-01-05",
     "taxa": "Gratuita",
