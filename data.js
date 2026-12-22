@@ -2993,7 +2993,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.educacao.df.gov.br/",
-    "fonte": "https://folha.qconcursos.com/n/concurso-sedf-edital-2026",
+    "fonte": "https://www.educacao.df.gov.br/",
     "fonteTipo": "secundaria",
     "verificado": false,
     "verificadoEm": "2026-12-22",
@@ -18189,7 +18189,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-06T23:59",
     "taxa": "R$ 60",
     "linkEdital": "",
-    "fonte": "https://www.acheconcursos.com.br/imagens/anexo/65606/edital.pdf",
+    "fonte": "https://institutoselect.selecao.net.br/informacoes/15/",
     "seo": {
       "titulo": "Seletivo Educação Pereiras SP 2026"
     }
@@ -18644,7 +18644,7 @@ window.SNAPSHOT = [
     "encerramento": "2027-01-04T23:59",
     "taxa": "R$ 80, R$ 100 ou R$ 130",
     "linkEdital": "",
-    "fonte": "https://www.acheconcursos.com.br/imagens/anexo/65570/edital.pdf",
+    "fonte": "https://ameosc.selecao.net.br/informacoes/2569/",
     "seo": {
       "titulo": "Processo seletivo Anchieta SC 2026"
     }
@@ -33116,10 +33116,10 @@ window.SNAPSHOT = [
     "escolaridade": "Conforme o cargo",
     "area": "Apoio hospitalar",
     "abertura": "2026-12-16",
-    "linkEdital": "https://fhste.com.br//concurso/concurso/48",
+    "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "",
-    "fonte": "https://fhste.com.br//concurso/concurso/48",
+    "siteOficial": "https://fhste.com.br/concursos",
+    "fonte": "https://fhste.com.br/concursos",
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Hospital Santa Terezinha de Erechim (RS): seleção para copa, cozinha e limpeza"
