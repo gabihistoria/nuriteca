@@ -1,0 +1,139 @@
+/* =========================================================
+   Nuriteca · identidade "biblioteca iluminada pela lua"
+   Sistema de design central. Mudou uma cor ou medida da marca?
+   Mude aqui, e o site inteiro acompanha.
+   ========================================================= */
+
+:root{
+  /* paleta da marca */
+  --noite:#10283A;        /* céu noturno: topo, abertura, rodapé */
+  --noite-2:#173750;
+  --petroleo:#1F5561;     /* links, destaques, ícones */
+  --petroleo-claro:#8FB9BC;
+  --marfim:#F6EFE0;       /* letras sobre a noite */
+  --papel:#FBF8F1;        /* fundo de leitura */
+  --dourado:#DDB967;      /* a luz da lua: só desenho, fios e botão principal */
+  --dourado-texto:#7E5E1A;/* dourado escuro, legível em texto sobre fundo claro */
+  --tinta:#15232E;
+  --cinza:#4E5E68;
+  --linha:#E3DACA;
+
+  /* tipografia */
+  --display:"Fraunces", Georgia, "Times New Roman", serif;
+  --body:"DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* formas: cantos discretos, nada de cápsula */
+  --raio:6px;
+  --raio-p:4px;
+  --sombra:0 1px 2px rgba(16,40,58,.06), 0 8px 22px -16px rgba(16,40,58,.35);
+
+  /* o site antigo usa estes nomes: agora apontam para a paleta nova */
+  --bg:var(--papel); --surface:#FFFFFF; --ink:var(--tinta); --muted:var(--cinza); --line:var(--linha);
+  --accent:var(--petroleo); --terracota:var(--petroleo); --coral:#9A5B1E; --ocre:var(--dourado);
+  --salvia:#4F7C72; --rosa:#6F8798; --lilas:#5F6491;
+  --ok:#2F6B4A; --soon:#1F5561; --closed:#77828A; --verify:#8A5A12;
+  --radius:var(--raio); --shadow:var(--sombra);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --papel:#0C1E2B; --tinta:#ECE5D5; --cinza:#A8B5BC; --linha:#24405A; --petroleo:#8FC3C7; --dourado-texto:#E2C27A;
+    --bg:var(--papel); --surface:#13293A; --ink:var(--tinta); --muted:var(--cinza); --line:var(--linha);
+    --accent:var(--petroleo); --terracota:var(--petroleo); --coral:#E2A35E; --ocre:var(--dourado);
+    --ok:#7CC48F; --soon:#8FC3C7; --closed:#9AA5AC; --verify:#E5A94A;
+  }
+}
+:root[data-theme="dark"]{
+  --papel:#0C1E2B; --tinta:#ECE5D5; --cinza:#A8B5BC; --linha:#24405A; --petroleo:#8FC3C7; --dourado-texto:#E2C27A;
+  --bg:var(--papel); --surface:#13293A; --ink:var(--tinta); --muted:var(--cinza); --line:var(--linha);
+  --accent:var(--petroleo); --terracota:var(--petroleo); --coral:#E2A35E; --ocre:var(--dourado);
+  --ok:#7CC48F; --soon:#8FC3C7; --closed:#9AA5AC; --verify:#E5A94A;
+}
+
+h1,h2,h3{font-weight:600;letter-spacing:-.015em}
+:focus-visible{outline-color:var(--dourado)}
+
+/* botões: retos, sem cápsula */
+.btn{border-radius:var(--raio-p);background:var(--noite);color:var(--marfim);box-shadow:none}
+.btn:hover{filter:none;background:var(--noite-2)}
+.btn.ghost{border-radius:var(--raio-p)}
+.chip{border-radius:var(--raio-p)}
+.chip:hover{border-color:var(--petroleo)}
+.pill{border-radius:3px}
+.pill::before{border-radius:1px}
+
+/* topo: a noite começa aqui */
+header.top{background:var(--noite);border-bottom:1px solid rgba(221,185,103,.22);backdrop-filter:none}
+.logo{color:var(--marfim);font-weight:600;font-size:25px;gap:11px}
+.logo svg{width:34px;height:34px}
+nav.main a{color:rgba(246,239,224,.78);border-radius:0;padding:8px 10px}
+nav.main a:hover{color:var(--marfim)}
+nav.main a[aria-current="page"]{background:transparent;box-shadow:none;color:var(--marfim);box-shadow:inset 0 -2px 0 var(--dourado)}
+.top-fav{background:rgba(246,239,224,.1);color:var(--marfim);border-radius:var(--raio-p)}
+
+/* faixa noturna da abertura */
+.faixa-noite{background:var(--noite);color:var(--marfim)}
+.faixa-noite .hero{padding:44px 0 52px}
+.faixa-noite .hero h1{font-weight:600;color:var(--marfim)}
+.faixa-noite .hero h1 em{color:var(--dourado);font-weight:500}
+.faixa-noite .hero p.lead{color:#C6D1D4}
+.faixa-noite .search{background:var(--marfim);border:0;border-radius:var(--raio);box-shadow:none;padding:6px}
+.faixa-noite .search input{color:var(--tinta)}
+.faixa-noite .search input::placeholder{color:#5A6872}
+.faixa-noite .search .btn{background:var(--dourado);color:var(--noite)}
+.faixa-noite .search .btn:hover{background:#E6C67E}
+.faixa-noite .chip{border-color:rgba(246,239,224,.28);color:#D9E0E2}
+.faixa-noite .chip:hover{border-color:var(--dourado);color:var(--marfim)}
+.faixa-noite .hero-ad-tag{color:#AEBBC0}
+.faixa-noite .hero-ad img{border-radius:var(--raio-p)}
+
+/* a janela: ponta discreta, fio dourado */
+.janela-lua{width:100%;max-width:300px;margin-left:auto}
+.janela-lua svg{display:block;width:100%;height:auto}
+
+/* categorias: janelas menores, ícones quadrados */
+.cats{gap:16px;margin:40px 0 12px}
+.cat{gap:10px;font-family:var(--display);font-weight:600;font-size:16.5px;color:var(--tinta)}
+.cat .door{position:relative;aspect-ratio:100/124;border-radius:0;background:none!important;box-shadow:none;padding:0;display:grid;place-items:center;align-content:center;gap:8px;color:var(--tinta);font-size:30px;font-weight:600}
+.cat .door>svg.jan{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cat .door>*:not(svg.jan){position:relative}
+.cat .door .ic{width:40px;height:40px;border-radius:var(--raio-p);background:var(--noite);display:grid;place-items:center;margin-top:12%}
+.cat .door .ic svg{width:24px;height:24px}
+.cat .door b{font-family:var(--display);font-weight:600;font-size:28px;line-height:1;font-variant-numeric:lining-nums tabular-nums}
+.cat .door small{font-family:var(--body);font-size:12.5px;font-weight:500;color:var(--cinza);margin-top:-4px}
+.cat:hover .door{transform:translateY(-3px)}
+
+/* blocos e cartões: retos e editoriais (a ponta fica para as janelas) */
+.block-head h2{font-size:30px}
+.block-head a{color:var(--petroleo)}
+.card{border-radius:var(--raio);box-shadow:none;border-color:var(--linha)}
+.card:hover{box-shadow:var(--sombra)}
+.card .top-arch{height:4px}
+.card .top-arch::before{display:none}
+.card .body{padding:16px 18px 18px}
+.card .kind{letter-spacing:.1em;color:var(--cinza)}
+.card h3{font-size:19.5px;line-height:1.22}
+
+/* rodapé: a noite fecha a página */
+footer{background:var(--noite);color:#C6D1D4;border-top:0;margin-top:40px}
+footer a{color:var(--marfim)}
+.foot-insta{background:rgba(246,239,224,.08)!important;color:var(--marfim)!important;border-radius:var(--raio)!important}
+
+@media (max-width:860px){
+  .janela-lua{order:-1;max-width:230px;margin:0 auto}
+  .faixa-noite .hero{padding:26px 0 34px;gap:26px}
+  .cats{grid-template-columns:repeat(3,1fr);gap:12px}
+}
+@media (max-width:700px){
+  header.top{background:var(--noite)}
+  nav.main{background:#FFFFFF;border-top:1px solid var(--linha)}
+  nav.main a{color:var(--cinza)}
+  nav.main a[aria-current="page"]{color:var(--petroleo);box-shadow:none}
+  .janela-lua{max-width:150px}
+  .faixa-noite .hero{padding:20px 0 28px}
+  .cat{font-size:14.5px}
+  .cat .door b{font-size:23px}
+  .cat .door .ic{width:34px;height:34px}
+  .cat .door .ic svg{width:20px;height:20px}
+  .cat .door small{display:none}
+}
+@media (prefers-reduced-motion: reduce){.cat:hover .door{transform:none}}
