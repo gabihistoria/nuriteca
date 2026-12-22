@@ -351,8 +351,11 @@ input:not([type=checkbox]):not([type=radio]),select,textarea{border-radius:var(-
 @media (max-width:860px){.mm-mapas{grid-template-columns:1fr;gap:18px}.mm{padding:22px 16px}}
 
 /* página inicial enxuta: botão nacional e currículo em bolinha */
-.cc-br{display:flex;justify-content:center;align-items:center;min-height:56px;margin-top:16px;padding:12px 20px;background:#DDB967;color:#10283A;border-radius:var(--raio-p);font-weight:700;font-size:18px;text-align:center;text-decoration:none}
-.cc-br:hover{background:#E7C982}
+.cc-br-l{margin-top:30px;padding-top:26px;border-top:1px solid rgba(246,239,224,.18);display:flex;justify-content:center}
+.cc-br{display:inline-flex;align-items:center;gap:14px;min-height:56px;padding:10px 20px 10px 16px;background:#DDB967;color:#10283A;border-radius:var(--raio-p);border-bottom:4px solid #A98535;font-weight:700;font-size:17px;line-height:1.25;text-decoration:none;transition:background .15s}
+.cc-br svg{flex:none}.br-m{width:32px;height:32px;fill:#10283A}.br-s{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+.cc-br:hover{background:#E7C982}.cc-br:hover .br-s{transform:translateX(4px)}.cc-br:active{border-bottom-width:1px;margin-top:3px}
+@media (max-width:700px){.cc-br-l{margin-top:24px;padding-top:20px}.cc-br{gap:11px;font-size:16px;padding:10px 14px 10px 12px}}
 .cc-top:empty{display:none}
 .cv-bola{display:flex;width:fit-content;align-items:center;gap:16px;margin:44px auto 56px;color:var(--tinta);text-decoration:none}
 .cv-ic{flex:none;display:grid;place-items:center;width:68px;height:68px;border-radius:50%;background:var(--noite);color:#DDB967}
