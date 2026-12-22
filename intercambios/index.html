@@ -431,9 +431,9 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612221438"></script>
-<script defer src="/popup.js?v=202612221438"></script>
-<script src="/banners.js?v=202612221438"></script>
+<script src="/data.js?v=202612221501"></script>
+<script defer src="/popup.js?v=202612221501"></script>
+<script src="/banners.js?v=202612221501"></script>
 <script src="/curriculo.js"></script>
 <script src="/testes.js"></script>
 <script>
@@ -505,7 +505,9 @@ function statusOf(o, now=new Date()){
 }
 function daysLeft(o, now=new Date()){
   const en = parseDate(o.encerramento,true); if(!en) return null;
-  return Math.ceil((en - now)/86400000);
+  /* conta dias do calendário, no horário de Brasília: o que vence hoje é 0 */
+  const dia = d => Math.floor((d.getTime() - 3*36e5)/86400000);
+  return dia(en) - dia(now);
 }
 function whenText(o){
   const st = statusOf(o);
@@ -521,7 +523,7 @@ function whenText(o){
 }
 function pill(o){
   const st = statusOf(o), d = daysLeft(o);
-  if(st==="aberta" && d!==null && d<=7 && !o.fluxoContinuo) return `<span class="pill urgente">${d<=0?"Termina hoje":"Faltam "+d+(d===1?" dia":" dias")}</span>`;
+  if(st==="aberta" && d!==null && d<=7 && !o.fluxoContinuo) return `<span class="pill urgente">${d<=0?"Termina hoje":(d===1?"Falta 1 dia":"Faltam "+d+" dias")}</span>`;
   return `<span class="pill ${st}">${STATUS[st]}</span>`;
 }
 
