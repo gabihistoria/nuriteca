@@ -3541,11 +3541,11 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-18",
+    "verificadoEm": "2026-12-21",
     "criadoEm": "2026-11-10",
     "parceiro": false,
-    "linkEdital": "",
-    "linkInscricao": "https://conhecimento.fgv.br",
+    "linkEdital": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+    "linkInscricao": "https://conhecimento.fgv.br/concursos/rfb26",
     "siteOficial": "https://www.gov.br/receitafederal",
     "fonteTipo": "oficial",
     "categoria": "concursos",
@@ -3568,7 +3568,7 @@ window.SNAPSHOT = [
     "abertura": "2026-12-21T16:00",
     "encerramento": "2027-02-04T16:00",
     "taxa": "R$ 130,00 (analista) e R$ 230,00 (auditor), com pagamento até 05/02/2027.",
-    "fonte": "https://www.gov.br/receitafederal",
+    "fonte": "https://conhecimento.fgv.br/concursos/rfb26",
     "seo": {
       "titulo": "Concurso Receita Federal 2026: 146 vagas e salários de até R$ 22,9 mil"
     }
