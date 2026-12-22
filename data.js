@@ -12638,7 +12638,7 @@ window.SNAPSHOT = [
     "categoria": "intercambio",
     "subtipo": "Bolsa de mestrado no exterior",
     "instituicao": "Consórcio GLOCAL (coordenação: University of Glasgow)",
-    "estado": "Reino Unido",
+    "estado": "Nacional",
     "municipio": "",
     "area": "Economia, negócios internacionais e ciências sociais",
     "modalidade": "Presencial",
@@ -12681,7 +12681,7 @@ window.SNAPSHOT = [
     "categoria": "intercambio",
     "subtipo": "Bolsa de mestrado no exterior",
     "instituicao": "Consórcio FIPDes (AgroParisTech, Università di Napoli Federico II, Lund University, TU Dublin e KNUST)",
-    "estado": "França",
+    "estado": "Nacional",
     "municipio": "",
     "area": "Ciência e tecnologia de alimentos",
     "modalidade": "Presencial",
@@ -12722,7 +12722,7 @@ window.SNAPSHOT = [
     "categoria": "intercambio",
     "subtipo": "Bolsa de mestrado no exterior",
     "instituicao": "Consórcio GeoTech (Universitat Jaume I, Universität Münster e NOVA IMS Lisboa)",
-    "estado": "Espanha",
+    "estado": "Nacional",
     "municipio": "Castellón",
     "area": "Geoinformática e tecnologias geoespaciais",
     "modalidade": "Presencial",
@@ -13704,7 +13704,7 @@ window.SNAPSHOT = [
     "categoria": "intercambio",
     "subtipo": "Mestrado com bolsa no exterior",
     "instituicao": "Consórcio TELME (universidades na França, Finlândia, Irlanda, Espanha e Polônia)",
-    "estado": "Exterior",
+    "estado": "Nacional",
     "municipio": "Europa",
     "area": "Ensino de línguas, tradução e comunicação intercultural",
     "modalidade": "Presencial",
@@ -18276,7 +18276,7 @@ window.SNAPSHOT = [
     "encerramento": "2026-12-10",
     "taxa": "R$ 75",
     "linkEdital": "",
-    "fonte": "https://fdr.com.br/wp-content/uploads/2026/12/edital-prefeitura-de-capela-2026-professores-edital-0012026.pdf",
+    "fonte": "",
     "seo": {
       "titulo": "Seletivo professores Capela SE 2026"
     }
@@ -18319,7 +18319,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-17",
+    "verificadoEm": "2026-12-22",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18329,7 +18329,7 @@ window.SNAPSHOT = [
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
-    "linkInscricao": "https://processoseletivo.terraroxa.sp.gov.br/editais/5/edital",
+    "linkInscricao": "https://portal.cepasf.com.br/edital/ver/26",
     "siteOficial": "",
     "fonteTipo": "oficial",
     "id": "terra-roxa-sp-seletivo-docentes-2026",
@@ -18345,8 +18345,8 @@ window.SNAPSHOT = [
     "abertura": "2026-12-10",
     "encerramento": "2027-01-10",
     "taxa": "R$ 48,50",
-    "linkEdital": "",
-    "fonte": "https://processoseletivo.terraroxa.sp.gov.br/editais/5/edital",
+    "linkEdital": "https://portal.cepasf.com.br/edital/ver/26",
+    "fonte": "https://portal.cepasf.com.br/edital/ver/26",
     "seo": {
       "titulo": "Seletivo professores Terra Roxa SP 2026"
     }
@@ -19529,9 +19529,9 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "",
-    "linkInscricao": "http://www.aplicativa.net.br",
+    "linkInscricao": "https://www.aplicativa.net.br",
     "siteOficial": "",
-    "fonte": "http://www.aplicativa.net.br",
+    "fonte": "https://www.aplicativa.net.br",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Concurso Vargem Grande do Sul SP 2026: inscrições até 15/12"
@@ -20112,7 +20112,7 @@ window.SNAPSHOT = [
     "categoria": "intercambio",
     "subtipo": "Mestrado no exterior com bolsa",
     "instituicao": "Sciences Po (Paris), com divulgação do ACNUR",
-    "estado": "Internacional",
+    "estado": "Nacional",
     "municipio": "Paris, França",
     "area": "Áreas dos mestrados da Sciences Po",
     "modalidade": "Presencial (no exterior)",
@@ -20142,7 +20142,7 @@ window.SNAPSHOT = [
   {
     "categoria": "cursos",
     "subtipo": "Curso livre on-line",
-    "estado": "França",
+    "estado": "Nacional",
     "municipio": "On-line",
     "area": "Artes e história da arte",
     "modalidade": "EAD",
@@ -20177,7 +20177,7 @@ window.SNAPSHOT = [
   {
     "categoria": "cursos",
     "subtipo": "Curso livre on-line",
-    "estado": "Reino Unido",
+    "estado": "Nacional",
     "municipio": "On-line",
     "area": "Artes e história da arte",
     "modalidade": "EAD",
@@ -22139,7 +22139,7 @@ window.SNAPSHOT = [
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
     "linkEdital": "",
-    "linkInscricao": "http://institutoideap.org.br/concursos/36",
+    "linkInscricao": "https://institutoideap.org.br/concursos/36",
     "siteOficial": "https://www.santaritadosapucai.mg.leg.br/",
     "fonteTipo": "oficial",
     "verificado": true,
@@ -23304,7 +23304,7 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "",
     "linkInscricao": "",
-    "siteOficial": "http://www.cimerp.mg.gov.br/site/",
+    "siteOficial": "https://www.cimerp.mg.gov.br/site/",
     "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-17",
@@ -23328,7 +23328,7 @@ window.SNAPSHOT = [
     "municipio": "Consulte o edital",
     "vagas": "Conforme o edital",
     "descricao": "Técnico agropecuário e fiscal sanitário de inspeção. Número de vagas no edital, com salário de até R$ 5.800,00. Inscrições até 18/12/2026.",
-    "fonte": "http://www.cimerp.mg.gov.br/site/",
+    "fonte": "https://www.cimerp.mg.gov.br/site/",
     "seo": {
       "titulo": "CIMERP (MG): seleção para técnico agropecuário e fiscal sanitário"
     }
@@ -28987,7 +28987,7 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "https://www.itanhandu.mg.gov.br/portal/images/DIVULGACAO/2026/Edital%20003%202026%20PND%20educacao.pdf",
     "linkInscricao": "",
-    "siteOficial": "http://www.itanhandu.mg.gov.br/processos_seletivos_itanhandu.html",
+    "siteOficial": "https://www.itanhandu.mg.gov.br/processos_seletivos_itanhandu.html",
     "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-17",
@@ -29020,7 +29020,7 @@ window.SNAPSHOT = [
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "fluxoContinuo": false,
-    "linkEdital": "http://www2.unifap.br/ead/files/2026/12/1.-Edital-19_2026-Professor-Orientador-GEPEM.pdf",
+    "linkEdital": "https://www2.unifap.br/ead/files/2026/12/1.-Edital-19_2026-Professor-Orientador-GEPEM.pdf",
     "linkInscricao": "https://forms.gle/o414RjHq3bBZ6BDj7",
     "siteOficial": "https://www2.unifap.br/ead/ps2026/",
     "fonteTipo": "oficial",
@@ -30211,7 +30211,7 @@ window.SNAPSHOT = [
     "gratuidade": "Sem custo para se candidatar.",
     "certificacao": "Não se aplica",
     "linkEdital": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Chamada_Produtividade_33_2026.pdf",
-    "linkInscricao": "http://carloschagas.cnpq.br",
+    "linkInscricao": "https://carloschagas.cnpq.br",
     "siteOficial": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
     "fonte": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Chamada_Produtividade_33_2026.pdf",
     "seo": {
@@ -30246,7 +30246,7 @@ window.SNAPSHOT = [
     "gratuidade": "Sem custo para se candidatar.",
     "certificacao": "Não se aplica",
     "linkEdital": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf",
-    "linkInscricao": "http://carloschagas.cnpq.br",
+    "linkInscricao": "https://carloschagas.cnpq.br",
     "siteOficial": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
     "fonte": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf",
     "seo": {
@@ -30281,7 +30281,7 @@ window.SNAPSHOT = [
     "gratuidade": "Sem custo para se candidatar.",
     "certificacao": "Não se aplica",
     "linkEdital": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/Chamada38_2026.pdf",
-    "linkInscricao": "http://carloschagas.cnpq.br",
+    "linkInscricao": "https://carloschagas.cnpq.br",
     "siteOficial": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
     "fonte": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/Chamada38_2026.pdf",
     "seo": {
@@ -30316,7 +30316,7 @@ window.SNAPSHOT = [
     "gratuidade": "Sem custo para se candidatar.",
     "certificacao": "Não se aplica",
     "linkEdital": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf",
-    "linkInscricao": "http://carloschagas.cnpq.br",
+    "linkInscricao": "https://carloschagas.cnpq.br",
     "siteOficial": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
     "fonte": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf",
     "seo": {
@@ -38919,7 +38919,7 @@ window.SNAPSHOT = [
     "categoria": "intercambio",
     "subtipo": "Bolsa integral de mestrado",
     "instituicao": "Banco Mundial e Governo do Japão",
-    "estado": "Exterior",
+    "estado": "Nacional",
     "municipio": "Universidades parceiras nos EUA, Europa, África, Oceania e Japão",
     "area": "Desenvolvimento (política econômica, tributação, infraestrutura e outras)",
     "modalidade": "Presencial",
@@ -39047,7 +39047,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://uspdigital.usp.br/apolo/",
     "linkInscricao": "https://uspdigital.usp.br/apolo/",
     "siteOficial": "https://www.eerp.usp.br/",
-    "fonte": "https://www.pebsp.com/usp-e-ministerio-do-desenvolvimento-abrem-inscricoes-para-5-200-vagas-em-cursos-gratuitos/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Curso gratuito USP chemsex e redução de danos"
@@ -39082,7 +39082,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://penedo.al.gov.br/mapacultural/editais.php",
     "linkInscricao": "https://penedo.al.gov.br/mapacultural/editais.php",
     "siteOficial": "https://penedo.al.gov.br/",
-    "fonte": "https://correiodopovopenedo.com.br/noticia/2026/12/09/inscricoes-abertas-para-editais-da-pnab-em-penedo",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Editais PNAB Penedo AL 2026: R$ 350 mil para cultura"
@@ -39152,7 +39152,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://cotec.go.gov.br/editais",
     "linkInscricao": "https://cotec.go.gov.br/cidades",
     "siteOficial": "https://cotec.go.gov.br/",
-    "fonte": "https://www.maisgoias.com.br/brasil/concursos/goias-abre-810-vagas-em-cursos-tecnicos-gratuitos-para-2027/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Cursos técnicos gratuitos Goiás 2027 (Cotec)"
@@ -39187,7 +39187,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://juv.prefeitura.rio/",
-    "fonte": "https://diariodorio.com/educacao/2026/12/10/espacos-da-juventude-oferecem-35-mil-vagas-em-cursos-gratuitos.html",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Cursos gratuitos para jovens no Rio (JUVRio 2027)"
@@ -39257,7 +39257,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://tecnico.senaibahia.com.br",
     "linkInscricao": "https://tecnico.senaibahia.com.br",
     "siteOficial": "https://tecnico.senaibahia.com.br",
-    "fonte": "https://atarde.com.br/salvador/senai-oferece-714-bolsas-gratuitas-para-cursos-tecnicos-1408888",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Senai Bahia 2027: bolsas gratuitas em cursos técnicos"
@@ -39292,7 +39292,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://firjansenai.com.br/sobre/conheca-a-firjan-senai/editais-gratuitos",
     "linkInscricao": "https://firjansenai.com.br/sobre/conheca-a-firjan-senai/editais-gratuitos",
     "siteOficial": "https://www.firjan.com.br/",
-    "fonte": "https://diariodorio.com/economia/mercado-de-trabalho/2026/12/12/sistema-firjan-senai-oferece-mais-de-2-500-vagas-em-cursos-tecnicos-de-nivel-medio.html",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Firjan Senai 2027: cursos técnicos gratuitos no RJ"
@@ -39324,9 +39324,9 @@ window.SNAPSHOT = [
     "gratuidade": "Aulas e material gratuitos; há taxa única de inscrição de R$ 35",
     "isencao": "Não informado pela instituição",
     "certificacao": "Não se aplica",
-    "linkEdital": "http://www.medensina.com",
-    "linkInscricao": "http://www.medensina.com",
-    "siteOficial": "http://www.medensina.com",
+    "linkEdital": "https://www.medensina.com",
+    "linkInscricao": "https://www.medensina.com",
+    "siteOficial": "https://www.medensina.com",
     "fonte": "https://www.agenciasp.sp.gov.br/educacao/curso-pre-vestibular-gratuito-da-faculdade-de-medicina-da-usp-abre-inscricoes-para-2027/",
     "fonteTipo": "oficial",
     "seo": {
@@ -39362,7 +39362,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.df.senac.br/programa-de-bolsas/",
     "linkInscricao": "https://www.df.senac.br/programa-de-bolsas/",
     "siteOficial": "https://www.df.senac.br/",
-    "fonte": "https://soubrasilia.com/cursos-gratuitos-inteligencia-artificial-df-senai-senac/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Curso gratuito de ChatGPT no Senac-DF 2027"
@@ -39397,7 +39397,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://eldorado.org.br",
     "linkInscricao": "https://eldorado.org.br",
     "siteOficial": "https://eldorado.org.br",
-    "fonte": "https://www.pebsp.com/instituto-de-pesquisa-abre-inscricoes-para-residencia-em-ia/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Residência em IA com bolsa em Manaus (Eldorado)"
@@ -39432,7 +39432,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://relacionamento.rj.senac.br/forms/index.asp?id=17093",
     "siteOficial": "https://www.rj.senac.br/",
-    "fonte": "https://diariodorio.com/economia/mercado-de-trabalho/2026/12/15/prezunic-e-senac-rj-oferecem-92-vagas-em-cursos-gratuitos-com-auxilio-de-rs-25-por-dia.html",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Curso gratuito de açougue e padaria no Rio com auxílio"
@@ -39467,7 +39467,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.fiema.org.br/senai",
     "linkInscricao": "https://www.fiema.org.br/senai",
     "siteOficial": "https://www.fiema.org.br/senai",
-    "fonte": "https://m.imirante.com/noticias/balsas/2026/12/10/senai-oferece-110-vagas-gratuitas-cursos-balsas",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Cursos técnicos gratuitos Senai Balsas MA 2027"
@@ -39923,7 +39923,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://hmasp.eb.mil.br/images/DEP/Edital%20PRM_HMASP%202026_2027.pdf",
     "linkInscricao": "https://hmasp.eb.mil.br/index.php/processo-seletivo-de-ingresso-aos-programas-de-residencia-medica-2026-2027",
     "siteOficial": "https://hmasp.eb.mil.br",
-    "fonte": "https://www.grupomedcof.com.br/blog/edital-residencia-medica-hmasp/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Residência médica HMASP 2027: 10 vagas"
@@ -39958,7 +39958,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://job-boards.greenhouse.io/beesinternship2027",
     "siteOficial": "https://job-boards.greenhouse.io/beesinternship2027",
-    "fonte": "https://napratica.org.br/noticias/as-melhores-vagas-de-estagio-e-trainee-de-dezembro-de-2026-vivo-btg-bees-e-mais",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio BEES 2027: inscrições até 28 de dezembro"
@@ -40205,7 +40205,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://app.eureca.me/programas/01a255a1-5d7f-7f76-9477-ed6d1f2a8ca2",
     "siteOficial": "https://www.vembrilharaqui.com.br",
-    "fonte": "https://www.minhaoperadora.com.br/2026/12/claro-abre-65-vagas-de-estagio-com-foco-em-dados-e-ia.html",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Estágio Claro 2027: 65 vagas em dados e IA"
@@ -40451,7 +40451,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://www.uems.br/editais/detalhes/145-2026-Abertura-PROUEMS-2027",
     "linkInscricao": "https://candidato.uems.br/",
     "siteOficial": "https://estude.uems.br/prouems-enem",
-    "fonte": "https://www.blogdovestibular.com/vestibular/inscricao-vestibular-2027-uems.html",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "ProUEMS 2027: graduação na UEMS pela nota do Enem"
@@ -40731,7 +40731,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://ufop.br",
-    "fonte": "https://www.pebsp.com/3-universidades-federais-tem-editais-abertos-para-mestrados-em-educacao/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Mestrado profissional Ensino de Ciências UFOP 2027"
@@ -40766,7 +40766,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://spo.ifsp.edu.br/images/phocadownload/EDITAIS/2026/Edital_125_DRGSPO_ProcessoSeletivoPosGradControleAutomacao/Edital_n%C2%BA_125_2026_DRG_SPO_IFSP_Processo_Seletivo_Pos-Gradua%C3%A7%C3%A3o_Especializa%C3%A7%C3%A3o_Controle_e_Automa%C3%A7%C3%A3o_2027.pdf",
     "linkInscricao": "https://docs.google.com/forms/d/e/1FAIpQLSevp1o1N56Tcq1uN2LDwrllw3O_fLzeXKdC-yJoCnk79px7Yg/viewform",
     "siteOficial": "https://spo.ifsp.edu.br",
-    "fonte": "https://www.pebsp.com/ifsp-abre-vagas-de-especializacao-gratuita-em-controle-e-automacao-dcs/",
+    "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
       "titulo": "Especialização Controle e Automação IFSP 2027"

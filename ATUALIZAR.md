@@ -106,3 +106,9 @@ Regra da Gabi (21/12/2026), vale todo dia:
 ## Visual do site
 
 Cores, letras e formas ficam em um lugar só: `tema-noite.css`. Ele vale para o app e para as páginas do Google. Depois de mudar esse arquivo, rode `node gerar-paginas.js`, que atualiza a versão dele em todas as páginas.
+
+## Regras que o verificador passou a cobrar (22/12/2026)
+- Nenhum campo de link, nem `fonte`, pode levar a concorrente ou site de notícia. Sem fonte oficial, deixe vazio.
+- `estado`: sigla, "Nacional" ou várias siglas ("SP, PR e PE"). No exterior, use "Nacional" e preencha `paises`.
+- Antes de publicar, abra o link de inscrição e confira se é o MESMO edital (número e datas).
+- Os filtros de gratuidade, modalidade, área e escolaridade leem o texto da ficha. Escreva "Gratuito", "Taxa de inscrição", "EaD", "Presencial" ou "Híbrido" de forma clara.

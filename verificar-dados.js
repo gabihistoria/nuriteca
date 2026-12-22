@@ -6,6 +6,9 @@ require(path.join(__dirname, "data.js"));
 const A = window.SNAPSHOT || [];
 
 const CATS = ["concursos", "cursos", "graduacao", "pos", "stricto", "bolsas", "descontos", "intercambio", "carreira"];
+const UFS = "AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split(" ");
+// concorrentes e sites de notícia: nunca entram em nenhum campo de link (regra da Gabi)
+const PROIBIDOS = /\/\/([\w-]+\.)*(pciconcursos|acheconcursos|concursosnobrasil|jcconcursos|estrategiaconcursos|grancursosonline|qconcursos|direcaoconcursos|pebsp|estagiotrainee|partiuintercambio|estudarfora|querobolsa|horabrasil|folhadirigida|novaconcursos|aprovaconcursos|focanavaga|blogdovestibular|napratica|fdr|grupomedcof|minhaoperadora|atarde|maisgoias|soubrasilia|imirante|correiodopovopenedo|diariodorio|prefeituras|prefeituradesp)\.(com|org|net)(\.br)?(\/|$)/i;
 const HOJE = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
 const erros = [], avisos = [], semOficial = [], reconferir = [], encerrando = [];
 const vazio = v => !v || /^informação não confirmada/i.test(String(v).trim());
@@ -26,6 +29,9 @@ for (const o of A) {
   if (vazio(o.linkInscricao) && vazio(o.siteOficial) && vazio(o.linkEdital)) semOficial.push(o.id);
   if (o.categoria === "intercambio" && !Array.isArray(o.paises)) avisos.push(`${nome}: falta "paises" (ex.: ["GB","FR"]). É o que acende o país no mapa dos intercâmbios.`);
   if (o.paises && (!Array.isArray(o.paises) || o.paises.some(p => !/^[A-Z]{2}$/.test(p)))) erros.push(`${nome}: "paises" deve ser uma lista de códigos de 2 letras, como ["GB","FR"].`);
+  if (o.estado && o.estado !== "Nacional" && !String(o.estado).split(/,\s*|\s+e\s+/).every(u => UFS.includes(u))) erros.push(`${nome}: estado "${o.estado}" não vale. Use a sigla, "Nacional" ou várias siglas ("SP, PR e PE"). No exterior, use "Nacional" e preencha "paises".`);
+  for (const f of ["linkInscricao", "linkEdital", "siteOficial", "fonte"]) if (o[f] && PROIBIDOS.test(o[f])) erros.push(`${nome}: "${f}" leva a site concorrente ou de notícia (${o[f]}). Só link oficial; sem fonte oficial, deixe vazio.`);
+  for (const f of ["linkInscricao", "linkEdital", "siteOficial"]) if (/^http:/.test(o[f] || "")) avisos.push(`${nome}: "${f}" sem https. Teste a versão segura.`);
   if (vazio(o.fonte)) avisos.push(`${nome}: sem fonte.`);
   for (const f of ["linkInscricao", "linkEdital", "siteOficial", "fonte"]) if (o[f] && !/^https?:\/\//.test(o[f])) erros.push(`${nome}: "${f}" não é um link válido.`);
   if (!o.seo || !o.seo.titulo) avisos.push(`${nome}: sem título para o Google (seo.titulo). Será usado o título normal.`);

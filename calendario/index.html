@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calendário de prazos | Nuriteca</title>
 <link rel="canonical" href="https://nuriteca.com.br/calendario/">
-<meta name="description" content="Concursos, cursos, graduações, pós, mestrados, bolsas, intercâmbios e programas de estágio e trainee gratuitos no Brasil todo, com prazo e link oficial.">
+<meta name="description" content="Veja no calendário quando abrem e quando terminam as inscrições de concursos, cursos, bolsas e intercâmbios. Escolha a visão por mês ou em lista.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%2310283A'/%3E%3Cg transform='translate(9.5 8.5) scale(.79)'%3E%3Crect x='14' y='16' width='17' height='72' rx='1.5' fill='%23F6EFE0'/%3E%3Cpath fill='%238FB9BC' d='M33.5 16H51L69.5 88H52Z'/%3E%3Crect x='72' y='42' width='17' height='46' rx='1.5' fill='%23F6EFE0'/%3E%3Cpath fill='%23DDB967' d='M89.91 30.33A11.5 11.5 0 1 1 80.39 13.01A9.89 9.89 0 1 0 89.91 30.33Z'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="theme-color" content="#10283A">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -395,9 +395,10 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   body.cv-print .cv{min-height:297mm}
 }
 </style>
-<link rel="stylesheet" href="/tema-noite.css?v=7b75bbd6">
+<link rel="stylesheet" href="/tema-noite.css?v=85bd0d10">
 </head>
 <body>
+<a class="pular" href="#app">Pular para o conteúdo</a>
 <header class="top">
   <div class="wrap">
     <a class="logo" href="/" aria-label="Nuriteca, página inicial">
@@ -413,7 +414,6 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
       <a href="/descontos-e-bolsas/" data-short="Bolsas">Descontos e bolsas</a>
       <a href="/intercambios/" data-short="Exterior">Intercâmbios</a>
       <a href="/carreira/" data-short="Carreira" class="m-only">Estágio e trainee</a>
-      <a href="/painel/" data-short="Painel" id="nav-admin" hidden>Painel</a>
     </nav>
   </div>
 </header>
@@ -432,11 +432,11 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612221702"></script>
-<script defer src="/popup.js?v=202612221702"></script>
-<script src="/banners.js?v=202612221702"></script>
-<script src="/estados-mapa.js?v=202612221702"></script>
-<script src="/curriculo.js?v=202612221702"></script>
+<script src="/data.js?v=202612221745"></script>
+<script defer src="/popup.js?v=202612221745"></script>
+<script src="/banners.js?v=202612221745"></script>
+<script src="/estados-mapa.js?v=202612221745"></script>
+<script src="/curriculo.js?v=202612221745"></script>
 <script src="/testes.js"></script>
 <script>
 (function(){
@@ -485,18 +485,19 @@ const fmtDate = d => d ? d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-di
 const fmtShort = d => d ? d.toLocaleDateString("pt-BR",{day:"2-digit",month:"short",timeZone:"America/Sao_Paulo"}).replace(".","") : "";
 const hasTime = s => /T\d{2}:\d{2}/.test(String(s||""));
 const fmtFull = (s,end) => { const d=parseDate(s,end); if(!d) return ""; return fmtDate(d) + (hasTime(s) ? " às " + d.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit",timeZone:"America/Sao_Paulo"}) : ""); };
-const dayKey = d => d.toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo"});
+/* Brasília é sempre UTC-3: conta direta, sem formatador (o calendário chama isto milhares de vezes) */
+const dayKey = d => new Date(d.getTime()-3*36e5).toISOString().slice(0,10);
 function toast(msg){ const t=$("#toast"); t.textContent=msg; t.style.display="block"; clearTimeout(toast._t); toast._t=setTimeout(()=>t.style.display="none",2600); }
 const store = {
   get(k,def){ try{ const v=localStorage.getItem("nuriteca:"+k); return v?JSON.parse(v):def; }catch(e){ return store._mem[k] ?? def; } },
   set(k,v){ store._mem[k]=v; try{ localStorage.setItem("nuriteca:"+k, JSON.stringify(v)); }catch(e){} },
   _mem:{}
 };
+const lista = v => Array.isArray(v) ? v : [];
 
 /* ---------- estado dos dados ---------- */
 let DATA = (window.SNAPSHOT || []).slice();
 let dataSource = "snapshot";
-let db = null, user = null, isAdmin = false;
 
 function statusOf(o, now=new Date()){
   if(!o.verificado) return "verificacao";
@@ -532,7 +533,7 @@ function pill(o){
 }
 
 /* ---------- favoritos e alertas (só neste navegador) ---------- */
-let favs = new Set(store.get("favs", []));
+let favs = new Set(lista(store.get("favs", [])));
 function toggleFav(id){ favs.has(id)?favs.delete(id):favs.add(id); store.set("favs",[...favs]); render(); toast(favs.has(id)?"Guardada em Minhas oportunidades":"Removida de Minhas oportunidades"); }
 const heart = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg>`;
 
@@ -548,31 +549,34 @@ const SYN = {
   pedagogia:["pedagogia","pedagogo","pedagogico","educacao"],
   ead:["ead","distancia","online"], online:["online","ead","distancia"],
   graduacao:["graduacao","vestibular","licenciatura","bacharelado","tecnologo"], faculdade:["graduacao","vestibular","universidade"],
-  bolsa:["bolsa","bolsas"], bolsas:["bolsa","bolsas"], intercambio:["exterior","sanduiche","intercambio","alemanha"], estagio:["estagio","estagiario"], trainee:["trainee"], aprendiz:["aprendiz"],
+  bolsa:["bolsa","bolsas"], bolsas:["bolsa","bolsas"], intercambios:["intercambio","exterior"],intercambio:["intercambio","exterior","sanduiche","mobilidade"], estagio:["estagio","estagiario"], trainee:["trainee"], aprendiz:["aprendiz"],
   ingles:["ingles","idiomas","linguas"], idiomas:["idiomas","ingles","espanhol","linguas"],
   historia:["historia"], arte:["arte","artes"], artes:["arte","artes"],
   tecnologia:["tecnologia","computacao","informatica","digital"], informatica:["informatica","computacao","tecnologia"]
 };
-const CAT_HINT = {estagio:"carreira",trainee:"carreira",aprendiz:"carreira",pos:"pos",especializacao:"pos",mestrado:"stricto",doutorado:"stricto",concurso:"concursos",concursos:"concursos",seletivo:"concursos",graduacao:"graduacao",vestibular:"graduacao",faculdade:"graduacao",bolsa:"bolsas",bolsas:"bolsas",intercambio:"bolsas"};
+const CAT_HINT = {estagio:"carreira",trainee:"carreira",aprendiz:"carreira",pos:"pos",especializacao:"pos",mestrado:"stricto",doutorado:"stricto",concurso:"concursos",concursos:"concursos",seletivo:"concursos",graduacao:"graduacao",vestibular:"graduacao",faculdade:"graduacao",bolsa:"bolsas",bolsas:"bolsas",intercambio:"intercambio",intercambios:"intercambio"};
+/* categorias vizinhas: entram só quando a ficha cita o assunto (bolsa de mestrado, doutorado no exterior...) */
+const CAT_TAMBEM = {bolsa:["intercambio","stricto","descontos","graduacao","pos"],bolsas:["intercambio","stricto","descontos","graduacao","pos"],intercambio:["bolsas","stricto"],intercambios:["bolsas","stricto"],mestrado:["intercambio","bolsas"],doutorado:["intercambio","bolsas"]};
 const STATE_NAMES = Object.fromEntries(Object.entries(ESTADOS).map(([uf,n])=>[norm(n),uf]));
 function parseQuery(q){
   let s = norm(q).replace(/pos-graduacao|pos graduacao/g,"pos").replace(/[^a-z0-9 ]/g," ");
   let uf = null;
   for(const [n,code] of Object.entries(STATE_NAMES)){ if(n.includes(" ") && s.includes(n)){ uf=code; s=s.replace(n," "); } }
   const toks = s.split(/\s+/).filter(Boolean);
-  const words = [], cats = new Set();
+  const words = [], cats = new Set(), tambem = new Map();
   for(const t of toks){
     if(t.length===2 && ESTADOS[t.toUpperCase()] && !["de","em","no","na","do","da","pa","ma"].includes(t)){ uf = t.toUpperCase(); continue; }
     if(t.length===2 && ["pa","ma"].includes(t) && toks.length>1){ uf = t.toUpperCase(); continue; }
     if(STATE_NAMES[t]){ uf = STATE_NAMES[t]; continue; }
     if(CAT_HINT[t]) cats.add(CAT_HINT[t]);
+    (CAT_TAMBEM[t]||[]).forEach(c=>tambem.set(c,t));
     if(STOP.has(t)) continue;
     words.push(t);
   }
-  return {words, uf, cats};
+  return {words, uf, cats, tambem};
 }
 function scoreItem(o, pq){
-  const title = norm(o.titulo), rest = norm([o.instituicao,o.descricao,o.area,o.subtipo,o.municipio,o.modalidade,CATS[o.categoria]?.nome].join(" "));
+  const title = norm(o.titulo), rest = norm([o.instituicao,o.descricao,o.area,o.subtipo,o.municipio,o.modalidade,CATS[o.categoria]?.nome,o.categoria==="intercambio"?localDe(o):""].join(" "));
   let score = 0, matched = 0;
   for(const w of pq.words){
     const alts = SYN[w] || [w];
@@ -582,34 +586,60 @@ function scoreItem(o, pq){
       if(title.includes(stem)){ score += 3; hit = true; break; }
       if(rest.includes(stem)){ score += 1; hit = true; break; }
     }
-    if(hit) matched++;
+    if(hit){ matched++; if(!CAT_HINT[w]) score += 5; } /* a palavra específica (Canadá, enfermagem) pesa mais que o tipo */
   }
-  if(pq.cats.size){ if(pq.cats.has(o.categoria)) score += 4; else return -1; }
-  if(pq.uf){ if(o.estado===pq.uf) score += 6; else if(o.estado==="Nacional") score += 1; else return -1; }
+  if(pq.cats.size){
+    const viz = pq.tambem && pq.tambem.get(o.categoria), tx = viz && title+" "+norm([o.subtipo,o.area,o.descricao,o.gratuidade].join(" "));
+    if(pq.cats.has(o.categoria)) score += 4;
+    else if(viz && (SYN[viz]||[viz]).some(a=>a!=="stricto" && tx.includes(a))) score += 2;
+    else return -1;
+  }
+  if(pq.uf){ if(noEstado(o,pq.uf)) score += 6; else if(o.estado==="Nacional") score += 1; else return -1; }
   const contentWords = pq.words.filter(w=>!CAT_HINT[w]);
-  if(contentWords.length && matched===0 && !(pq.cats.has(o.categoria))) return -1;
-  if(!pq.words.length && !pq.cats.size && pq.uf && o.estado!==pq.uf && o.estado!=="Nacional") return -1;
+  if(contentWords.length && matched===0 && !(pq.cats.has(o.categoria)) && !(pq.tambem && pq.tambem.has(o.categoria))) return -1;
+  if(!pq.words.length && !pq.cats.size && pq.uf && !noEstado(o,pq.uf) && o.estado!=="Nacional") return -1;
   return score;
 }
 
 /* ---------- filtros ---------- */
-let F = Object.assign({q:"",categoria:"",estado:"",municipio:"",instituicao:"",area:"",escolaridade:"",modalidade:"",gratuidade:"",certificacao:"",abertas:false,ate:"",ordem:"relevancia",pagina:1}, store.get("filtros",{}), {pagina:1});
-function uniq(field){ return [...new Set(DATA.map(o=>o[field]).filter(v=>v && v!==UNCONF))].sort((a,b)=>a.localeCompare(b,"pt")); }
-function modalidadeMatch(o,m){ const mm = norm(o.modalidade); if(m==="EAD") return mm.includes("ead")||mm.includes("online"); if(m==="Presencial") return mm.includes("presencial") && !mm.includes("semi"); if(m==="Semipresencial") return mm.includes("semi"); return true; }
+const FV = {q:"",categoria:"",estado:"",municipio:"",instituicao:"",area:"",escolaridade:"",modalidade:"",gratuidade:"",certificacao:"",abertas:false,ate:"",ordem:"relevancia",pagina:1};
+/* os filtros moram no endereço (/buscar/?estado=SC): dá para voltar, recarregar e compartilhar */
+let F = Object.assign({}, FV);
+try{ localStorage.removeItem("nuriteca:filtros"); }catch(e){}
+function lerF(){ const p=new URLSearchParams(location.search), f=Object.assign({},FV); for(const k in FV) if(p.has(k)){ const v=p.get(k); f[k]= k==="abertas"?v==="1":k==="pagina"?Math.max(1,parseInt(v,10)||1):v; } return f; }
+function urlF(f=F){ const p=new URLSearchParams(); for(const k in FV) if(f[k] && f[k]!==FV[k]) p.set(k, k==="abertas"?"1":f[k]); const q=p.toString(); return "/buscar/"+(q?"?"+q:""); }
+/* fichas que valem em mais de um estado, ex.: "SP, PR e PE" */
+const noEstado = (o,uf) => o.estado===uf || (!ESTADOS[o.estado] && new RegExp("\\b"+uf+"\\b").test(o.estado||""));
+const uniqDe = (l,field) => [...new Set(l.map(o=>o[field]).filter(v=>v && v!==UNCONF))].sort((a,b)=>a.localeCompare(b,"pt"));
+/* modalidade: o edital escreve de muitos jeitos (EaD, on-line, a distância, híbrido...) */
+function modDe(o){ const m=norm(o.modalidade); if(/submissao/.test(m)) return {}; return {ead:/\bead\b|on-?line|a distancia|remot|virtual|autoinstrucional/.test(m), pres:/presencia/.test(m.replace(/semipresencia\w*/g,"")), hib:/hibrid|semipresencia/.test(m)}; }
+function modalidadeMatch(o,m){ const d=modDe(o); if(m==="EAD") return !!d.ead; if(m==="Presencial") return !!d.pres; if(m==="Semipresencial") return !!(d.hib||(d.ead&&d.pres)); return true; }
+function onlineTxt(o){ const d=modDe(o); if(d.hib||(d.ead&&d.pres)) return "Em parte. Confira a modalidade abaixo"; if(d.ead) return "Sim, a distância"; if(d.pres) return "Não, é presencial"; return UNCONF; }
+/* gratuidade: total = sem custo para participar; taxa = cobra inscrição; o resto não informa */
+function gratDe(o){ const g=norm(o.gratuidade), t=norm(o.taxa);
+  if(/r\$\s*[1-9]/.test(t) || (/\btaxa|\bpag[ao]s?\b/.test(g) && !/sem taxa|sem cobranca de taxa|isent[ao] de taxa|nao ha taxa/.test(g))) return "taxa";
+  if(/gratuit|bolsa integral|sem custo|sem taxa|sem mensalidade|custo zero/.test(g) || /^(gratuit|inscricao gratuita|isent|sem taxa|nao ha)/.test(t)) return /parcial|desconto|mensalidade de/.test(g) ? "ni" : "total";
+  return "ni"; }
+const NIVEIS = {f:"Fundamental",m:"Médio",t:"Técnico",s:"Superior"};
+function niveisDe(o){ const t=norm(o.escolaridade), n=[]; if(/todos os niveis/.test(t)||/(fundamental|alfabetizad\w*)[^,]* a superior/.test(t)) return ["f","m","t","s"]; if(/medio a superior/.test(t)) return ["m","t","s"];
+  if(/fundamental|alfabetiz/.test(t)) n.push("f"); if(/medio/.test(t)) n.push("m"); if(/tecnic/.test(t)) n.push("t"); if(/superior|gradua|licencia|mestrado|doutorado|bacharel/.test(t)) n.push("s"); return n; }
+const AREAS = {educacao:"Educação",saude:"Saúde",adm:"Administração e direito",tec:"Tecnologia, exatas e engenharia",humanas:"Artes, línguas e humanas",ambiente:"Meio ambiente e agro",seguranca:"Segurança",outras:"Várias áreas e outras"};
+const AREA_RE = {educacao:/educa|profess|docen|pedagog|magisterio|ensino/,saude:/saude|medic|enferm|farmac|odonto|psicol|endemia|fisioter|nutric/,adm:/admin|contab|jurid|direito|advoca|econom|negocio|gestao|fiscal|tribut|marketing|finan/,tec:/tecnolog|comput|informat|engenh|matemat|fisica|quimic|estatist|dados|program|inteligencia art|industr/,humanas:/\bartes?\b|cultur|music|histor|letras|lingu|idioma|filosof|sociolog|antropolog|comunica|jornal|human|cinema|museu/,ambiente:/ambient|agro|agric|agron|florest|biolog|ecolog|veterin|zootec|pesca|clima/,seguranca:/seguranca pub|polic|guarda|militar|bombeir|marinha|exercito|aeronautica|defesa/};
+function areasDe(o){ if(o._ar) return o._ar; const t=norm([o.area,o.titulo].join(" ")), l=Object.keys(AREA_RE).filter(k=>AREA_RE[k].test(t)); Object.defineProperty(o,"_ar",{value:l.length?l:["outras"]}); return o._ar; }
 function certKind(o){ const c=norm(o.certificacao); if(c.includes("diploma")) return "Diploma"; if(c.includes("especializacao")) return "Certificado de especialização"; if(c.includes("certificado")) return "Certificado gratuito"; return "Não se aplica"; }
 function applyFilters(){
   const pq = parseQuery(F.q);
-  let list = DATA.map(o=>({o, s: F.q ? scoreItem(o,pq) : 0})).filter(x=>x.s>=0);
+  const frase = norm(F.q).trim(); /* colou o título inteiro ou um pedaço dele: vai para o topo */
+  let list = DATA.map(o=>({o, s: !F.q ? 0 : /\s/.test(frase) && norm(o.titulo).includes(frase) ? 60 : scoreItem(o,pq)})).filter(x=>x.s>=0);
   list = list.filter(({o})=>{
     if(F.categoria && o.categoria!==F.categoria) return false;
-    if(F.estado && o.estado!==F.estado) return false;
+    if(F.estado && !noEstado(o,F.estado)) return false;
     if(F.municipio && o.municipio!==F.municipio) return false;
     if(F.instituicao && o.instituicao!==F.instituicao) return false;
-    if(F.area && o.area!==F.area) return false;
-    if(F.escolaridade && o.escolaridade!==F.escolaridade) return false;
+    if(F.area && !areasDe(o).includes(F.area)) return false;
+    if(F.escolaridade){ const nv=niveisDe(o); if(nv.length && !nv.includes(F.escolaridade)) return false; }
     if(F.modalidade && !modalidadeMatch(o,F.modalidade)) return false;
-    if(F.gratuidade==="total" && o.gratuidade!=="Gratuito") return false;
-    if(F.gratuidade==="taxa" && !/taxa/i.test(o.gratuidade)) return false;
+    if(F.gratuidade && gratDe(o)!==F.gratuidade) return false;
     if(F.certificacao && certKind(o)!==F.certificacao) return false;
     if(F.abertas && statusOf(o)!=="aberta") return false;
     if(F.ate){ const lim=parseDate(F.ate,true), en=parseDate(o.encerramento,true); if(!en || en>lim) return false; }
@@ -620,7 +650,7 @@ function applyFilters(){
   if(F.ordem==="encerrando") list.sort((a,b)=> rank[statusOf(a.o,now)]-rank[statusOf(b.o,now)] || byEnd(a,b));
   else if(F.ordem==="recentes") list.sort((a,b)=> String(b.o.criadoEm).localeCompare(String(a.o.criadoEm)) || byEnd(a,b));
   else if(F.ordem==="alfabetica") list.sort((a,b)=> a.o.titulo.localeCompare(b.o.titulo,"pt"));
-  else list.sort((a,b)=> b.s-a.s || rank[statusOf(a.o,now)]-rank[statusOf(b.o,now)] || byEnd(a,b));
+  else list.sort((a,b)=> (b.s-(statusOf(b.o,now)==="encerrada"?6:0))-(a.s-(statusOf(a.o,now)==="encerrada"?6:0)) || rank[statusOf(a.o,now)]-rank[statusOf(b.o,now)] || byEnd(a,b));
   return list.map(x=>x.o);
 }
 
@@ -663,7 +693,7 @@ const concAbertos = () => DATA.filter(o=>o.categoria==="concursos" && statusOf(o
 const nVagas = o => { const m = String(o.vagas||"").trim().match(/^(\d[\d.]*)/); return m ? +m[1].replace(/\./g,"") : 0; };
 function listaUf(uf){
   const all = concAbertos(), nome = uf==="Nacional" ? "Brasil todo" : ESTADOS[uf];
-  const l = nome ? all.filter(o=>o.estado===uf) : [];
+  const l = nome ? all.filter(o=>noEstado(o,uf)) : [];
   if(!nome) return "";
   const linha = (o,b) => `<a href="${opHref(o.id)}">${b}<span><strong>${esc(o.titulo)}</strong><i>${esc(o.instituicao)}</i></span></a>`;
   if(nome && !l.length) return `<h3>${esc(nome)}</h3><p>Nenhum concurso aberto só para ${esc(nome)} agora. Veja também os do <a href="/concursos/#brasil">Brasil todo</a>.</p>`;
@@ -675,10 +705,10 @@ function listaUf(uf){
 }
 function secConcursos(){
   const list = concAbertos(); if(!list.length) return "";
-  const n = {}; list.forEach(o=>{ n[o.estado]=(n[o.estado]||0)+1; }); if(ufConc && ufConc!=="Nacional" && !ESTADOS[ufConc]) ufConc="";
+  const n = {}; list.forEach(o=>{ const u=ESTADOS[o.estado]||o.estado==="Nacional"?[o.estado]:(o.estado.match(/\b[A-Z]{2}\b/g)||[]); u.forEach(k=>n[k]=(n[k]||0)+1); }); if(ufConc && ufConc!=="Nacional" && !ESTADOS[ufConc]) ufConc="";
   const ufs = Object.keys(ESTADOS).filter(u=>u!=="Nacional" && (window.MAPA_UF||{})[u]).sort((a,b)=>ESTADOS[a].localeCompare(ESTADOS[b],"pt"));
   /* contorno real do estado apoiado numa barra que passa um pouco das duas pontas laterais */
-  const bt = u => { const [d,w]=MAPA_UF[u], q=n[u]||0; return `<button type="button" class="uf${q?"":" zero"}" data-ufc="${u}" aria-pressed="${ufConc===u}" aria-label="${esc(ESTADOS[u])}: ${q}" title="${esc(ESTADOS[u])}"><svg viewBox="0 0 100 84" aria-hidden="true"><path d="${d}"/></svg><span class="uf-b" style="width:${Math.min(116,Math.max(w+14,74))}%">${u} <b>${q}</b></span></button>`; };
+  const bt = u => { const [d,w]=MAPA_UF[u], q=n[u]||0; return `<button type="button" class="uf${q?"":" zero"}" data-ufc="${u}" aria-pressed="${ufConc===u}" aria-label="${u} ${q}: ${q===1?"um concurso ou seleção":"concursos e seleções"} em ${esc(ESTADOS[u])}" title="${esc(ESTADOS[u])}"><svg viewBox="0 0 100 84" aria-hidden="true"><path d="${d}"/></svg><span class="uf-b" style="width:${Math.min(116,Math.max(w+14,74))}%">${u} <b>${q}</b></span></button>`; };
   return `<section class="block cc-sec"><div class="block-head"><h2>Concursos por estado</h2><a href="/concursos/">Ver todos</a></div>
     <div class="cc-uf"><div class="cc-cab"><h3>Escolha o seu estado</h3></div><div class="cc-ufs">${ufs.map(bt).join("")}</div>
       <div class="cc-br-l"><a class="cc-br" href="/concursos/#brasil"><svg class="br-m" viewBox="0 0 40 40" aria-hidden="true"><path d="M9.7 5.7L10.0 6.0L10.7 6.2L11.9 5.3L12.5 4.6L12.0 4.5L11.9 3.5L11.4 2.9L12.6 3.2L14.5 2.6L14.8 2.0L15.4 2.1L15.2 2.6L15.7 3.2L15.3 4.3L15.5 5.0L15.9 5.5L17.7 4.9L18.2 5.0L18.5 4.7L19.4 4.4L19.7 4.6L21.0 4.8L21.3 4.6L22.1 3.1L22.5 3.0L22.6 3.8L23.1 5.1L23.5 5.3L23.5 5.7L22.4 6.9L21.9 8.3L22.7 7.7L23.1 8.7L24.1 8.6L25.0 7.5L25.6 7.4L27.5 8.2L28.0 8.8L27.8 9.7L28.9 9.0L30.6 9.5L31.7 9.5L32.9 10.2L34.0 11.4L35.3 11.6L35.6 12.0L36.0 13.5L35.7 15.1L34.8 16.5L34.3 16.8L33.4 18.7L33.0 18.5L32.7 19.4L33.0 21.5L32.9 23.2L32.5 23.7L32.6 24.6L32.1 25.8L31.8 26.1L31.6 27.2L31.2 27.5L31.0 28.0L29.5 28.0L28.9 28.1L28.3 28.8L27.2 29.2L26.5 29.9L26.0 30.7L26.2 31.9L26.2 33.2L25.6 34.0L25.3 35.0L24.8 35.9L25.0 34.8L24.6 34.7L24.5 35.5L24.1 35.8L24.1 36.5L23.9 37.6L23.5 38.0L23.2 37.5L23.5 37.1L22.9 36.5L21.2 35.4L20.9 35.6L20.1 34.6L19.5 34.7L20.7 32.9L21.3 32.3L22.0 31.9L22.0 31.1L21.8 30.5L21.2 30.5L21.3 29.0L20.4 29.0L19.9 27.4L18.1 27.2L18.2 26.3L17.8 25.5L18.1 23.7L17.8 23.0L17.3 22.7L17.1 21.9L15.8 21.8L15.4 19.5L14.3 19.3L13.2 18.5L12.1 18.3L11.3 17.4L11.1 15.8L10.1 16.0L8.8 17.0L7.8 16.9L7.0 17.0L7.0 15.5L6.4 16.0L5.7 16.0L5.5 15.6L4.8 15.5L4.9 15.1L4.0 13.8L4.2 13.2L4.6 12.9L4.9 11.6L5.7 11.0L6.5 10.7L7.2 10.7L7.6 7.9L7.0 6.9L7.1 6.3L7.8 6.2L7.2 5.8L7.2 5.2L8.6 5.2L9.3 4.9Z"/></svg><span>Ver concursos para o Brasil todo</span><svg class="br-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
@@ -716,7 +746,7 @@ function sourceNote(){
 /* ---------- telas ---------- */
 function viewInicio(){
   const now = new Date();
-  const count = k => DATA.filter(o=>o.categoria===k && ["aberta","embreve"].includes(statusOf(o,now))).length;
+  const count = k => DATA.filter(o=>o.categoria===k && statusOf(o,now)==="aberta").length;
   return `<div class="faixa-noite"><div class="wrap">
     <section class="hero">
       <div>
@@ -760,7 +790,7 @@ function viewInicio(){
   </div></div>
   <div class="wrap">
     <nav class="cats" aria-label="Categorias">
-      ${HOME_CATS.map(k=>[k,CATS[k]]).map(([k,c])=>`<a class="cat" ${k==="concursos"?`href="/concursos/"`:k==="intercambio"?`href="/intercambios/"`:`href="/buscar/" data-cat="${k}"`}><span class="door"><svg class="jan" viewBox="0 0 100 124" preserveAspectRatio="none" aria-hidden="true"><path d="M0 124V44C0 16.7 25 8.4 50 0C75 8.4 100 16.7 100 44V124Z" fill="var(--surface)"/><path d="M5 124V44.6C5 20 27.5 12.5 50 5C72.5 12.5 95 20 95 44.6V124" fill="none" stroke="var(--dourado)" stroke-width="1.3" vector-effect="non-scaling-stroke"/></svg><span class="ic" aria-hidden="true">${ICONE_CAT[k]||""}</span><b>${count(k)}</b><small>abertas</small></span>${esc(c.curto)}</a>`).join("")}
+      ${HOME_CATS.map(k=>[k,CATS[k]]).map(([k,c])=>`<a class="cat" ${k==="concursos"?`href="/concursos/"`:k==="intercambio"?`href="/intercambios/"`:`href="/buscar/?categoria=${k}"`}><span class="door"><svg class="jan" viewBox="0 0 100 124" preserveAspectRatio="none" aria-hidden="true"><path d="M0 124V44C0 16.7 25 8.4 50 0C75 8.4 100 16.7 100 44V124Z" fill="var(--surface)"/><path d="M5 124V44.6C5 20 27.5 12.5 50 5C72.5 12.5 95 20 95 44.6V124" fill="none" stroke="var(--dourado)" stroke-width="1.3" vector-effect="non-scaling-stroke"/></svg><span class="ic" aria-hidden="true">${ICONE_CAT[k]||""}</span><b>${count(k)}</b><small>abertas</small></span>${esc(c.curto)}</a>`).join("")}
     </nav>
     ${secConcursos()}
     <a class="cv-bola" href="/curriculo/"><span class="cv-ic" aria-hidden="true">${ICO_AD.curriculo}</span><span><b>Crie seu currículo grátis</b><small>3 modelos, pronto em PDF</small></span></a>
@@ -769,19 +799,21 @@ function viewInicio(){
 
 function filterControls(prefix){
   const opt = (arr, sel, all="Todos") => `<option value="">${all}</option>` + arr.map(v=>`<option${v===sel?" selected":""}>${esc(v)}</option>`).join("");
+  const optK = (m, sel) => `<option value="">Todas</option>` + Object.entries(m).map(([k,v])=>`<option value="${k}"${k===sel?" selected":""}>${esc(v)}</option>`).join("");
   const id = n => prefix + n;
   return `<div class="filters" role="group" aria-label="Filtros">
     <label for="${id("cat")}">Categoria<select id="${id("cat")}" data-f="categoria"><option value="">Todas</option>${Object.entries(CATS).map(([k,c])=>`<option value="${k}"${F.categoria===k?" selected":""}>${esc(c.nome)}</option>`).join("")}</select></label>
     <label for="${id("uf")}">Estado<select id="${id("uf")}" data-f="estado"><option value="">Todos</option><option value="Nacional"${F.estado==="Nacional"?" selected":""}>Nacional</option>${Object.entries(ESTADOS).map(([uf,n])=>`<option value="${uf}"${F.estado===uf?" selected":""}>${esc(n)}</option>`).join("")}</select></label>
-    <label for="${id("mun")}">Município<select id="${id("mun")}" data-f="municipio">${opt(uniq("municipio"),F.municipio)}</select></label>
-    <label for="${id("inst")}">Instituição<select id="${id("inst")}" data-f="instituicao">${opt(uniq("instituicao"),F.instituicao,"Todas")}</select></label>
-    <label for="${id("area")}">Área<select id="${id("area")}" data-f="area">${opt(uniq("area"),F.area,"Todas")}</select></label>
-    <label for="${id("esc")}">Escolaridade exigida<select id="${id("esc")}" data-f="escolaridade">${opt(uniq("escolaridade"),F.escolaridade,"Todas")}</select></label>
+    <label for="${id("mun")}">Município<select id="${id("mun")}" data-f="municipio"${F.estado?"":" disabled"}>${F.estado?opt(uniqDe(DATA.filter(o=>noEstado(o,F.estado)),"municipio"),F.municipio):`<option value="">Escolha o estado antes</option>`}</select></label>
+    <label for="${id("inst")}">Instituição<select id="${id("inst")}" data-f="instituicao"${F.estado||F.categoria?"":" disabled"}>${F.estado||F.categoria?opt(uniqDe(DATA.filter(o=>(!F.estado||noEstado(o,F.estado))&&(!F.categoria||o.categoria===F.categoria)),"instituicao"),F.instituicao,"Todas"):`<option value="">Escolha estado ou categoria</option>`}</select></label>
+    <label for="${id("area")}">Área<select id="${id("area")}" data-f="area">${optK(AREAS,F.area)}</select></label>
+    <label for="${id("esc")}">Escolaridade exigida<select id="${id("esc")}" data-f="escolaridade">${optK(NIVEIS,F.escolaridade)}</select></label>
     <label for="${id("mod")}">Modalidade<select id="${id("mod")}" data-f="modalidade">${opt(["EAD","Presencial","Semipresencial"],F.modalidade,"Todas")}</select></label>
-    <label for="${id("gra")}">Gratuidade<select id="${id("gra")}" data-f="gratuidade"><option value="">Todas</option><option value="total"${F.gratuidade==="total"?" selected":""}>Totalmente gratuito</option><option value="taxa"${F.gratuidade==="taxa"?" selected":""}>Com taxa de inscrição</option></select></label>
+    <label for="${id("gra")}">Gratuidade<select id="${id("gra")}" data-f="gratuidade"><option value="">Todas</option><option value="total"${F.gratuidade==="total"?" selected":""}>Totalmente gratuito</option><option value="taxa"${F.gratuidade==="taxa"?" selected":""}>Com taxa de inscrição</option><option value="ni"${F.gratuidade==="ni"?" selected":""}>Não informado</option></select></label>
     <label for="${id("cert")}">Certificação<select id="${id("cert")}" data-f="certificacao">${opt(["Certificado gratuito","Certificado de especialização","Diploma","Não se aplica"],F.certificacao,"Todas")}</select></label>
     <label for="${id("ate")}">Inscrições terminam até<input type="date" id="${id("ate")}" data-f="ate" value="${esc(F.ate)}"></label>
     <label class="check" for="${id("ab")}"><input type="checkbox" id="${id("ab")}" data-f="abertas"${F.abertas?" checked":""}> Só inscrições abertas</label>
+    ${F.escolaridade?`<p class="note fl-nota">Quando a ficha não detalha a escolaridade, ela aparece em qualquer opção.</p>`:""}
     <button class="btn ghost small" type="button" data-clear>Limpar filtros</button>
   </div>`;
 }
@@ -789,8 +821,13 @@ function viewBuscar(){
   const all = applyFilters(), per = 12, pages = Math.max(1, Math.ceil(all.length/per));
   F.pagina = Math.min(F.pagina, pages);
   const list = all.slice((F.pagina-1)*per, F.pagina*per);
+  const nomes = {categoria:["Categoria",v=>CATS[v]?.nome||v],estado:["Estado",v=>v==="Nacional"?"Nacional":ESTADOS[v]||v],municipio:["Município"],instituicao:["Instituição"],area:["Área",v=>AREAS[v]||v],escolaridade:["Escolaridade",v=>NIVEIS[v]||v],modalidade:["Modalidade"],gratuidade:["Gratuidade",v=>({total:"totalmente gratuito",taxa:"com taxa",ni:"não informado"})[v]||v],certificacao:["Certificação"],ate:["Termina até",v=>fmtDate(parseDate(v))],abertas:["Só abertas",()=>""]};
+  const ativos = Object.keys(nomes).filter(k=>F[k]).map(k=>{ const [t,f]=nomes[k], v=f?f(F[k]):F[k]; return `<button type="button" class="fl-tag" data-tira="${k}" aria-label="Tirar o filtro ${esc(t+(v?": "+v:""))}">${esc(v?t+": "+v:t)} <span aria-hidden="true">×</span></button>`; }).join("");
+  const pg = [...new Set([1,F.pagina-1,F.pagina,F.pagina+1,pages])].filter(n=>n>=1&&n<=pages);
+  const pager = pages>1?`<nav class="pager" aria-label="Páginas">${F.pagina>1?`<button data-page="${F.pagina-1}" aria-label="Página anterior">‹</button>`:""}${pg.map((n,i)=>(i&&n-pg[i-1]>1?`<span aria-hidden="true">…</span>`:"")+`<button data-page="${n}" aria-label="Página ${n} de ${pages}" aria-current="${F.pagina===n}">${n}</button>`).join("")}${F.pagina<pages?`<button data-page="${F.pagina+1}" aria-label="Próxima página">›</button>`:""}</nav>`:"";
   return `<div class="wrap">
-    <form class="search" id="main-search" role="search" style="margin-top:26px;max-width:none">
+    <h1 class="tela">Buscar oportunidades</h1>
+    <form class="search" id="main-search" role="search" style="margin-top:14px;max-width:none">
       <label class="sr" for="q-main">O que você está procurando?</label>
       <input id="q-main" type="search" placeholder="O que você está procurando?" value="${esc(F.q)}" autocomplete="off">
       <button class="btn" type="submit">Buscar</button>
@@ -799,15 +836,17 @@ function viewBuscar(){
       <aside>${filterControls("d-")}</aside>
       <section>
         <details class="mfilters"><summary>Filtros</summary>${filterControls("m-")}</details>
+        <h2 class="sr">Resultados</h2>
         <div class="results-head">
           <strong>${all.length} ${all.length===1?"oportunidade":"oportunidades"}</strong>
           <label>Ordenar por <select id="ordem" data-f="ordem">
             ${[["relevancia","Relevância"],["encerrando","Encerrando primeiro"],["recentes","Mais recentes"],["alfabetica","Ordem alfabética"]].map(([v,t])=>`<option value="${v}"${F.ordem===v?" selected":""}>${t}</option>`).join("")}
           </select></label>
         </div>
+        ${ativos?`<div class="fl-tags">${ativos}</div>`:""}
         ${banner("buscar")}
         ${list.length ? grid(list) : `<div class="empty">Nenhuma oportunidade com esses filtros. Tente tirar algum filtro ou buscar outra palavra.</div>`}
-        ${pages>1?`<nav class="pager" aria-label="Páginas">${Array.from({length:pages},(_,i)=>`<button data-page="${i+1}" aria-current="${F.pagina===i+1}">${i+1}</button>`).join("")}</nav>`:""}
+        ${pager}
       </section>
     </div>
   </div>`;
@@ -818,7 +857,7 @@ function viewDetalhe(id){
   const o = DATA.find(x=>x.id===id);
   if(!o) return `<div class="wrap" style="padding:40px 0"><h1>Oportunidade não encontrada</h1><p>Ela pode ter sido removida. <a href="/buscar/">Voltar para a busca</a>.</p></div>`;
   const c = CATS[o.categoria] || CATS.cursos, st = statusOf(o);
-  const online = /ead|online/i.test(o.modalidade) ? (/presencial/i.test(o.modalidade) ? "Tem opções online e presenciais" : "Sim, a distância") : "Não, é presencial";
+  const online = onlineTxt(o);
   const termina = o.fluxoContinuo ? "Não tem prazo: inscrição a qualquer momento" : (o.encerramento ? fmtFull(o.encerramento,true) : UNCONF);
   const insc = safeUrl(o.linkInscricao), edital = safeUrl(o.linkEdital), site = safeUrl(o.siteOficial), fonte = safeUrl(o.fonte);
   const rows = [
@@ -837,7 +876,7 @@ function viewDetalhe(id){
       <p>${esc(o.descricao)}</p>
       <dl class="quick">
         <div><dt>Posso participar?</dt><dd>${val(o.escolaridade)}</dd></div>
-        <div><dt>É online?</dt><dd>${esc(online)}</dd></div>
+        <div><dt>É online?</dt><dd>${val(online)}</dd></div>
         <div><dt>Quando termina a inscrição?</dt><dd>${val(termina)}</dd></div>
       </dl>
       <dl class="info">${rows.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${val(v)}</dd></div>`).join("")}</dl>
@@ -852,7 +891,7 @@ function viewDetalhe(id){
       </div>
       <div class="box note">
         <p style="margin-top:0"><strong>Última verificação:</strong> ${esc(fmtDate(parseDate(o.verificadoEm))||"não informada")}</p>
-        <p><strong>Fonte:</strong> ${fonte?`<a href="${esc(fonte)}" target="_blank" rel="noopener">${o.fonteTipo==="oficial"?"página oficial":"notícia ou agregador"}</a>`:"não informada"}</p>
+        <p><strong>Fonte:</strong> ${fonte?`<a href="${esc(fonte)}" target="_blank" rel="noopener">${o.fonteTipo==="oficial"?"página oficial":"notícia ou agregador"}</a>`:(o.fonteTipo==="oficial"?"site da instituição":"notícia, a conferir no edital")}</p>
         <p style="margin-bottom:0">A inscrição é feita só no site da instituição. Confira sempre o edital: datas podem ser prorrogadas ou alteradas.</p>
       </div>
       ${(()=>{const sl={concursos:"concursos",cursos:"cursos",graduacao:"graduacao",pos:"pos-graduacao",stricto:"mestrado-e-doutorado",bolsas:"bolsas",descontos:"descontos",intercambio:"intercambios-gratuitos",carreira:"estagio-e-trainee"}[o.categoria]; if(!sl) return ""; const perm=`https://nuriteca.com.br/${sl}/${o.id}/`; return `<div class="box note"><p style="margin-top:0"><strong>Página desta oportunidade</strong></p><p>Endereço fixo, bom para compartilhar: <a href="${esc(perm)}">${esc(perm.replace("https://",""))}</a></p><button class="btn ghost" type="button" onclick="(navigator.clipboard?navigator.clipboard.writeText('${esc(perm)}'):Promise.reject()).then(()=>{this.textContent='Link copiado'}).catch(()=>{})">Copiar link</button></div>`})()}
@@ -861,20 +900,26 @@ function viewDetalhe(id){
 }
 
 let calMonth = (()=>{ const d=new Date(); return {y:+d.toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo",year:"numeric"}), m:+d.toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo",month:"numeric"})-1}; })();
-let calMode = "mes";
+let calMode = innerWidth<=700 ? "lista" : "mes", calDia = "", calLim = 40;
+let _ev = null;
+/* monta a agenda uma vez só e separa por dia */
 function events(){
-  const ev = [];
+  if(_ev) return _ev;
+  const l = [], dia = new Map(), agora = new Date();
   for(const o of DATA){
     if(o.fluxoContinuo) continue;
     const en = parseDate(o.encerramento,true), ab = parseDate(o.abertura,false);
-    if(en) ev.push({o, d:en, tipo:"fim"});
-    if(ab && statusOf(o)==="embreve") ev.push({o, d:ab, tipo:"inicio"});
+    if(en) l.push({o, d:en, k:dayKey(en), tipo:"fim"});
+    if(ab && statusOf(o,agora)==="embreve") l.push({o, d:ab, k:dayKey(ab), tipo:"inicio"});
   }
-  return ev.sort((a,b)=>a.d-b.d);
+  l.sort((a,b)=>a.d-b.d);
+  l.forEach(e=>{ dia.has(e.k) ? dia.get(e.k).push(e) : dia.set(e.k,[e]); });
+  return _ev = {l, dia};
 }
+const MES_NOME = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+function linhaCal(e, now){ const soon=e.tipo==="fim" && e.d>now && (e.d-now)/86400000<=7; return `<a href="${opHref(e.o.id)}"><span class="d"${soon?` style="color:var(--terracota)"`:""}>${esc(fmtShort(e.d))}</span><span><strong>${e.tipo==="fim"?"Último dia":"Abre"}</strong> · ${esc(e.o.titulo)}</span>${pill(e.o)}</a>`; }
 function viewCalendario(){
-  const ev = events(), now = new Date(), todayK = dayKey(now);
-  const names = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+  const {l:ev, dia} = events(), now = new Date(), todayK = dayKey(now), MAX = 5;
   let body;
   if(calMode==="mes"){
     const first = new Date(calMonth.y, calMonth.m, 1), start = new Date(first); start.setDate(1-first.getDay());
@@ -882,21 +927,23 @@ function viewCalendario(){
     for(let i=0;i<42;i++){
       const d = new Date(start); d.setDate(start.getDate()+i);
       const k = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
-      const items = ev.filter(e=>dayKey(e.d)===k);
-      cells.push(`<div class="day${d.getMonth()!==calMonth.m?" out":""}${k===todayK?" today":""}"><span class="num">${d.getDate()}</span>${items.map(e=>{const soon=e.tipo==="fim" && (e.d-now)/86400000<=7 && e.d>now; return `<a class="ev${e.tipo==="inicio"?" open":""}" href="${opHref(e.o.id)}" style="background:${soon?"var(--coral)":(CATS[e.o.categoria]||CATS.cursos).cor}" title="${esc((e.tipo==="fim"?"Termina: ":"Abre: ")+e.o.titulo)}">${e.tipo==="fim"?"Fim":"Abre"} · ${esc(e.o.titulo)}</a>`}).join("")}</div>`);
+      const items = dia.get(k)||[], n = items.length;
+      cells.push(`<div class="day${d.getMonth()!==calMonth.m?" out":""}${k===todayK?" today":""}"><span class="num">${d.getDate()}</span>${items.slice(0,MAX).map(e=>{const soon=e.tipo==="fim" && (e.d-now)/86400000<=7 && e.d>now; return `<a class="ev${e.tipo==="inicio"?" open":""}" href="${opHref(e.o.id)}" style="--ec:${soon?"var(--terracota)":(CATS[e.o.categoria]||CATS.cursos).cor}" title="${esc((e.tipo==="fim"?"Termina: ":"Abre: ")+e.o.titulo)}">${e.tipo==="fim"?"Fim":"Abre"} · ${esc(e.o.titulo)}</a>`}).join("")}${n?`<button type="button" class="dia-n${n>MAX?"":" so-cel"}" data-dia="${k}" aria-expanded="${calDia===k}" aria-label="${n>MAX?`+ ${n-MAX} neste dia. `:""}Ver ${n} ${n===1?"prazo":"prazos"} de ${d.getDate()} de ${MES_NOME[d.getMonth()]}"><span class="pc">+ ${n-MAX} neste dia</span><span class="cel">${n}</span></button>`:""}</div>`);
     }
-    body = `<div class="cal" role="grid" aria-label="Calendário de ${names[calMonth.m]}">${["dom","seg","ter","qua","qui","sex","sáb"].map(d=>`<div class="dow">${d}</div>`).join("")}${cells.join("")}</div>
-      <p class="note">Barra cheia: último dia de inscrição. Barra clara: dia em que as inscrições abrem. Em coral: termina nos próximos 7 dias.</p>`;
+    const doDia = calDia ? dia.get(calDia)||[] : [], [,mm,dd] = calDia.split("-");
+    body = `<div class="cal">${["dom","seg","ter","qua","qui","sex","sáb"].map(d=>`<div class="dow">${d}</div>`).join("")}${cells.join("")}</div>
+      <p class="note"><span class="so-pc">Fim: último dia de inscrição. Abre, com contorno: dia em que as inscrições abrem. Em terracota: termina nos próximos 7 dias.</span><span class="so-celular">O número mostra quantos prazos há em cada dia. Toque para ver a lista.</span></p>
+      ${doDia.length?`<section class="cal-dia" id="cal-dia" tabindex="-1"><h2>${+dd} de ${MES_NOME[+mm-1]}: ${doDia.length} ${doDia.length===1?"prazo":"prazos"}</h2><div class="list-cal">${doDia.map(e=>linhaCal(e,now)).join("")}</div></section>`:""}`;
   } else {
-    const fut = ev.filter(e=>e.d>=new Date(now.getTime()-86400000));
-    body = fut.length ? `<div class="list-cal">${fut.map(e=>{const soon=e.tipo==="fim"&&(e.d-now)/86400000<=7; return `<a href="${opHref(e.o.id)}"><span class="d" style="color:${soon?"var(--coral)":"inherit"}">${esc(fmtShort(e.d))}</span><span><strong>${e.tipo==="fim"?"Último dia":"Abre"}</strong> · ${esc(e.o.titulo)}</span>${pill(e.o)}</a>`}).join("")}</div>` : `<div class="empty">Sem datas futuras cadastradas.</div>`;
+    const fut = ev.filter(e=>e.k>=todayK);
+    body = fut.length ? `<div class="list-cal">${fut.slice(0,calLim).map(e=>linhaCal(e,now)).join("")}</div>${fut.length>calLim?`<p style="text-align:center;margin-top:18px"><button type="button" class="btn ghost" data-calmais>Mostrar mais (${fut.length-calLim})</button></p>`:""}` : `<div class="empty">Sem datas futuras cadastradas.</div>`;
   }
   return `<div class="wrap" style="padding-top:10px;padding-bottom:30px">
     <div class="cal-head">
-      <h2>Calendário de oportunidades</h2>
-      ${calMode==="mes"?`<button class="btn ghost small" data-cal="-1" aria-label="Mês anterior">‹</button><strong style="min-width:150px;text-align:center">${names[calMonth.m]} de ${calMonth.y}</strong><button class="btn ghost small" data-cal="1" aria-label="Próximo mês">›</button>`:""}
-      <button class="btn small${calMode==="mes"?"":" ghost"}" data-calmode="mes">Mês</button>
-      <button class="btn small${calMode==="lista"?"":" ghost"}" data-calmode="lista">Lista</button>
+      <h1>Calendário de oportunidades</h1>
+      ${calMode==="mes"?`<button class="btn ghost small" data-cal="-1" aria-label="Mês anterior">‹</button><strong style="min-width:150px;text-align:center" aria-live="polite">${MES_NOME[calMonth.m]} de ${calMonth.y}</strong><button class="btn ghost small" data-cal="1" aria-label="Próximo mês">›</button>`:""}
+      <button class="btn small${calMode==="mes"?"":" ghost"}" data-calmode="mes" aria-pressed="${calMode==="mes"}">Mês</button>
+      <button class="btn small${calMode==="lista"?"":" ghost"}" data-calmode="lista" aria-pressed="${calMode==="lista"}">Lista</button>
     </div>${body}</div>`;
 }
 
@@ -919,7 +966,7 @@ function alertMatches(a){
   return DATA.filter(o=>{
     if(!["aberta","embreve"].includes(statusOf(o))) return false;
     if(a.categoria && o.categoria!==a.categoria) return false;
-    if(a.estado && o.estado!==a.estado && o.estado!=="Nacional") return false;
+    if(a.estado && !noEstado(o,a.estado) && o.estado!=="Nacional") return false;
     if(a.modalidade && !modalidadeMatch(o,a.modalidade)) return false;
     if(a.prazo){ const d=daysLeft(o); if(!o.fluxoContinuo && (d===null || d>+a.prazo)) return false; }
     if(a.area){ const pq=parseQuery(a.area); if(pq.words.length && scoreItem(o,{words:pq.words,uf:null,cats:new Set()})<=0) return false; }
@@ -927,7 +974,7 @@ function alertMatches(a){
   });
 }
 function viewAlertas(){
-  const alerts = store.get("alertas",[]), seen = new Set(store.get("vistos",[]));
+  const alerts = lista(store.get("alertas",[])), seen = new Set(lista(store.get("vistos",[])));
   const blocks = alerts.map((a,i)=>{
     const m = alertMatches(a), novos = m.filter(o=>!seen.has(o.id));
     const desc = [a.area||"qualquer área", a.categoria?CATS[a.categoria].nome:"todas as categorias", a.estado?ESTADOS[a.estado]||a.estado:"todo o Brasil", a.modalidade||"qualquer modalidade", a.prazo?`terminando em até ${a.prazo} dias`:""].filter(Boolean).join(" · ");
@@ -935,7 +982,7 @@ function viewAlertas(){
   }).join("");
   return `<div class="wrap" style="padding-top:18px">
     <h1 style="font-size:40px;margin-top:10px">Alertas</h1>
-    <p class="note" style="max-width:62ch">Escolha os assuntos que interessam a você. Sempre que voltar, a Nuriteca mostra o que combina e marca o que é novidade, sem repetir o que você já viu. O aviso por e-mail chega na próxima versão.</p>
+    <p class="note" style="max-width:62ch">Escolha os assuntos que interessam a você. Sempre que voltar, a Nuriteca mostra o que combina e marca o que é novidade, sem repetir o que você já viu. O aviso aparece aqui, neste aparelho. Não enviamos por e-mail.</p>
     <form id="alert-form" class="box form-grid" style="margin:18px 0">
       <label class="field full" for="al-area">Assunto<input id="al-area" placeholder="Ex.: especialização em Educação, professor"></label>
       <label class="field" for="al-cat">Categoria<select id="al-cat"><option value="">Todas</option>${Object.entries(CATS).map(([k,c])=>`<option value="${k}">${esc(c.nome)}</option>`).join("")}</select></label>
@@ -998,7 +1045,7 @@ function listaPais(){
 }
 function desenhaMapa(){
   const box=document.getElementById("mm-mapas"); if(!box) return;
-  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612221702"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
+  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612221745"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
   const tem=new Set(intercAbertos().flatMap(paisesDe));
   const svg=([w,h,p])=>{ const it=Object.entries(p), at=(k)=>tem.has(k)?` class="on${paisSel===k?" sel":""}" data-pais="${k}"`:""; it.sort((a,b)=>tem.has(a[0])-tem.has(b[0])); return `<svg viewBox="0 0 ${w} ${h}">${it.map(([k,d])=>`<path${at(k)} d="${d}">${tem.has(k)?`<title>${esc(nomePais(k))}</title>`:""}</path>`).join("")}</svg>`; };
   box.querySelector(".mm-w").innerHTML=svg(MAPA_MUNDO.w); box.querySelector(".mm-e").innerHTML=svg(MAPA_MUNDO.e)+"<figcaption>Europa de perto</figcaption>";
@@ -1049,7 +1096,7 @@ function viewCarreira(){
     <h1 style="font-size:40px;margin-top:10px">Estágio, trainee e jovem aprendiz</h1>
     <p class="note" style="max-width:64ch">Programas de grandes empresas para quem está começando a carreira. A inscrição é sempre gratuita e feita no site oficial de cada empresa. Desconfie de quem cobra para inscrever você.</p>
     ${balaoIA()}
-    ${banner("carreira",["curriculo"])}
+    <a class="cv-bola cv-esq" href="/curriculo/"><span class="cv-ic" aria-hidden="true">${ICO_AD.curriculo}</span><span><b>Crie seu currículo grátis</b><small>3 modelos, pronto em PDF</small></span></a>
     <section class="block"><div class="block-head"><h2>Inscrições abertas</h2></div>${abertas.length?grid(abertas):`<div class="empty">Nenhum programa com inscrições abertas agora. Veja abaixo quando os principais costumam abrir.</div>`}</section>
     <section class="block"><div class="block-head"><h2>Programas para ficar de olho</h2></div><p class="note">Abrem todo ano. Quando abrir a próxima edição, aparece em "Inscrições abertas".</p>
       <div class="prog-grid">${PROGRAMAS_CARREIRA.map(p=>`<article class="prog"><h3>${esc(p.nome)}</h3><p><b>Quem pode:</b> ${esc(p.quem)}</p><p><b>O que oferece:</b> ${esc(p.oque)}</p><p><b>Quando abre:</b> ${esc(p.quando)}</p>${p.link?`<a href="${esc(p.link)}" target="_blank" rel="noopener">Site oficial ↗</a>`:""}</article>`).join("")}</div>
@@ -1074,7 +1121,7 @@ function viewContato(){
   </div>`;
 }
 
-const LEGAL_ATUALIZ = "11 de novembro de 2026";
+const LEGAL_ATUALIZ = "22 de dezembro de 2026";
 const LEGAL = {
 termos:{t:"Termos de uso", h:`
 <p>Bem-vindo(a) à Nuriteca (nuriteca.com.br), mantida por Gabi História LTDA (CNPJ 53.956.051/0001-58). Ao usar o site, você concorda com estes termos.</p>
@@ -1101,7 +1148,7 @@ privacidade:{t:"Política de privacidade", h:`
 <h2>2. Você não precisa de cadastro</h2>
 <p>Para pesquisar oportunidades não é preciso criar conta nem informar nenhum dado pessoal.</p>
 <h2>3. Dados que ficam só no seu aparelho</h2>
-<p>As oportunidades salvas, os alertas, os filtros de busca e o currículo que você monta no <a href="/curriculo/">criador de currículo</a> ficam guardados <b>apenas no seu navegador</b> (armazenamento local). Eles não são enviados para a Nuriteca. Você pode apagá-los limpando os dados do site no navegador.</p>
+<p>As oportunidades salvas, os alertas e o currículo que você monta no <a href="/curriculo/">criador de currículo</a> ficam guardados <b>apenas no seu navegador</b> (armazenamento local). Eles não são enviados para a Nuriteca. Você pode apagá-los limpando os dados do site no navegador.</p>
 <h2>4. Dados que você nos envia</h2>
 <p><b>Fale conosco:</b> nome, e-mail, assunto e mensagem, usados apenas para responder você. O envio passa pelo serviço FormSubmit, que entrega a mensagem no nosso e-mail. A base legal é o atendimento ao seu pedido.</p>
 <h2>5. Dados técnicos e estatísticas</h2>
@@ -1116,27 +1163,31 @@ privacidade:{t:"Política de privacidade", h:`
 <li>Saiba mais sobre como o Google usa os dados de sites parceiros em <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Como o Google usa informações de sites ou apps que usam nossos serviços</a>.</li>
 </ul>
 <p>Mesmo desativando os anúncios personalizados, você continuará vendo anúncios, só que menos relacionados aos seus interesses. A Nuriteca não tem acesso aos dados que o Google coleta por meio desses cookies e não controla quais anúncios aparecem. Anúncios não são recomendações da Nuriteca.</p>
-<h2>7. Links para outros sites</h2>
+<h2>7. Links de parceiros: Awin</h2>
+<p>Alguns anúncios, como o da GOL na página inicial, vêm da rede de afiliados <b>Awin</b>. A imagem é carregada dos servidores da Awin, que podem receber dados técnicos, como endereço IP e tipo de navegador. Se você clicar, a Awin e o anunciante podem usar cookies para registrar que a visita veio da Nuriteca, e podemos receber uma comissão se houver compra. Esses anúncios aparecem marcados como Publicidade. Veja a <a href="https://www.awin.com/br/privacy" target="_blank" rel="noopener">política de privacidade da Awin</a>.</p>
+<h2>8. Links para outros sites</h2>
 <p>A Nuriteca leva você aos sites oficiais de concursos, cursos e instituições. Ao sair daqui, valem as políticas de privacidade desses sites, pelas quais não respondemos.</p>
-<h2>8. Compartilhamento</h2>
+<h2>9. Compartilhamento</h2>
 <p>Não vendemos nem alugamos dados pessoais. Os dados só são compartilhados com os serviços citados nesta política, na medida necessária para funcionar, ou quando exigido por lei.</p>
-<h2>9. Por quanto tempo guardamos</h2>
+<h2>10. Por quanto tempo guardamos</h2>
 <p>Mensagens são guardadas pelo tempo necessário para atender você e cumprir obrigações legais.</p>
-<h2>10. Crianças e adolescentes</h2>
+<h2>11. Crianças e adolescentes</h2>
 <p>A Nuriteca é voltada a estudantes e adultos que buscam oportunidades de estudo e trabalho. Não coletamos de propósito dados de crianças. Se você é responsável e acredita que uma criança nos enviou dados, fale com a gente para apagarmos.</p>
-<h2>11. Seus direitos</h2>
+<h2>12. Seus direitos</h2>
 <p>Pela LGPD, você pode pedir a confirmação de que tratamos seus dados, o acesso, a correção, a exclusão, a portabilidade e informações sobre compartilhamento, entre outros direitos. É só escrever para <a href="mailto:nuriteca@gabihistoria.com.br">nuriteca@gabihistoria.com.br</a>. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
-<h2>12. Alterações</h2>
+<h2>13. Alterações</h2>
 <p>Esta política pode ser atualizada quando passarmos a usar novas ferramentas. A data da última atualização aparece no fim da página. Veja também a nossa <a href="/cookies/">Política de cookies</a>.</p>`},
 cookies:{t:"Política de cookies", h:`
 <p>Cookies e tecnologias parecidas são pequenos arquivos ou registros que um site guarda no seu navegador.</p>
 <h2>1. Armazenamento local da Nuriteca</h2>
-<p>Usamos o armazenamento local do navegador para lembrar das suas oportunidades salvas, dos seus alertas e dos filtros de busca. Essas informações não saem do seu aparelho.</p>
+<p>Usamos o armazenamento local do navegador para lembrar das suas oportunidades salvas, dos seus alertas e do currículo que você montar. Essas informações não saem do seu aparelho.</p>
 <h2>2. Cookies de publicidade (Google AdSense)</h2>
 <p>A Nuriteca exibe anúncios do Google AdSense. O Google e seus parceiros usam cookies para mostrar anúncios, inclusive com base nas suas visitas a este e a outros sites, medir resultados e evitar fraudes. Você pode desativar os anúncios personalizados nas <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configurações de anúncios do Google</a> ou em <a href="https://optout.aboutads.info" target="_blank" rel="noopener">aboutads.info</a>. Mais detalhes na nossa <a href="/privacidade/">Política de privacidade</a>.</p>
-<h2>3. Outros serviços</h2>
+<h2>3. Links de parceiros (Awin)</h2>
+<p>Anúncios de parceiros, como o da GOL, vêm da rede de afiliados Awin. Ao carregar ou clicar no anúncio, a Awin e o anunciante podem usar cookies para registrar que a visita veio da Nuriteca.</p>
+<h2>4. Outros serviços</h2>
 <p>As fontes do site vêm do Google Fonts, e o site é hospedado no GitHub Pages. Para contar visitas, usamos o Cloudflare Web Analytics, que não usa cookies. Esses serviços podem registrar dados técnicos de acesso conforme as políticas deles.</p>
-<h2>4. Como apagar ou bloquear</h2>
+<h2>5. Como apagar ou bloquear</h2>
 <p>Você pode apagar ou bloquear cookies a qualquer momento nas configurações do seu navegador, em "cookies e dados do site". Ao apagar os dados do site, as oportunidades salvas e os alertas são perdidos. Bloquear os cookies de publicidade não impede o uso da Nuriteca.</p>`},
 reembolso:{t:"Política de reembolso das apostilas", h:`
 <p>Esta política vale para as apostilas digitais (PDF) vendidas pela Nuriteca, mantida por Gabi História LTDA (CNPJ 53.956.051/0001-58), com pagamento via Pix pelo Mercado Pago.</p>
@@ -1181,75 +1232,12 @@ function viewAnuncie(){
 function viewSobre(){
   return `<div class="wrap" style="padding-top:28px;padding-bottom:28px;max-width:720px">
     <h1 style="font-size:40px">Como verificamos</h1>
-    <p>Cada oportunidade na Nuriteca tem fonte, link oficial (quando existe) e data da última verificação.</p>
+    <p>Cada oportunidade na Nuriteca tem link oficial (quando existe), data da última verificação e a indicação de onde veio a informação.</p>
     <p><strong>Status automático.</strong> Quando o prazo final passa, a oportunidade sai das abertas sozinha. Se uma data não pôde ser confirmada, ela aparece como "Em verificação" e nunca como aberta.</p>
     <p><strong>Fonte oficial ou notícia.</strong> Na página de cada oportunidade dizemos se a informação veio direto da instituição ou de uma notícia. Quando vem de notícia, leia o edital antes de se inscrever.</p>
     <p><strong>Gratuito de verdade.</strong> Separamos o que é totalmente gratuito do que tem curso gratuito mas cobra taxa de inscrição. Concursos públicos aparecem com o valor da taxa.</p>
-    <p><strong>Sem inscrição aqui.</strong> A Nuriteca nunca pede pagamento nem dados pessoais. Toda inscrição é feita no site da instituição.</p>
+    <p><strong>Sem inscrição aqui.</strong> A Nuriteca nunca cobra nem recebe inscrições. Só pedimos nome e e-mail se você escrever pelo <a href="/contato/">Fale conosco</a>. Toda inscrição é feita no site da instituição.</p>
   </div>`;
-}
-
-/* ---------- painel do administrador ---------- */
-const FIELDS = [
-  ["titulo","Nome oficial","text",true],["categoria","Categoria","cat",false],["subtipo","Tipo","text",false],
-  ["instituicao","Instituição","text",true],["estado","Estado (UF ou Nacional)","text",false],["municipio","Município","text",false],
-  ["area","Área do conhecimento","text",false],["modalidade","Modalidade","text",false],["vagas","Vagas","text",false],
-  ["escolaridade","Escolaridade exigida","text",false],["abertura","Abertura (AAAA-MM-DD ou AAAA-MM-DDTHH:MM)","text",false],
-  ["encerramento","Prazo final (AAAA-MM-DD ou AAAA-MM-DDTHH:MM)","text",false],["taxa","Valor da inscrição","text",false],
-  ["gratuidade","Gratuidade (Gratuito / Curso gratuito, com taxa de inscrição / Taxa de inscrição)","text",false],
-  ["isencao","Isenção de taxa","text",false],["certificacao","Certificado ou diploma","text",false],
-  ["linkInscricao","Link oficial de inscrição","url",false],["linkEdital","Link do edital","url",false],["siteOficial","Site oficial","url",false],
-  ["fonte","Fonte (link)","url",true],["fonteTipo","Tipo de fonte (oficial ou secundaria)","text",false],
-  ["prerequisitos","Pré-requisitos","area",false],["documentos","Documentação necessária","area",false],["descricao","Descrição","area",true]
-];
-let editing = null;
-function viewAdmin(){
-  if(!isAdmin) return `<div class="wrap" style="padding:40px 0"><h1>Painel</h1><p>Esta área é só para quem administra a Nuriteca.</p></div>`;
-  const now = new Date(), cnt = s => DATA.filter(o=>statusOf(o,now)===s).length;
-  const old = DATA.filter(o=>!o.fluxoContinuo && statusOf(o,now)!=="encerrada" && (now - (parseDate(o.verificadoEm)||0))/86400000 > 7);
-  const keyOf = o => norm(o.titulo).replace(/[^a-z0-9]/g,"").slice(0,40)+"|"+norm(o.instituicao).slice(0,20);
-  const groups = {}; DATA.forEach(o=>{ (groups[keyOf(o)] ||= []).push(o); });
-  const dups = Object.values(groups).filter(g=>g.length>1);
-  const e = editing || {};
-  return `<div class="wrap" style="padding:18px 0 40px">
-    <h1 style="font-size:40px;margin-top:10px">Painel</h1>
-    ${dataSource!=="db"?`<div class="banner-msg">O banco de dados não respondeu. Você está vendo a cópia publicada, e as alterações não podem ser salvas agora.</div>`:""}
-    <div class="stats" style="margin:16px 0">
-      <div class="stat"><b>${DATA.length}</b>cadastradas</div><div class="stat"><b>${cnt("aberta")}</b>abertas</div>
-      <div class="stat"><b>${cnt("embreve")}</b>em breve</div><div class="stat"><b>${cnt("encerrada")}</b>encerradas</div>
-      <div class="stat"><b>${cnt("verificacao")}</b>em verificação</div><div class="stat"><b>${old.length}</b>verificação vencida</div>
-    </div>
-    <p class="note">Estatísticas de acesso dependem de hospedagem própria e entram na versão 2.</p>
-    ${old.length?`<section class="block"><h2 style="font-size:22px">Verificar fontes de novo (mais de 7 dias)</h2><ul>${old.map(o=>`<li><a href="${esc(safeUrl(o.fonte))}" target="_blank" rel="noopener">${esc(o.titulo)}</a> · verificada em ${esc(fmtDate(parseDate(o.verificadoEm)))}</li>`).join("")}</ul></section>`:""}
-    ${dups.length?`<section class="block"><h2 style="font-size:22px">Possíveis duplicadas</h2><ul>${dups.map(g=>`<li>${g.map(o=>esc(o.titulo)).join(" ⇄ ")}</li>`).join("")}</ul></section>`:""}
-    <section class="block"><h2 style="font-size:22px">Erros de coleta</h2><p class="note">A coleta automática roda pela tarefa programada de verificação. Nenhum erro registrado.</p></section>
-    <section class="block">
-      <h2 style="font-size:22px">${editing?"Editar oportunidade":"Adicionar oportunidade"}</h2>
-      <form id="adm-form" class="box form-grid" style="margin-top:12px">
-        ${FIELDS.map(([k,l,t,req])=>{
-          const v = e[k] ?? "";
-          if(t==="cat") return `<label class="field" for="f-${k}">${l}<select id="f-${k}" name="${k}">${Object.entries(CATS).map(([ck,c])=>`<option value="${ck}"${v===ck?" selected":""}>${esc(c.nome)}</option>`).join("")}</select></label>`;
-          if(t==="area") return `<label class="field full" for="f-${k}">${l}<textarea id="f-${k}" name="${k}" rows="3"${req?" required":""}>${esc(v)}</textarea></label>`;
-          return `<label class="field" for="f-${k}">${l}<input id="f-${k}" name="${k}" type="${t==="url"?"url":"text"}" value="${esc(v)}"${req?" required":""}></label>`;
-        }).join("")}
-        <label class="field" for="f-fluxo"><span><input type="checkbox" id="f-fluxo" name="fluxoContinuo"${e.fluxoContinuo?" checked":""}> Inscrição contínua (sem prazo)</span></label>
-        <label class="field" for="f-parc"><span><input type="checkbox" id="f-parc" name="parceiro"${e.parceiro?" checked":""}> Parceria comercial (aparece marcada)</span></label>
-        <label class="field" for="f-verif"><span><input type="checkbox" id="f-verif" name="verificado"${e.verificado?" checked":""}> Conferida na fonte hoje</span></label>
-        <div class="full" style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="submit">${editing?"Salvar alterações":"Adicionar"}</button>${editing?`<button class="btn ghost" type="button" data-cancel>Cancelar</button>`:""}</div>
-      </form>
-    </section>
-    <section class="block"><h2 style="font-size:22px">Todas as oportunidades</h2>
-      <div class="tablewrap"><table class="adm"><thead><tr><th>Oportunidade</th><th>Status</th><th>Prazo</th><th>Verificada</th><th>Ações</th></tr></thead><tbody>
-      ${DATA.slice().sort((a,b)=>a.titulo.localeCompare(b.titulo,"pt")).map(o=>`<tr><td><a href="${opHref(o.id)}">${esc(o.titulo)}</a></td><td>${pill(o)}</td><td>${esc(o.fluxoContinuo?"contínuo":fmtFull(o.encerramento,true)||"—")}</td><td>${esc(fmtDate(parseDate(o.verificadoEm))||"—")}</td>
-      <td style="white-space:nowrap"><button class="btn ghost small" data-edit="${esc(o.id)}">Editar</button> <button class="btn ghost small" data-verify="${esc(o.id)}">Marcar verificada</button> <button class="btn ghost small" data-del="${esc(o.id)}">Excluir</button></td></tr>`).join("")}
-      </tbody></table></div>
-    </section>
-  </div>`;
-}
-async function saveDoc(o){
-  if(!db){ toast("Banco de dados indisponível agora"); return false; }
-  try{ await db.collection("oportunidades").doc(o.id).set(o); return true; }
-  catch(err){ toast(err && err.code==="invalid_argument" ? "Você não tem permissão para salvar" : "Não foi possível salvar. Tente de novo."); return false; }
 }
 
 /* ---------- roteador ---------- */
@@ -1292,12 +1280,12 @@ function viewTeste(k){
     <div class="quiz-nav">${st.i>0?`<button type="button" onclick="qzVolta('${k}')">← Voltar</button>`:"<span></span>"}<span>${n-st.i} restantes</span></div>
   </div></div>`;
 }
-window.QZ=QZ;window.qzResp=qzResp;window.qzVolta=qzVolta;window.render=render;
+window.QZ=QZ;window.qzResp=qzResp;window.qzVolta=qzVolta;window.render=()=>render();
 function qzResp(k,oi){ const st=qzState(k); st.r[st.i]=oi; st.i++; render(); window.scrollTo(0,0); }
 function qzVolta(k){ const st=qzState(k); if(st.i>0){ st.i--; st.r.length=st.i; } render(); }
-const VIEWS = {"teste-graduacao":()=>viewTeste("graduacao"), "teste-concurso":()=>viewTeste("concurso"), inicio:viewInicio, descontos:viewDescontos, intercambios:viewIntercambios, carreira:viewCarreira, contato:viewContato, anuncie:viewAnuncie, termos:()=>viewLegal("termos"), privacidade:()=>viewLegal("privacidade"), cookies:()=>viewLegal("cookies"), reembolso:()=>viewLegal("reembolso"), buscar:viewBuscar, calendario:viewCalendario, minhas:viewMinhas, alertas:viewAlertas, admin:viewAdmin, sobre:viewSobre, curriculo:()=>viewCurriculo()};
+const VIEWS = {"teste-graduacao":()=>viewTeste("graduacao"), "teste-concurso":()=>viewTeste("concurso"), inicio:viewInicio, descontos:viewDescontos, intercambios:viewIntercambios, carreira:viewCarreira, contato:viewContato, anuncie:viewAnuncie, termos:()=>viewLegal("termos"), privacidade:()=>viewLegal("privacidade"), cookies:()=>viewLegal("cookies"), reembolso:()=>viewLegal("reembolso"), buscar:viewBuscar, calendario:viewCalendario, minhas:viewMinhas, alertas:viewAlertas, sobre:viewSobre, curriculo:()=>viewCurriculo()};
 /* ---------- endereços: cada tela e cada oportunidade tem um endereço próprio (contabilizado no Cloudflare) ---------- */
-const VIEW_PATH = {"inicio": "/", "buscar": "/buscar/", "calendario": "/calendario/", "minhas": "/minhas/", "descontos": "/descontos-e-bolsas/", "intercambios": "/intercambios/", "carreira": "/carreira/", "contato": "/contato/", "anuncie": "/anuncie/", "termos": "/termos/", "privacidade": "/privacidade/", "cookies": "/cookies/", "reembolso": "/reembolso/", "alertas": "/alertas/", "admin": "/painel/", "sobre": "/sobre/", "teste-graduacao": "/teste-graduacao/", "teste-concurso": "/teste-concurso/", "curriculo": "/curriculo/"};
+const VIEW_PATH = {"inicio": "/", "buscar": "/buscar/", "calendario": "/calendario/", "minhas": "/minhas/", "descontos": "/descontos-e-bolsas/", "intercambios": "/intercambios/", "carreira": "/carreira/", "contato": "/contato/", "anuncie": "/anuncie/", "termos": "/termos/", "privacidade": "/privacidade/", "cookies": "/cookies/", "reembolso": "/reembolso/", "alertas": "/alertas/", "sobre": "/sobre/", "teste-graduacao": "/teste-graduacao/", "teste-concurso": "/teste-concurso/", "curriculo": "/curriculo/"};
 const PATH_VIEW = Object.fromEntries(Object.entries(VIEW_PATH).map(([k,v])=>[v,k]));
 const CAT_SLUG = {concursos:"concursos",cursos:"cursos",graduacao:"graduacao",pos:"pos-graduacao",stricto:"mestrado-e-doutorado",bolsas:"bolsas",descontos:"descontos",intercambio:"intercambios-gratuitos",carreira:"estagio-e-trainee"};
 const SLUG_CAT = Object.fromEntries(Object.entries(CAT_SLUG).map(([k,v])=>[v,k]));
@@ -1311,28 +1299,35 @@ function routeOf(path){
   return null;
 }
 function route(){ return routeOf(location.pathname) || {v:"inicio"}; }
-function go(path){ if(path!==location.pathname+location.search) history.pushState(null,"",path); render(); }
+try{ history.scrollRestoration="manual"; }catch(e){}
+const guardaY = () => { try{ history.replaceState({y:Math.round(scrollY)},""); }catch(e){} };
+function go(path){ if(path!==location.pathname+location.search){ guardaY(); history.pushState(null,"",path); } render(); }
+addEventListener("pagehide", guardaY);
 // links antigos com # (ex.: nuriteca.com.br/#op-xyz ou /#contato) passam para o endereço novo
 (function(){ const h = location.hash.slice(1); if(!h) return; let p = null;
   if(h.startsWith("op-")) p = opHref(h.slice(3)); else if(VIEW_PATH[h]) p = VIEW_PATH[h];
   if(p) history.replaceState(null,"",p); })();
+const TITULO = {inicio:"Nuriteca: concursos, cursos, bolsas, intercâmbios e estágios gratuitos",buscar:"Buscar oportunidades gratuitas | Nuriteca",calendario:"Calendário de prazos | Nuriteca",descontos:"Descontos e bolsas de estudo | Nuriteca",intercambios:"Intercâmbios gratuitos | Nuriteca",carreira:"Estágio, trainee e jovem aprendiz | Nuriteca",contato:"Fale conosco | Nuriteca",anuncie:"Anuncie na Nuriteca",sobre:"Sobre a Nuriteca e como verificamos as oportunidades",termos:"Termos de uso | Nuriteca",privacidade:"Política de privacidade | Nuriteca",cookies:"Política de cookies | Nuriteca",reembolso:"Política de reembolso | Nuriteca","teste-concurso":"Teste: qual concurso combina com você? | Nuriteca","teste-graduacao":"Teste: qual faculdade combina com você? | Nuriteca",curriculo:"Criador de currículo grátis: 3 modelos para baixar em PDF | Nuriteca",minhas:"Minhas oportunidades | Nuriteca",alertas:"Alertas | Nuriteca"};
+/* a tela é redesenhada a cada ação: anota onde estava o teclado para devolver o foco */
+function ondeFoco(){ const e=document.activeElement; if(!e||!e.closest||!e.closest("#app")) return ""; if(e.id && e.id!=="app") return "#"+CSS.escape(e.id); for(const a of ["fav","page","cal","calmode","dia","tira"]) if(e.dataset[a]!==undefined) return `[data-${a}="${CSS.escape(e.dataset[a])}"]`; return ""; }
 let lastRoute = "";
-function render(){
-  const r = route(), app = $("#app");
+function render(y){
+  const r = route(), app = $("#app"), foco = ondeFoco(), abertoM = !!$("details.mfilters[open]");
+  if(r.v==="buscar") F = lerF();
   app.innerHTML = r.v==="op" ? viewDetalhe(r.id) : VIEWS[r.v]();
   document.querySelectorAll("nav.main a").forEach(a=>{ if(a.getAttribute("href")!==VIEW_PATH[r.v]) a.removeAttribute("aria-current"); else a.setAttribute("aria-current","page"); });
-  $("#nav-admin").hidden = !isAdmin;
   const key = location.pathname;
-  if(key!==lastRoute){ window.scrollTo(0,0); lastRoute = key; }
+  if(key!==lastRoute){ if(lastRoute) app.focus({preventScroll:true}); window.scrollTo(0, y>0?y:0); lastRoute = key; }
+  else { if(abertoM) $("details.mfilters")?.setAttribute("open",""); if(foco){ const e=$(foco)||$("#app"); e.focus({preventScroll:true}); } }
   if(r.v==="curriculo" && window.cvInit) cvInit();
-  if(r.v==="alertas"){ const ids=new Set(store.get("vistos",[])); store.get("alertas",[]).forEach(a=>alertMatches(a).forEach(o=>ids.add(o.id))); setTimeout(()=>store.set("vistos",[...ids]),0); }
-  if(r.v==="op"){ const o=DATA.find(x=>x.id===r.id); document.title = o ? o.titulo+" · Nuriteca" : "Nuriteca"; } else if(r.v==="curriculo") document.title = "Criador de currículo grátis | Nuriteca"; else document.title = r.v==="inicio" ? "Nuriteca: concursos, cursos, bolsas, intercâmbios e estágios gratuitos" : "Nuriteca";
+  if(r.v==="alertas"){ const ids=new Set(lista(store.get("vistos",[]))); lista(store.get("alertas",[])).forEach(a=>alertMatches(a).forEach(o=>ids.add(o.id))); setTimeout(()=>store.set("vistos",[...ids]),0); }
+  if(r.v==="op"){ const o=DATA.find(x=>x.id===r.id); document.title = o ? o.titulo+" | Nuriteca" : "Nuriteca"; } else document.title = TITULO[r.v] || "Nuriteca";
 }
-window.addEventListener("popstate", render);
+window.addEventListener("popstate", ()=>render(history.state && history.state.y));
 
 
 /* ---------- eventos ---------- */
-function setF(k,v){ F[k]=v; if(k!=="pagina") F.pagina=1; const {pagina,...keep}=F; store.set("filtros",keep); }
+function setF(k,v){ F[k]=v; if(k!=="pagina") F.pagina=1; if(k==="estado") F.municipio=""; if(k==="estado"||k==="categoria") F.instituicao=""; if(route().v==="buscar") history.replaceState(history.state,"",urlF()); }
 document.addEventListener("submit", async ev=>{
   if(ev.target && ev.target.id==="contato-form"){
     ev.preventDefault();
@@ -1340,53 +1335,46 @@ document.addEventListener("submit", async ev=>{
     const d=Object.fromEntries(new FormData(f).entries());
     if(d._honey) return;
     if(!d.nome||!d.email||!d.assunto||!d.mensagem||!/^\S+@\S+\.\S+$/.test(d.email)){ st.textContent="Preencha todos os campos com um e-mail válido."; return; }
-    bt.disabled=true;
-    // O FormSubmit chega a levar mais de 45 s para responder, mas entrega. Enviamos em segundo plano (keepalive continua mesmo se a pessoa fechar a página).
-    fetch("https://formsubmit.co/ajax/nuriteca@gabihistoria.com.br",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({nome:d.nome,email:d.email,assunto:d.assunto,mensagem:d.mensagem,_subject:"Nuriteca · "+d.assunto+" · "+d.nome,_replyto:d.email,_template:"table",_captcha:"false"})})
-      .then(r=>r.json().catch(()=>({}))).then(j=>{ if(String(j.success)==="false") console.error("FormSubmit:", j); }).catch(e=>console.error("FormSubmit:", e));
-    f.reset(); st.textContent="Mensagem enviada! Obrigada pelo contato, respondemos em breve.";
-    bt.disabled=false;
+    // O FormSubmit chega a levar mais de 45 s para responder. Só confirmamos depois da resposta; se falhar, o texto continua na tela.
+    bt.disabled=true; const rot=bt.textContent; bt.textContent="Enviando…"; st.textContent="Enviando sua mensagem. Pode levar até um minuto; mantenha esta página aberta.";
+    const c=new AbortController(), tm=setTimeout(()=>c.abort(),90000);
+    try{
+      const res=await fetch("https://formsubmit.co/ajax/nuriteca@gabihistoria.com.br",{method:"POST",signal:c.signal,headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({nome:d.nome,email:d.email,assunto:d.assunto,mensagem:d.mensagem,_subject:"Nuriteca · "+d.assunto+" · "+d.nome,_replyto:d.email,_template:"table",_captcha:"false"})});
+      const j=await res.json();
+      if(!res.ok || String(j.success)!=="true") throw new Error(j.message||res.status);
+      f.reset(); st.textContent="Mensagem enviada! Obrigada pelo contato, respondemos em breve.";
+    }catch(e){
+      console.error("FormSubmit:", e);
+      st.innerHTML=`Não conseguimos confirmar o envio. Seu texto continua aqui: tente de novo ou escreva para <a href="mailto:nuriteca@gabihistoria.com.br?subject=${encodeURIComponent(d.assunto)}&body=${encodeURIComponent(d.mensagem)}">nuriteca@gabihistoria.com.br</a>.`;
+    }
+    clearTimeout(tm); bt.disabled=false; bt.textContent=rot;
     return;
   }
 });
 document.addEventListener("submit", async ev=>{
   const f = ev.target; ev.preventDefault();
-  if(f.id==="home-search"){ setF("q", $("#q-home").value.trim()); F.categoria=""; go("/buscar/"); }
+  if(f.id==="home-search"){ go(urlF(Object.assign({},FV,{q:$("#q-home").value.trim()}))); }
   if(f.id==="main-search"){ setF("q", $("#q-main").value.trim()); render(); }
   if(f.id==="alert-form"){
     const a = {area:$("#al-area").value.trim(), categoria:$("#al-cat").value, estado:$("#al-uf").value, modalidade:$("#al-mod").value, prazo:$("#al-prazo").value};
-    store.set("alertas",[...store.get("alertas",[]), a]); render(); toast("Alerta criado");
-  }
-  if(f.id==="adm-form"){
-    const fd = new FormData(f), o = Object.assign({}, editing||{});
-    FIELDS.forEach(([k])=>o[k]=String(fd.get(k)||"").trim());
-    ["linkInscricao","linkEdital","siteOficial","fonte"].forEach(k=>{ if(o[k] && !safeUrl(o[k])) o[k]=""; });
-    o.fluxoContinuo = fd.get("fluxoContinuo")==="on"; o.parceiro = fd.get("parceiro")==="on"; o.verificado = fd.get("verificado")==="on";
-    const today = dayKey(new Date());
-    if(o.verificado) o.verificadoEm = today;
-    if(!o.id){ o.id = norm(o.titulo).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,60) + "-" + Date.now().toString(36); o.criadoEm = today; }
-    if(await saveDoc(o)){ editing=null; toast("Salvo"); render(); }
+    if(!a.area && !a.categoria && !a.estado && !a.modalidade && !a.prazo){ toast("Escolha pelo menos um assunto ou filtro"); $("#al-area").focus(); return; }
+    const ja=lista(store.get("alertas",[])); if(ja.some(x=>JSON.stringify(x)===JSON.stringify(a))){ toast("Você já tem esse alerta"); return; }
+    store.set("alertas",[...ja, a]); render(); toast("Alerta criado");
   }
 });
 document.addEventListener("click", ev=>{ const a=ev.target.closest&&ev.target.closest("[data-assunto]"); if(a) store._mem.assuntoPre=a.dataset.assunto; }, true);
 document.addEventListener("click", async ev=>{
   const t = ev.target.closest("button,a"); if(!t) return;
   if(t.dataset.fav){ ev.preventDefault(); toggleFav(t.dataset.fav); return; }
-  if(t.dataset.q){ setF("q", t.dataset.q); F.categoria=""; go("/buscar/"); return; }
-  if(t.dataset.cat){ F = {q:"",categoria:t.dataset.cat,estado:"",municipio:"",instituicao:"",area:"",escolaridade:"",modalidade:"",gratuidade:"",certificacao:"",abertas:false,ate:"",ordem:F.ordem||"relevancia",pagina:1}; setF("categoria", t.dataset.cat); go("/buscar/"); ev.preventDefault(); return; }
-  if(t.hasAttribute("data-clear")){ F = {q:F.q,categoria:"",estado:"",municipio:"",instituicao:"",area:"",escolaridade:"",modalidade:"",gratuidade:"",certificacao:"",abertas:false,ate:"",ordem:"relevancia",pagina:1}; setF("q",F.q); render(); return; }
-  if(t.dataset.page){ F.pagina=+t.dataset.page; render(); window.scrollTo(0,0); return; }
-  if(t.dataset.cal){ calMonth.m += +t.dataset.cal; if(calMonth.m<0){calMonth.m=11;calMonth.y--;} if(calMonth.m>11){calMonth.m=0;calMonth.y++;} render(); return; }
-  if(t.dataset.calmode){ calMode=t.dataset.calmode; render(); return; }
-  if(t.dataset.delalert){ const a=store.get("alertas",[]); a.splice(+t.dataset.delalert,1); store.set("alertas",a); render(); return; }
-  if(t.dataset.edit){ editing = Object.assign({}, DATA.find(o=>o.id===t.dataset.edit)); render(); $("#adm-form")?.scrollIntoView(); return; }
-  if(t.hasAttribute("data-cancel")){ editing=null; render(); return; }
-  if(t.dataset.verify){ const o=Object.assign({},DATA.find(x=>x.id===t.dataset.verify),{verificado:true,verificadoEm:dayKey(new Date())}); if(await saveDoc(o)) toast("Marcada como verificada"); return; }
-  if(t.dataset.del){
-    if(t.dataset.confirm!=="1"){ t.dataset.confirm="1"; t.textContent="Confirmar exclusão"; return; }
-    if(!db){ toast("Banco de dados indisponível agora"); return; }
-    try{ await db.collection("oportunidades").doc(t.dataset.del).set({excluida:true, excluidaEm:dayKey(new Date())}); toast("Excluída"); }catch(e){ toast("Não foi possível excluir"); }
-  }
+  if(t.dataset.q){ go(urlF(Object.assign({},FV,{q:t.dataset.q}))); return; }
+  if(t.dataset.tira){ setF(t.dataset.tira, FV[t.dataset.tira]); render(); return; }
+  if(t.hasAttribute("data-clear")){ F=Object.assign({},FV,{q:F.q}); setF("q",F.q); render(); return; }
+  if(t.dataset.page){ setF("pagina",+t.dataset.page); render(); $("#app").focus({preventScroll:true}); window.scrollTo(0,0); return; }
+  if(t.dataset.cal){ calDia=""; calMonth.m += +t.dataset.cal; if(calMonth.m<0){calMonth.m=11;calMonth.y--;} if(calMonth.m>11){calMonth.m=0;calMonth.y++;} render(); return; }
+  if(t.dataset.calmode){ calMode=t.dataset.calmode; calDia=""; render(); return; }
+  if(t.dataset.dia){ calDia=calDia===t.dataset.dia?"":t.dataset.dia; render(); const p=$("#cal-dia"); if(p){ p.focus({preventScroll:true}); p.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"}); } return; }
+  if(t.hasAttribute("data-calmais")){ const n=calLim; calLim+=40; render(); document.querySelectorAll(".list-cal a")[n]?.focus({preventScroll:true}); return; }
+  if(t.dataset.delalert){ const a=lista(store.get("alertas",[])); a.splice(+t.dataset.delalert,1); store.set("alertas",a); render(); return; }
 });
 document.addEventListener("change", ev=>{
   const el = ev.target; if(!el.dataset || !el.dataset.f) return;
@@ -1396,58 +1384,14 @@ document.addEventListener("change", ev=>{
 // cliques em links internos trocam o endereço sem recarregar a página
 document.addEventListener("click", ev=>{
   if(ev.defaultPrevented || ev.button!==0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
-  const a = ev.target.closest && ev.target.closest("a[href]"); if(!a || a.target==="_blank" || a.hasAttribute("download")) return;
+  const a = ev.target.closest && ev.target.closest("a[href]"); if(!a || a.target==="_blank" || a.hasAttribute("download") || a.getAttribute("href").charAt(0)==="#") return;
   const u = new URL(a.getAttribute("href"), location.href); if(u.origin!==location.origin || !routeOf(u.pathname)) return;
   ev.preventDefault(); go(u.pathname + u.search);
 });
 /* ---------- inicialização ---------- */
-render();
-(async ()=>{
-  if(!window.claude || !window.claude.use) return;
-  try{
-    user = await window.claude.use("user");
-    if(user){ isAdmin = !!(user.isOwner && user.isOwner()) || !!(user.canEdit && user.canEdit()); }
-    db = await window.claude.use("db");
-    if(db){
-      const timer = setTimeout(()=>{ dataSource="snapshot"; render(); }, 10000);
-      db.collection("oportunidades").onSnapshot(snap=>{
-        clearTimeout(timer);
-        // A cópia publicada é a base; o banco guarda novidades, correções e exclusões por cima dela.
-        const byId = new Map((window.SNAPSHOT||[]).map(o=>[o.id,o]));
-        snap.docs.forEach(d=>{ const v=d.data()||{}; if(v.excluida) byId.delete(d.id); else byId.set(d.id, Object.assign({id:d.id}, v)); });
-        DATA = [...byId.values()]; dataSource="db";
-        render();
-      }, ()=>{ clearTimeout(timer); });
-    }
-    render();
-  }catch(e){ render(); }
-})();
+{ const n=performance.getEntriesByType && performance.getEntriesByType("navigation")[0]; render(n && n.type!=="navigate" && history.state ? history.state.y : 0); }
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4630aa3a77ee4dfab0a3afe9851de284"}'></script><!-- End Cloudflare Web Analytics -->
-<script>
-/* Popup de destaque: aparece uma vez por visitante e some sozinho depois do prazo. Para trocar, mude PROMO. */
-(function(){
-  var PROMO={id:"dubai-pfl-2026", ate:"2026-12-06T00:00:00Z", link:"/guias/sorteio-viagem-dubai-pfl/",
-    tag:"Sorteio gratuito", titulo:"Viagem para Dubai com acompanhante, de graça",
-    texto:"Uma liga de MMA está sorteando viagem para duas pessoas, com passagem, hotel, ingressos e US$ 1.000. E brasileiro pode participar. Inscrições até 21/12.",
-    botao:"Ver como participar"};
-  try{
-    if(new Date()>new Date(PROMO.ate)) return;
-    if(location.pathname.indexOf(PROMO.link)===0) return;
-    if(localStorage.getItem("promo-visto")===PROMO.id) return;
-  }catch(e){}
-  function fechar(){ try{localStorage.setItem("promo-visto",PROMO.id)}catch(e){} var b=document.getElementById("promo-bg"); if(b) b.remove(); document.removeEventListener("keydown",esc); }
-  function esc(e){ if(e.key==="Escape") fechar(); }
-  setTimeout(function(){
-    var bg=document.createElement("div"); bg.className="promo-bg"; bg.id="promo-bg";
-    bg.innerHTML='<div class="promo" role="dialog" aria-modal="true" aria-labelledby="promo-t"><button class="promo-x" type="button" aria-label="Fechar">×</button><span class="promo-tag">'+PROMO.tag+'</span><h2 id="promo-t">'+PROMO.titulo+'</h2><p>'+PROMO.texto+'</p><a class="btn-promo" href="'+PROMO.link+'">'+PROMO.botao+' →</a><button class="depois" type="button">Agora não</button></div>';
-    bg.addEventListener("click",function(e){ if(e.target===bg||e.target.classList.contains("promo-x")||e.target.classList.contains("depois")) fechar(); });
-    bg.querySelector(".btn-promo").addEventListener("click",function(){ try{localStorage.setItem("promo-visto",PROMO.id)}catch(e){} });
-    document.body.appendChild(bg); document.addEventListener("keydown",esc);
-    bg.querySelector(".btn-promo").focus();
-  },1200);
-})();
-</script>
 </body>
 </html>

@@ -20,7 +20,7 @@ const CATS = {
   pos:         { slug: "pos-graduacao",        nome: "Pós-graduações gratuitas",         titulo: "Pós-graduações gratuitas com inscrições abertas",      cor: "#B9583C" },
   stricto:     { slug: "mestrado-e-doutorado", nome: "Mestrados e doutorados",           titulo: "Mestrados e doutorados com inscrições abertas",        cor: "#2F6B73" },
   bolsas:      { slug: "bolsas",               nome: "Bolsas e oportunidades",           titulo: "Bolsas e oportunidades com inscrições abertas",        cor: "#C97B8E" },
-  descontos:   { slug: "descontos",            nome: "Descontos e bolsas de estudo",     titulo: "Descontos e bolsas de estudo",                         cor: "#9C7FB4" },
+  descontos:   { slug: "descontos",            nome: "Descontos e bolsas de estudo",     titulo: "Lista de descontos e bolsas de estudo",                         cor: "#9C7FB4" },
   intercambio: { slug: "intercambios-gratuitos", nome: "Intercâmbios gratuitos",         titulo: "Intercâmbios gratuitos e bolsas para estudar no exterior", cor: "#D9A441",
     intro: `<p class="desc">Intercâmbio gratuito existe, e não é só para quem já tem dinheiro. Aqui estão os programas de intercâmbio gratuito e com bolsa integral abertos para estudantes brasileiros: do ensino médio ao mestrado e doutorado, com curso, moradia ou passagem pagos. Cada um tem o prazo, quem pode participar e o link oficial para a inscrição.</p><p>Está no ensino médio? Leia o guia <a href="/guias/intercambio-gratuito-ensino-medio/">Intercâmbio de graça no ensino médio</a>, com Jovens Embaixadores, Prontos pro Mundo, Ganhando o Mundo e outros.</p>` },
   carreira:    { slug: "estagio-e-trainee",    nome: "Estágio, trainee e jovem aprendiz", titulo: "Programas de estágio, trainee e jovem aprendiz abertos", cor: "#C77A45" },
@@ -110,8 +110,8 @@ function page({title, desc, url, body, ogType="website", noindex=false, jsonld=n
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE}${url}">${noindex ? `<meta name="robots" content="noindex,follow">` : `<meta name="robots" content="index,follow,max-image-preview:large">`}${modified ? `<meta property="article:modified_time" content="${esc(modified)}">` : ""}${ld}
 <meta property="og:type" content="${ogType}"><meta property="og:site_name" content="Nuriteca"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:image" content="${SITE}/icon-512.png"><meta property="og:locale" content="${locale}">
 <meta name="theme-color" content="#10283A">${ICON}${FONTS}<style>${CSS}</style><link rel="stylesheet" href="/tema-noite.css?v=${TEMA_V}"></head>
-<body class="pag"><header class="top"><div class="wrap">${LOGO}<a class="back" href="/">Ver todas →</a></div></header>
-<main class="wrap">${abertura(body)}</main>${FOOTER}${BEACON}<script defer src="/popup.js?v=${POPUP_V}"></script></body></html>`;
+<body class="pag"><a class="pular" href="#conteudo">${{en:"Skip to content",es:"Ir al contenido",fr:"Aller au contenu"}[lang.slice(0,2)]||"Pular para o conteúdo"}</a><header class="top"><div class="wrap">${LOGO}<a class="back" href="/">Ver todas →</a></div></header>
+<main class="wrap" id="conteudo" tabindex="-1">${abertura(body)}</main>${FOOTER}${BEACON}<script defer src="/popup.js?v=${POPUP_V}"></script></body></html>`;
 }
 
 // ---------- SEO de cada oportunidade ----------
@@ -144,7 +144,9 @@ const KW = {
   carreira:    ["requisitos e inscrições", "quem pode e como se inscrever"],
 };
 function seoTitle(o){
-  if (o.seo && o.seo.titulo) return o.seo.titulo.length <= 58 ? `${o.seo.titulo} | Nuriteca` : o.seo.titulo;
+  if (o.seo && o.seo.titulo) { let t = o.seo.titulo; if (t.length <= 54) return `${t} | Nuriteca`;
+    // o Google corta perto de 65 letras: sai primeiro o que está entre parênteses, depois o complemento após os dois-pontos
+    if (t.length > 65) t = t.replace(/\s*\([^)]*\)\s*$/, ""); if (t.length > 65 && t.indexOf(":") > 24) t = t.slice(0, t.indexOf(":")); return t; }
   const t = o.titulo.replace(/\s*\((edital|edital nº)[^)]*\)\s*$/i, "").trim();
   for (const kw of [pick(o, KW[o.categoria] || KW.cursos), ...(KW[o.categoria] || [])]) {
     const full = `${t}: ${kw} | Nuriteca`; if (full.length <= 72) return full;
@@ -371,7 +373,7 @@ function listaConcursos(abertas, fechadas){
   const nac = abertas.filter(o => o.estado === "Nacional" || !ESTADOS[o.estado]);
   const grupo = (id, nome, l, aberto) => `<details class="cq-g" id="${id}"${aberto ? " open" : ""}><summary><h2>${esc(nome)}</h2><span class="cq-n">${l.length}</span></summary><ul>${l.map(linhaConc).join("")}</ul></details>`;
   const sel = (id, rot, ops) => `<label>${rot}<select id="${id}">${ops.map(([v,t]) => `<option value="${v}">${esc(t)}</option>`).join("")}</select></label>`;
-  return `<form class="cq-f" id="cq-f">
+  return `<p class="cq-teste">Não sabe por onde começar? <a href="/teste-concurso/">Descubra em 10 perguntas qual concurso combina com você</a>.</p><form class="cq-f" id="cq-f">
 ${sel("cq-uf", "Estado", [["", "Todos"], ...(nac.length ? [["Nacional", "Brasil todo"]] : []), ...ufs.map(u => [u, ESTADOS[u]])])}
 ${sel("cq-n", "Escolaridade", [["", "Todas"], ["f", "Fundamental"], ["m", "Médio"], ["t", "Técnico"], ["s", "Superior"]])}
 ${sel("cq-a", "Área", [["", "Todas"], ["educacao", "Educação"], ["saude", "Saúde"], ["adm", "Administrativa e jurídica"], ["seguranca", "Segurança"], ["outras", "Outras"]])}
@@ -429,9 +431,11 @@ ${(() => { const gs = GUIAS.filter(g => guideCats(g).has(key)); return gs.length
   return page({ title: `${c.titulo} | Nuriteca`, desc, url, body, jsonld: ld });
 }
 
+// fichas que valem em mais de um estado, ex.: "SP, PR e PE"
+function noEstado(o, uf){ return o.estado === uf || (!ESTADOS[o.estado] && new RegExp("\\b" + uf + "\\b").test(o.estado || "")); }
 function statePage(uf){
   const nome = ESTADOS[uf];
-  const items = DATA.filter(o => o.estado === uf && CATS[o.categoria]);
+  const items = DATA.filter(o => noEstado(o, uf) && CATS[o.categoria]);
   const byEnd = (a,b) => ((parseDate(a.encerramento,true)||Infinity) - (parseDate(b.encerramento,true)||Infinity));
   const abertas = items.filter(isOpen).sort(byEnd);
   const nacionais = DATA.filter(o => o.estado === "Nacional" && CATS[o.categoria] && isOpen(o)).length;
@@ -448,7 +452,7 @@ ${nacionais ? `<p class="note" style="margin-top:20px">Além dessas, há ${nacio
 function statesIndex(ufs){
   const body = `<nav class="crumbs"><a href="/">Início</a> › Estados</nav><h1>Oportunidades por estado</h1>
 <p class="meta">Escolha o seu estado para ver concursos, cursos e bolsas abertos perto de você.</p>
-<ul class="list">${ufs.map(uf => { const n = DATA.filter(o => o.estado === uf && CATS[o.categoria] && isOpen(o)).length; return `<li><a href="/estados/${slugify(ESTADOS[uf])}/"><strong>${esc(ESTADOS[uf])}</strong><span>${n} ${n===1?"oportunidade aberta":"oportunidades abertas"}</span></a></li>`; }).join("")}</ul>`;
+<ul class="list">${ufs.map(uf => { const n = DATA.filter(o => noEstado(o, uf) && CATS[o.categoria] && isOpen(o)).length; return `<li><a href="/estados/${slugify(ESTADOS[uf])}/"><strong>${esc(ESTADOS[uf])}</strong><span>${n} ${n===1?"oportunidade aberta":"oportunidades abertas"}</span></a></li>`; }).join("")}</ul>`;
   return page({ title: "Concursos e oportunidades gratuitas por estado | Nuriteca", desc: "Concursos, cursos, bolsas e oportunidades gratuitas organizados por estado, com prazo e link oficial.", url: "/estados/", body });
 }
 
@@ -513,7 +517,7 @@ for (const o of DATA) {
 for (const o of DATA) for (const old of (o.redirects || [])) { if (old !== itemUrl(o)) write(old.replace(/^\/|\/$/g, ""), redirectPage(itemUrl(o))); }
 fs.writeFileSync(path.join(ROOT, "404.html"), page({ title: "Página não encontrada | Nuriteca", desc: "Esta página não existe mais. Veja as oportunidades abertas na Nuriteca.", url: "/404.html", noindex: true,
   body: `<h1 style="margin-top:30px">Esta página não foi encontrada</h1><p class="intro">A oportunidade pode ter mudado de endereço ou saído do ar. Veja o que está aberto agora:</p>${catLinks()}<div class="btns"><a class="btn" href="/">Ir para a página inicial</a></div>` }));
-const UFS = Object.keys(ESTADOS).filter(uf => uf !== "Nacional" && DATA.some(o => o.estado === uf && CATS[o.categoria])).sort((a,b) => ESTADOS[a].localeCompare(ESTADOS[b], "pt"));
+const UFS = Object.keys(ESTADOS).filter(uf => uf !== "Nacional" && DATA.some(o => noEstado(o, uf) && CATS[o.categoria])).sort((a,b) => ESTADOS[a].localeCompare(ESTADOS[b], "pt"));
 write("estados", statesIndex(UFS));
 urls.push({ loc: "/estados/", lastmod: NOW.toISOString().slice(0,10), pr: "0.8" });
 for (const uf of UFS) { write(`estados/${slugify(ESTADOS[uf])}`, statePage(uf)); urls.push({ loc: `/estados/${slugify(ESTADOS[uf])}/`, lastmod: NOW.toISOString().slice(0,10), pr: "0.7" }); }
@@ -524,15 +528,15 @@ if (GUIAS.length) {
 // telas do app com endereço próprio (cópias da página principal; o app lê o endereço e abre a tela certa).
 // Sempre que mudar o index.html, rode este script de novo para atualizar as cópias.
 const APP_PAGES = {
-  "buscar": ["Buscar oportunidades gratuitas | Nuriteca", 1], "calendario": ["Calendário de prazos | Nuriteca", 1],
-  "descontos-e-bolsas": ["Descontos e bolsas de estudo | Nuriteca", 1], "intercambios": ["Intercâmbios gratuitos | Nuriteca", 1],
-  "carreira": ["Estágio, trainee e jovem aprendiz | Nuriteca", 1], "contato": ["Fale conosco | Nuriteca", 1],
-  "anuncie": ["Anuncie na Nuriteca", 1], "sobre": ["Sobre a Nuriteca e como verificamos as oportunidades", 1],
-  "termos": ["Termos de uso | Nuriteca", 1], "privacidade": ["Política de privacidade | Nuriteca", 1],
-  "cookies": ["Política de cookies | Nuriteca", 1], "reembolso": ["Política de reembolso | Nuriteca", 0],
-  "teste-concurso": ["Teste: qual concurso combina com você? | Nuriteca", 1], "teste-graduacao": ["Teste: qual faculdade combina com você? | Nuriteca", 1],
+  "buscar": ["Buscar oportunidades gratuitas | Nuriteca", 1, "Busque concursos, cursos, bolsas, intercâmbios, mestrados e estágios em todo o Brasil. Filtre por estado, área, escolaridade, modalidade e gratuidade."], "calendario": ["Calendário de prazos | Nuriteca", 1, "Veja no calendário quando abrem e quando terminam as inscrições de concursos, cursos, bolsas e intercâmbios. Escolha a visão por mês ou em lista."],
+  "descontos-e-bolsas": ["Descontos e bolsas de estudo | Nuriteca", 1, "Bolsas em faculdades particulares e no exterior, programas do governo e descontos em cursos pagos, com prazo e link oficial de cada um."], "intercambios": ["Intercâmbios gratuitos | Nuriteca", 1, "Mapa dos intercâmbios gratuitos e com bolsa. Escolha o país e veja quem pode participar, o que o programa paga e até quando dá para se inscrever."],
+  "carreira": ["Estágio, trainee e jovem aprendiz | Nuriteca", 1, "Programas de estágio, trainee e jovem aprendiz com inscrições abertas em grandes empresas. Inscrição gratuita, direto no site oficial."], "contato": ["Fale conosco | Nuriteca", 1, "Fale com a Nuriteca: tire dúvidas, sugira uma oportunidade, avise sobre uma informação errada ou proponha uma parceria."],
+  "anuncie": ["Anuncie na Nuriteca", 1, "Anuncie na Nuriteca para quem está decidindo o próximo passo nos estudos. Conheça os formatos e veja como medimos o resultado."], "sobre": ["Sobre a Nuriteca e como verificamos as oportunidades", 1, "Como a Nuriteca confere cada oportunidade: fonte, link oficial, data da última verificação e o que é gratuito de verdade."],
+  "termos": ["Termos de uso | Nuriteca", 1, "Termos de uso da Nuriteca: o que o site faz, os limites das informações publicadas e por que o edital oficial é sempre o que vale."], "privacidade": ["Política de privacidade | Nuriteca", 1, "Que dados a Nuriteca trata, por quê, com quais serviços e como você pode pedir acesso, correção ou exclusão, conforme a LGPD."],
+  "cookies": ["Política de cookies | Nuriteca", 1, "Como a Nuriteca usa cookies e o armazenamento do navegador, quais são os serviços de publicidade e como bloquear ou apagar."], "reembolso": ["Política de reembolso | Nuriteca", 0, "Prazos e regras de reembolso das apostilas digitais da Nuriteca."],
+  "teste-concurso": ["Teste: qual concurso combina com você? | Nuriteca", 1, "Responda a 10 perguntas e descubra qual área de concurso público combina com você. É grátis e não pede cadastro."], "teste-graduacao": ["Teste: qual faculdade combina com você? | Nuriteca", 1, "Responda a 10 perguntas e descubra qual área de faculdade combina com você. É grátis e não pede cadastro."],
   "curriculo": ["Criador de currículo grátis: 3 modelos para baixar em PDF | Nuriteca", 1, "Crie seu currículo profissional grátis e sem cadastro. Escolha entre 3 modelos, inclusive um para primeiro emprego, preencha e baixe em PDF."],
-  "minhas": ["Minhas oportunidades | Nuriteca", 0], "alertas": ["Alertas | Nuriteca", 0], "painel": ["Painel | Nuriteca", 0],
+  "minhas": ["Minhas oportunidades | Nuriteca", 0, "As oportunidades que você guardou na Nuriteca, separadas por prazo."], "alertas": ["Alertas | Nuriteca", 0, "Crie alertas por assunto, estado e prazo e veja o que há de novo na Nuriteca."],
 };
 // Versão do data.js e do banners.js: muda a cada geração, para o navegador do visitante baixar os dados novos (e os números do site atualizarem na hora).
 const DATA_V = new Date().toISOString().slice(0, 16).replace(/[-T:]/g, "");
