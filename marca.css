@@ -1,0 +1,51 @@
+/* =========================================================
+   NURITECA · sistema de design
+   A noite é azul-petróleo. A luz é a da lua. Os livros são papel.
+   Cores, letras e formas da marca moram aqui: mude aqui e o
+   site inteiro acompanha (app e páginas do Google).
+   ========================================================= */
+:root{
+  color-scheme:light;
+  --noite:#0F3B46;          /* azul-petróleo: o céu, cor principal */
+  --noite-funda:#0A2B34;    /* petróleo mais fundo: rodapé, base */
+  --noite-alta:#195360;     /* petróleo mais claro: fundo de janela */
+  --petroleo:#17606E;       /* links e destaques sobre fundo claro */
+  --petroleo-claro:#8FBBC0; /* o livro do meio da logo */
+  --marfim:#F5EEDF;
+  --papel:#FAF7F0;
+  --lua:#E0BE72;            /* luz da lua: detalhe, fio, botão principal */
+  --lua-texto:#7A5A17;
+  --tinta:#13282E;
+  --cinza:#4D6067;
+  --linha:#DDD8CB;
+
+  --bg:var(--papel); --surface:#FFFFFF; --ink:var(--tinta); --muted:var(--cinza); --line:var(--linha);
+  --accent:var(--petroleo); --terracota:var(--petroleo); --terra:var(--petroleo);
+  --coral:#8F4A16; --ocre:var(--lua); --salvia:#4A776A; --rosa:#66808C; --lilas:#565F8C;
+  --ok:#25674A; --soon:#17606E; --closed:#66757B; --verify:#80550F;
+
+  --display:"Fraunces", Georgia, "Times New Roman", serif;
+  --body:"DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --raio:3px;
+  --radius:var(--raio);
+  --shadow:none;
+  --janela:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 124' preserveAspectRatio='none'%3E%3Cpath d='M0 124V44C0 16.7 25 8.4 50 0C75 8.4 100 16.7 100 44V124Z'/%3E%3C/svg%3E");
+  --lua-desenho:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='66 11 26 26'%3E%3Cpath fill='%23E0BE72' d='M89.91 30.33A11.5 11.5 0 1 1 80.39 13.01A9.89 9.89 0 1 0 89.91 30.33Z'/%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --papel:#0B2028; --surface:#112D37; --tinta:#EDE6D6; --cinza:#A9BABE; --linha:#27474F;
+    --petroleo:#92C8CF; --lua-texto:#E4C684; --coral:#E3A56A;
+    --salvia:#8DB9AB; --rosa:#A3B8C2; --lilas:#AAB2DD;
+    --ok:#83CBA3; --soon:#92C8CF; --closed:#A3B0B4; --verify:#E6B25C;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --papel:#0B2028; --surface:#112D37; --tinta:#EDE6D6; --cinza:#A9BABE; --linha:#27474F;
+  --petroleo:#92C8CF; --lua-texto:#E4C684; --coral:#E3A56A;
+  --salvia:#8DB9AB; --rosa:#A3B8C2; --lilas:#AAB2DD;
+  --ok:#83CBA3; --soon:#92C8CF; --closed:#A3B0B4; --verify:#E6B25C;
+}

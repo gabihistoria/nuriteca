@@ -48,20 +48,20 @@
     var css = document.createElement("style");
     css.textContent =
       "#nuri-pop{position:fixed;right:18px;bottom:18px;z-index:9999;width:330px;max-width:calc(100vw - 24px);" +
-      "background:var(--surface,#FFFBF6);color:var(--ink,#2E2420);border:2px solid var(--coral,#E8735F);border-radius:18px;" +
+      "background:var(--surface,#FFFFFF);color:var(--ink,#13282E);border:1px solid var(--noite,#0F3B46);border-radius:3px;" +
       "box-shadow:0 10px 28px rgba(46,36,32,.18);font-family:'DM Sans',system-ui,sans-serif;display:flex;gap:12px;padding:12px 14px 12px 12px;" +
       "align-items:center;transform:translateY(130%);opacity:0;transition:transform .45s cubic-bezier(.2,.9,.3,1.2),opacity .3s}" +
       "#nuri-pop.on{transform:none;opacity:1}" +
-      "#nuri-pop img{width:78px;height:78px;border-radius:12px;object-fit:cover;flex:none}" +
+      "#nuri-pop img{width:78px;height:78px;border-radius:2px;object-fit:cover;flex:none}" +
       "#nuri-pop .t{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:17px;line-height:1.15;margin:2px 0 3px}" +
       "#nuri-pop .x{font-size:13.5px;line-height:1.3;opacity:.85;margin:0 0 7px}" +
       "#nuri-pop .pub{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.6;font-weight:700}" +
-      "#nuri-pop a.b{display:inline-block;background:var(--coral,#E8735F);color:#fff;text-decoration:none;font-weight:700;font-size:13.5px;padding:6px 13px;border-radius:999px}" +
+      "#nuri-pop a.b{display:inline-block;background:var(--noite,#0F3B46);color:#F5EEDF;text-decoration:none;font-weight:700;font-size:13.5px;padding:6px 13px;border-radius:3px}" +
       "#nuri-pop a.b:hover{filter:brightness(.95)}" +
-      "#nuri-pop button{position:absolute;top:-11px;right:-11px;width:28px;height:28px;border-radius:50%;border:2px solid var(--coral,#E8735F);" +
-      "background:var(--surface,#FFFBF6);color:var(--ink,#2E2420);font-size:16px;line-height:1;cursor:pointer;padding:0}" +
+      "#nuri-pop button{position:absolute;top:-11px;right:-11px;width:28px;height:28px;border-radius:3px;border:1px solid var(--noite,#0F3B46);" +
+      "background:var(--surface,#FFFFFF);color:var(--ink,#13282E);font-size:16px;line-height:1;cursor:pointer;padding:0}" +
       "#nuri-pop .s{position:absolute;left:-9px;top:-9px;width:20px;height:20px}" +
-      "#nuri-pop .ic{width:78px;height:78px;border-radius:12px;flex:none;background:linear-gradient(160deg,#1F5F6B,#E8735F);display:flex;align-items:center;justify-content:center}" +
+      "#nuri-pop .ic{width:78px;height:78px;border-radius:2px;flex:none;background:#0F3B46;display:flex;align-items:center;justify-content:center}" +
       "#nuri-pop .ic svg{width:44px;height:44px}" +
       "@media (max-width:520px){#nuri-pop{right:12px;left:12px;bottom:12px;width:auto}#nuri-pop img,#nuri-pop .ic{width:64px;height:64px}}" +
       "@media (prefers-reduced-motion:reduce){#nuri-pop{transition:none}}";
@@ -70,9 +70,9 @@
     var etiqueta = P.etiqueta || "Publicidade";
     d.id = "nuri-pop"; d.setAttribute("aria-label", etiqueta);
     var figura = P.imagem ? '<img src="'+P.imagem+'" alt="" loading="lazy">' :
-      '<div class="ic" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M5 0 6 4 10 5 6 6 5 10 4 6 0 5 4 4Z" fill="#FFFBF6"/></svg></div>';
+      '<div class="ic" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M5 0 6 4 10 5 6 6 5 10 4 6 0 5 4 4Z" fill="#FFFFFF"/></svg></div>';
     d.innerHTML =
-      '<svg class="s" viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0 6 4 10 5 6 6 5 10 4 6 0 5 4 4Z" fill="#D9A441"/></svg>' +
+      '<svg class="s" viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0 6 4 10 5 6 6 5 10 4 6 0 5 4 4Z" fill="#E0BE72"/></svg>' +
       figura +
       '<div><div class="pub">'+etiqueta+'</div><p class="t">'+P.titulo+'</p><p class="x">'+P.texto+'</p>' +
       '<a class="b" href="'+P.link+'"'+(externo ? ' target="_blank" rel="sponsored noopener"' : '')+'>'+P.botao+' →</a></div>' +

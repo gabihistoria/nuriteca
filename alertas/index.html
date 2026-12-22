@@ -7,57 +7,21 @@
 <title>Alertas | Nuriteca</title>
 <link rel="canonical" href="https://nuriteca.com.br/alertas/">
 <meta name="description" content="Concursos, cursos, graduações, pós, mestrados, bolsas, intercâmbios e programas de estágio e trainee gratuitos no Brasil todo, com prazo e link oficial.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M2 24C6 15 12 13 16 16v12c-4-3-10-3-14 0z%22 fill=%22%23E8735F%22/%3E%3Cpath d=%22M30 24c-4-9-10-11-14-8v12c4-3 10-3 14 0z%22 fill=%22%23B9583C%22/%3E%3Ccircle cx=%2216%22 cy=%227%22 r=%223.4%22 fill=%22%23D9A441%22/%3E%3C/svg%3E">
-<meta name="theme-color" content="#FBF4EC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 fill=%22%230F3B46%22/%3E%3Cg transform=%22translate(50 50) scale(.88) translate(-51.5 -50)%22%3E%3Crect x=%2214%22 y=%2216%22 width=%2217%22 height=%2272%22 rx=%221.5%22 fill=%22%23F5EEDF%22/%3E%3Cpath fill=%22%238FBBC0%22 d=%22M33.5 16H51L69.5 88H52Z%22/%3E%3Crect x=%2272%22 y=%2242%22 width=%2217%22 height=%2246%22 rx=%221.5%22 fill=%22%23F5EEDF%22/%3E%3Cpath fill=%22%230F3B46%22 d=%22M18 25h9v2.6h-9zM18 77h9v2.6h-9zM76 77h9v2.6h-9z%22/%3E%3Cpath fill=%22%23E0BE72%22 d=%22M89.91 30.33A11.5 11.5 0 1 1 80.39 13.01A9.89 9.89 0 1 0 89.91 30.33Z%22/%3E%3C/g%3E%3C/svg%3E">
+<meta name="theme-color" content="#0F3B46">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="Nuriteca">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
 /* Ideia: fachada de arcos. Cada oportunidade é uma janela em arco, colorida como aquarela. */
 .carregando{min-height:75vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--muted);font-size:15px}
 .carregando .spin{width:30px;height:30px;border-radius:50%;border:3px solid color-mix(in srgb,var(--muted) 25%,transparent);border-top-color:var(--coral,#E8735F);animation:gira .8s linear infinite}
 @keyframes gira{to{transform:rotate(360deg)}}
-:root{
-  --bg:#FBF4EC;          /* areia clara */
-  --surface:#FFFBF6;
-  --ink:#2E2420;          /* tinta café */
-  --muted:#7A6A60;
-  --line:#EADBCB;
-  --coral:#E8735F;
-  --terracota:#B9583C;
-  --salvia:#7E9B7A;
-  --ocre:#D9A441;
-  --petroleo:#2F6B73;
-  --lilas:#9C7FB4;
-  --rosa:#D98C9A;
-  --accent:var(--terracota);
-  --display:"Fraunces", Georgia, "Times New Roman", serif;
-  --body:"DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --ok:#3C7A4E; --soon:#2F6B73; --closed:#8C807A; --verify:#A86A12;
-  --radius:18px;
-  --shadow:0 1px 0 rgba(46,36,32,.04), 0 8px 24px -14px rgba(120,60,30,.35);
-  color-scheme:light;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#1E1815; --surface:#2A221E; --ink:#F6EBE0; --muted:#C2AFA2; --line:#3E322C;
-    --coral:#F08A76; --terracota:#E07A5C; --salvia:#9DB898; --ocre:#E8B85A; --petroleo:#6FB0B8; --rosa:#E9A4B1; --lilas:#BFA5D6;
-    --ok:#7CC48F; --soon:#79BAC2; --closed:#A8988F; --verify:#E5A94A;
-    --shadow:0 8px 24px -14px rgba(0,0,0,.7);
-    color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#1E1815; --surface:#2A221E; --ink:#F6EBE0; --muted:#C2AFA2; --line:#3E322C;
-  --coral:#F08A76; --terracota:#E07A5C; --salvia:#9DB898; --ocre:#E8B85A; --petroleo:#6FB0B8; --rosa:#E9A4B1; --lilas:#BFA5D6;
-  --ok:#7CC48F; --soon:#79BAC2; --closed:#A8988F; --verify:#E5A94A;
-  --shadow:0 8px 24px -14px rgba(0,0,0,.7);
-  color-scheme:dark;
-}
+/* cores, letras e medidas: marca.css */
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
@@ -336,8 +300,8 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 .cv-thumb{display:grid;gap:5px;height:74px;padding:9px;border-radius:10px;background:#fff;border:1px solid #e6ded6;margin-bottom:4px;align-content:start}
 .cv-thumb i{display:block;height:6px;border-radius:3px;background:#d9d2cb}.cv-thumb i:first-child{height:9px;width:55%;background:#3a3330}
 .cv-thumb-classico i:first-child{margin:0 auto}
-.cv-thumb-moderno{background:linear-gradient(90deg,#B9583C 0 30%,#fff 30%)}.cv-thumb-moderno i{margin-left:34%}.cv-thumb-moderno i:first-child{background:#fff;margin-left:0;width:24%}
-.cv-thumb-primeiro{border-top:6px solid #E8735F}.cv-thumb-primeiro i:nth-child(3){width:70%;background:#f3c9bf}
+.cv-thumb-moderno{background:linear-gradient(90deg,#17606E 0 30%,#fff 30%)}.cv-thumb-moderno i{margin-left:34%}.cv-thumb-moderno i:first-child{background:#fff;margin-left:0;width:24%}
+.cv-thumb-primeiro{border-top:6px solid #17606E}.cv-thumb-primeiro i:nth-child(3){width:70%;background:#a9ccd1}
 .cv-app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:22px;align-items:start}
 .cv-form{display:grid;gap:14px}
 .cv-fs{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:12px 14px 14px;margin:0;min-width:0}
@@ -372,18 +336,18 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 .cv-classico h3{border-bottom:.75px solid #bdb3ac;padding-bottom:3px;font-family:Georgia,serif;letter-spacing:.12em}
 /* Moderno */
 .cv-moderno{display:grid;grid-template-columns:66mm 1fr}
-.cv-side{background:#B9583C;color:#fff;padding:16mm 8mm 12mm 10mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.cv-side h1{font-family:Fraunces,Georgia,serif;font-size:21pt;font-weight:600;color:#fff}.cv-side .cv-cargo{color:#fde6dc;margin-top:4px;font-size:11pt}
+.cv-side{background:#17606E;color:#fff;padding:16mm 8mm 12mm 10mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cv-side h1{font-family:Fraunces,Georgia,serif;font-size:21pt;font-weight:600;color:#fff}.cv-side .cv-cargo{color:#dcebed;margin-top:4px;font-size:11pt}
 .cv-side h3{color:#fff;border-bottom:1px solid rgba(255,255,255,.4);padding-bottom:3px;margin-top:4px}.cv-side .cvs{margin-top:16px}
 .cv-side li,.cv-side p{color:#fff;overflow-wrap:anywhere}.cv-side .cv-tags li{background:rgba(255,255,255,.18)}
-.cv-main{padding:16mm 12mm 12mm 10mm}.cv-main h3{color:#B9583C}.cv-main .cvs:first-child{margin-top:0}
+.cv-main{padding:16mm 12mm 12mm 10mm}.cv-main h3{color:#17606E}.cv-main .cvs:first-child{margin-top:0}
 /* Primeiro emprego */
-.cv-primeiro{padding:0 18mm 16mm;border-top:7mm solid #E8735F;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.cv-primeiro .cv-head{padding-top:11mm;padding-bottom:8px;border-bottom:1px solid #eadbcb}
-.cv-primeiro h1{font-family:Fraunces,Georgia,serif;font-size:24pt;font-weight:600}.cv-primeiro .cv-cargo{color:#B9583C;font-weight:600;margin-top:2px}
+.cv-primeiro{padding:0 18mm 16mm;border-top:7mm solid #17606E;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cv-primeiro .cv-head{padding-top:11mm;padding-bottom:8px;border-bottom:1px solid #cfdcdf}
+.cv-primeiro h1{font-family:Fraunces,Georgia,serif;font-size:24pt;font-weight:600}.cv-primeiro .cv-cargo{color:#17606E;font-weight:600;margin-top:2px}
 .cv-primeiro .cv-contato{font-size:9.5pt;color:#4a413c;margin-top:4px}
-.cv-primeiro h3{color:#B9583C;display:flex;align-items:center;gap:8px}.cv-primeiro h3::after{content:"";flex:1;height:1px;background:#eadbcb}
-.cv-primeiro .cv-tags li{background:#fbe3dc;color:#7a3523;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cv-primeiro h3{color:#17606E;display:flex;align-items:center;gap:8px}.cv-primeiro h3::after{content:"";flex:1;height:1px;background:#cfdcdf}
+.cv-primeiro .cv-tags li{background:#e0eef0;color:#0F3B46;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .cv-classico .cv-tags li{border:1px solid #bdb3ac}
 @media print{
   @page{size:A4;margin:0}
@@ -395,14 +359,12 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   body.cv-print .cv{min-height:297mm}
 }
 </style>
+<link rel="stylesheet" href="/marca.css?v=20261222"><link rel="stylesheet" href="/app.css?v=20261222">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="Nuriteca, página inicial">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 24 C 6 15, 12 13, 16 16 L 16 28 C 12 25, 6 25, 2 28 Z" fill="var(--coral)"/><path d="M30 24 C 26 15, 20 13, 16 16 L 16 28 C 20 25, 26 25, 30 28 Z" fill="var(--terracota)"/><circle cx="16" cy="7" r="3.4" fill="var(--ocre)"/></svg>
-      Nuriteca
-    </a>
+    <a class="logo" href="/" aria-label="Nuriteca, página inicial"><svg viewBox="12 6 409 90" aria-hidden="true"><rect x="14" y="16" width="17" height="72" rx="1.5" fill="#F5EEDF"/><path fill="#8FBBC0" d="M33.5 16H51L69.5 88H52Z"/><rect x="72" y="42" width="17" height="46" rx="1.5" fill="#F5EEDF"/><path fill="#0F3B46" d="M18 25h9v2.6h-9zM18 77h9v2.6h-9zM76 77h9v2.6h-9z"/><path fill="#E0BE72" d="M89.91 30.33A11.5 11.5 0 1 1 80.39 13.01A9.89 9.89 0 1 0 89.91 30.33Z"/><path fill="#F5EEDF" d="M134.9 41.4Q134.9 37.9 134.8 35.0Q134.8 32.1 134.7 30.0Q134.7 27.8 134.6 26.6Q134.5 25.3 134.5 25.1Q133.8 24.6 132.8 24.5Q131.8 24.5 130.9 24.5Q129.6 24.5 127.7 25.1Q125.8 25.7 124.1 26.9Q122.3 28.1 121.1 29.8Q119.9 31.5 119.9 33.6Q119.9 34.8 120.2 35.5Q120.5 36.2 121.0 36.6Q121.4 36.9 121.8 37.0Q122.3 37.1 122.5 37.1Q123.4 37.1 124.0 36.8Q124.6 36.5 125.1 36.1Q125.6 35.8 126.1 35.4Q126.5 35.1 127.1 35.1Q127.5 35.1 128.1 35.3Q128.6 35.5 129.0 36.0Q129.4 36.4 129.7 37.2Q130.1 37.9 130.1 39.0Q130.1 40.5 129.5 41.6Q128.9 42.7 127.9 43.5Q127.0 44.2 125.8 44.6Q124.6 44.9 123.4 44.9Q121.6 44.9 120.1 44.3Q118.7 43.7 117.6 42.6Q116.6 41.5 116.1 40.0Q115.5 38.5 115.5 36.8Q115.5 32.9 117.2 29.9Q118.9 27.0 121.6 25.0Q124.4 23.0 128.0 22.0Q131.6 21.1 135.4 21.1Q138.9 21.1 141.1 21.5Q143.4 22.0 144.8 22.7Q146.2 23.5 147.0 24.5Q147.8 25.6 148.4 26.7Q150.7 31.5 152.9 36.0Q155.1 40.6 157.1 44.9Q159.2 49.3 161.1 53.3Q163.0 57.3 164.8 60.9V55.5V43.7Q164.8 40.5 165.0 37.5Q165.2 34.5 165.7 31.8Q166.3 29.1 167.4 26.9Q168.5 24.6 170.3 23.0Q172.2 21.3 174.9 20.4Q177.7 19.5 181.5 19.5Q183.5 19.5 185.1 19.8Q186.7 20.1 187.9 20.6Q189.1 21.1 189.8 21.9Q190.5 22.7 190.5 23.7Q190.5 24.3 190.3 24.9Q190.2 25.6 189.8 26.1Q189.5 26.7 189.0 27.0Q188.4 27.4 187.8 27.4Q187.2 27.4 186.7 26.6Q186.2 25.8 185.5 24.8Q184.8 23.8 183.7 23.0Q182.5 22.2 180.5 22.2Q177.4 22.2 175.4 23.3Q173.4 24.4 172.1 26.4Q170.8 28.4 170.3 31.2Q169.7 34.0 169.5 37.5Q169.4 39.9 169.4 42.2Q169.3 44.4 169.3 46.8Q169.3 49.1 169.3 51.6Q169.3 54.1 169.3 56.9Q169.3 61.0 169.3 64.2Q169.4 67.4 169.4 69.4Q171.1 72.4 172.8 74.7Q174.5 77.0 176.1 78.7Q177.7 80.3 179.4 81.2Q181.0 82.0 182.7 82.0Q183.2 82.0 183.7 81.9Q184.2 81.7 184.6 81.5Q185.0 81.4 185.4 81.0L186.6 82.5Q186.1 82.9 185.1 83.4Q184.2 84.0 182.8 84.5Q181.4 85.0 179.6 85.3Q177.8 85.7 175.7 85.7Q172.6 85.7 169.8 84.2Q166.9 82.6 164.3 80.0Q161.7 77.4 159.3 73.9Q156.9 70.3 154.6 66.3Q152.4 62.3 150.4 57.9Q148.3 53.5 146.4 49.2Q144.5 44.9 142.7 40.9Q140.9 36.9 139.2 33.6Q139.2 35.8 139.3 38.1Q139.3 40.5 139.3 42.9V54.7Q139.3 57.9 139.2 60.9Q139.0 63.9 138.4 66.6Q137.9 69.2 136.8 71.5Q135.7 73.8 133.8 75.4Q132.0 77.0 129.2 78.0Q126.5 78.9 122.6 78.9Q120.7 78.9 119.0 78.6Q117.4 78.3 116.2 77.8Q115.0 77.2 114.3 76.5Q113.7 75.7 113.7 74.7Q113.7 74.1 113.8 73.4Q114.0 72.8 114.4 72.2Q114.7 71.7 115.2 71.4Q115.7 71.0 116.4 71.0Q116.8 71.0 117.1 71.4Q117.4 71.8 117.8 72.3Q118.1 72.9 118.6 73.6Q119.1 74.2 119.8 74.8Q120.4 75.4 121.4 75.8Q122.3 76.1 123.7 76.1Q126.7 76.1 128.8 75.0Q130.8 74.0 132.1 72.0Q133.3 70.0 133.9 67.1Q134.5 64.3 134.6 60.8Q134.7 58.4 134.8 56.2Q134.8 53.9 134.9 51.6Q134.9 49.3 134.9 46.8Q134.9 44.3 134.9 41.4ZM218.4 71.4Q218.4 71.7 218.4 72.1Q218.5 72.5 218.6 72.9Q218.8 73.2 219.1 73.5Q219.4 73.7 220.0 73.7Q220.7 73.7 221.2 73.2Q221.8 72.7 222.3 72.1L223.2 72.9Q222.7 73.7 221.8 74.7Q220.9 75.7 219.7 76.6Q218.5 77.4 216.9 78.0Q215.4 78.6 213.4 78.6Q211.7 78.6 210.5 78.2Q209.3 77.7 208.4 77.0Q207.5 76.2 207.1 75.2Q206.7 74.2 206.7 73.1V71.4Q204.8 73.4 202.7 75.0Q201.8 75.7 200.8 76.3Q199.7 77.0 198.6 77.5Q197.5 78.0 196.3 78.3Q195.2 78.6 194.0 78.6Q191.7 78.6 190.1 77.8Q188.5 77.0 187.5 75.6Q186.5 74.3 186.0 72.6Q185.6 71.0 185.6 69.3V45.7Q185.6 45.4 185.5 45.0Q185.5 44.6 185.3 44.2Q185.2 43.8 184.9 43.6Q184.6 43.4 184.0 43.4Q183.3 43.4 182.7 43.9Q182.1 44.4 181.7 44.9L180.7 44.1Q181.3 43.3 182.2 42.4Q183.0 41.4 184.2 40.5Q185.4 39.6 187.0 39.1Q188.6 38.5 190.6 38.5Q192.2 38.5 193.5 38.9Q194.7 39.3 195.6 40.1Q196.4 40.8 196.8 41.8Q197.3 42.8 197.3 44.0V69.4Q197.3 70.0 197.4 70.5Q197.6 71.1 197.9 71.5Q198.2 72.0 198.7 72.3Q199.2 72.6 199.9 72.6Q201.0 72.6 202.1 72.0Q203.2 71.4 204.1 70.6Q205.1 69.8 205.7 69.1Q206.4 68.3 206.7 67.9V45.7Q206.7 45.4 206.7 45.0Q206.6 44.6 206.5 44.2Q206.3 43.8 206.0 43.6Q205.7 43.4 205.1 43.4Q204.5 43.4 203.9 43.9Q203.3 44.4 202.8 44.9L201.9 44.1Q202.4 43.3 203.3 42.4Q204.1 41.4 205.4 40.5Q206.6 39.6 208.2 39.1Q209.7 38.5 211.7 38.5Q213.4 38.5 214.6 38.9Q215.9 39.3 216.7 40.1Q217.6 40.8 218.0 41.8Q218.4 42.8 218.4 44.0ZM241.3 46.5Q242.8 44.3 244.4 42.5Q245.1 41.7 245.9 41.0Q246.7 40.3 247.6 39.7Q248.4 39.2 249.3 38.8Q250.3 38.5 251.2 38.5Q253.1 38.5 254.2 39.6Q255.3 40.8 255.3 42.9Q255.3 44.2 255.1 45.4Q254.9 46.6 254.3 48.3H253.2Q253.0 47.1 252.2 46.3Q251.3 45.6 249.7 45.6Q248.5 45.6 247.4 46.0Q246.3 46.4 245.2 47.1Q244.1 47.7 243.1 48.5Q242.1 49.2 241.3 49.9V74.6Q241.3 75.1 241.2 75.8Q241.0 76.5 240.4 77.1Q239.9 77.7 238.7 78.2Q237.5 78.6 235.5 78.6Q233.5 78.6 232.3 78.1Q231.2 77.7 230.6 77.0Q230.0 76.4 229.8 75.7Q229.6 75.0 229.6 74.6V45.2Q229.6 44.1 229.1 43.2Q228.6 42.4 227.4 42.4Q226.8 42.4 226.3 42.7Q225.8 42.9 225.3 43.3L224.5 42.4Q225.4 41.6 226.5 40.9Q227.6 40.2 228.8 39.7Q230.1 39.2 231.5 38.8Q233.0 38.5 234.6 38.5Q236.2 38.5 237.4 38.9Q238.5 39.3 239.3 40.0Q240.0 40.8 240.4 41.6Q240.8 42.5 241.1 43.4Q241.3 44.3 241.3 45.1Q241.3 45.9 241.3 46.5ZM273.1 74.6Q273.1 75.1 272.9 75.8Q272.7 76.5 272.1 77.1Q271.5 77.7 270.3 78.2Q269.1 78.6 267.1 78.6Q265.1 78.6 263.9 78.1Q262.8 77.7 262.2 77.0Q261.7 76.4 261.5 75.7Q261.4 75.0 261.4 74.6V45.2Q261.4 44.1 260.9 43.2Q260.4 42.4 259.1 42.4Q258.5 42.4 258.0 42.7Q257.6 42.9 257.0 43.3L256.2 42.4Q257.1 41.6 258.2 40.9Q259.3 40.2 260.6 39.7Q261.8 39.2 263.3 38.8Q264.7 38.5 266.3 38.5Q268.8 38.5 270.2 39.1Q271.5 39.8 272.2 40.8Q272.8 41.7 272.9 42.8Q273.1 44.0 273.1 44.8ZM260.2 29.8Q260.2 28.7 260.7 27.7Q261.2 26.8 262.0 26.1Q262.9 25.3 264.0 24.9Q265.1 24.5 266.5 24.5Q267.8 24.5 268.9 24.9Q270.0 25.3 270.8 26.1Q271.7 26.8 272.2 27.7Q272.6 28.7 272.6 29.8Q272.6 30.9 272.2 31.8Q271.7 32.8 270.8 33.5Q270.0 34.2 268.9 34.6Q267.8 35.0 266.5 35.0Q265.1 35.0 264.0 34.6Q262.9 34.2 262.0 33.5Q261.2 32.8 260.7 31.8Q260.2 30.9 260.2 29.8ZM295.8 41.7V69.9Q295.8 71.9 296.6 72.7Q297.3 73.5 298.7 73.5Q299.7 73.5 300.5 72.9Q301.3 72.3 301.9 71.6Q302.5 70.8 303.0 69.7L304.2 70.3Q303.6 71.5 302.9 72.9Q302.1 74.4 300.8 75.6Q299.5 76.9 297.5 77.7Q295.6 78.5 292.6 78.5Q290.9 78.5 289.4 78.0Q287.8 77.5 286.6 76.5Q285.4 75.4 284.7 73.8Q284.0 72.2 284.0 70.0V41.7H279.7V39.0Q280.8 39.0 282.7 38.4Q284.6 37.9 286.6 36.6Q288.6 35.3 290.3 33.1Q292.0 31.0 292.8 27.8H295.8V39.0H302.0Q305.1 39.0 305.1 38.0Q305.1 37.6 304.7 37.5Q304.3 37.3 303.8 37.1Q303.3 36.9 303.0 36.5Q302.6 36.1 302.6 35.3Q302.6 34.2 303.2 33.6Q303.9 33.0 305.0 33.0Q305.7 33.0 306.2 33.3Q306.7 33.6 307.0 34.0Q307.4 34.5 307.6 35.1Q307.7 35.7 307.7 36.3Q307.7 38.8 306.3 40.3Q304.9 41.7 301.7 41.7ZM320.3 60.5Q320.3 61.7 320.7 63.2Q321.1 64.6 321.8 66.0Q322.4 67.5 323.5 68.8Q324.5 70.1 325.8 71.1Q327.1 72.2 328.7 72.8Q330.3 73.4 332.2 73.4Q333.5 73.4 334.7 73.1Q335.8 72.8 336.8 72.2Q337.8 71.7 338.7 71.0Q339.6 70.3 340.5 69.5L341.5 70.4Q340.6 71.6 339.2 73.0Q337.9 74.4 335.9 75.7Q334.0 76.9 331.4 77.7Q328.8 78.5 325.5 78.5Q322.2 78.5 319.0 77.3Q315.9 76.1 313.5 73.7Q311.0 71.3 309.5 67.8Q308.1 64.2 308.1 59.4Q308.1 55.9 309.0 53.0Q309.8 50.1 311.3 47.8Q312.8 45.5 314.8 43.7Q316.8 42.0 319.1 40.8Q321.3 39.6 323.6 39.1Q325.9 38.5 328.0 38.5Q330.8 38.5 332.9 39.1Q335.0 39.7 336.4 40.7Q337.8 41.7 338.5 43.1Q339.2 44.4 339.2 45.9Q339.2 47.7 338.1 49.1Q337.1 50.6 335.4 51.6ZM328.0 52.8Q328.5 52.5 328.8 52.2Q329.1 51.9 329.3 51.5Q329.5 51.1 329.6 50.5Q329.7 49.9 329.7 49.1Q329.7 48.1 329.5 46.9Q329.3 45.8 328.8 44.8Q328.3 43.7 327.5 43.0Q326.8 42.4 325.7 42.4Q324.3 42.4 323.4 43.2Q322.4 44.0 321.8 45.3Q321.1 46.6 320.8 48.2Q320.4 49.9 320.2 51.6Q320.0 53.2 320.0 54.8Q320.0 56.3 320.0 57.4ZM371.6 51.6Q370.4 51.6 369.6 51.3Q368.8 50.9 368.3 50.3Q367.8 49.7 367.6 49.0Q367.4 48.2 367.4 47.4Q367.4 46.4 367.5 45.4Q367.6 44.5 367.5 43.7Q367.4 43.0 366.9 42.5Q366.4 42.0 365.2 42.0Q363.9 42.0 362.4 42.8Q360.9 43.6 359.7 45.2Q358.5 46.8 357.7 49.4Q356.9 52.0 356.9 55.6Q356.9 59.6 357.6 62.9Q358.3 66.2 359.8 68.5Q361.3 70.8 363.5 72.1Q365.7 73.4 368.7 73.4Q370.0 73.4 371.2 73.1Q372.4 72.8 373.5 72.2Q374.6 71.7 375.5 71.0Q376.5 70.3 377.4 69.5L378.4 70.4Q377.5 71.6 376.1 73.0Q374.8 74.4 372.8 75.7Q370.9 76.9 368.3 77.7Q365.7 78.5 362.4 78.5Q359.1 78.5 355.9 77.3Q352.8 76.0 350.3 73.5Q347.9 71.1 346.4 67.6Q345.0 64.1 345.0 59.7Q345.0 56.2 345.8 53.3Q346.7 50.4 348.2 48.0Q349.7 45.7 351.7 43.9Q353.7 42.1 355.9 40.9Q358.1 39.7 360.5 39.1Q362.8 38.5 364.9 38.5Q367.7 38.5 369.8 39.1Q371.9 39.8 373.3 40.8Q374.7 41.9 375.4 43.3Q376.0 44.7 376.0 46.2Q376.0 47.3 375.8 48.3Q375.5 49.3 374.9 50.0Q374.4 50.8 373.5 51.2Q372.7 51.6 371.6 51.6ZM401.4 58.3Q401.4 57.3 400.8 56.8Q400.2 56.3 399.3 56.3Q397.9 56.3 396.7 56.9Q395.5 57.5 394.6 58.7Q393.7 59.9 393.2 61.6Q392.6 63.4 392.6 65.7Q392.6 67.9 393.0 69.3Q393.3 70.8 393.8 71.6Q394.4 72.5 395.1 72.8Q395.8 73.2 396.6 73.2Q397.6 73.2 398.5 72.6Q399.4 72.1 400.0 71.3Q400.7 70.5 401.0 69.5Q401.4 68.6 401.4 67.6ZM395.4 41.6Q394.1 41.6 393.0 41.9Q391.9 42.2 391.1 42.7Q390.3 43.1 389.8 43.7Q389.4 44.2 389.4 44.7Q389.4 45.3 389.9 45.5Q390.5 45.8 391.3 46.1Q392.0 46.4 392.6 47.0Q393.2 47.6 393.2 48.8Q393.2 49.6 392.8 50.3Q392.5 51.0 392.0 51.5Q391.4 52.0 390.7 52.3Q389.9 52.6 389.1 52.6Q387.0 52.6 385.7 51.1Q384.4 49.7 384.4 47.3Q384.4 44.9 385.6 43.3Q386.8 41.6 388.8 40.6Q390.7 39.5 393.2 39.0Q395.7 38.5 398.2 38.5Q401.1 38.5 403.8 39.1Q406.5 39.8 408.6 41.2Q410.7 42.6 411.9 44.8Q413.2 46.9 413.2 50.0V71.5Q413.2 71.9 413.2 72.3Q413.2 72.7 413.4 73.0Q413.5 73.4 413.8 73.6Q414.2 73.8 414.7 73.8Q415.4 73.8 416.0 73.3Q416.6 72.8 417.0 72.3L418.0 73.1Q417.4 73.9 416.6 74.8Q415.8 75.8 414.7 76.6Q413.5 77.5 412.0 78.0Q410.5 78.6 408.6 78.6Q406.2 78.6 404.3 77.2Q402.4 75.8 401.8 72.8Q400.6 74.4 399.3 75.5Q398.0 76.6 396.6 77.3Q395.3 78.0 393.9 78.3Q392.5 78.6 391.1 78.6Q389.2 78.6 387.5 78.0Q385.8 77.5 384.5 76.2Q383.1 75.0 382.3 73.0Q381.5 71.0 381.5 68.2Q381.5 64.7 382.8 62.5Q384.2 60.3 386.4 58.8Q388.7 57.3 391.5 56.2Q394.3 55.1 397.3 54.0Q399.5 53.1 400.5 51.4Q401.5 49.6 401.5 47.8Q401.5 45.0 399.9 43.3Q398.2 41.6 395.4 41.6Z"/></svg></a>
     <a class="top-fav m-only" href="/minhas/" aria-label="Salvas e agenda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/></svg><span>Salvas</span></a>
     <nav class="main" aria-label="Principal">
       <a href="/" data-short="Início">Início</a>
@@ -431,9 +393,9 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612221438"></script>
-<script defer src="/popup.js?v=202612221438"></script>
-<script src="/banners.js?v=202612221438"></script>
+<script src="/data.js?v=202612221455"></script>
+<script defer src="/popup.js?v=202612221455"></script>
+<script src="/banners.js?v=202612221455"></script>
 <script src="/curriculo.js"></script>
 <script src="/testes.js"></script>
 <script>
@@ -441,15 +403,15 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 "use strict";
 /* ---------- configuração ---------- */
 const CATS = {
-  concursos:{nome:"Concursos públicos", curto:"Concursos", cor:"var(--coral)", letra:"C"},
-  cursos:{nome:"Cursos gratuitos", curto:"Cursos", cor:"color-mix(in srgb,var(--petroleo) 55%,var(--salvia))", letra:"A"},
-  graduacao:{nome:"Graduações gratuitas", curto:"Graduações", cor:"var(--salvia)", letra:"G"},
-  pos:{nome:"Pós-graduações gratuitas", curto:"Pós", cor:"var(--terracota)", letra:"P"},
-  stricto:{nome:"Mestrados e doutorados", curto:"Mestrado e doutorado", cor:"var(--petroleo)", letra:"M"},
-  bolsas:{nome:"Bolsas e oportunidades", curto:"Bolsas", cor:"var(--rosa)", letra:"B"},
-  descontos:{nome:"Descontos e bolsas de estudo", curto:"Descontos e bolsas", cor:"var(--lilas)", letra:"D"},
-  intercambio:{nome:"Intercâmbios e estudo no exterior", curto:"Intercâmbios", cor:"var(--ocre)", letra:"I"},
-  carreira:{nome:"Estágio, trainee e jovem aprendiz", curto:"Estágio e trainee", cor:"color-mix(in srgb,var(--terracota) 60%,var(--ocre))", letra:"E"}
+  concursos:{nome:"Concursos públicos", curto:"Concursos", cor:"#17606E", letra:"C"},
+  cursos:{nome:"Cursos gratuitos", curto:"Cursos", cor:"#4A776A", letra:"A"},
+  graduacao:{nome:"Graduações gratuitas", curto:"Graduações", cor:"#3F6F86", letra:"G"},
+  pos:{nome:"Pós-graduações gratuitas", curto:"Pós", cor:"#0F3B46", letra:"P"},
+  stricto:{nome:"Mestrados e doutorados", curto:"Mestrado e doutorado", cor:"#565F8C", letra:"M"},
+  bolsas:{nome:"Bolsas e oportunidades", curto:"Bolsas", cor:"#8A6A20", letra:"B"},
+  descontos:{nome:"Descontos e bolsas de estudo", curto:"Descontos e bolsas", cor:"#66808C", letra:"D"},
+  intercambio:{nome:"Intercâmbios e estudo no exterior", curto:"Intercâmbios", cor:"#A67C2A", letra:"I"},
+  carreira:{nome:"Estágio, trainee e jovem aprendiz", curto:"Estágio e trainee", cor:"#25674A", letra:"E"}
 };
 const PROGRAMAS_INTERCAMBIO = [
   {nome:"Santander Top España", quem:"Estudantes de graduação e pós (e professores) de faculdades parceiras do Santander, com conta no banco.", oque:"Três semanas na Universidade de Salamanca, na Espanha, com curso de espanhol, passagem, hospedagem, refeições e seguro pagos.", quando:"Em 2026, as inscrições foram de fevereiro a abril, pela plataforma Santander Open Academy e pela sua faculdade.", link:"https://app.santanderopenacademy.com"},
@@ -460,6 +422,8 @@ const PROGRAMAS_INTERCAMBIO = [
 ];
 const HOME_CATS = ["concursos","intercambio","graduacao","pos","stricto","bolsas"];
 const HOME_COR = {};
+const ICONE_CAT = {concursos:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M9 7V4h6v3M3 13h18"/></svg>`,intercambio:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3.5-3 14.5 0 18M12 3c3 3.5 3 14.5 0 18"/></svg>`,graduacao:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg>`,pos:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>`,stricto:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><path d="M4 5c3-1.5 6-1.5 8 0v15c-2-1.5-5-1.5-8 0zM20 5c-3-1.5-6-1.5-8 0v15c2-1.5 5-1.5 8 0z"/></svg>`,bolsas:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.8L7 21l5-2.5 5 2.5-1.5-7.2"/></svg>`};
+
 const ESTADOS = {AC:"Acre",AL:"Alagoas",AP:"Amapá",AM:"Amazonas",BA:"Bahia",CE:"Ceará",DF:"Distrito Federal",ES:"Espírito Santo",GO:"Goiás",MA:"Maranhão",MT:"Mato Grosso",MS:"Mato Grosso do Sul",MG:"Minas Gerais",PA:"Pará",PB:"Paraíba",PR:"Paraná",PE:"Pernambuco",PI:"Piauí",RJ:"Rio de Janeiro",RN:"Rio Grande do Norte",RS:"Rio Grande do Sul",RO:"Rondônia",RR:"Roraima",SC:"Santa Catarina",SP:"São Paulo",SE:"Sergipe",TO:"Tocantins"};
 const STATUS = {aberta:"Inscrições abertas", embreve:"Em breve", encerrada:"Inscrições encerradas", verificacao:"Em verificação"};
 const UNCONF = "Informação não confirmada";
@@ -622,7 +586,7 @@ function applyFilters(){
 function card(o){
   const c = CATS[o.categoria] || CATS.cursos;
   return `<article class="card">
-    <div class="top-arch" style="background:radial-gradient(120% 140% at 85% 0%,color-mix(in srgb,${c.cor} 55%,#fff),${c.cor})"></div>
+    <div class="top-arch" style="background:${c.cor}"></div>
     <div class="body">
       <span class="kind">${esc(c.curto)} · ${esc(o.estado==="Nacional"?"Brasil":o.estado)}${o.parceiro?' · <span style="color:var(--terracota)">Parceria</span>':""}</span>
       <h3><a href="${opHref(o.id)}" style="color:inherit;text-decoration:none">${esc(o.titulo)}</a></h3>
@@ -636,7 +600,7 @@ function card(o){
   </article>`;
 }
 function cardTeste(k){ const t=(window.TESTES||{})[k]; if(!t) return "";
-  return `<a class="ad ad-teste" href="/${t.slug}/" style="--bn:${t.cor}"><span class="ad-img"><span><i aria-hidden="true">${k==="graduacao"?"🎓":"🏛️"}</i><b>${esc(t.titulo)}</b></span></span><span class="ad-body"><span class="ad-tag">Teste grátis · 10 perguntas</span><strong>${k==="graduacao"?"Descubra sua área de faculdade":"Descubra seu concurso ideal"}</strong><em>Fazer o teste →</em></span></a>`; }
+  return `<a class="ad ad-teste" href="/${t.slug}/" style="--bn:${t.cor}"><span class="ad-img"><span><i aria-hidden="true">${ICONE_CAT[k==="graduacao"?"graduacao":"concursos"]}</i><b>${esc(t.titulo)}</b></span></span><span class="ad-body"><span class="ad-tag">Teste grátis · 10 perguntas</span><strong>${k==="graduacao"?"Descubra sua área de faculdade":"Descubra seu concurso ideal"}</strong><em>Fazer o teste →</em></span></a>`; }
 function banner(onde, extras=[]){
   const bs=(window.BANNERS||[]).filter(b=>b.ativo!==false && (b.onde||["inicio"]).includes(onde)).slice(0,4-extras.length);
   if(!bs.length && !extras.length) return "";
@@ -671,7 +635,7 @@ function viewInicio(){
   const byEnd = (a,b)=>((parseDate(a.encerramento,true)||Infinity)-(parseDate(b.encerramento,true)||Infinity));
   [conc,pos,grad,certificado].forEach(l=>l.sort(byEnd));
   const sec = (t,list,href,n=4) => list.length ? `<section class="block"><div class="block-head"><h2>${t}</h2><a href="${href}">Ver todas</a></div>${grid(list.slice(0,n))}</section>` : "";
-  return `<div class="wrap">
+  return `<div class="faixa-noite"><div class="wrap">
     <section class="hero">
       <div>
         <h1>Seu futuro começa com uma <em>oportunidade.</em></h1>
@@ -686,71 +650,23 @@ function viewInicio(){
         </div>
       </div>
       <div class="hero-side">
-      <div class="books" aria-hidden="true">
-        <svg viewBox="0 0 440 420" role="presentation">
-          <defs>
-            <radialGradient id="g-coral" cx="35%" cy="25%" r="90%"><stop offset="0" stop-color="#F6C27A"/><stop offset=".55" stop-color="var(--coral)"/><stop offset="1" stop-color="var(--terracota)"/></radialGradient>
-            <radialGradient id="g-rosa" cx="40%" cy="20%" r="90%"><stop offset="0" stop-color="#F7D3D9"/><stop offset="1" stop-color="var(--rosa)"/></radialGradient>
-            <radialGradient id="g-salvia" cx="40%" cy="20%" r="90%"><stop offset="0" stop-color="#D4E0C9"/><stop offset="1" stop-color="var(--salvia)"/></radialGradient>
-            <radialGradient id="g-petroleo" cx="40%" cy="20%" r="90%"><stop offset="0" stop-color="#9CC6C4"/><stop offset="1" stop-color="var(--petroleo)"/></radialGradient>
-            <radialGradient id="g-ocre" cx="40%" cy="20%" r="90%"><stop offset="0" stop-color="#F8E2A6"/><stop offset="1" stop-color="var(--ocre)"/></radialGradient>
-            <linearGradient id="g-page" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFFDF8"/><stop offset="1" stop-color="#F3E6D6"/></linearGradient>
-          </defs>
-          <circle cx="368" cy="62" r="34" fill="var(--ocre)" opacity=".9"/>
-          <circle cx="368" cy="62" r="48" fill="var(--ocre)" opacity=".18"/>
-          ${natal?`<g fill="var(--ocre)" opacity=".85"><path d="M250 58 l3 9 9 3 -9 3 -3 9 -3-9 -9-3 9-3z"/><path d="M300 128 l2 6 6 2 -6 2 -2 6 -2-6 -6-2 6-2z" opacity=".7"/><path d="M48 70 l2.5 7.5 7.5 2.5 -7.5 2.5 -2.5 7.5 -2.5-7.5 -7.5-2.5 7.5-2.5z" opacity=".75"/></g>`:""}
-          <!-- livros em pé -->
-          <rect x="40" y="150" width="54" height="230" rx="8" fill="url(#g-petroleo)"/>
-          <rect x="48" y="180" width="38" height="5" rx="2.5" fill="#fff" opacity=".55"/><rect x="48" y="340" width="38" height="5" rx="2.5" fill="#fff" opacity=".55"/>
-          <rect x="100" y="110" width="62" height="270" rx="8" fill="url(#g-coral)"/>
-          <path d="M131 150 a14 14 0 0 1 14 14 v20 h-28 v-20 a14 14 0 0 1 14-14z" fill="#fff" opacity=".6"/>
-          <rect x="168" y="175" width="44" height="205" rx="8" fill="url(#g-ocre)"/>
-          <rect x="175" y="200" width="30" height="4" rx="2" fill="#fff" opacity=".6"/>
-          <g transform="rotate(12 262 380)"><rect x="232" y="160" width="52" height="220" rx="8" fill="url(#g-rosa)"/><rect x="240" y="190" width="36" height="5" rx="2.5" fill="#fff" opacity=".6"/></g>
-          <!-- pilha deitada -->
-          <rect x="300" y="336" width="120" height="22" rx="6" fill="url(#g-salvia)"/>
-          <rect x="292" y="358" width="132" height="22" rx="6" fill="url(#g-petroleo)"/>
-          <rect x="306" y="314" width="108" height="22" rx="6" fill="url(#g-coral)"/>
-          ${natal?`<rect x="352" y="314" width="9" height="66" fill="#FFF8EE" opacity=".85"/>`:""}
-          <!-- livro aberto, páginas em arco -->
-          <g transform="translate(296 236)">
-            <path d="M0 74 C 18 40, 50 34, 62 46 L 62 82 C 46 72, 20 74, 0 86 Z" fill="url(#g-page)" stroke="var(--line)" stroke-width="2"/>
-            <path d="M124 74 C 106 40, 74 34, 62 46 L 62 82 C 78 72, 104 74, 124 86 Z" fill="url(#g-page)" stroke="var(--line)" stroke-width="2"/>
-            <path d="M14 66 C 28 52, 44 50, 54 56 M14 74 C 28 62, 44 60, 54 64" stroke="var(--muted)" stroke-width="2" fill="none" opacity=".35" stroke-linecap="round"/>
-            <path d="M110 66 C 96 52, 80 50, 70 56 M110 74 C 96 62, 80 60, 70 64" stroke="var(--muted)" stroke-width="2" fill="none" opacity=".35" stroke-linecap="round"/>
+      <div class="janela-lua" aria-hidden="true">
+        <svg viewBox="0 0 400 500" role="presentation">
+          <defs><clipPath id="jan-lua"><path d="M30 486V183.6C30 90.8 115.0 62.6 200.0 34C285.0 62.6 370 90.8 370 183.6V486Z"/></clipPath></defs>
+          <path d="M1 486V1H399V486" fill="none" stroke="#3B717C" stroke-width="1.5"/>
+          <path d="M20 486V180.4C20 82.1 110.0 52.2 200.0 22C290.0 52.2 380 82.1 380 180.4V486Z" fill="none" stroke="#E0BE72" stroke-width="1.6"/>
+          <g clip-path="url(#jan-lua)">
+            <rect width="400" height="500" fill="#1D5D6B"/>
+            <circle cx="196" cy="168" r="92" fill="#2A6E7C"/><path d="M150 196L236 204L352 460H48Z" fill="#F5EEDF" opacity=".09"/>
+            <path fill="#E0BE72" transform="translate(196 168) scale(4.7) translate(-79.2 -23.8)" d="M89.91 30.33A11.5 11.5 0 1 1 80.39 13.01A9.89 9.89 0 1 0 89.91 30.33Z"/>
+            <path fill="#F5EEDF" opacity=".75" d="M96 208L97.4 212.6L102 214L97.4 215.4L96 220L94.6 215.4L90 214L94.6 212.6ZM140 127.5L141.1 130.9L144.5 132L141.1 133.1L140 136.5L138.9 133.1L135.5 132L138.9 130.9ZM306 227L307.2 230.8L311 232L307.2 233.2L306 237L304.8 233.2L301 232L304.8 230.8ZM286 126L287.0 129.0L290 130L287.0 131.0L286 134L285.0 131.0L282 130L285.0 129.0ZM68 288L69.0 291.0L72 292L69.0 293.0L68 296L67.0 293.0L64 292L67.0 291.0ZM338 292L339.0 295.0L342 296L339.0 297.0L338 300L337.0 297.0L334 296L337.0 295.0Z"/>
+            <!-- tres livros empilhados, com a luz da lua na borda de cima -->
+            <rect x="104" y="318" width="188" height="42" rx="2" fill="#F5EEDF"/><path d="M122 318h6v42h-6zM268 318h6v42h-6z" fill="#0F3B46"/><path d="M104 317h188" stroke="#E0BE72" stroke-width="4"/>
+            <rect x="124" y="360" width="208" height="46" rx="2" fill="#8FBBC0"/><path d="M144 360h6v46h-6zM306 360h6v46h-6z" fill="#0F3B46"/><path d="M292 361.500h40" stroke="#E0BE72" stroke-width="4"/>
+            <rect x="76" y="406" width="244" height="54" rx="2" fill="#F5EEDF"/><path d="M98 406h6v54h-6zM292 406h6v54h-6z" fill="#0F3B46"/><path d="M76 407.500h48" stroke="#E0BE72" stroke-width="4"/>
+            <rect y="460" width="400" height="40" fill="#0A2B34"/>
           </g>
-          <!-- prateleira -->
-          <rect x="20" y="380" width="410" height="12" rx="6" fill="var(--line)"/>
-          <!-- folhinha -->
-          ${natal?`
-          <!-- azevinho no livro petróleo -->
-          <g transform="translate(67 150)">
-            <path d="M0 -4 C -8 -16, -22 -14, -30 -8 C -24 -6, -22 0, -26 4 C -16 2, -8 2, 0 -4z" fill="#5E8A5A"/>
-            <path d="M0 -4 C 8 -16, 22 -14, 30 -8 C 24 -6, 22 0, 26 4 C 16 2, 8 2, 0 -4z" fill="#6F9B68"/>
-            <circle cx="-4" cy="-8" r="4.5" fill="#C8463B"/><circle cx="4" cy="-9" r="4.5" fill="#C8463B"/><circle cx="0" cy="-15" r="4.5" fill="#C8463B"/>
-          </g>
-          <!-- gorro de Papai Noel no livro coral -->
-          <path d="M158 104 C 156 72, 124 58, 98 72 C 90 77, 87 85, 89 92 L 106 104 Z" fill="#C8463B"/>
-          <rect x="96" y="98" width="70" height="15" rx="7.5" fill="#FFF8EE"/>
-          <circle cx="89" cy="95" r="8" fill="#FFF8EE"/>
-          <!-- soldadinho no livro ocre -->
-          <g>
-            <rect x="182" y="165" width="7" height="10" rx="2" fill="#3A2E29"/><rect x="191" y="165" width="7" height="10" rx="2" fill="#3A2E29"/>
-            <rect x="182" y="146" width="16" height="20" rx="2" fill="#FFF8EE"/>
-            <rect x="174" y="126" width="6" height="19" rx="3" fill="#C8463B"/><rect x="200" y="126" width="6" height="19" rx="3" fill="#C8463B"/>
-            <circle cx="177" cy="146" r="3" fill="#F3D2B3"/><circle cx="203" cy="146" r="3" fill="#F3D2B3"/>
-            <rect x="179" y="123" width="22" height="26" rx="4" fill="#C8463B"/>
-            <rect x="179" y="140" width="22" height="3.5" fill="var(--ocre)"/>
-            <circle cx="190" cy="129" r="1.6" fill="var(--ocre)"/><circle cx="190" cy="135" r="1.6" fill="var(--ocre)"/>
-            <rect x="182" y="106" width="16" height="18" rx="5" fill="#F3D2B3"/>
-            <circle cx="186.5" cy="113" r="1.3" fill="#3A2E29"/><circle cx="193.5" cy="113" r="1.3" fill="#3A2E29"/>
-            <circle cx="185" cy="117" r="2" fill="#C8463B" opacity=".35"/><circle cx="195" cy="117" r="2" fill="#C8463B" opacity=".35"/>
-            <path d="M184 119 Q 190 125 196 119 Q 190 121 184 119z" fill="#FFF8EE"/>
-            <rect x="181" y="86" width="18" height="22" rx="2.5" fill="#3A2E29"/>
-            <rect x="181" y="102" width="18" height="3" fill="var(--ocre)"/>
-            <circle cx="190" cy="85" r="3.5" fill="var(--ocre)"/>
-          </g>`:`
-          <path d="M70 140 C 60 110, 76 92, 96 90 C 96 114, 86 132, 70 140z" fill="var(--salvia)" opacity=".85"/>`}
+          <path d="M1 486H399" stroke="#3B717C" stroke-width="1.5"/>
         </svg>
       </div>
       <aside class="hero-ad" aria-label="Publicidade">
@@ -760,8 +676,10 @@ function viewInicio(){
       </div>
     </section>
     <nav class="cats" aria-label="Categorias">
-      ${HOME_CATS.map(k=>[k,CATS[k]]).map(([k,c])=>`<a class="cat" href="/buscar/" data-cat="${k}"><span class="door" style="background:radial-gradient(90% 70% at 50% 20%,color-mix(in srgb,${HOME_COR[k]||c.cor} 45%,#fff),${HOME_COR[k]||c.cor})">${count(k)}</span>${esc(c.curto)}</a>`).join("")}
+      ${HOME_CATS.map(k=>[k,CATS[k]]).map(([k,c])=>`<a class="cat" href="/buscar/" data-cat="${k}"><span class="door"><svg class="jan" viewBox="0 0 100 118" preserveAspectRatio="none" aria-hidden="true"><path d="M.5 118V.5H99.5V118" fill="none" stroke="#45747E" vector-effect="non-scaling-stroke"/><path class="vidro" d="M7 118V45.8C7 22.4 28.5 15.2 50.0 8C71.5 15.2 93 22.4 93 45.8V118Z" fill="#F5EEDF"/></svg><span class="ic" aria-hidden="true">${ICONE_CAT[k]||""}</span><b>${count(k)}</b><small>abertas</small></span>${esc(c.curto)}</a>`).join("")}
     </nav>
+  </div></div>
+  <div class="wrap">
     ${sec("Encerrando em breve", encerrando, "/buscar/", 4)}
     ${banner("inicio",["concurso","curriculo"])}
     ${sec("Novas oportunidades", novas, "/buscar/")}
@@ -835,7 +753,7 @@ function viewDetalhe(id){
   ];
   return `<div class="wrap"><div class="detail">
     <article>
-      <div class="banner" style="background:radial-gradient(90% 120% at 30% 10%,color-mix(in srgb,${c.cor} 40%,#fff),${c.cor})" aria-hidden="true"></div>
+      <div class="banner" style="background-color:${c.cor}" aria-hidden="true"></div>
       <p style="margin:0 0 8px">${pill(o)}</p>
       <h1>${esc(o.titulo)}</h1>
       <p class="inst">${esc(o.instituicao)}</p>
@@ -996,7 +914,7 @@ const PROGRAMAS_CARREIRA = [
 function balaoIA(){
   let fechado=false; try{fechado=localStorage.getItem("balao-ia")==="x"}catch(e){}
   if(fechado) return "";
-  return `<aside class="balao" id="balao-ia" aria-label="Dica da Nuriteca"><div class="balao-ico" aria-hidden="true">✨</div><p><b>Psiu! Já pensou em ganhar em dólar de casa?</b>Empresas de inteligência artificial pagam brasileiros para avaliar e corrigir respostas de IA em português. <a class="ir" href="/guias/trabalhar-com-treinamento-de-ia/">Ler o guia →</a></p><button class="balao-x" type="button" aria-label="Fechar" onclick="try{localStorage.setItem('balao-ia','x')}catch(e){};this.parentNode.remove()">×</button></aside>`;
+  return `<aside class="balao" id="balao-ia" aria-label="Dica da Nuriteca"><div class="balao-ico" aria-hidden="true"><svg viewBox="66 11 26 26" width="30" height="30"><path fill="#E0BE72" d="M89.91 30.33A11.5 11.5 0 1 1 80.39 13.01A9.89 9.89 0 1 0 89.91 30.33Z"/></svg></div><p><b>Psiu! Já pensou em ganhar em dólar de casa?</b>Empresas de inteligência artificial pagam brasileiros para avaliar e corrigir respostas de IA em português. <a class="ir" href="/guias/trabalhar-com-treinamento-de-ia/">Ler o guia →</a></p><button class="balao-x" type="button" aria-label="Fechar" onclick="try{localStorage.setItem('balao-ia','x')}catch(e){};this.parentNode.remove()">×</button></aside>`;
 }
 function viewCarreira(){
   const now=new Date(), all=DATA.filter(o=>o.categoria==="carreira");
