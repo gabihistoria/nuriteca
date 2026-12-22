@@ -101,3 +101,7 @@ Regra da Gabi (21/12/2026), vale todo dia:
 3. `linkInscricao` deve levar à página do concurso, não à página inicial da banca.
 4. Incluir os editais já publicados que ainda não estão no site.
 5. Só link oficial. Se não houver, deixar vazio e avisar no relatório.
+
+## Visual do site
+
+Cores, letras e formas ficam em um lugar só: `tema-noite.css`. Ele vale para o app e para as páginas do Google. Depois de mudar esse arquivo, rode `node gerar-paginas.js`, que atualiza a versão dele em todas as páginas.

@@ -201,3 +201,67 @@ footer .foot-insta svg,footer .foot-insta b,footer .foot-insta em{color:var(--do
   .dq-jan b{font-size:34px}.dq-jan i{font-size:14px}.dq-jan.sem-data b{font-size:18px}.dq-jan.sem-data i{font-size:11.5px}
   .dq h3{font-size:21px}
 }
+
+/* ---------- demais telas do app ---------- */
+.btn{justify-content:center;text-align:center}
+h1{font-weight:600!important}
+.search{border-radius:var(--raio);box-shadow:none}
+.results-head select,.pager button,.quick div,.empty,.box,.filters,details.mfilters,.quiz-op,.promo,.toast,.note{border-radius:var(--raio-p)!important}
+input:not([type=checkbox]):not([type=radio]),select,textarea{border-radius:var(--raio-p)!important}
+.pill.urgente{background:#9A5B1E}
+.pager button[aria-current="true"]{background:var(--noite);border-color:var(--noite);color:#F6EFE0}
+.cal .ev{border-radius:2px}
+.cal .day{border-radius:var(--raio-p)}
+.quiz{--qc:var(--petroleo)!important}
+.quiz-bar,.quiz-bar span,.quiz-res .pct{border-radius:2px}
+.promo-tag,.promo .btn-promo{border-radius:3px}
+.promo .btn-promo{background:var(--noite);color:#F6EFE0}
+.balao-ico{border-radius:var(--raio-p)}
+.dt-abre,.pag .abre{color:#F6EFE0}
+.dt-abre{background:var(--noite);border-radius:var(--raio);padding:30px;margin-bottom:24px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.dt-abre>div:only-child{grid-column:1/-1}
+.dt-abre .dq-jan{width:138px}
+.dt-abre .kind{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#D3DCDE}
+.dt-abre h1{font-size:clamp(25px,3vw,34px)!important;margin:8px 0}
+.dt-abre .inst{color:#D3DCDE;margin:0 0 12px;font-size:16px}
+.dt-pill{margin:0}.dt-abre .pill{background:#F6EFE0;color:#10283A}
+
+/* currículo: modelos na paleta nova (o clássico segue preto e branco) */
+.cv-side{background:#1F5561}.cv-side .cv-cargo{color:#E6DCC4}
+.cv-main h3,.cv-primeiro h3,.cv-primeiro .cv-cargo{color:#1F5561}
+.cv-primeiro{border-top-color:#DDB967}.cv-primeiro .cv-tags li{background:#F3EAD3;color:#4A3B14}
+.cv-thumb{border-radius:3px}
+.cv-thumb-moderno{background:linear-gradient(90deg,#1F5561 0 30%,#fff 30%)}
+.cv-thumb-primeiro{border-top-color:#DDB967}.cv-thumb-primeiro i:nth-child(3){background:#EBD9AC}
+
+/* ---------- páginas de oportunidade, categoria, estado e guia ---------- */
+.pag{background:var(--papel);--terra:var(--petroleo)}
+.pag header.top .wrap{height:68px}
+.pag .back{color:#F6EFE0}
+.pag .abre{background:var(--noite);box-shadow:0 0 0 100vmax var(--noite);clip-path:inset(0 -100vmax);padding:22px 0 34px;margin-bottom:30px}
+.pag .abre .crumbs{margin:0 0 18px;color:#B9C6CB}.pag .abre .crumbs a{color:#D3DCDE}
+.pag .abre h1{font-size:clamp(29px,4.4vw,44px);margin:0 0 12px;text-wrap:balance}
+.pag .abre .meta{color:#D3DCDE;margin:0}
+.pag .com-jan{display:grid;grid-template-columns:138px 1fr;column-gap:32px;align-items:center}
+.pag .com-jan .crumbs{grid-column:1/-1}
+.pag .status{border-radius:3px;margin:16px 0 0;padding:6px 12px;font-size:15px}
+.pag .status.open{background:#F6EFE0;color:#1E5439}.pag .status.soon{background:#DDB967;color:#10283A}.pag .status.closed{background:rgba(246,239,224,.14);color:#F6EFE0}
+.pag h2{font-weight:600}
+.pag .btn{background:var(--noite);color:#F6EFE0}.pag .btn.ghost{background:transparent;color:var(--tinta)}
+.pag .list{gap:0;border-top:1px solid var(--linha)}
+.pag .list li a{background:none;border:0;border-bottom:1px solid var(--linha);border-radius:0;padding:16px 0}
+.pag .list li a:hover strong{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.pag .list strong{font-weight:600}
+.pag .note{border-radius:var(--raio-p)}
+.pag .aviso{background:#F6EFE0;border-color:#E3D3AC;border-radius:var(--raio-p)}
+.pag .exemplo{background:#F1ECE0;border-left-color:var(--dourado);border-radius:0}
+.pag .guia th{background:#F1ECE0}.pag .guia th,.pag .guia td{border-color:var(--linha)}
+.pag .cats{gap:8px;margin:10px 0 0}
+.pag .cats a{border-radius:var(--raio-p)}
+.pag footer .cats a{background:transparent;border-color:rgba(246,239,224,.28);color:#F6EFE0}
+@media (max-width:640px){
+  .pag .com-jan{grid-template-columns:1fr}
+  .pag .com-jan .dq-jan{width:92px;margin-bottom:18px}
+  .pag .com-jan .dq-jan b{font-size:36px}.pag .com-jan .dq-jan.sem-data b{font-size:19px}.pag .com-jan .dq-jan.sem-data i{font-size:11.5px}
+  .dt-abre{grid-template-columns:1fr;padding:22px 18px;gap:16px}.dt-abre .dq-jan{width:92px}
+}

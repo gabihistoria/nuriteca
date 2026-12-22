@@ -7,8 +7,8 @@
 <title>Nuriteca: concursos, cursos, bolsas, intercâmbios e estágios gratuitos</title>
 <link rel="canonical" href="https://nuriteca.com.br/">
 <meta name="description" content="Concursos, cursos, graduações, pós, mestrados, bolsas, intercâmbios e programas de estágio e trainee gratuitos no Brasil todo, com prazo e link oficial.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M2 24C6 15 12 13 16 16v12c-4-3-10-3-14 0z%22 fill=%22%23E8735F%22/%3E%3Cpath d=%22M30 24c-4-9-10-11-14-8v12c4-3 10-3 14 0z%22 fill=%22%23B9583C%22/%3E%3Ccircle cx=%2216%22 cy=%227%22 r=%223.4%22 fill=%22%23D9A441%22/%3E%3C/svg%3E">
-<meta name="theme-color" content="#FBF4EC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%2310283A'/%3E%3Cg transform='translate(9.5 8.5) scale(.79)'%3E%3Crect x='14' y='16' width='17' height='72' rx='1.5' fill='%23F6EFE0'/%3E%3Cpath fill='%238FB9BC' d='M33.5 16H51L69.5 88H52Z'/%3E%3Crect x='72' y='42' width='17' height='46' rx='1.5' fill='%23F6EFE0'/%3E%3Cpath fill='%23DDB967' d='M89.91 30.33A11.5 11.5 0 1 1 80.39 13.01A9.89 9.89 0 1 0 89.91 30.33Z'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="theme-color" content="#10283A">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="Nuriteca">
@@ -395,7 +395,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   body.cv-print .cv{min-height:297mm}
 }
 </style>
-<link rel="stylesheet" href="/tema-noite.css?v=3">
+<link rel="stylesheet" href="/tema-noite.css?v=0b039728">
 </head>
 <body>
 <header class="top">
@@ -431,10 +431,10 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612221501"></script>
-<script defer src="/popup.js?v=202612221501"></script>
-<script src="/banners.js?v=202612221501"></script>
-<script src="/curriculo.js"></script>
+<script src="/data.js?v=202612221505"></script>
+<script defer src="/popup.js?v=202612221505"></script>
+<script src="/banners.js?v=202612221505"></script>
+<script src="/curriculo.js?v=202612221505"></script>
 <script src="/testes.js"></script>
 <script>
 (function(){
@@ -446,9 +446,9 @@ const CATS = {
   graduacao:{nome:"Graduações gratuitas", curto:"Graduações", cor:"#3F6F86", letra:"G"},
   pos:{nome:"Pós-graduações gratuitas", curto:"Pós", cor:"var(--noite)", letra:"P"},
   stricto:{nome:"Mestrados e doutorados", curto:"Mestrado e doutorado", cor:"#5F6491", letra:"M"},
-  bolsas:{nome:"Bolsas e oportunidades", curto:"Bolsas", cor:"#B08A3A", letra:"B"},
-  descontos:{nome:"Descontos e bolsas de estudo", curto:"Descontos e bolsas", cor:"#6F8798", letra:"D"},
-  intercambio:{nome:"Intercâmbios e estudo no exterior", curto:"Intercâmbios", cor:"#C29A45", letra:"I"},
+  bolsas:{nome:"Bolsas e oportunidades", curto:"Bolsas", cor:"#7A4B5A", letra:"B"},
+  descontos:{nome:"Descontos e bolsas de estudo", curto:"Descontos e bolsas", cor:"#566C7C", letra:"D"},
+  intercambio:{nome:"Intercâmbios e estudo no exterior", curto:"Intercâmbios", cor:"#8A6A1F", letra:"I"},
   carreira:{nome:"Estágio, trainee e jovem aprendiz", curto:"Estágio e trainee", cor:"#2F6B4A", letra:"E"}
 };
 const PROGRAMAS_INTERCAMBIO = [
@@ -626,7 +626,7 @@ function applyFilters(){
 function card(o){
   const c = CATS[o.categoria] || CATS.cursos;
   return `<article class="card">
-    <div class="top-arch" style="background:radial-gradient(120% 140% at 85% 0%,color-mix(in srgb,${c.cor} 55%,#fff),${c.cor})"></div>
+    <div class="top-arch" style="background:${c.cor}"></div>
     <div class="body">
       <span class="kind">${esc(c.curto)} · ${esc(o.estado==="Nacional"?"Brasil":o.estado)}${o.parceiro?' · <span style="color:var(--terracota)">Parceria</span>':""}</span>
       <h3><a href="${opHref(o.id)}" style="color:inherit;text-decoration:none">${esc(o.titulo)}</a></h3>
@@ -812,10 +812,10 @@ function viewDetalhe(id){
   ];
   return `<div class="wrap"><div class="detail">
     <article>
-      <div class="banner" style="background:radial-gradient(90% 120% at 30% 10%,color-mix(in srgb,${c.cor} 40%,#fff),${c.cor})" aria-hidden="true"></div>
-      <p style="margin:0 0 8px">${pill(o)}</p>
+      <div class="dt-abre">${st==="encerrada"?"":janelaData(o)}<div><span class="kind">${kindDe(o)}</span>
       <h1>${esc(o.titulo)}</h1>
       <p class="inst">${esc(o.instituicao)}</p>
+      <p class="dt-pill">${pill(o)}</p></div></div>
       <p>${esc(o.descricao)}</p>
       <dl class="quick">
         <div><dt>Posso participar?</dt><dd>${val(o.escolaridade)}</dd></div>
@@ -873,7 +873,7 @@ function viewCalendario(){
     const fut = ev.filter(e=>e.d>=new Date(now.getTime()-86400000));
     body = fut.length ? `<div class="list-cal">${fut.map(e=>{const soon=e.tipo==="fim"&&(e.d-now)/86400000<=7; return `<a href="${opHref(e.o.id)}"><span class="d" style="color:${soon?"var(--coral)":"inherit"}">${esc(fmtShort(e.d))}</span><span><strong>${e.tipo==="fim"?"Último dia":"Abre"}</strong> · ${esc(e.o.titulo)}</span>${pill(e.o)}</a>`}).join("")}</div>` : `<div class="empty">Sem datas futuras cadastradas.</div>`;
   }
-  return `<div class="wrap" style="padding:10px 0 30px">
+  return `<div class="wrap" style="padding-top:10px;padding-bottom:30px">
     <div class="cal-head">
       <h2>Calendário de oportunidades</h2>
       ${calMode==="mes"?`<button class="btn ghost small" data-cal="-1" aria-label="Mês anterior">‹</button><strong style="min-width:150px;text-align:center">${names[calMonth.m]} de ${calMonth.y}</strong><button class="btn ghost small" data-cal="1" aria-label="Próximo mês">›</button>`:""}
