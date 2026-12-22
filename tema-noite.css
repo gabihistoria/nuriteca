@@ -349,3 +349,14 @@ input:not([type=checkbox]):not([type=radio]),select,textarea{border-radius:var(-
 .mm-x{font:inherit;font-weight:600;color:var(--petroleo);background:none;border:0;text-decoration:underline;cursor:pointer;padding:6px 0}
 #mm-res{outline:0;scroll-margin-top:76px}.mm{scroll-margin-top:76px}
 @media (max-width:860px){.mm-mapas{grid-template-columns:1fr;gap:18px}.mm{padding:22px 16px}}
+
+/* página inicial enxuta: botão nacional e currículo em bolinha */
+.cc-br{display:flex;justify-content:center;align-items:center;min-height:56px;margin-top:16px;padding:12px 20px;background:#DDB967;color:#10283A;border-radius:var(--raio-p);font-weight:700;font-size:18px;text-align:center;text-decoration:none}
+.cc-br:hover{background:#E7C982}
+.cc-top:empty{display:none}
+.cv-bola{display:flex;width:fit-content;align-items:center;gap:16px;margin:44px auto 56px;color:var(--tinta);text-decoration:none}
+.cv-ic{flex:none;display:grid;place-items:center;width:68px;height:68px;border-radius:50%;background:var(--noite);color:#DDB967}
+.cv-ic svg{width:31px;height:31px}
+.cv-bola b{display:block;font-family:var(--display);font-weight:600;font-size:20px;line-height:1.25}
+.cv-bola small{display:block;font-size:15px;color:var(--cinza);margin-top:3px}
+.cv-bola:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}

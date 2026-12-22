@@ -15,7 +15,7 @@
     botao: "Ler o guia",
     espera: 20000
   }, {
-    ativo: true,
+    ativo: false,
     id: "awin-galicia-mba",
     link: "https://www.awin1.com/cread.php?awinmid=123238&awinaffid=3168839&ued=https%3A%2F%2Fgestao.galiciaeducacao.com.br%2Fmba",
     imagem: "/banners/mba-galicia.jpg",

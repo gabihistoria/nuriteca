@@ -395,7 +395,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   body.cv-print .cv{min-height:297mm}
 }
 </style>
-<link rel="stylesheet" href="/tema-noite.css?v=b5398c2b">
+<link rel="stylesheet" href="/tema-noite.css?v=ecb10975">
 </head>
 <body>
 <header class="top">
@@ -432,11 +432,11 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612221636"></script>
-<script defer src="/popup.js?v=202612221636"></script>
-<script src="/banners.js?v=202612221636"></script>
-<script src="/estados-mapa.js?v=202612221636"></script>
-<script src="/curriculo.js?v=202612221636"></script>
+<script src="/data.js?v=202612221640"></script>
+<script defer src="/popup.js?v=202612221640"></script>
+<script src="/banners.js?v=202612221640"></script>
+<script src="/estados-mapa.js?v=202612221640"></script>
+<script src="/curriculo.js?v=202612221640"></script>
 <script src="/testes.js"></script>
 <script>
 (function(){
@@ -658,18 +658,15 @@ function gridDestaque(list, lado){
 }
 const ICO_AD = {concurso:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6zM5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg>`,graduacao:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg>`,curriculo:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9.5 12h6M9.5 16h6"/></svg>`};
 /* concursos na página inicial: a pessoa escolhe o estado e a lista aparece ali mesmo */
-let ufConc = ""; try{ ufConc = localStorage.getItem("uf-concursos") || ""; }catch(e){}
+let ufConc = "";
 const concAbertos = () => DATA.filter(o=>o.categoria==="concursos" && statusOf(o)!=="encerrada");
 const nVagas = o => { const m = String(o.vagas||"").trim().match(/^(\d[\d.]*)/); return m ? +m[1].replace(/\./g,"") : 0; };
 function listaUf(uf){
   const all = concAbertos(), nome = uf==="Nacional" ? "Brasil todo" : ESTADOS[uf];
   const l = nome ? all.filter(o=>o.estado===uf) : [];
-  const linha = (o,b) => `<a href="${opHref(o.id)}">${b}<span><strong>${esc(o.titulo)}</strong><i>${esc(nome&&l.length ? o.instituicao : (o.estado==="Nacional"?"Brasil":ESTADOS[o.estado]||o.estado)+" · "+whenText(o))}</i></span></a>`;
+  if(!nome) return "";
+  const linha = (o,b) => `<a href="${opHref(o.id)}">${b}<span><strong>${esc(o.titulo)}</strong><i>${esc(o.instituicao)}</i></span></a>`;
   if(nome && !l.length) return `<h3>${esc(nome)}</h3><p>Nenhum concurso aberto só para ${esc(nome)} agora. Veja também os do <a href="/concursos/#brasil">Brasil todo</a>.</p>`;
-  if(!l.length){
-    const top = all.filter(o=>statusOf(o)==="aberta" && nVagas(o)).sort((a,b)=>nVagas(b)-nVagas(a)).slice(0,6);
-    return `<h3>Com mais vagas no Brasil</h3>${top.map(o=>linha(o,`<b>${nVagas(o).toLocaleString("pt-BR")}<small>${nVagas(o)===1?"vaga":"vagas"}</small></b>`)).join("")}`;
-  }
   const quando = o => { const st=statusOf(o); return (st==="embreve"?parseDate(o.abertura):st==="aberta"&&!o.fluxoContinuo?parseDate(o.encerramento,true):null) || Infinity; };
   l.sort((a,b)=>quando(a)-quando(b));
   const data = o => { const st=statusOf(o), d=quando(o); if(d===Infinity) return `<b class="dt">—<small>${o.fluxoContinuo?"contínuo":"sem data"}</small></b>`;
@@ -683,13 +680,14 @@ function secConcursos(){
   /* contorno real do estado apoiado numa barra que passa um pouco das duas pontas laterais */
   const bt = u => { const [d,w]=MAPA_UF[u], q=n[u]||0; return `<button type="button" class="uf${q?"":" zero"}" data-ufc="${u}" aria-pressed="${ufConc===u}" aria-label="${esc(ESTADOS[u])}: ${q}" title="${esc(ESTADOS[u])}"><svg viewBox="0 0 100 84" aria-hidden="true"><path d="${d}"/></svg><span class="uf-b" style="width:${Math.min(116,Math.max(w+14,74))}%">${u} <b>${q}</b></span></button>`; };
   return `<section class="block cc-sec"><div class="block-head"><h2>Concursos por estado</h2><a href="/concursos/">Ver todos</a></div>
-    <div class="cc-uf"><div class="cc-cab"><h3>Escolha o seu estado</h3>${n.Nacional?`<button type="button" class="br" data-ufc="Nacional" aria-pressed="${ufConc==="Nacional"}">Brasil todo <b>${n.Nacional}</b></button>`:""}</div><div class="cc-ufs">${ufs.map(bt).join("")}</div></div>
+    <div class="cc-uf"><div class="cc-cab"><h3>Escolha o seu estado</h3></div><div class="cc-ufs">${ufs.map(bt).join("")}</div></div>
+    <a class="cc-br" href="/concursos/#brasil">Concursos para o Brasil todo</a>
     <div class="cc-top" id="cc-top" tabindex="-1" aria-live="polite">${listaUf(ufConc)}</div>
   </section>`;
 }
 document.addEventListener("click", e=>{
   const b = e.target.closest && e.target.closest("[data-ufc]"); if(!b) return;
-  ufConc = ufConc===b.dataset.ufc ? "" : b.dataset.ufc; try{ localStorage.setItem("uf-concursos",ufConc); }catch(_){}
+  ufConc = ufConc===b.dataset.ufc ? "" : b.dataset.ufc;
   document.querySelectorAll("[data-ufc]").forEach(x=>x.setAttribute("aria-pressed", x.dataset.ufc===ufConc));
   const alvo = document.getElementById("cc-top"); alvo.innerHTML = listaUf(ufConc);
   if(ufConc) alvo.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth", block: innerWidth>860?"nearest":"start"});
@@ -718,21 +716,7 @@ function sourceNote(){
 /* ---------- telas ---------- */
 function viewInicio(){
   const now = new Date();
-  const natal = (now.getMonth()===10 && now.getDate()>=15) || now.getMonth()===11 || (now.getMonth()===0 && now.getDate()<=6);
-  const abertas = DATA.filter(o=>statusOf(o,now)==="aberta");
-  const encerrando = abertas.filter(o=>!o.fluxoContinuo && daysLeft(o,now)<=7).sort((a,b)=>daysLeft(a)-daysLeft(b));
-  const novas = DATA.filter(o=>statusOf(o,now)!=="encerrada").sort((a,b)=>String(b.criadoEm).localeCompare(String(a.criadoEm))).slice(0,4);
-  const certificado = DATA.filter(o=>o.categoria==="cursos" && /certificado gratuito/i.test(o.certificacao) && statusOf(o,now)==="aberta");
-  const grad = abertas.filter(o=>o.categoria==="graduacao");
-  const pos = abertas.filter(o=>o.categoria==="pos");
-  const conc = DATA.filter(o=>o.categoria==="concursos" && ["aberta","embreve"].includes(statusOf(o,now)));
   const count = k => DATA.filter(o=>o.categoria===k && ["aberta","embreve"].includes(statusOf(o,now))).length;
-  const byEnd = (a,b)=>((parseDate(a.encerramento,true)||Infinity)-(parseDate(b.encerramento,true)||Infinity));
-  [conc,pos,grad,certificado].forEach(l=>l.sort(byEnd));
-  let lado = 0; const vistos = new Set();
-  /* a mesma oportunidade não aparece em duas seções da página inicial */
-  const semRepetir = (list,n) => { const l = list.filter(o=>!vistos.has(o.id)); const r = (l.length>=2?l:list).slice(0,n); r.forEach(o=>vistos.add(o.id)); return r; };
-  const sec = (t,list,href,n=4) => list.length ? `<section class="block"><div class="block-head"><h2>${t}</h2><a href="${href}">Ver todas</a></div>${gridDestaque(semRepetir(list,n), lado++%2)}</section>` : "";
   return `<div class="faixa-noite"><div class="wrap">
     <section class="hero">
       <div>
@@ -779,12 +763,7 @@ function viewInicio(){
       ${HOME_CATS.map(k=>[k,CATS[k]]).map(([k,c])=>`<a class="cat" ${k==="concursos"?`href="/concursos/"`:k==="intercambio"?`href="/intercambios/"`:`href="/buscar/" data-cat="${k}"`}><span class="door"><svg class="jan" viewBox="0 0 100 124" preserveAspectRatio="none" aria-hidden="true"><path d="M0 124V44C0 16.7 25 8.4 50 0C75 8.4 100 16.7 100 44V124Z" fill="var(--surface)"/><path d="M5 124V44.6C5 20 27.5 12.5 50 5C72.5 12.5 95 20 95 44.6V124" fill="none" stroke="var(--dourado)" stroke-width="1.3" vector-effect="non-scaling-stroke"/></svg><span class="ic" aria-hidden="true">${ICONE_CAT[k]||""}</span><b>${count(k)}</b><small>abertas</small></span>${esc(c.curto)}</a>`).join("")}
     </nav>
     ${secConcursos()}
-    ${sec("Encerrando em breve", encerrando, "/buscar/", 4)}
-    ${banner("inicio",["concurso","curriculo"])}
-    ${sec("Novas oportunidades", novas, "/buscar/")}
-    ${sec("Pós-graduações gratuitas", pos, "/buscar/")}
-    ${sec("Graduações com inscrições abertas", grad, "/buscar/")}
-    ${sec("Cursos gratuitos com certificado", certificado, "/buscar/")}
+    <a class="cv-bola" href="/curriculo/"><span class="cv-ic" aria-hidden="true">${ICO_AD.curriculo}</span><span><b>Crie seu currículo grátis</b><small>3 modelos, pronto em PDF</small></span></a>
   </div>`;
 }
 
@@ -1019,7 +998,7 @@ function listaPais(){
 }
 function desenhaMapa(){
   const box=document.getElementById("mm-mapas"); if(!box) return;
-  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612221636"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
+  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612221640"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
   const tem=new Set(intercAbertos().flatMap(paisesDe));
   const svg=([w,h,p])=>{ const it=Object.entries(p), at=(k)=>tem.has(k)?` class="on${paisSel===k?" sel":""}" data-pais="${k}"`:""; it.sort((a,b)=>tem.has(a[0])-tem.has(b[0])); return `<svg viewBox="0 0 ${w} ${h}">${it.map(([k,d])=>`<path${at(k)} d="${d}">${tem.has(k)?`<title>${esc(nomePais(k))}</title>`:""}</path>`).join("")}</svg>`; };
   box.querySelector(".mm-w").innerHTML=svg(MAPA_MUNDO.w); box.querySelector(".mm-e").innerHTML=svg(MAPA_MUNDO.e)+"<figcaption>Europa de perto</figcaption>";
