@@ -112,3 +112,24 @@ Cores, letras e formas ficam em um lugar só: `tema-noite.css`. Ele vale para o 
 - `estado`: sigla, "Nacional" ou várias siglas ("SP, PR e PE"). No exterior, use "Nacional" e preencha `paises`.
 - Antes de publicar, abra o link de inscrição e confira se é o MESMO edital (número e datas).
 - Os filtros de gratuidade, modalidade, área e escolaridade leem o texto da ficha. Escreva "Gratuito", "Taxa de inscrição", "EaD", "Presencial" ou "Híbrido" de forma clara.
+
+## Diretriz permanente de conferência (Gabi, 23/12/2026): vale todos os dias
+
+Objetivo: quem usa a Nuriteca encontra oportunidade real, com link que funciona, sem precisar de site concorrente.
+
+1. **Conferir sempre.** `node fila-conferencia.js 60` diz o que conferir hoje: primeiro o que fecha em até 7 dias, depois o que está sem link direto, depois as fichas há mais tempo sem conferência.
+2. **O que é conferir:** abrir a página oficial e ver se (a) o link funciona, (b) é a MESMA oportunidade e o MESMO edital, (c) o prazo continua valendo, (d) vagas, custo e requisitos batem. Só então rode `node fila-conferencia.js ok <id>`, que grava a data da última verificação. Página inicial que abre não é confirmação.
+3. **Não deu para confirmar?** Rode `node fila-conferencia.js falha <id> "motivo"`. Nunca mude a data de verificação sem ter confirmado.
+4. **Link genérico** (página inicial da banca ou da universidade) deve virar o link direto da oportunidade.
+5. **Encerrou?** Corrija o `encerramento`. O site tira sozinho das abertas e marca como encerrada. Não apague a ficha.
+6. **Só link oficial.** Concorrentes, agregadores e notícias servem para descobrir, nunca para linkar.
+7. **Gratuidade:** nunca chame de gratuito o que tem pagamento obrigatório. Se só o certificado é pago, escreva em `gratuidade` "Curso gratuito, com certificado pago opcional" e o preço em `certificacao`. Se o acesso gratuito é parcial ou tem prazo, diga isso na descrição.
+8. **Cursos internacionais:** pesquisar também cursos livres e gratuitos de instituições de outros países que aceitem brasileiros (Harvard, Stanford, universidades francesas e muitas menores). Informar idioma, modalidade, custo, certificado e nacionalidades aceitas.
+9. **Voluntariado e programas de pesquisa** entram em toda pesquisa, assim como oportunidades para estrangeiros no Brasil (`estrangeiros: true`).
+10. **Não ficar só nas grandes:** procurar instituições menores, governos, embaixadas, fundações e organizações educacionais.
+11. Sem duplicatas, sem ficha incompleta, sem nada inventado.
+
+### Quem faz o quê
+- **Madrugada:** a tarefa de conferência confere a fila, corrige e publica sozinha só correções de fichas que já existem.
+- **Manhã:** a tarefa de atualização pesquisa novidades em todas as categorias e pede aprovação antes de publicar fichas novas.
+- As duas partem sempre da `main` mais recente. Se a `main` andou, refaça a mudança sobre ela e rode o gerador de novo; nunca resolva conflito nas páginas geradas à mão.
