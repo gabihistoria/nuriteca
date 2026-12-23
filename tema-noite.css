@@ -397,3 +397,13 @@ h1.tela{font-size:34px;margin:26px 0 0}
 .btn.ghost:hover{background:#E9F0F0;color:var(--noite)}
 .so-celular{display:none}
 @media (max-width:700px){.list-cal .d{font-size:16.5px;white-space:nowrap}.so-pc{display:none}.so-celular{display:inline}}
+/* filtro por tipo dentro do estado */
+.cc-tipos{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.cc-tipos button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:8px 14px;border:1px solid var(--linha);border-radius:var(--raio-p);background:#fff;color:var(--tinta);cursor:pointer}
+.cc-tipos button b{font:inherit;color:var(--petroleo);margin-left:4px}
+.cc-tipos button:hover{border-color:var(--petroleo)}
+.cc-tipos button[aria-pressed="true"]{background:var(--noite);border-color:var(--noite);color:#F6EFE0}
+.cc-tipos button[aria-pressed="true"] b{color:#DDB967}
+.cc-top .cc-tipo{display:block;font-style:normal;font-size:13px;font-weight:600;color:var(--petroleo);margin-bottom:2px}
+.cq-f.cq-3{grid-template-columns:2fr 1fr 1fr}
+@media (max-width:700px){.cq-f.cq-3{grid-template-columns:1fr 1fr}.cq-f.cq-3 label:first-child{grid-column:1/-1}}

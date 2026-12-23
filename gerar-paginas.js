@@ -433,27 +433,73 @@ ${(() => { const gs = GUIAS.filter(g => guideCats(g).has(key)); return gs.length
 
 // fichas que valem em mais de um estado, ex.: "SP, PR e PE"
 function noEstado(o, uf){ return o.estado === uf || (!ESTADOS[o.estado] && new RegExp("\\b" + uf + "\\b").test(o.estado || "")); }
+// tipos usados nos filtros: estágio e trainee aparecem separados, embora morem na mesma categoria
+const TIPOS = {concursos:"Concursos e seleções", cursos:"Cursos", graduacao:"Graduação", pos:"Pós e especialização", stricto:"Mestrado e doutorado", bolsas:"Bolsas e pesquisa", descontos:"Descontos", intercambio:"Intercâmbio", estagio:"Estágio e jovem aprendiz", trainee:"Trainee"};
+const tipoDe = o => o.categoria !== "carreira" ? o.categoria : /trainee/i.test((o.subtipo||"") + " " + (o.titulo||"")) ? "trainee" : "estagio";
+const porPrazo = (a,b) => ((parseDate(a.encerramento,true)||Infinity) - (parseDate(b.encerramento,true)||Infinity)) || 0;
+const deEstado = uf => DATA.filter(o => CATS[o.categoria] && isOpen(o) && (uf === "Nacional" ? o.estado === "Nacional" : noEstado(o, uf))).sort(porPrazo);
+function linhaOp(o){
+  const st = status(o), ab = st.cls === "soon", d = ab ? o.abertura : o.encerramento, nv = niveis(o);
+  const data = o.fluxoContinuo || !d ? `<b>—</b><i>${o.fluxoContinuo ? "contínuo" : "sem data"}</i>` : `<small>${ab ? "abre" : "até"}</small><b>${d.slice(8,10)}</b><i>${MESES[+d.slice(5,7)-1]}</i>`;
+  const inf = [vagasCurto(o), nv.length ? "Nível " + nv.map(n => NIVEL[n]).join(", ").replace(/, ([^,]*)$/, " e $1") : ""].filter(Boolean);
+  return `<li data-t="${tipoDe(o)}" data-n="${nv.join("")}" data-d="${esc(o.fluxoContinuo ? "" : d || "")}"${o.fluxoContinuo ? ' data-fc="1"' : ""}${ab ? ' data-ab="1"' : ""}><a href="${itemUrl(o)}"><span class="cq-dt">${data}</span><span class="cq-tx"><strong>${esc(o.titulo)}</strong><span>${esc([o.instituicao, o.estado === "Nacional" ? "" : o.municipio].filter(Boolean).join(" · "))}</span><span class="cq-inf"><em>${esc(TIPOS[tipoDe(o)])}</em>${inf.map(x => `<span>${esc(x)}</span>`).join("")}</span></span></a></li>`;
+}
+function listaTipos(abertas, nac){
+  const ks = Object.keys(TIPOS).filter(k => abertas.some(o => tipoDe(o) === k)), n = k => abertas.filter(o => tipoDe(o) === k).length;
+  const sel = (id, rot, ops) => `<label>${rot}<select id="${id}">${ops.map(([v,t]) => `<option value="${v}">${esc(t)}</option>`).join("")}</select></label>`;
+  return `<form class="cq-f cq-3" id="eo-f">
+${sel("eo-t", "Tipo de oportunidade", [["", `Todas (${abertas.length})`], ...Object.keys(TIPOS).filter(k => n(k) || (nac && nac[k])).map(k => [k, `${TIPOS[k]} (${n(k)})`])])}
+${sel("eo-n", "Escolaridade", [["", "Todas"], ["f", "Fundamental"], ["m", "Médio"], ["t", "Técnico"], ["s", "Superior"]])}
+${sel("eo-o", "Organizar por", [["tipo", "Tipo"], ["prazo", "Prazo"]])}
+</form>
+<div class="cq-res"><span id="eo-res" role="status">${abertas.length} ${abertas.length === 1 ? "oportunidade" : "oportunidades"}</span><button type="button" id="eo-x" hidden>Limpar filtros</button></div>
+<p class="cq-dica" id="eo-dica" hidden>Quando o edital não detalha a escolaridade, a oportunidade aparece em qualquer filtro.</p>
+<p class="note" id="eo-v" hidden></p>
+<div id="eo-l">${ks.map((k,i) => `<details class="cq-g" id="${k}"${i === 0 || n(k) <= 6 ? " open" : ""}><summary><h2>${esc(TIPOS[k])}</h2><span class="cq-n">${n(k)}</span></summary><ul>${abertas.filter(o => tipoDe(o) === k).map(linhaOp).join("")}</ul></details>`).join("")}</div>
+<script>(function(){
+var $=function(i){return document.getElementById(i)},L=$("eo-l"),orig=[].slice.call(L.children),ab0=orig.map(function(d){return d.open}),its=[].slice.call(L.querySelectorAll("li")),NAC=${JSON.stringify(nac || {})},casa=its.map(function(li){return li.parentNode});
+var hoje=new Date(Date.now()-108e5).toISOString().slice(0,10);
+function dias(d){return Math.round((Date.parse(d.slice(0,10))-Date.parse(hoje))/864e5)}
+function novo(nome,l){var d=document.createElement("details");d.className="cq-g";d.innerHTML='<summary><h2></h2><span class="cq-n"></span></summary><ul></ul>';d.querySelector("h2").textContent=nome;l.forEach(function(x){d.querySelector("ul").appendChild(x)});return d}
+function aplica(){
+  var t=$("eo-t").value,n=$("eo-n").value,pz=$("eo-o").value==="prazo",algum=t||n,tot=0;
+  its.forEach(function(li){var s=li.dataset,ok=(!t||s.t===t)&&(!n||!s.n||s.n.indexOf(n)>-1);
+    if(ok&&s.d&&!s.ab&&Date.parse((s.d.length>10?s.d:s.d+"T23:59")+":00-03:00")<Date.now())ok=false;li.hidden=!ok;if(ok)tot++});
+  L.textContent="";
+  if(pz){var G=[["Terminam hoje",[]],["Terminam nos próximos 7 dias",[]],["Terminam nos próximos 30 dias",[]],["Terminam depois",[]],["Ainda vão abrir",[]],["Abertas o ano todo",[]],["Sem data confirmada",[]]];
+    its.slice().sort(function(a,b){return (a.dataset.d||"9").localeCompare(b.dataset.d||"9")}).forEach(function(li){var s=li.dataset,k=s.fc?5:!s.d?6:s.ab?4:dias(s.d)<=0?0:dias(s.d)<=7?1:dias(s.d)<=30?2:3;G[k][1].push(li)});
+    G.forEach(function(x){if(x[1].length)L.appendChild(novo(x[0],x[1]))});
+  }else{its.forEach(function(li,i){casa[i].appendChild(li)});orig.forEach(function(d){L.appendChild(d)})}
+  var vis=[].slice.call(L.children).filter(function(d){var q=d.querySelectorAll("li:not([hidden])").length;d.querySelector(".cq-n").textContent=q;d.hidden=!q;return q});
+  if(t||pz)vis.forEach(function(d,i){d.open=vis.length<4||i===0});else orig.forEach(function(d,i){d.open=ab0[i]});
+  $("eo-res").textContent=tot?tot+(tot===1?" oportunidade":" oportunidades"):"Nenhuma aberta com esses filtros agora";
+  $("eo-x").hidden=!algum;var v=$("eo-v"),q=t&&NAC[t];v.hidden=!!tot||!q;if(!tot&&q){v.textContent="Ainda não há nada desse tipo só para este estado, mas há oportunidades que valem para o Brasil todo: ";var a=document.createElement("a");a.href="/estados/brasil/#"+t;a.textContent="ver "+q;v.appendChild(a)}$("eo-dica").hidden=!n;
+}
+function ancora(){var h=location.hash.slice(1);if(h&&[].some.call($("eo-t").options,function(o){return o.value===h})){$("eo-t").value=h;aplica();$("eo-f").scrollIntoView()}}
+$("eo-f").addEventListener("change",aplica);$("eo-f").addEventListener("submit",function(e){e.preventDefault()});
+$("eo-x").addEventListener("click",function(){$("eo-t").value="";$("eo-n").value="";aplica()});
+window.addEventListener("hashchange",ancora);aplica();ancora();
+})();</script>`;
+}
 function statePage(uf){
-  const nome = ESTADOS[uf];
-  const items = DATA.filter(o => noEstado(o, uf) && CATS[o.categoria]);
-  const byEnd = (a,b) => ((parseDate(a.encerramento,true)||Infinity) - (parseDate(b.encerramento,true)||Infinity));
-  const abertas = items.filter(isOpen).sort(byEnd);
-  const nacionais = DATA.filter(o => o.estado === "Nacional" && CATS[o.categoria] && isOpen(o)).length;
-  const url = `/estados/${slugify(nome)}/`;
-  const desc = cut(`Concursos, cursos, bolsas e oportunidades gratuitas em ${nome}, com prazo e link oficial. ${abertas.length} abertas agora, conferidas pela Nuriteca.`, 158);
-  const body = `<nav class="crumbs"><a href="/">Início</a> › <a href="/estados/">Estados</a> › ${esc(nome)}</nav>
+  const br = uf === "Nacional", nome = br ? "todo o Brasil" : ESTADOS[uf], abertas = deEstado(uf), nacs = br ? [] : deEstado("Nacional"), nac = nacs.length, nacT = nacs.reduce((a,o) => (a[tipoDe(o)] = (a[tipoDe(o)]||0) + 1, a), {});
+  const url = br ? "/estados/brasil/" : `/estados/${slugify(nome)}/`, h1 = br ? "Oportunidades por todo o Brasil" : `Oportunidades em ${nome}`;
+  const desc = br ? cut(`Concursos, cursos, bolsas, intercâmbios, estágio e trainee abertos para quem mora em qualquer estado. ${abertas.length} oportunidades, com prazo e link oficial.`, 158)
+    : cut(`Concursos, cursos, graduação, bolsas, estágio e trainee em ${nome}: ${abertas.length} oportunidades abertas, com prazo e link oficial.`, 158);
+  const body = `<nav class="crumbs"><a href="/">Início</a> › <a href="/estados/">Estados</a> › ${esc(br ? "Todo o Brasil" : nome)}</nav>
 <div class="arch" style="background:linear-gradient(180deg,#E8735Fcc,#B9583C)"></div>
-<h1>Oportunidades gratuitas em ${esc(nome)}</h1>
-<p class="meta">Concursos, cursos, graduação, pós e bolsas com inscrições abertas em ${esc(nome)}, conferidos pela Nuriteca.</p>
-${abertas.length ? `<ul class="list">${abertas.map(listItem).join("")}</ul>` : `<p class="note">Nenhuma oportunidade aberta só para ${esc(nome)} agora.</p>`}
-${nacionais ? `<p class="note" style="margin-top:20px">Além dessas, há ${nacionais} oportunidades abertas para o Brasil todo, que valem para quem mora em ${esc(nome)}. <a href="/">Ver no site</a>.</p>` : ""}`;
-  return page({ title: `Concursos e oportunidades gratuitas em ${nome} | Nuriteca`, desc, url, body });
+<h1>${esc(h1)}</h1>
+<p class="meta">${br ? "Oportunidades de abrangência nacional e programas no exterior: valem para quem mora em qualquer estado." : `Tudo o que está aberto em ${esc(nome)}, de concurso a trainee. Escolha o tipo que você procura.`}</p>
+${abertas.length ? listaTipos(abertas, nacT) : `<p class="note">Nenhuma oportunidade aberta só para ${esc(nome)} agora.</p>`}
+${nac ? `<p class="note" style="margin-top:24px">Há também ${nac} oportunidades que valem para quem mora em qualquer estado, inclusive em ${esc(nome)}. <a href="/estados/brasil/">Oportunidades por todo o Brasil</a>.</p>` : ""}`;
+  return page({ title: br ? "Oportunidades por todo o Brasil | Nuriteca" : `Oportunidades em ${nome}: concursos, cursos e estágios | Nuriteca`, desc, url, body });
 }
 function statesIndex(ufs){
+  const li = (href, nome, n) => `<li><a href="${href}"><strong>${esc(nome)}</strong><span>${n} ${n===1?"oportunidade aberta":"oportunidades abertas"}</span></a></li>`;
   const body = `<nav class="crumbs"><a href="/">Início</a> › Estados</nav><h1>Oportunidades por estado</h1>
-<p class="meta">Escolha o seu estado para ver concursos, cursos e bolsas abertos perto de você.</p>
-<ul class="list">${ufs.map(uf => { const n = DATA.filter(o => noEstado(o, uf) && CATS[o.categoria] && isOpen(o)).length; return `<li><a href="/estados/${slugify(ESTADOS[uf])}/"><strong>${esc(ESTADOS[uf])}</strong><span>${n} ${n===1?"oportunidade aberta":"oportunidades abertas"}</span></a></li>`; }).join("")}</ul>`;
-  return page({ title: "Concursos e oportunidades gratuitas por estado | Nuriteca", desc: "Concursos, cursos, bolsas e oportunidades gratuitas organizados por estado, com prazo e link oficial.", url: "/estados/", body });
+<p class="meta">Escolha o seu estado para ver concursos, cursos, graduação, pós, bolsas, estágio e trainee.</p>
+<ul class="list">${li("/estados/brasil/", "Todo o Brasil", deEstado("Nacional").length)}${ufs.map(uf => li(`/estados/${slugify(ESTADOS[uf])}/`, ESTADOS[uf], deEstado(uf).length)).join("")}</ul>`;
+  return page({ title: "Oportunidades por estado | Nuriteca", desc: "Concursos, cursos, graduação, pós, bolsas, estágio e trainee organizados por estado, com prazo e link oficial.", url: "/estados/", body });
 }
 
 function guiaPage(g){
@@ -520,6 +566,7 @@ fs.writeFileSync(path.join(ROOT, "404.html"), page({ title: "Página não encont
 const UFS = Object.keys(ESTADOS).filter(uf => uf !== "Nacional" && DATA.some(o => noEstado(o, uf) && CATS[o.categoria])).sort((a,b) => ESTADOS[a].localeCompare(ESTADOS[b], "pt"));
 write("estados", statesIndex(UFS));
 urls.push({ loc: "/estados/", lastmod: NOW.toISOString().slice(0,10), pr: "0.8" });
+write("estados/brasil", statePage("Nacional")); urls.push({ loc: "/estados/brasil/", lastmod: NOW.toISOString().slice(0,10), pr: "0.8" });
 for (const uf of UFS) { write(`estados/${slugify(ESTADOS[uf])}`, statePage(uf)); urls.push({ loc: `/estados/${slugify(ESTADOS[uf])}/`, lastmod: NOW.toISOString().slice(0,10), pr: "0.7" }); }
 if (GUIAS.length) {
   write("guias", guiasIndex()); urls.push({ loc: "/guias/", lastmod: NOW.toISOString().slice(0,10), pr: "0.8" });

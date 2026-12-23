@@ -133,3 +133,13 @@ Objetivo: quem usa a Nuriteca encontra oportunidade real, com link que funciona,
 - **Madrugada:** a tarefa de conferência confere a fila, corrige e publica sozinha só correções de fichas que já existem.
 - **Manhã:** a tarefa de atualização pesquisa novidades em todas as categorias e pede aprovação antes de publicar fichas novas.
 - As duas partem sempre da `main` mais recente. Se a `main` andou, refaça a mudança sobre ela e rode o gerador de novo; nunca resolva conflito nas páginas geradas à mão.
+
+## Estágio e trainee: pesquisa obrigatória todos os dias (Gabi, 23/12/2026)
+- São dois tipos próprios no site, com filtro separado: **Programas de trainee** e **Estágio e jovem aprendiz**. Pesquisar e conferir os dois todos os dias, no Brasil inteiro: empresas, órgãos públicos, tribunais, ministérios públicos, prefeituras, bancos, indústrias e empresas regionais.
+- No `data.js` os dois usam `categoria: "carreira"`. O que separa é o `subtipo`: escreva "Programa de trainee" ou "Programa de estágio" (ou "Jovem aprendiz"). O site lê a palavra "trainee" no subtipo ou no título.
+- Preencha `estado` com a UF quando a vaga é presencial em um estado só; assim ela aparece na página daquele estado. Várias UFs: "SP, PR e PE". Só use "Nacional" quando vale de verdade para qualquer estado.
+- Link sempre da página oficial da empresa ou do sistema de inscrição que ela usa (Gupy, 99jobs, CIEE quando ele conduz a seleção). Nunca de site que só divulga vagas.
+- No relatório diário, informe quantas novas de estágio e quantas de trainee entraram.
+
+## Páginas de estado (23/12/2026)
+A Nuriteca é uma plataforma de oportunidades, não um portal de concursos. `/estados/<estado>/` mostra todas as categorias com filtro por tipo, escolaridade e prazo. `/estados/brasil/` reúne as nacionais. O gerador faz tudo a partir do campo `estado`, então confira esse campo em cada ficha.

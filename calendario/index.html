@@ -395,7 +395,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   body.cv-print .cv{min-height:297mm}
 }
 </style>
-<link rel="stylesheet" href="/tema-noite.css?v=85bd0d10">
+<link rel="stylesheet" href="/tema-noite.css?v=89ba9f9b">
 </head>
 <body>
 <a class="pular" href="#app">Pular para o conteúdo</a>
@@ -453,6 +453,9 @@ const CATS = {
   intercambio:{nome:"Intercâmbios e estudo no exterior", curto:"Intercâmbios", cor:"#8A6A1F", letra:"I"},
   carreira:{nome:"Estágio, trainee e jovem aprendiz", curto:"Estágio e trainee", cor:"#2F6B4A", letra:"E"}
 };
+/* tipos usados nos filtros: estágio e trainee aparecem separados, embora morem na mesma categoria */
+const TIPOS = {concursos:"Concursos e seleções", cursos:"Cursos", graduacao:"Graduação", pos:"Pós e especialização", stricto:"Mestrado e doutorado", bolsas:"Bolsas e pesquisa", descontos:"Descontos", intercambio:"Intercâmbio", estagio:"Estágio e jovem aprendiz", trainee:"Trainee"};
+const tipoDe = o => o.categoria!=="carreira" ? o.categoria : /trainee/i.test((o.subtipo||"")+" "+(o.titulo||"")) ? "trainee" : "estagio";
 const PROGRAMAS_INTERCAMBIO = [
   {nome:"Santander Top España", quem:"Estudantes de graduação e pós (e professores) de faculdades parceiras do Santander, com conta no banco.", oque:"Três semanas na Universidade de Salamanca, na Espanha, com curso de espanhol, passagem, hospedagem, refeições e seguro pagos.", quando:"Em 2026, as inscrições foram de fevereiro a abril, pela plataforma Santander Open Academy e pela sua faculdade.", link:"https://app.santanderopenacademy.com"},
   {nome:"Jovens Embaixadores (Embaixada dos EUA)", quem:"Estudantes do ensino médio da rede pública, de 15 a 18 anos, com bom inglês e atuação na comunidade.", oque:"Intercâmbio de cerca de três semanas nos Estados Unidos, com tudo pago.", quando:"O edital costuma sair entre julho e agosto, com viagem no começo do ano seguinte.", link:"https://www.jovensembaixadores.org.br"},
@@ -632,7 +635,7 @@ function applyFilters(){
   const frase = norm(F.q).trim(); /* colou o título inteiro ou um pedaço dele: vai para o topo */
   let list = DATA.map(o=>({o, s: !F.q ? 0 : /\s/.test(frase) && norm(o.titulo).includes(frase) ? 60 : scoreItem(o,pq)})).filter(x=>x.s>=0);
   list = list.filter(({o})=>{
-    if(F.categoria && o.categoria!==F.categoria) return false;
+    if(F.categoria && o.categoria!==F.categoria && tipoDe(o)!==F.categoria) return false;
     if(F.estado && !noEstado(o,F.estado)) return false;
     if(F.municipio && o.municipio!==F.municipio) return false;
     if(F.instituicao && o.instituicao!==F.instituicao) return false;
@@ -687,37 +690,46 @@ function gridDestaque(list, lado){
     <div class="dq-lista">${resto.map(o=>`<article class="li"><div><span class="kind">${kindDe(o)}</span><h3><a href="${opHref(o.id)}">${esc(o.titulo)}</a></h3><span class="inst">${esc(o.instituicao)}</span></div><div class="li-pe"><span class="when">${esc(whenText(o))}</span>${pill(o)}${favBtn(o)}</div></article>`).join("")}</div></div>`;
 }
 const ICO_AD = {concurso:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6zM5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg>`,graduacao:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg>`,curriculo:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9.5 12h6M9.5 16h6"/></svg>`};
-/* concursos na página inicial: a pessoa escolhe o estado e a lista aparece ali mesmo */
-let ufConc = "";
-const concAbertos = () => DATA.filter(o=>o.categoria==="concursos" && statusOf(o)!=="encerrada");
-const nVagas = o => { const m = String(o.vagas||"").trim().match(/^(\d[\d.]*)/); return m ? +m[1].replace(/\./g,"") : 0; };
+/* oportunidades por estado na página inicial: todos os tipos, com filtro ali mesmo */
+let ufConc = "", tipoUf = "";
+const opAbertas = () => { const now=new Date(); return DATA.filter(o=>{ if(!CATS[o.categoria] || statusOf(o,now)==="encerrada") return false; const e=o.fluxoContinuo?null:parseDate(o.encerramento,true); return !(e && e<now); }); };
+const ufsDe = o => ESTADOS[o.estado]||o.estado==="Nacional" ? [o.estado] : (String(o.estado||"").match(/\b[A-Z]{2}\b/g)||[]);
+const slugUf = uf => ESTADOS[uf].normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-");
+const nOp = n => n===1?"1 oportunidade":n+" oportunidades";
 function listaUf(uf){
-  const all = concAbertos(), nome = uf==="Nacional" ? "Brasil todo" : ESTADOS[uf];
-  const l = nome ? all.filter(o=>noEstado(o,uf)) : [];
-  if(!nome) return "";
-  const linha = (o,b) => `<a href="${opHref(o.id)}">${b}<span><strong>${esc(o.titulo)}</strong><i>${esc(o.instituicao)}</i></span></a>`;
-  if(nome && !l.length) return `<h3>${esc(nome)}</h3><p>Nenhum concurso aberto só para ${esc(nome)} agora. Veja também os do <a href="/concursos/#brasil">Brasil todo</a>.</p>`;
+  const nome = ESTADOS[uf]; if(!uf || uf==="Nacional" || !nome) return "";
+  const all = opAbertas().filter(o=>noEstado(o,uf)), pag = `/estados/${slugUf(uf)}/`;
+  if(!all.length) return `<h3>${esc(nome)}</h3><p>Nenhuma oportunidade aberta só para ${esc(nome)} agora. Veja as <a href="/estados/brasil/">oportunidades por todo o Brasil</a>.</p>`;
+  const nt = {}; all.forEach(o=>{ const t=tipoDe(o); nt[t]=(nt[t]||0)+1; }); if(!nt[tipoUf]) tipoUf="";
+  const l = tipoUf ? all.filter(o=>tipoDe(o)===tipoUf) : all;
+  const linha = (o,b) => `<a href="${opHref(o.id)}">${b}<span><em class="cc-tipo">${esc(TIPOS[tipoDe(o)])}</em><strong>${esc(o.titulo)}</strong><i>${esc(o.instituicao)}</i></span></a>`;
   const quando = o => { const st=statusOf(o); return (st==="embreve"?parseDate(o.abertura):st==="aberta"&&!o.fluxoContinuo?parseDate(o.encerramento,true):null) || Infinity; };
   l.sort((a,b)=>quando(a)-quando(b));
   const data = o => { const st=statusOf(o), d=quando(o); if(d===Infinity) return `<b class="dt">—<small>${o.fluxoContinuo?"contínuo":"sem data"}</small></b>`;
     const f=x=>new Intl.DateTimeFormat("pt-BR",Object.assign({timeZone:"America/Sao_Paulo"},x)).format(d); return `<b class="dt">${f({day:"2-digit"})} ${f({month:"short"}).replace(".","")}<small>${st==="embreve"?"abre":daysLeft(o)===0?"termina hoje":"último dia"}</small></b>`; };
-  return `<h3>${esc(nome)}: ${l.length} ${l.length===1?"concurso ou seleção":"concursos e seleções"}</h3>${l.slice(0,6).map(o=>linha(o,data(o))).join("")}${l.length>6?`<p class="cc-mais"><a class="btn" href="/concursos/#${uf==="Nacional"?"brasil":uf.toLowerCase()}">Ver todos os ${l.length}</a></p>`:""}`;
+  /* em "Todas", entra primeiro uma de cada tipo, para a lista não virar só concurso */
+  const visto = new Set(), prim = tipoUf ? [] : l.filter(o=>{ const t=tipoDe(o); if(visto.has(t)) return false; visto.add(t); return true; });
+  const mostra = [...prim, ...l.filter(o=>!prim.includes(o))].slice(0,6);
+  const bt = (k,t,n) => `<button type="button" data-tipouf="${k}" aria-pressed="${tipoUf===k}">${esc(t)} <b>${n}</b></button>`;
+  return `<h3>${esc(nome)}: ${nOp(all.length)}</h3><div class="cc-tipos" role="group" aria-label="Tipo de oportunidade em ${esc(nome)}">${bt("","Todas",all.length)}${Object.keys(TIPOS).filter(k=>nt[k]).map(k=>bt(k,TIPOS[k],nt[k])).join("")}</div>${mostra.map(o=>linha(o,data(o))).join("")}<p class="cc-mais"><a class="btn" href="${pag}${tipoUf?"#"+tipoUf:""}">${l.length>6?`Ver todas as ${l.length}`:`Abrir a página de ${esc(nome)}`}</a></p>`;
 }
-function secConcursos(){
-  const list = concAbertos(); if(!list.length) return "";
-  const n = {}; list.forEach(o=>{ const u=ESTADOS[o.estado]||o.estado==="Nacional"?[o.estado]:(o.estado.match(/\b[A-Z]{2}\b/g)||[]); u.forEach(k=>n[k]=(n[k]||0)+1); }); if(ufConc && ufConc!=="Nacional" && !ESTADOS[ufConc]) ufConc="";
+function secEstados(){
+  const list = opAbertas(); if(!list.length) return "";
+  const n = {}; list.forEach(o=>ufsDe(o).forEach(k=>n[k]=(n[k]||0)+1)); if(ufConc && !ESTADOS[ufConc]) ufConc="";
   const ufs = Object.keys(ESTADOS).filter(u=>u!=="Nacional" && (window.MAPA_UF||{})[u]).sort((a,b)=>ESTADOS[a].localeCompare(ESTADOS[b],"pt"));
   /* contorno real do estado apoiado numa barra que passa um pouco das duas pontas laterais */
-  const bt = u => { const [d,w]=MAPA_UF[u], q=n[u]||0; return `<button type="button" class="uf${q?"":" zero"}" data-ufc="${u}" aria-pressed="${ufConc===u}" aria-label="${u} ${q}: ${q===1?"um concurso ou seleção":"concursos e seleções"} em ${esc(ESTADOS[u])}" title="${esc(ESTADOS[u])}"><svg viewBox="0 0 100 84" aria-hidden="true"><path d="${d}"/></svg><span class="uf-b" style="width:${Math.min(116,Math.max(w+14,74))}%">${u} <b>${q}</b></span></button>`; };
-  return `<section class="block cc-sec"><div class="block-head"><h2>Concursos por estado</h2><a href="/concursos/">Ver todos</a></div>
+  const bt = u => { const [d,w]=MAPA_UF[u], q=n[u]||0; return `<button type="button" class="uf${q?"":" zero"}" data-ufc="${u}" aria-pressed="${ufConc===u}" aria-label="${u} ${q}: ${q===1?"uma oportunidade":"oportunidades"} em ${esc(ESTADOS[u])}" title="${esc(ESTADOS[u])}"><svg viewBox="0 0 100 84" aria-hidden="true"><path d="${d}"/></svg><span class="uf-b" style="width:${Math.min(116,Math.max(w+14,74))}%">${u} <b>${q}</b></span></button>`; };
+  return `<section class="block cc-sec"><div class="block-head"><h2>Oportunidades por estado</h2></div>
     <div class="cc-uf"><div class="cc-cab"><h3>Escolha o seu estado</h3></div><div class="cc-ufs">${ufs.map(bt).join("")}</div>
-      <div class="cc-br-l"><a class="cc-br" href="/concursos/#brasil"><svg class="br-m" viewBox="0 0 40 40" aria-hidden="true"><path d="M9.7 5.7L10.0 6.0L10.7 6.2L11.9 5.3L12.5 4.6L12.0 4.5L11.9 3.5L11.4 2.9L12.6 3.2L14.5 2.6L14.8 2.0L15.4 2.1L15.2 2.6L15.7 3.2L15.3 4.3L15.5 5.0L15.9 5.5L17.7 4.9L18.2 5.0L18.5 4.7L19.4 4.4L19.7 4.6L21.0 4.8L21.3 4.6L22.1 3.1L22.5 3.0L22.6 3.8L23.1 5.1L23.5 5.3L23.5 5.7L22.4 6.9L21.9 8.3L22.7 7.7L23.1 8.7L24.1 8.6L25.0 7.5L25.6 7.4L27.5 8.2L28.0 8.8L27.8 9.7L28.9 9.0L30.6 9.5L31.7 9.5L32.9 10.2L34.0 11.4L35.3 11.6L35.6 12.0L36.0 13.5L35.7 15.1L34.8 16.5L34.3 16.8L33.4 18.7L33.0 18.5L32.7 19.4L33.0 21.5L32.9 23.2L32.5 23.7L32.6 24.6L32.1 25.8L31.8 26.1L31.6 27.2L31.2 27.5L31.0 28.0L29.5 28.0L28.9 28.1L28.3 28.8L27.2 29.2L26.5 29.9L26.0 30.7L26.2 31.9L26.2 33.2L25.6 34.0L25.3 35.0L24.8 35.9L25.0 34.8L24.6 34.7L24.5 35.5L24.1 35.8L24.1 36.5L23.9 37.6L23.5 38.0L23.2 37.5L23.5 37.1L22.9 36.5L21.2 35.4L20.9 35.6L20.1 34.6L19.5 34.7L20.7 32.9L21.3 32.3L22.0 31.9L22.0 31.1L21.8 30.5L21.2 30.5L21.3 29.0L20.4 29.0L19.9 27.4L18.1 27.2L18.2 26.3L17.8 25.5L18.1 23.7L17.8 23.0L17.3 22.7L17.1 21.9L15.8 21.8L15.4 19.5L14.3 19.3L13.2 18.5L12.1 18.3L11.3 17.4L11.1 15.8L10.1 16.0L8.8 17.0L7.8 16.9L7.0 17.0L7.0 15.5L6.4 16.0L5.7 16.0L5.5 15.6L4.8 15.5L4.9 15.1L4.0 13.8L4.2 13.2L4.6 12.9L4.9 11.6L5.7 11.0L6.5 10.7L7.2 10.7L7.6 7.9L7.0 6.9L7.1 6.3L7.8 6.2L7.2 5.8L7.2 5.2L8.6 5.2L9.3 4.9Z"/></svg><span>Ver concursos para o Brasil todo</span><svg class="br-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+      <div class="cc-br-l"><a class="cc-br" href="/estados/brasil/"><svg class="br-m" viewBox="0 0 40 40" aria-hidden="true"><path d="M9.7 5.7L10.0 6.0L10.7 6.2L11.9 5.3L12.5 4.6L12.0 4.5L11.9 3.5L11.4 2.9L12.6 3.2L14.5 2.6L14.8 2.0L15.4 2.1L15.2 2.6L15.7 3.2L15.3 4.3L15.5 5.0L15.9 5.5L17.7 4.9L18.2 5.0L18.5 4.7L19.4 4.4L19.7 4.6L21.0 4.8L21.3 4.6L22.1 3.1L22.5 3.0L22.6 3.8L23.1 5.1L23.5 5.3L23.5 5.7L22.4 6.9L21.9 8.3L22.7 7.7L23.1 8.7L24.1 8.6L25.0 7.5L25.6 7.4L27.5 8.2L28.0 8.8L27.8 9.7L28.9 9.0L30.6 9.5L31.7 9.5L32.9 10.2L34.0 11.4L35.3 11.6L35.6 12.0L36.0 13.5L35.7 15.1L34.8 16.5L34.3 16.8L33.4 18.7L33.0 18.5L32.7 19.4L33.0 21.5L32.9 23.2L32.5 23.7L32.6 24.6L32.1 25.8L31.8 26.1L31.6 27.2L31.2 27.5L31.0 28.0L29.5 28.0L28.9 28.1L28.3 28.8L27.2 29.2L26.5 29.9L26.0 30.7L26.2 31.9L26.2 33.2L25.6 34.0L25.3 35.0L24.8 35.9L25.0 34.8L24.6 34.7L24.5 35.5L24.1 35.8L24.1 36.5L23.9 37.6L23.5 38.0L23.2 37.5L23.5 37.1L22.9 36.5L21.2 35.4L20.9 35.6L20.1 34.6L19.5 34.7L20.7 32.9L21.3 32.3L22.0 31.9L22.0 31.1L21.8 30.5L21.2 30.5L21.3 29.0L20.4 29.0L19.9 27.4L18.1 27.2L18.2 26.3L17.8 25.5L18.1 23.7L17.8 23.0L17.3 22.7L17.1 21.9L15.8 21.8L15.4 19.5L14.3 19.3L13.2 18.5L12.1 18.3L11.3 17.4L11.1 15.8L10.1 16.0L8.8 17.0L7.8 16.9L7.0 17.0L7.0 15.5L6.4 16.0L5.7 16.0L5.5 15.6L4.8 15.5L4.9 15.1L4.0 13.8L4.2 13.2L4.6 12.9L4.9 11.6L5.7 11.0L6.5 10.7L7.2 10.7L7.6 7.9L7.0 6.9L7.1 6.3L7.8 6.2L7.2 5.8L7.2 5.2L8.6 5.2L9.3 4.9Z"/></svg><span>Oportunidades por todo o Brasil</span><svg class="br-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
     <div class="cc-top" id="cc-top" tabindex="-1" aria-live="polite">${listaUf(ufConc)}</div>
   </section>`;
 }
 document.addEventListener("click", e=>{
+  const t = e.target.closest && e.target.closest("[data-tipouf]");
+  if(t){ tipoUf = t.dataset.tipouf; const a=document.getElementById("cc-top"); a.innerHTML=listaUf(ufConc); const f=a.querySelector(`[data-tipouf="${tipoUf}"]`); if(f) f.focus({preventScroll:true}); return; }
   const b = e.target.closest && e.target.closest("[data-ufc]"); if(!b) return;
-  ufConc = ufConc===b.dataset.ufc ? "" : b.dataset.ufc;
+  ufConc = ufConc===b.dataset.ufc ? "" : b.dataset.ufc; tipoUf = "";
   document.querySelectorAll("[data-ufc]").forEach(x=>x.setAttribute("aria-pressed", x.dataset.ufc===ufConc));
   const alvo = document.getElementById("cc-top"); alvo.innerHTML = listaUf(ufConc);
   if(ufConc) alvo.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth", block: innerWidth>860?"nearest":"start"});
@@ -792,7 +804,7 @@ function viewInicio(){
     <nav class="cats" aria-label="Categorias">
       ${HOME_CATS.map(k=>[k,CATS[k]]).map(([k,c])=>`<a class="cat" ${k==="concursos"?`href="/concursos/"`:k==="intercambio"?`href="/intercambios/"`:`href="/buscar/?categoria=${k}"`}><span class="door"><svg class="jan" viewBox="0 0 100 124" preserveAspectRatio="none" aria-hidden="true"><path d="M0 124V44C0 16.7 25 8.4 50 0C75 8.4 100 16.7 100 44V124Z" fill="var(--surface)"/><path d="M5 124V44.6C5 20 27.5 12.5 50 5C72.5 12.5 95 20 95 44.6V124" fill="none" stroke="var(--dourado)" stroke-width="1.3" vector-effect="non-scaling-stroke"/></svg><span class="ic" aria-hidden="true">${ICONE_CAT[k]||""}</span><b>${count(k)}</b><small>abertas</small></span>${esc(c.curto)}</a>`).join("")}
     </nav>
-    ${secConcursos()}
+    ${secEstados()}
     <a class="cv-bola" href="/curriculo/"><span class="cv-ic" aria-hidden="true">${ICO_AD.curriculo}</span><span><b>Crie seu currículo grátis</b><small>3 modelos, pronto em PDF</small></span></a>
   </div>`;
 }
@@ -802,10 +814,10 @@ function filterControls(prefix){
   const optK = (m, sel) => `<option value="">Todas</option>` + Object.entries(m).map(([k,v])=>`<option value="${k}"${k===sel?" selected":""}>${esc(v)}</option>`).join("");
   const id = n => prefix + n;
   return `<div class="filters" role="group" aria-label="Filtros">
-    <label for="${id("cat")}">Categoria<select id="${id("cat")}" data-f="categoria"><option value="">Todas</option>${Object.entries(CATS).map(([k,c])=>`<option value="${k}"${F.categoria===k?" selected":""}>${esc(c.nome)}</option>`).join("")}</select></label>
+    <label for="${id("cat")}">Categoria<select id="${id("cat")}" data-f="categoria"><option value="">Todas</option>${Object.entries(CATS).flatMap(([k,c])=>k==="carreira"?[["estagio","Estágio e jovem aprendiz"],["trainee","Programas de trainee"],...(F.categoria===k?[[k,c.nome]]:[])]:[[k,c.nome]]).map(([k,n])=>`<option value="${k}"${F.categoria===k?" selected":""}>${esc(n)}</option>`).join("")}</select></label>
     <label for="${id("uf")}">Estado<select id="${id("uf")}" data-f="estado"><option value="">Todos</option><option value="Nacional"${F.estado==="Nacional"?" selected":""}>Nacional</option>${Object.entries(ESTADOS).map(([uf,n])=>`<option value="${uf}"${F.estado===uf?" selected":""}>${esc(n)}</option>`).join("")}</select></label>
     <label for="${id("mun")}">Município<select id="${id("mun")}" data-f="municipio"${F.estado?"":" disabled"}>${F.estado?opt(uniqDe(DATA.filter(o=>noEstado(o,F.estado)),"municipio"),F.municipio):`<option value="">Escolha o estado antes</option>`}</select></label>
-    <label for="${id("inst")}">Instituição<select id="${id("inst")}" data-f="instituicao"${F.estado||F.categoria?"":" disabled"}>${F.estado||F.categoria?opt(uniqDe(DATA.filter(o=>(!F.estado||noEstado(o,F.estado))&&(!F.categoria||o.categoria===F.categoria)),"instituicao"),F.instituicao,"Todas"):`<option value="">Escolha estado ou categoria</option>`}</select></label>
+    <label for="${id("inst")}">Instituição<select id="${id("inst")}" data-f="instituicao"${F.estado||F.categoria?"":" disabled"}>${F.estado||F.categoria?opt(uniqDe(DATA.filter(o=>(!F.estado||noEstado(o,F.estado))&&(!F.categoria||o.categoria===F.categoria||tipoDe(o)===F.categoria)),"instituicao"),F.instituicao,"Todas"):`<option value="">Escolha estado ou categoria</option>`}</select></label>
     <label for="${id("area")}">Área<select id="${id("area")}" data-f="area">${optK(AREAS,F.area)}</select></label>
     <label for="${id("esc")}">Escolaridade exigida<select id="${id("esc")}" data-f="escolaridade">${optK(NIVEIS,F.escolaridade)}</select></label>
     <label for="${id("mod")}">Modalidade<select id="${id("mod")}" data-f="modalidade">${opt(["EAD","Presencial","Semipresencial"],F.modalidade,"Todas")}</select></label>
@@ -821,7 +833,7 @@ function viewBuscar(){
   const all = applyFilters(), per = 12, pages = Math.max(1, Math.ceil(all.length/per));
   F.pagina = Math.min(F.pagina, pages);
   const list = all.slice((F.pagina-1)*per, F.pagina*per);
-  const nomes = {categoria:["Categoria",v=>CATS[v]?.nome||v],estado:["Estado",v=>v==="Nacional"?"Nacional":ESTADOS[v]||v],municipio:["Município"],instituicao:["Instituição"],area:["Área",v=>AREAS[v]||v],escolaridade:["Escolaridade",v=>NIVEIS[v]||v],modalidade:["Modalidade"],gratuidade:["Gratuidade",v=>({total:"totalmente gratuito",taxa:"com taxa",ni:"não informado"})[v]||v],certificacao:["Certificação"],ate:["Termina até",v=>fmtDate(parseDate(v))],abertas:["Só abertas",()=>""]};
+  const nomes = {categoria:["Categoria",v=>CATS[v]?.nome||TIPOS[v]||v],estado:["Estado",v=>v==="Nacional"?"Nacional":ESTADOS[v]||v],municipio:["Município"],instituicao:["Instituição"],area:["Área",v=>AREAS[v]||v],escolaridade:["Escolaridade",v=>NIVEIS[v]||v],modalidade:["Modalidade"],gratuidade:["Gratuidade",v=>({total:"totalmente gratuito",taxa:"com taxa",ni:"não informado"})[v]||v],certificacao:["Certificação"],ate:["Termina até",v=>fmtDate(parseDate(v))],abertas:["Só abertas",()=>""]};
   const ativos = Object.keys(nomes).filter(k=>F[k]).map(k=>{ const [t,f]=nomes[k], v=f?f(F[k]):F[k]; return `<button type="button" class="fl-tag" data-tira="${k}" aria-label="Tirar o filtro ${esc(t+(v?": "+v:""))}">${esc(v?t+": "+v:t)} <span aria-hidden="true">×</span></button>`; }).join("");
   const pg = [...new Set([1,F.pagina-1,F.pagina,F.pagina+1,pages])].filter(n=>n>=1&&n<=pages);
   const pager = pages>1?`<nav class="pager" aria-label="Páginas">${F.pagina>1?`<button data-page="${F.pagina-1}" aria-label="Página anterior">‹</button>`:""}${pg.map((n,i)=>(i&&n-pg[i-1]>1?`<span aria-hidden="true">…</span>`:"")+`<button data-page="${n}" aria-label="Página ${n} de ${pages}" aria-current="${F.pagina===n}">${n}</button>`).join("")}${F.pagina<pages?`<button data-page="${F.pagina+1}" aria-label="Próxima página">›</button>`:""}</nav>`:"";
