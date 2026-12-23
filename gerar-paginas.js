@@ -48,7 +48,7 @@ function status(o){
 const isOpen = o => { const s = status(o).cls; return s === "open" || s === "soon"; };
 const itemUrl = o => `/${CATS[o.categoria].slug}/${slugify(o.id)}/`;
 
-const FONTS = `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&display=swap" rel="stylesheet">`;
+const FONTS = `<link rel="preload" href="/fontes/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fontes/dm-sans-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/fontes/fontes.css">`;
 const ICON = `<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%2310283A'/%3E%3Cg transform='translate(9.5 8.5) scale(.79)'%3E%3Crect x='14' y='16' width='17' height='72' rx='1.5' fill='%23F6EFE0'/%3E%3Cpath fill='%238FB9BC' d='M33.5 16H51L69.5 88H52Z'/%3E%3Crect x='72' y='42' width='17' height='46' rx='1.5' fill='%23F6EFE0'/%3E%3Cpath fill='%23DDB967' d='M89.91 30.33A11.5 11.5 0 1 1 80.39 13.01A9.89 9.89 0 1 0 89.91 30.33Z'/%3E%3C/g%3E%3C/svg%3E">`;
 const POPUP_V = new Date().toISOString().slice(0, 16).replace(/[-T:]/g, "");
 const BEACON = `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4630aa3a77ee4dfab0a3afe9851de284"}'></script>`;
@@ -106,7 +106,7 @@ function janelaPrazo(o){
 function page({title, desc, url, body, ogType="website", noindex=false, jsonld=null, modified="", lang="pt-BR", locale="pt_BR"}){
   const ld = jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g,"\\u003c")}</script>` : "";
   return `<!DOCTYPE html>
-<html lang="${lang}" data-theme="light"><head><meta charset="utf-8"><meta name="google-adsense-account" content="ca-pub-9947070003952894"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9947070003952894" crossorigin="anonymous"></script><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="${lang}" data-theme="light"><head><meta charset="utf-8"><meta name="google-adsense-account" content="ca-pub-9947070003952894"><script defer src="/consentimento.js?v=1"></script><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE}${url}">${noindex ? `<meta name="robots" content="noindex,follow">` : `<meta name="robots" content="index,follow,max-image-preview:large">`}${modified ? `<meta property="article:modified_time" content="${esc(modified)}">` : ""}${ld}
 <meta property="og:type" content="${ogType}"><meta property="og:site_name" content="Nuriteca"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:image" content="${SITE}/icon-512.png"><meta property="og:locale" content="${locale}">
 <meta name="theme-color" content="#10283A">${ICON}${FONTS}<style>${CSS}</style><link rel="stylesheet" href="/tema-noite.css?v=${TEMA_V}"></head>

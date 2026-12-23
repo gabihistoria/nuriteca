@@ -10,10 +10,12 @@ const SIMB = {BRL:"R$",USD:"US$",EUR:"€"};
 const money = (v,m="BRL") => SIMB[m]+" "+Number(v).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
 const fmtD = d => new Date(d).toLocaleDateString("pt-BR");
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Planilha: texto que começa com = + - @ vira fórmula no Excel. O apóstrofo faz virar texto.
+const celula = c => { let v = String(c ?? ""); if (/^[=+\-@\t\r]/.test(v) && !/^-?\d+([.,]\d+)?$/.test(v)) v = "'" + v; return `"${v.replace(/"/g,'""')}"`; };
 const ym = d => { const x = new Date(d); return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0"); };
 const rotMes = k => { const [a,m] = k.split("-"); return new Date(+a, +m-1, 1).toLocaleDateString("pt-BR",{month:"short",year:"2-digit"}).replace(". de ","/").replace(" de ","/").replace(".",""); };
 const nomePais = (() => { try { const d = new Intl.DisplayNames(["pt-BR"],{type:"region"}); return c => c ? d.of(c) : "Não informado"; } catch(e){ return c => c || "Não informado"; } })();
-const bandeira = c => c ? `<img src="https://flagcdn.com/w40/${c.toLowerCase()}.png" alt="" width="22" height="15" loading="lazy">` : "";
+const bandeira = c => c ? `<img src="/candeia/bandeiras/${c.toLowerCase()}.svg" alt="" width="22" height="15" loading="lazy">` : "";
 function guardar(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
 function ler(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } }
 let semente = 7; const rnd = () => (semente = (semente * 16807) % 2147483647) / 2147483647;
@@ -395,7 +397,7 @@ document.addEventListener("click", ev => {
   if (t.dataset.quitar) { const x = LANC.find(y => y.id === t.dataset.quitar); x.status = x.status === "pendente" ? "recebido" : "pago"; guardar(CHAVE_LANC, LANC); vai("financas"); return toast("Situação atualizada."); }
   if (t.id === "csv") {
     const linhas = [["data","tipo","categoria","descricao","aluno","aulas","valor","moeda","situacao"], ...LANC.filter(l => noPer(l.data)).map(l => [l.data,l.tipo,l.categoria,l.descricao,l.aluno,l.aulas,String(l.valor).replace(".",","),l.moeda,l.status])];
-    const csv = "﻿" + linhas.map(r => r.map(c => `"${String(c ?? "").replace(/"/g,'""')}"`).join(";")).join("\n");
+    const csv = "﻿" + linhas.map(r => r.map(celula).join(";")).join("\n");
     const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], {type:"text/csv;charset=utf-8"})); a.download = "minhas financas candeia.csv"; a.click();
   }
 });

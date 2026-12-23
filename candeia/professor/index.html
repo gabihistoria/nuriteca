@@ -2,14 +2,14 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Meu painel · Candeia by Nuriteca</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23A8472F'/%3E%3Cpath transform='translate(12 88) scale(1)' fill='%23F3BE6B' d='M71.13 -12.26A39.20 39.20 0 1 1 56.72 -70.07A31.36 31.36 0 1 0 71.13 -12.26Z'/%3E%3Cpath fill='%23FBEFDD' d='M62 34c2 10 11 14 11 25a11.500 11.500 0 0 1-23 0c0-10 10-14 12-25z'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#A8472F">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fontes/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fontes/dm-sans-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/fontes/fontes.css">
 <style>
 :root{--sobre:#FFF9F0;
   --bg:#F8E9D6; --surface:#FFF9F0; --ink:#4A1E1A; --muted:#7D5548; --line:#E8D0B8;
@@ -146,6 +146,7 @@ aside .marca svg{display:block;width:172px;height:auto;margin:0 0 8px}
 .faixa-logo{display:none}
 @media (max-width:900px){.faixa-logo{display:block;background:var(--barro-topo);margin:-16px -14px 16px;padding:9px 0}.faixa-logo svg{display:block;height:60px;width:auto;margin:0 auto}}
 </style>
+<script src="/candeia/moldura.js"></script>
 </head>
 <body>
 <div class="app">

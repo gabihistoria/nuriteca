@@ -44,6 +44,18 @@ for (const o of A) {
   if (!o.fluxoContinuo && fim && fim >= HOJE && dias(HOJE, fim) <= 3) encerrando.push(`${o.id}: encerra em ${fim.split("-").reverse().join("/")}.`);
 }
 
+// Segurança: a tarefa automática lê páginas de fora e publica sozinha. Nada de código nem link suspeito entra na ficha.
+const ENCURTADOR = /^(www\.)?(bit\.ly|tinyurl\.com|t\.co|goo\.gl|is\.gd|cutt\.ly|encurtador\.com\.br|rebrand\.ly|ow\.ly)$/i;
+const andar = (v, caminho, f) => { if (typeof v === "string") f(v, caminho); else if (v && typeof v === "object") for (const k in v) andar(v[k], caminho ? `${caminho}.${k}` : k, f); };
+for (const o of A) andar(o, "", (v, campo) => {
+  const nome = o.id || o.titulo || "(sem id)";
+  if (/<\s*\/?\s*[a-z!]/i.test(v)) erros.push(`${nome}: "${campo}" tem código HTML. Só texto puro é permitido.`);
+  if (/^\s*(javascript|data|vbscript|file)\s*:/i.test(v)) erros.push(`${nome}: "${campo}" tem um endereço perigoso.`);
+  if (/^https?:\/\//i.test(v)) { let u; try { u = new URL(v); } catch (e) { erros.push(`${nome}: "${campo}" não é um link válido.`); return; }
+    if (u.username || u.password || /^[\d.]+$/.test(u.hostname) || /(^|\.)xn--/.test(u.hostname)) erros.push(`${nome}: "${campo}" tem endereço disfarçado (${u.hostname}).`);
+    if (ENCURTADOR.test(u.hostname)) erros.push(`${nome}: "${campo}" usa encurtador (${u.hostname}). Coloque o endereço final.`); }
+});
+
 const usoLink = {}; for (const o of A) if (o.linkInscricao) usoLink[o.linkInscricao] = (usoLink[o.linkInscricao] || 0) + 1;
 // possíveis duplicatas: mesma categoria, títulos muito parecidos ou mesmo link de inscrição específico
 for (let i = 0; i < A.length; i++) for (let j = i + 1; j < A.length; j++) {

@@ -1,0 +1,4 @@
+Contact: mailto:nuriteca@gabihistoria.com.br
+Expires: 2027-12-23T00:00:00.000Z
+Preferred-Languages: pt, en
+Canonical: https://nuriteca.com.br/.well-known/security.txt

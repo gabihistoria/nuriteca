@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="google-adsense-account" content="ca-pub-9947070003952894"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9947070003952894" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-9947070003952894"><script defer src="/consentimento.js?v=1"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Criador de currículo grátis: 3 modelos para baixar em PDF | Nuriteca</title>
 <link rel="canonical" href="https://nuriteca.com.br/curriculo/">
@@ -13,9 +13,7 @@
 <link rel="apple-touch-icon" href="/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="Nuriteca">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fontes/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fontes/dm-sans-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/fontes/fontes.css">
 <style>
 /* Ideia: fachada de arcos. Cada oportunidade é uma janela em arco, colorida como aquarela. */
 .carregando{min-height:75vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--muted);font-size:15px}
@@ -432,11 +430,11 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612231155"></script>
-<script defer src="/popup.js?v=202612231155"></script>
-<script src="/banners.js?v=202612231155"></script>
-<script src="/estados-mapa.js?v=202612231155"></script>
-<script src="/curriculo.js?v=202612231155"></script>
+<script src="/data.js?v=202612232055"></script>
+<script defer src="/popup.js?v=202612232055"></script>
+<script src="/banners.js?v=202612232055"></script>
+<script src="/estados-mapa.js?v=202612232055"></script>
+<script src="/curriculo.js?v=202612232055"></script>
 <script src="/testes.js"></script>
 <script>
 (function(){
@@ -795,7 +793,7 @@ function viewInicio(){
       </div>
       <aside class="hero-ad" aria-label="Publicidade">
         <span class="hero-ad-tag">Publicidade</span>
-        <a rel="sponsored noopener" target="_blank" href="https://www.awin1.com/cread.php?s=5140949&amp;v=32843&amp;q=453987&amp;r=3168839"><img src="https://www.awin1.com/cshow.php?s=5140949&amp;v=32843&amp;q=453987&amp;r=3168839" width="300" height="250" alt="GOL: onde tem sol, tem GOL. Reserve sua viagem de verão" onerror="this.parentNode.classList.add('sem-img')"><span class="ad-reserva"><b>Onde tem sol, tem GOL.</b><span>Reserve sua viagem de verão</span><em>Ver passagens →</em></span></a>
+        <a class="${window.nuriAnuncios&&nuriAnuncios()?"":"sem-img"}" rel="sponsored noopener" target="_blank" href="https://www.awin1.com/cread.php?s=5140949&amp;v=32843&amp;q=453987&amp;r=3168839"><img ${window.nuriAnuncios&&nuriAnuncios()?"src":"data-anuncio"}="https://www.awin1.com/cshow.php?s=5140949&amp;v=32843&amp;q=453987&amp;r=3168839" width="300" height="250" alt="GOL: onde tem sol, tem GOL. Reserve sua viagem de verão" onerror="this.parentNode.classList.add('sem-img')"><span class="ad-reserva"><b>Onde tem sol, tem GOL.</b><span>Reserve sua viagem de verão</span><em>Ver passagens →</em></span></a>
       </aside>
       </div>
     </section>
@@ -1057,7 +1055,7 @@ function listaPais(){
 }
 function desenhaMapa(){
   const box=document.getElementById("mm-mapas"); if(!box) return;
-  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612231155"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
+  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612232055"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
   const tem=new Set(intercAbertos().flatMap(paisesDe));
   const svg=([w,h,p])=>{ const it=Object.entries(p), at=(k)=>tem.has(k)?` class="on${paisSel===k?" sel":""}" data-pais="${k}"`:""; it.sort((a,b)=>tem.has(a[0])-tem.has(b[0])); return `<svg viewBox="0 0 ${w} ${h}">${it.map(([k,d])=>`<path${at(k)} d="${d}">${tem.has(k)?`<title>${esc(nomePais(k))}</title>`:""}</path>`).join("")}</svg>`; };
   box.querySelector(".mm-w").innerHTML=svg(MAPA_MUNDO.w); box.querySelector(".mm-e").innerHTML=svg(MAPA_MUNDO.e)+"<figcaption>Europa de perto</figcaption>";
@@ -1164,10 +1162,10 @@ privacidade:{t:"Política de privacidade", h:`
 <h2>4. Dados que você nos envia</h2>
 <p><b>Fale conosco:</b> nome, e-mail, assunto e mensagem, usados apenas para responder você. O envio passa pelo serviço FormSubmit, que entrega a mensagem no nosso e-mail. A base legal é o atendimento ao seu pedido.</p>
 <h2>5. Dados técnicos e estatísticas</h2>
-<p>O site é hospedado no GitHub Pages e usa fontes do Google Fonts. Como em qualquer site, esses serviços podem registrar dados técnicos de acesso, como endereço IP e tipo de navegador, para funcionamento e segurança.</p>
+<p>O site é hospedado no GitHub Pages. Como em qualquer site, esse serviço pode registrar dados técnicos de acesso, como endereço IP e tipo de navegador, para funcionamento e segurança.</p>
 <p>Para contar visitas e saber quais páginas são mais acessadas, usamos o Cloudflare Web Analytics, que não usa cookies e não identifica você individualmente.</p>
 <h2>6. Publicidade: Google AdSense</h2>
-<p>Para manter o site gratuito, a Nuriteca exibe anúncios do <b>Google AdSense</b>. Sobre isso, é importante você saber:</p>
+<p>Para manter o site gratuito, a Nuriteca pode exibir anúncios do <b>Google AdSense</b>. Eles só carregam se você aceitar no aviso de cookies, e dá para mudar de ideia quando quiser na <a href="/cookies/">Política de cookies</a>. Sobre isso, é importante você saber:</p>
 <ul>
 <li>O Google e outros fornecedores usam <b>cookies</b> para veicular anúncios com base nas suas visitas anteriores a este e a outros sites.</li>
 <li>Com os cookies de publicidade, o Google e os parceiros dele podem mostrar anúncios para você com base nas suas visitas à Nuriteca e a outros sites da internet.</li>
@@ -1176,13 +1174,13 @@ privacidade:{t:"Política de privacidade", h:`
 </ul>
 <p>Mesmo desativando os anúncios personalizados, você continuará vendo anúncios, só que menos relacionados aos seus interesses. A Nuriteca não tem acesso aos dados que o Google coleta por meio desses cookies e não controla quais anúncios aparecem. Anúncios não são recomendações da Nuriteca.</p>
 <h2>7. Links de parceiros: Awin</h2>
-<p>Alguns anúncios, como o da GOL na página inicial, vêm da rede de afiliados <b>Awin</b>. A imagem é carregada dos servidores da Awin, que podem receber dados técnicos, como endereço IP e tipo de navegador. Se você clicar, a Awin e o anunciante podem usar cookies para registrar que a visita veio da Nuriteca, e podemos receber uma comissão se houver compra. Esses anúncios aparecem marcados como Publicidade. Veja a <a href="https://www.awin.com/br/privacy" target="_blank" rel="noopener">política de privacidade da Awin</a>.</p>
+<p>Alguns anúncios, como o da GOL na página inicial, vêm da rede de afiliados <b>Awin</b>. Se você aceitar os anúncios, a imagem é carregada dos servidores da Awin, que podem receber dados técnicos, como endereço IP e tipo de navegador. Se você clicar, a Awin e o anunciante podem usar cookies para registrar que a visita veio da Nuriteca, e podemos receber uma comissão se houver compra. Esses anúncios aparecem marcados como Publicidade. Veja a <a href="https://www.awin.com/br/privacy" target="_blank" rel="noopener">política de privacidade da Awin</a>.</p>
 <h2>8. Links para outros sites</h2>
 <p>A Nuriteca leva você aos sites oficiais de concursos, cursos e instituições. Ao sair daqui, valem as políticas de privacidade desses sites, pelas quais não respondemos.</p>
 <h2>9. Compartilhamento</h2>
 <p>Não vendemos nem alugamos dados pessoais. Os dados só são compartilhados com os serviços citados nesta política, na medida necessária para funcionar, ou quando exigido por lei.</p>
 <h2>10. Por quanto tempo guardamos</h2>
-<p>Mensagens são guardadas pelo tempo necessário para atender você e cumprir obrigações legais.</p>
+<p>Mensagens do Fale conosco são apagadas em até 12 meses depois da última resposta, a não ser que a lei exija guardar por mais tempo.</p>
 <h2>11. Crianças e adolescentes</h2>
 <p>A Nuriteca é voltada a estudantes e adultos que buscam oportunidades de estudo e trabalho. Não coletamos de propósito dados de crianças. Se você é responsável e acredita que uma criança nos enviou dados, fale com a gente para apagarmos.</p>
 <h2>12. Seus direitos</h2>
@@ -1191,12 +1189,14 @@ privacidade:{t:"Política de privacidade", h:`
 <p>Esta política pode ser atualizada quando passarmos a usar novas ferramentas. A data da última atualização aparece no fim da página. Veja também a nossa <a href="/cookies/">Política de cookies</a>.</p>`},
 cookies:{t:"Política de cookies", h:`
 <p>Cookies e tecnologias parecidas são pequenos arquivos ou registros que um site guarda no seu navegador.</p>
+<h2>Sua escolha</h2>
+<p>Os anúncios de parceiros só carregam se você aceitar. Você pode mudar a sua escolha agora: <button type="button" class="btn small" data-cookies="abrir">Rever escolha de cookies</button></p>
 <h2>1. Armazenamento local da Nuriteca</h2>
 <p>Usamos o armazenamento local do navegador para lembrar das suas oportunidades salvas, dos seus alertas e do currículo que você montar. Essas informações não saem do seu aparelho.</p>
 <h2>2. Cookies de publicidade (Google AdSense)</h2>
-<p>A Nuriteca exibe anúncios do Google AdSense. O Google e seus parceiros usam cookies para mostrar anúncios, inclusive com base nas suas visitas a este e a outros sites, medir resultados e evitar fraudes. Você pode desativar os anúncios personalizados nas <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configurações de anúncios do Google</a> ou em <a href="https://optout.aboutads.info" target="_blank" rel="noopener">aboutads.info</a>. Mais detalhes na nossa <a href="/privacidade/">Política de privacidade</a>.</p>
+<p>Se você aceitar, a Nuriteca exibe anúncios do Google AdSense. O Google e seus parceiros usam cookies para mostrar anúncios, inclusive com base nas suas visitas a este e a outros sites, medir resultados e evitar fraudes. Você pode desativar os anúncios personalizados nas <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configurações de anúncios do Google</a> ou em <a href="https://optout.aboutads.info" target="_blank" rel="noopener">aboutads.info</a>. Mais detalhes na nossa <a href="/privacidade/">Política de privacidade</a>.</p>
 <h2>3. Links de parceiros (Awin)</h2>
-<p>Anúncios de parceiros, como o da GOL, vêm da rede de afiliados Awin. Ao carregar ou clicar no anúncio, a Awin e o anunciante podem usar cookies para registrar que a visita veio da Nuriteca.</p>
+<p>Anúncios de parceiros, como o da GOL, vêm da rede de afiliados Awin. A imagem só carrega se você aceitar. Ao carregar ou clicar no anúncio, a Awin e o anunciante podem usar cookies para registrar que a visita veio da Nuriteca.</p>
 <h2>4. Outros serviços</h2>
 <p>As fontes do site vêm do Google Fonts, e o site é hospedado no GitHub Pages. Para contar visitas, usamos o Cloudflare Web Analytics, que não usa cookies. Esses serviços podem registrar dados técnicos de acesso conforme as políticas deles.</p>
 <h2>5. Como apagar ou bloquear</h2>
@@ -1331,6 +1331,7 @@ function render(y){
   const key = location.pathname;
   if(key!==lastRoute){ if(lastRoute) app.focus({preventScroll:true}); window.scrollTo(0, y>0?y:0); lastRoute = key; }
   else { if(abertoM) $("details.mfilters")?.setAttribute("open",""); if(foco){ const e=$(foco)||$("#app"); e.focus({preventScroll:true}); } }
+  if(r.v==="contato") window.__ctAberto=performance.now();
   if(r.v==="curriculo" && window.cvInit) cvInit();
   if(r.v==="alertas"){ const ids=new Set(lista(store.get("vistos",[]))); lista(store.get("alertas",[])).forEach(a=>alertMatches(a).forEach(o=>ids.add(o.id))); setTimeout(()=>store.set("vistos",[...ids]),0); }
   if(r.v==="op"){ const o=DATA.find(x=>x.id===r.id); document.title = o ? o.titulo+" | Nuriteca" : "Nuriteca"; } else document.title = TITULO[r.v] || "Nuriteca";
@@ -1345,13 +1346,13 @@ document.addEventListener("submit", async ev=>{
     ev.preventDefault();
     const f=ev.target, st=$("#ct-status"), bt=$("#ct-enviar");
     const d=Object.fromEntries(new FormData(f).entries());
-    if(d._honey) return;
+    if(d._honey || performance.now()-(window.__ctAberto||0)<3000){ st.textContent="Confira a mensagem e toque em enviar de novo."; return; }
     if(!d.nome||!d.email||!d.assunto||!d.mensagem||!/^\S+@\S+\.\S+$/.test(d.email)){ st.textContent="Preencha todos os campos com um e-mail válido."; return; }
     // O FormSubmit chega a levar mais de 45 s para responder. Só confirmamos depois da resposta; se falhar, o texto continua na tela.
     bt.disabled=true; const rot=bt.textContent; bt.textContent="Enviando…"; st.textContent="Enviando sua mensagem. Pode levar até um minuto; mantenha esta página aberta.";
     const c=new AbortController(), tm=setTimeout(()=>c.abort(),90000);
     try{
-      const res=await fetch("https://formsubmit.co/ajax/nuriteca@gabihistoria.com.br",{method:"POST",signal:c.signal,headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({nome:d.nome,email:d.email,assunto:d.assunto,mensagem:d.mensagem,_subject:"Nuriteca · "+d.assunto+" · "+d.nome,_replyto:d.email,_template:"table",_captcha:"false"})});
+      const res=await fetch("https://formsubmit.co/ajax/nuriteca@gabihistoria.com.br",{method:"POST",signal:c.signal,headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({nome:d.nome,email:d.email,assunto:d.assunto,mensagem:d.mensagem,_subject:"Nuriteca · "+d.assunto+" · "+d.nome,_replyto:d.email,_template:"table",_captcha:"false",_honey:d._honey||""})});
       const j=await res.json();
       if(!res.ok || String(j.success)!=="true") throw new Error(j.message||res.status);
       f.reset(); st.textContent="Mensagem enviada! Obrigada pelo contato, respondemos em breve.";
