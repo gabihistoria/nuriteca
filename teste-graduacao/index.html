@@ -432,11 +432,11 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612231040"></script>
-<script defer src="/popup.js?v=202612231040"></script>
-<script src="/banners.js?v=202612231040"></script>
-<script src="/estados-mapa.js?v=202612231040"></script>
-<script src="/curriculo.js?v=202612231040"></script>
+<script src="/data.js?v=202612231123"></script>
+<script defer src="/popup.js?v=202612231123"></script>
+<script src="/banners.js?v=202612231123"></script>
+<script src="/estados-mapa.js?v=202612231123"></script>
+<script src="/curriculo.js?v=202612231123"></script>
 <script src="/testes.js"></script>
 <script>
 (function(){
@@ -1045,7 +1045,7 @@ function listaPais(){
 }
 function desenhaMapa(){
   const box=document.getElementById("mm-mapas"); if(!box) return;
-  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612231040"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
+  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612231123"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
   const tem=new Set(intercAbertos().flatMap(paisesDe));
   const svg=([w,h,p])=>{ const it=Object.entries(p), at=(k)=>tem.has(k)?` class="on${paisSel===k?" sel":""}" data-pais="${k}"`:""; it.sort((a,b)=>tem.has(a[0])-tem.has(b[0])); return `<svg viewBox="0 0 ${w} ${h}">${it.map(([k,d])=>`<path${at(k)} d="${d}">${tem.has(k)?`<title>${esc(nomePais(k))}</title>`:""}</path>`).join("")}</svg>`; };
   box.querySelector(".mm-w").innerHTML=svg(MAPA_MUNDO.w); box.querySelector(".mm-e").innerHTML=svg(MAPA_MUNDO.e)+"<figcaption>Europa de perto</figcaption>";
