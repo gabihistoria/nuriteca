@@ -198,7 +198,7 @@ inicio(){
   const despM = meses.map(k => LANC.filter(l => l.tipo === "despesa" && l.status === "pago" && l.data.startsWith(k)).reduce((s,l) => s + l.valor, 0) + PAGAMENTOS.filter(p => p.status === "pago" && ym(p.data) === k).reduce((s,p) => s + p.valor, 0));
   const lucM = recM.map((v,i) => Math.round((v - despM[i]) * 100) / 100);
   return `
-  <div class="box"><h2>Avisos</h2><div class="notif">${NOTIFS.slice(0,3).map(n => `<div class="${n.nova?"nova":""}"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0 6 4 10 5 6 6 5 10 4 6 0 5 4 4Z" fill="${n.nova?"#D9A441":"#7FB3B9"}"/></svg><span><b>${esc(n.titulo)}</b>${esc(n.texto)}<br><small>${fmtD(n.data)}</small></span></div>`).join("")}</div></div>
+  <div class="box"><h2>Avisos</h2><div class="notif">${NOTIFS.slice(0,3).map(n => `<div class="${n.nova?"nova":""}"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0 6 4 10 5 6 6 5 10 4 6 0 5 4 4Z" fill="${n.nova?"#D9A441":"#A8472F"}"/></svg><span><b>${esc(n.titulo)}</b>${esc(n.texto)}<br><small>${fmtD(n.data)}</small></span></div>`).join("")}</div></div>
   <h2 style="font-size:19px;margin:20px 0 10px">Na Candeia</h2>
   <div class="cards">
     ${kpi(new Set(ms.map(m => m.aluno)).size, "Alunos conquistados no período", "azul")}
@@ -219,7 +219,7 @@ inicio(){
     ${kpi(money(totaisApoios(APOIOS.filter(a => noPer(a.data))).liquido), "Apoios recebidos no período (líquido)", "ocre")}
   </div>
   <div class="dois">
-    <div class="box"><h2>Crescimento</h2>${grafico(meses, [{nome:"Matches no mês",cor:"var(--petroleo)",tipo:"barra",valores:porMes},{nome:"Total de alunos (escala própria)",cor:"var(--ocre)",tipo:"linha",propria:true,valores:acumulado}])}</div>
+    <div class="box"><h2>Crescimento</h2>${grafico(meses, [{nome:"Matches no mês",cor:"var(--barro)",tipo:"barra",valores:porMes},{nome:"Total de alunos (escala própria)",cor:"var(--ocre)",tipo:"linha",propria:true,valores:acumulado}])}</div>
     <div class="box"><h2>Evolução financeira</h2>${grafico(meses, [{nome:"Receita",cor:"var(--verde)",tipo:"barra",valores:recM},{nome:"Despesas (com a Candeia)",cor:"var(--vermelho)",tipo:"barra",valores:despM},{nome:"Lucro líquido",cor:"var(--ocre)",tipo:"linha",valores:lucM}], {dinheiro:true})}</div>
   </div>
   <p class="dica" style="margin-top:12px">Lucro líquido estimado = receitas recebidas − despesas pagas − o que você pagou à Candeia no período. Os pagamentos das aulas acontecem fora da Candeia, então esses números vêm só do que você anota.</p>`;
