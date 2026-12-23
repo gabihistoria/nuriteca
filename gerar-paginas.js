@@ -37,7 +37,10 @@ function parseDate(s, end){ if(!s) return null; const t = s.length > 10 ? s : s 
 function fmtDate(s){ if(!s) return ""; const [y,m,d] = s.slice(0,10).split("-"); const h = s.length > 10 ? ` às ${s.slice(11,16).replace(":","h")}` : ""; return `${d}/${m}/${y}${h}`; }
 function fmtShort(s){ if(!s) return ""; const [y,m,d] = s.slice(0,10).split("-"); return `${+d} de ${MESES[+m-1]}`; }
 const NOW = new Date();
+// Suspensa: o título começa com "SUSPENSO". Continua na lista, mas a página não convida ninguém a se inscrever.
+const suspensa = o => /^SUSPENS[OA]\b/.test(o.titulo);
 function status(o){
+  if(suspensa(o)) return {cls:"open", txt:"Suspenso, sem nova data de inscrição"};
   if(o.fluxoContinuo) return {cls:"open", txt:"Inscrições em fluxo contínuo"};
   const a = parseDate(o.abertura,false), e = parseDate(o.encerramento,true);
   if(e && e < NOW) return {cls:"closed", txt:`Inscrições encerradas em ${fmtDate(o.encerramento)}`};
@@ -161,6 +164,7 @@ function seoDesc(o){
 }
 function autoIntro(o){
   if (o.seo && o.seo.intro) return o.seo.intro;
+  if (suspensa(o)) return `Atenção: esta seleção está suspensa e não recebe inscrições agora. ${art(String(o.instituicao).split(" · ")[0])}${String(o.instituicao).split(" · ")[0]} ainda não divulgou uma nova data. Veja abaixo o motivo e o que já se sabe.`;
   const st = status(o), v = vagasTxt(o), onde = ondeTxt(o), y = year(o);
   const prazo = o.fluxoContinuo ? "com inscrições abertas o ano todo" : (st.cls === "closed" ? `com inscrições encerradas em ${fmtDate(o.encerramento)}` : st.cls === "soon" ? `com inscrições a partir de ${fmtDate(o.abertura)}` : (o.encerramento ? `com inscrições até ${fmtDate(o.encerramento)}` : ""));
   const NO = {AC:"no",AP:"no",AM:"no",BA:"na",CE:"no",DF:"no",ES:"no",MA:"no",PA:"no",PB:"na",PR:"no",PI:"no",RJ:"no",RN:"no",RS:"no",TO:"no"};
@@ -208,6 +212,7 @@ function autoSobre(o){
 function howTo(o){
   const st = status(o), host = hostOf(o.linkInscricao || o.siteOficial || o.linkEdital);
   const steps = [];
+  if (suspensa(o)) return ["Não pague taxa nem faça inscrição agora: a seleção está suspensa.", `Acompanhe os avisos ${host ? `no site oficial (${host})` : "no site oficial"}.`, "Quando reabrir, leia o edital atualizado antes de se inscrever: datas e regras podem mudar."];
   steps.push(o.linkEdital ? "Leia o edital completo (link abaixo): ele é o documento que vale, com todas as regras." : "Leia o edital ou as regras completas no site oficial antes de se inscrever.");
   if (ok(o.escolaridade) || ok(o.prerequisitos)) steps.push(`Confira se você cumpre os requisitos${ok(o.escolaridade) ? `, como a escolaridade exigida (${lower1(noPeriod(o.escolaridade))})` : ""}.`);
   if (isPaid(o)) steps.push(`Separe o valor da taxa (${noPeriod(o.taxa)}).${ok(o.isencao) && !/não se aplica|conforme o edital/i.test(o.isencao) ? ` Isenção: ${lower1(noPeriod(o.isencao))}.` : " Veja no edital se você tem direito à isenção."}`);

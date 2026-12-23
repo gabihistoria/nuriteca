@@ -42865,5 +42865,40 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Curso gratuito de arquitetura de Harvard on-line"
     }
+  },
+  {
+    "id": "camara-santa-helena-de-goias-concurso-2026",
+    "titulo": "SUSPENSO: Concurso da Câmara de Santa Helena de Goiás (GO), 25 vagas e cadastro reserva",
+    "categoria": "concursos",
+    "subtipo": "Concurso de câmara municipal",
+    "instituicao": "Câmara Municipal de Santa Helena de Goiás",
+    "estado": "GO",
+    "municipio": "Santa Helena de Goiás",
+    "area": "Administração e área legislativa",
+    "modalidade": "Presencial",
+    "vagas": "25 + 75 cadastro reserva",
+    "escolaridade": "Fundamental, médio e superior",
+    "descricao": "A Câmara suspendeu as inscrições em 21/12/2026 para corrigir o edital e incluir cotas para candidatos negros. Elas só reabrem com o edital corrigido e um novo calendário, ainda sem data. Quem já se inscreveu ou pagou não perde a inscrição. São 25 vagas e 75 de cadastro reserva para motorista, vigilante, agente administrativo, técnico legislativo e analista legislativo, com salários de R$ 2.002,58 a R$ 3.386,33.",
+    "prerequisitos": "Nível fundamental (motorista e vigilante), médio (agente administrativo e técnico legislativo) ou superior (analista legislativo). Requisitos de cada cargo no edital.",
+    "documentos": "Consulte o edital.",
+    "abertura": "",
+    "encerramento": "",
+    "taxa": "De R$ 80 a R$ 130",
+    "gratuidade": "Taxa de inscrição",
+    "isencao": "Para baixa renda com CadÚnico. As datas serão definidas no edital corrigido.",
+    "certificacao": "Não se aplica (concurso público)",
+    "linkEdital": "https://anexos-r2.selecao.net.br/uploads/807/concursos/38/anexos/84d6502e-4c41-426f-8e7b-9ee601741248.pdf",
+    "linkInscricao": "",
+    "siteOficial": "https://itame.selecao.net.br/informacoes/38/",
+    "fonte": "https://itame.selecao.net.br/informacoes/38/",
+    "fonteTipo": "oficial",
+    "seo": {
+      "titulo": "Concurso Câmara de Santa Helena de Goiás 2026: suspenso"
+    },
+    "fluxoContinuo": false,
+    "verificado": true,
+    "verificadoEm": "2026-12-23",
+    "criadoEm": "2026-12-23",
+    "parceiro": false
   }
 ];
