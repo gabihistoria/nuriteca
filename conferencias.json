@@ -10,13 +10,18 @@
   "vezes": 1
  },
  "anapu-pa-selecao-semed-2026": {
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "motivo": "site oficial não abriu",
-  "vezes": 2
+  "vezes": 3
  },
  "antonio-carlos-sc-seletivo-2027": {
   "data": "2026-12-25",
   "motivo": "a página oficial não pôde ser aberta nesta execução",
+  "vezes": 1
+ },
+ "aparecida-sp-concurso-02-2026": {
+  "data": "2026-12-26",
+  "motivo": "prazo de 18/01 confere, mas a banca mostra 13 vagas e a ficha diz 15",
   "vezes": 1
  },
  "arambare-rs-selecao-2026": {
@@ -44,9 +49,19 @@
   "motivo": "a lista da banca abriu vazia",
   "vezes": 2
  },
+ "camara-osasco-sp-concurso-2026": {
+  "data": "2026-12-26",
+  "motivo": "prazo de 04/01 confere, mas a banca mostra 2 vagas e a ficha diz 5",
+  "vezes": 1
+ },
  "capes-catedra-jorge-amado-2026": {
   "data": "2026-12-23",
   "motivo": "página oficial abre sem mostrar a lista de oportunidades",
+  "vezes": 1
+ },
+ "cetesb-concurso-2026": {
+  "data": "2026-12-26",
+  "motivo": "a banca lista o concurso como aberto, mas sem o prazo",
   "vezes": 1
  },
  "cgirs-sobral-ce-seletivo-2026": {
@@ -69,11 +84,6 @@
   "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
   "vezes": 1
  },
- "cro-pr-concurso-2026": {
-  "data": "2026-12-23",
-  "motivo": "página certa abriu, mas não mostra o prazo de inscrição",
-  "vezes": 1
- },
  "divino-de-sao-lourenco-es-educacao-2026": {
   "data": "2026-12-25",
   "motivo": "página certa abriu, mas não mostra o prazo de inscrição",
@@ -90,8 +100,13 @@
   "vezes": 1
  },
  "dpe-am-concurso-2026": {
-  "data": "2026-12-24",
-  "motivo": "aparece entre as abertas da banca, mas sem o prazo; página não abriu",
+  "data": "2026-12-26",
+  "motivo": "a banca lista o concurso como aberto, mas sem o prazo",
+  "vezes": 2
+ },
+ "dpe-pb-concurso-servidores-reabertura-2026": {
+  "data": "2026-12-26",
+  "motivo": "a banca lista o concurso como aberto, mas sem o prazo",
   "vezes": 1
  },
  "estagio-ac-camargo-enfermagem-2027": {
@@ -100,9 +115,9 @@
   "vezes": 1
  },
  "estagio-bees-2027": {
-  "data": "2026-12-25",
-  "motivo": "a página oficial não pôde ser aberta nesta execução",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "a página oficial encontrada é de edição antiga e não mostra o prazo de 2027",
+  "vezes": 2
  },
  "estagio-corteva-2027": {
   "data": "2026-12-23",
@@ -115,9 +130,9 @@
   "vezes": 1
  },
  "florida-paulista-sp-concurso-2026": {
-  "data": "2026-12-25",
-  "motivo": "no site da prefeitura só foi achado o concurso de 2024",
-  "vezes": 2
+  "data": "2026-12-26",
+  "motivo": "só apareceram sites de notícia, nenhum edital oficial",
+  "vezes": 3
  },
  "forquetinha-rs-instrutor-atividades-fisicas-2026": {
   "data": "2026-12-24",
@@ -130,29 +145,34 @@
   "vezes": 1
  },
  "guarapari-es-auxiliar-escolar-2026": {
-  "data": "2026-12-23",
-  "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "site oficial não abriu",
+  "vezes": 2
  },
  "hifa-es-residencia-multiprofissional-2027": {
-  "data": "2026-12-23",
-  "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "a lista da banca abriu sem mostrar os concursos",
+  "vezes": 2
  },
  "hmasp-residencia-medica-2027": {
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "motivo": "a busca não achou a página oficial desta seleção",
-  "vezes": 1
+  "vezes": 2
  },
  "hob-bh-enfermeiro-supervisor-2026": {
-  "data": "2026-12-23",
-  "motivo": "o link levava ao edital 021/2026, encerrado em maio; edital de dezembro não encontrado",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "só foram achados os editais 021 e 036/2026, já encerrados; nenhum de dezembro",
+  "vezes": 2
  },
  "ifpe-pronasci-juventude-professores-2026": {
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "motivo": "a página inicial do IFPE anuncia inscrição até 27/12, mas o edital não abriu",
-  "vezes": 2
+  "vezes": 3
+ },
+ "itapema-sc-concurso-2026": {
+  "data": "2026-12-26",
+  "motivo": "prazo de 21/01 confere, mas a banca mostra 77 vagas e a ficha diz 75",
+  "vezes": 1
  },
  "itauna-mg-selecao-cadastro-reserva-2026": {
   "data": "2026-12-25",
@@ -170,9 +190,9 @@
   "vezes": 1
  },
  "jequitinhonha-mg-educacao-2027": {
-  "data": "2026-12-25",
-  "motivo": "página certa abriu, mas não mostra o prazo de inscrição",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "o site da prefeitura cita a designação 2027, mas sem o prazo",
+  "vezes": 2
  },
  "juruaia-mg-seletivo-apoio-escolar-2026": {
   "data": "2026-12-25",
@@ -185,9 +205,9 @@
   "vezes": 2
  },
  "maraba-pa-concurso-2026": {
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "motivo": "site oficial não abriu",
-  "vezes": 1
+  "vezes": 2
  },
  "nova-brescia-rs-professores-monitor-2026": {
   "data": "2026-12-25",
@@ -200,9 +220,9 @@
   "vezes": 1
  },
  "nova-resende-mg-seletivo-18-2026": {
-  "data": "2026-12-23",
-  "motivo": "página oficial abre sem mostrar a lista de oportunidades",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "a busca não trouxe o edital 18/2026",
+  "vezes": 2
  },
  "parai-rs-concurso-2026": {
   "data": "2026-12-23",
@@ -225,24 +245,24 @@
   "vezes": 2
  },
  "quartel-geral-mg-selecao-2026": {
-  "data": "2026-12-24",
-  "motivo": "seleção aparece no site da prefeitura, mas sem o prazo",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "a busca não trouxe a página desta seleção",
+  "vezes": 2
  },
  "residencia-oncologia-dr-arnaldo-sp-2027": {
-  "data": "2026-12-23",
-  "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "não foi achada página oficial na busca",
+  "vezes": 2
  },
  "salto-do-lontra-pr-concurso-2026": {
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "motivo": "site oficial não abriu",
-  "vezes": 1
+  "vezes": 2
  },
  "santo-antonio-do-leverger-mt-selecao-2026": {
-  "data": "2026-12-23",
-  "motivo": "página oficial abre sem mostrar a lista de oportunidades",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "a lista da banca abriu sem mostrar os concursos",
+  "vezes": 2
  },
  "sao-miguel-do-iguacu-pr-educacao-2026": {
   "data": "2026-12-23",
@@ -255,9 +275,9 @@
   "vezes": 1
  },
  "sao-pedro-sp-pss-educacao-2026": {
-  "data": "2026-12-25",
-  "motivo": "a página da banca não pôde ser aberta e a lista da prefeitura não mostra o edital de dezembro nem a retificação",
-  "vezes": 2
+  "data": "2026-12-26",
+  "motivo": "a busca não trouxe a página deste processo na banca nem na prefeitura",
+  "vezes": 3
  },
  "sao-sebastiao-do-oeste-mg-conselho-tutelar-2026": {
   "data": "2026-12-23",
@@ -265,19 +285,19 @@
   "vezes": 1
  },
  "sao-vicente-do-sul-rs-educacao-2026": {
-  "data": "2026-12-25",
-  "motivo": "página certa abriu sem o prazo; saiu retificação em 21/12 que não foi lida",
-  "vezes": 1
- },
- "schroeder-sc-pss-saude-2026": {
-  "data": "2026-12-25",
-  "motivo": "site oficial não abriu",
+  "data": "2026-12-26",
+  "motivo": "página certa abriu sem o prazo; edital e retificação não puderam ser lidos",
   "vezes": 2
  },
- "serra-talhada-pe-trabalho-social-2026": {
-  "data": "2026-12-25",
-  "motivo": "existe um Edital 007/2026 de cadastro de reserva no site, mas o arquivo não abriu para confirmar cargo e prazo",
+ "schroeder-sc-pss-saude-2026": {
+  "data": "2026-12-26",
+  "motivo": "site oficial não abriu",
   "vezes": 3
+ },
+ "serra-talhada-pe-trabalho-social-2026": {
+  "data": "2026-12-26",
+  "motivo": "a busca no site da prefeitura não achou o edital desta seleção",
+  "vezes": 4
  },
  "severinia-sp-selecao-professores-2026": {
   "data": "2026-12-25",
@@ -285,14 +305,14 @@
   "vezes": 1
  },
  "sooretama-es-analista-ambiental-2026": {
-  "data": "2026-12-23",
-  "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "site oficial não abriu",
+  "vezes": 2
  },
  "sooretama-es-operador-maquina-2026": {
-  "data": "2026-12-23",
-  "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "site oficial não abriu",
+  "vezes": 2
  },
  "terezopolis-de-goias-seletivo-2026": {
   "data": "2026-12-25",
@@ -300,14 +320,14 @@
   "vezes": 1
  },
  "tres-arroios-rs-concurso-2026": {
-  "data": "2026-12-23",
+  "data": "2026-12-26",
   "motivo": "site oficial não abriu",
-  "vezes": 1
+  "vezes": 2
  },
  "uemg-vestibular-2027": {
-  "data": "2026-12-23",
+  "data": "2026-12-26",
   "motivo": "site oficial não abriu",
-  "vezes": 1
+  "vezes": 2
  },
  "uerr-professores-temporarios-2027": {
   "data": "2026-12-24",
@@ -325,9 +345,9 @@
   "vezes": 1
  },
  "uniao-paulista-sp-concurso-2026": {
-  "data": "2026-12-23",
-  "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
-  "vezes": 1
+  "data": "2026-12-26",
+  "motivo": "a lista da prefeitura não mostra o concurso de 2026 e a página da banca não apareceu na busca",
+  "vezes": 2
  },
  "urucui-pi-selecao-professores-2026": {
   "data": "2026-12-23",
