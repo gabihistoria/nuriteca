@@ -143,3 +143,22 @@ Objetivo: quem usa a Nuriteca encontra oportunidade real, com link que funciona,
 
 ## Páginas de estado (23/12/2026)
 A Nuriteca é uma plataforma de oportunidades, não um portal de concursos. `/estados/<estado>/` mostra todas as categorias com filtro por tipo, escolaridade e prazo. `/estados/brasil/` reúne as nacionais. O gerador faz tudo a partir do campo `estado`, então confira esse campo em cada ficha.
+
+## Estrangeiros no Brasil, SEO e relatório orgânico (Gabi, 28/12/2026): vale todos os dias
+
+### Oportunidades para estrangeiros no Brasil
+- Busca própria todos os dias: bolsas, graduação, pós, mestrado e doutorado, português gratuito para estrangeiros, cursos técnicos e profissionalizantes, intercâmbio, programas para imigrantes e refugiados, inclusão educacional e profissional, estágio e trainee que aceitem estrangeiros, acordos internacionais de cooperação (PEC-G, PEC-PG, OEA-GCUB e afins).
+- Pesquisar também em inglês, espanhol e francês.
+- Confirmar nacionalidade, documentos, residência e elegibilidade. Marcar `estrangeiros: true`. Só link oficial.
+
+### SEO
+- Objetivo: as oportunidades serem achadas no Google por quem procura, não só cadastradas.
+- Pode fazer direto nas fichas: `seo.titulo` como a pessoa pesquisa, descrição própria e útil, `seo.intro` nas mais procuradas, `estado` certo (SEO regional das 26 UFs e DF).
+- Buscas a observar: cursos gratuitos com certificado; bolsas com inscrições abertas; concursos abertos; pós-graduação gratuita; mestrado gratuito no Brasil; bolsas para estrangeiros no Brasil; universidades brasileiras que aceitam estrangeiros; cursos gratuitos para imigrantes; intercâmbio gratuito para brasileiros; scholarships for international students in Brazil; becas para extranjeros en Brasil; estudiar gratis en Brasil.
+- Conferir todo dia o sitemap e os avisos do verificador sobre canonical, noindex e duplicatas.
+- Mudanças técnicas (gerar-paginas.js, index.html, dados estruturados, velocidade, links internos automáticos, páginas em inglês ou espanhol com hreflang): só propor no relatório, com o motivo, e fazer depois que a Gabi aprovar.
+- Proibido: excesso de palavra-chave, backlink comprado, página em massa sem conteúdo.
+
+### Relatório orgânico
+- Quando houver acesso ao Google Search Console: impressões, cliques, CTR, posição média, palavras que subiram e caíram, páginas com potencial, indexadas e não indexadas, tendências, buscas internacionais, comparação 7, 28 e 90 dias.
+- Sem acesso ao Search Console na execução, dizer isso numa linha. Nunca inventar número.
