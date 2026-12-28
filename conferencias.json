@@ -45,9 +45,9 @@
   "vezes": 1
  },
  "camara-lajinha-mg-concurso-01-2026": {
-  "data": "2026-12-27",
+  "data": "2026-12-28",
   "motivo": "a página da banca abriu sem a lista de concursos",
-  "vezes": 3
+  "vezes": 4
  },
  "camara-osasco-sp-concurso-2026": {
   "data": "2026-12-26",
@@ -115,9 +115,9 @@
   "vezes": 1
  },
  "estagio-bees-2027": {
-  "data": "2026-12-26",
-  "motivo": "a página oficial encontrada é de edição antiga e não mostra o prazo de 2027",
-  "vezes": 2
+  "data": "2026-12-28",
+  "motivo": "a página oficial não pôde ser aberta nesta execução",
+  "vezes": 3
  },
  "estagio-corteva-2027": {
   "data": "2026-12-23",
@@ -144,35 +144,25 @@
   "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
   "vezes": 1
  },
- "guaranta-do-norte-mt-seletivo-educacao-2026": {
-  "data": "2026-12-27",
-  "motivo": "a página da prefeitura não mostra o prazo e a da banca não apareceu na busca",
-  "vezes": 1
- },
  "guarapari-es-auxiliar-escolar-2026": {
   "data": "2026-12-27",
   "motivo": "site oficial não abriu",
   "vezes": 3
  },
  "hifa-es-residencia-multiprofissional-2027": {
-  "data": "2026-12-27",
-  "motivo": "a página do hospital e a da banca abriram sem o prazo",
-  "vezes": 3
+  "data": "2026-12-28",
+  "motivo": "a página da banca abriu sem a lista de seleções",
+  "vezes": 4
  },
  "hmasp-residencia-medica-2027": {
-  "data": "2026-12-26",
+  "data": "2026-12-28",
   "motivo": "a busca não achou a página oficial desta seleção",
-  "vezes": 2
+  "vezes": 3
  },
  "hob-bh-enfermeiro-supervisor-2026": {
   "data": "2026-12-26",
   "motivo": "só foram achados os editais 021 e 036/2026, já encerrados; nenhum de dezembro",
   "vezes": 2
- },
- "icepi-es-mediador-tcc-2026": {
-  "data": "2026-12-27",
-  "motivo": "edital 045/2026 aparece como aberto no site do ICEPi, mas sem o prazo",
-  "vezes": 1
  },
  "ifpe-pronasci-juventude-professores-2026": {
   "data": "2026-12-27",
@@ -214,6 +204,11 @@
   "motivo": "não foi possível abrir a página oficial nesta execução",
   "vezes": 2
  },
+ "mucambo-ce-concurso-educacao-gcm-2026": {
+  "data": "2026-12-28",
+  "motivo": "prazo da Educação (28/12) confere; o da Guarda Municipal não pôde ser visto",
+  "vezes": 1
+ },
  "nova-brescia-rs-professores-monitor-2026": {
   "data": "2026-12-25",
   "motivo": "a busca não achou a página oficial desta seleção",
@@ -240,9 +235,9 @@
   "vezes": 1
  },
  "pelotas-rs-professor-educacao-infantil-2026": {
-  "data": "2026-12-27",
-  "motivo": "a prefeitura lista o edital 655/2026, mas sem o prazo de inscrição",
-  "vezes": 2
+  "data": "2026-12-28",
+  "motivo": "notícia da prefeitura fala em inscrições até 31/12, mas sem número do edital nem data confiável",
+  "vezes": 3
  },
  "porto-esperidiao-mt-concurso-2026": {
   "data": "2026-12-24",
@@ -250,24 +245,24 @@
   "vezes": 2
  },
  "quartel-geral-mg-selecao-2026": {
-  "data": "2026-12-27",
-  "motivo": "site oficial não abriu",
-  "vezes": 3
+  "data": "2026-12-28",
+  "motivo": "a prefeitura lista a seleção, mas sem o prazo, e a página dela não abriu",
+  "vezes": 4
  },
  "residencia-oncologia-dr-arnaldo-sp-2027": {
   "data": "2026-12-26",
   "motivo": "não foi achada página oficial na busca",
   "vezes": 2
  },
- "salto-do-lontra-pr-concurso-2026": {
-  "data": "2026-12-27",
-  "motivo": "site oficial não abriu",
-  "vezes": 3
- },
  "santo-antonio-do-leverger-mt-selecao-2026": {
-  "data": "2026-12-27",
+  "data": "2026-12-28",
   "motivo": "a página da banca abriu sem a lista de concursos",
-  "vezes": 3
+  "vezes": 4
+ },
+ "sao-bernardino-sc-seletivo-2026": {
+  "data": "2026-12-28",
+  "motivo": "site oficial não abriu",
+  "vezes": 1
  },
  "sao-miguel-do-iguacu-pr-educacao-2026": {
   "data": "2026-12-23",
@@ -285,9 +280,9 @@
   "vezes": 1
  },
  "sao-vicente-do-sul-rs-educacao-2026": {
-  "data": "2026-12-26",
-  "motivo": "página certa abriu sem o prazo; edital e retificação não puderam ser lidos",
-  "vezes": 2
+  "data": "2026-12-28",
+  "motivo": "o site lista o edital 06/2026 e uma retificação, mas sem o prazo",
+  "vezes": 3
  },
  "schroeder-sc-pss-saude-2026": {
   "data": "2026-12-27",
@@ -325,9 +320,9 @@
   "vezes": 2
  },
  "uemg-vestibular-2027": {
-  "data": "2026-12-27",
+  "data": "2026-12-28",
   "motivo": "site oficial não abriu",
-  "vezes": 3
+  "vezes": 4
  },
  "uerr-professores-temporarios-2027": {
   "data": "2026-12-24",
@@ -339,15 +334,160 @@
   "motivo": "página certa abriu sem o prazo; há três retificações (editais 64, 65 e 66/2026) que não foram lidas",
   "vezes": 1
  },
+ "ufpa-arquitetura-urbanismo-servidores-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-doutorado-ecologia-aquatica-pesca-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-doutorado-inovacao-farmaceutica-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-doutorado-profissional-seguranca-publica-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-doutorado-teoria-pesquisa-comportamento-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-doutorado-zoologia-2026-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-ciencia-engenharia-materiais-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-ciencia-tecnologia-alimentos-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-ciencias-patrimonio-cultural-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-computacao-ppgcomp-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-contabilidade-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-direito-desenvolvimento-amazonia-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-doencas-tropicais-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-doutorado-engenharia-civil-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-doutorado-engenharia-eletrica-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-doutorado-engenharia-quimica-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-doutorado-geofisica-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-doutorado-odontologia-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-doutorado-psicologia-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-engenharia-naval-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-gestao-riscos-desastres-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-matematica-estatistica-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-movimento-humano-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-profissional-computacao-aplicada-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-profissional-economia-aplicada-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-quimica-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
+ "ufpa-mestrado-saude-animal-amazonia-2027": {
+  "data": "2026-12-28",
+  "motivo": "o site da UFPA não permite a consulta automática da lista",
+  "vezes": 1
+ },
  "ufpi-professor-substituto-bom-jesus-2026": {
   "data": "2026-12-25",
   "motivo": "página certa abriu, mas não mostra o prazo de inscrição",
   "vezes": 1
  },
+ "ufscar-portadores-diploma-2027": {
+  "data": "2026-12-28",
+  "motivo": "as páginas de ingresso abriram sem o prazo",
+  "vezes": 1
+ },
+ "unemat-mediador-pedagogico-2026": {
+  "data": "2026-12-28",
+  "motivo": "site oficial não abriu",
+  "vezes": 1
+ },
  "uniao-paulista-sp-concurso-2026": {
-  "data": "2026-12-26",
-  "motivo": "a lista da prefeitura não mostra o concurso de 2026 e a página da banca não apareceu na busca",
-  "vezes": 2
+  "data": "2026-12-28",
+  "motivo": "a página da banca não pôde ser aberta nesta execução",
+  "vezes": 3
  },
  "urucui-pi-selecao-professores-2026": {
   "data": "2026-12-23",
@@ -355,8 +495,8 @@
   "vezes": 1
  },
  "vitoria-das-missoes-rs-concurso-2026": {
-  "data": "2026-12-27",
-  "motivo": "site oficial não abriu",
-  "vezes": 2
+  "data": "2026-12-28",
+  "motivo": "o site da banca não abriu",
+  "vezes": 3
  }
 }
