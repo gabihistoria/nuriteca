@@ -26,7 +26,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.univali.br/concursos",
     "siteOficial": "https://www.tijucas.sc.gov.br/",
     "fonte": "https://www.univali.br/concursos",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-06",
     "criadoEm": "2026-11-06",
@@ -60,7 +60,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://concursos.furb.br",
     "siteOficial": "",
     "fonte": "https://concursos.furb.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-06",
@@ -196,7 +196,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.ufms.br",
     "fonte": "https://www.ufms.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-06",
     "criadoEm": "2026-11-06",
@@ -230,7 +230,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-068-2026-curso-presencial-de-especializacao-em-docencia-para-a-epct-dos-campi-campo-grande-navirai-nova-andradina-e-ponta-pora-turma-2027-1o-semestre",
     "siteOficial": "",
     "fonte": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-068-2026-curso-presencial-de-especializacao-em-docencia-para-a-epct-dos-campi-campo-grande-navirai-nova-andradina-e-ponta-pora-turma-2027-1o-semestre",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-08",
     "criadoEm": "2026-11-06",
@@ -267,7 +267,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-070-2026-curso-presencial-de-especializacao-em-ensino-de-ciencias-e-matematica-do-campus-campo-grande-turma-2027-1o-semestre",
     "siteOficial": "",
     "fonte": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-070-2026-curso-presencial-de-especializacao-em-ensino-de-ciencias-e-matematica-do-campus-campo-grande-turma-2027-1o-semestre",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-08",
     "criadoEm": "2026-11-06",
@@ -304,7 +304,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://vestibular.ifsuldeminas.edu.br/",
     "siteOficial": "https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/6146-pos-graduacoes-do-ifsuldeminas",
     "fonte": "https://portal.ifsuldeminas.edu.br/index.php/pos-graduacao-ead2/pos-graduacao-abertos-ead/7679-edital-229-2026-ingresso-de-discentes-em-cursos-de-pos-graduacao-ingresso-por-meio-de-sorteio",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-06",
@@ -599,7 +599,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "11 + cadastro reserva",
     "escolaridade": "Médio ou superior, conforme o cargo",
-    "descricao": "Concurso para servidores do TRF3, que atende São Paulo e Mato Grosso do Sul. Prova prevista para 31/01/2027.",
+    "descricao": "Concurso para servidores do TRF3, que atende São Paulo e Mato Grosso do Sul. Prova prevista para 31/01/2027. A taxa é de R$ 100 ou R$ 160, conforme o nível.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "2026-11-04",
@@ -633,7 +633,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Informação não confirmada",
     "escolaridade": "Médio ou superior, conforme o cargo",
-    "descricao": "Concurso para cargos de nível médio e superior. Leia o edital para conhecer os cargos e as vagas.",
+    "descricao": "Concurso para cargos de nível médio e superior. Leia o edital para conhecer os cargos e as vagas. A taxa é de R$ 100 (médio) ou R$ 125 (superior).",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "2026-11-30T10:00",
@@ -667,7 +667,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva em 55 cargos",
     "escolaridade": "Médio, técnico ou superior, conforme o cargo",
-    "descricao": "Seleção organizada pela FGV, com cadastro reserva para 55 cargos. Prova prevista para 10/01/2027.",
+    "descricao": "Seleção organizada pela FGV, com cadastro reserva para 55 cargos. Prova prevista para 10/01/2027. A taxa é de R$ 100 (médio e técnico) ou R$ 125 (superior).",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "2026-10-13",
@@ -973,7 +973,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "1.315",
     "escolaridade": "Conforme o cargo",
-    "descricao": "1.315 vagas, com salário de até R$ 13.560,00. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "A Secretaria de Defesa Social e de Administração de Pernambuco ofereceu 1.315 vagas para as carreiras da Polícia Civil de Pernambuco, com ganhos de até R$ 13.560,00 por mês.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "2026-10-15T10:00",
@@ -1007,7 +1007,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "700",
     "escolaridade": "Conforme o cargo",
-    "descricao": "700 vagas, com salário de até R$ 5.667,92. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "São 700 vagas para policial penal, na Secretaria de Administração Penitenciária de Pernambuco. O maior salário previsto é de R$ 5.667,92. A distribuição por função e as fases da prova estão no edital.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "2026-11-12",
@@ -1041,7 +1041,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "1.001",
     "escolaridade": "Conforme o cargo",
-    "descricao": "1.001 vagas, com salário de até R$ 14.718,92. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "A Prefeitura de Boa Viagem ofereceu 1.001 vagas em diferentes cargos, com ganhos de até R$ 14.718,92 por mês.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1075,7 +1075,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "5",
     "escolaridade": "Conforme o cargo",
-    "descricao": "5 vagas, com salário de até R$ 6.397,19. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Foram 5 vagas para professor do ensino básico, técnico e tecnológico (EBTT), na Universidade Federal do Ceará (UFC). O maior salário previsto era de R$ 6.397,19.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1109,7 +1109,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "29",
     "escolaridade": "Conforme o cargo",
-    "descricao": "29 vagas, com salário de até R$ 6.886,82. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "A Universidade Estadual do Maranhão (UEMA) ofereceu 29 vagas para professor substituto, com ganhos de até R$ 6.886,82 por mês.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "2026-11-10",
@@ -1143,7 +1143,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "50",
     "escolaridade": "Conforme o cargo",
-    "descricao": "50 vagas, com salário de até R$ 7.526,14. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Foram 50 vagas para analista, no Tribunal de Justiça da Paraíba. O maior salário previsto era de R$ 7.526,14.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1177,7 +1177,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "2.355",
     "escolaridade": "Conforme o cargo",
-    "descricao": "2.355 vagas, com salário de até R$ 9.216,90. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Seleção com 2.355 vagas em diferentes cargos, organizada para a Prefeitura de Luís Eduardo Magalhães. O salário chegava a R$ 9.216,90.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1212,7 +1212,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "2.098",
     "escolaridade": "Conforme o cargo",
-    "descricao": "2.098 vagas, com salário de até R$ 9.828,19. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Seleção com 2.098 vagas em diferentes cargos, organizada para a Prefeitura de Porto Velho. O salário chegava a R$ 9.828,19.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1246,7 +1246,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "100",
     "escolaridade": "Conforme o cargo",
-    "descricao": "100 vagas, com salário de até R$ 4.543,83. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Foram 100 vagas em diferentes cargos, na Prefeitura de Bujaru. O maior salário previsto era de R$ 4.543,83.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1280,7 +1280,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "71",
     "escolaridade": "Conforme o cargo",
-    "descricao": "71 vagas, com salário de até R$ 5.000,00. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "O Instituto de Previdência e Assistência dos Servidores de Porto Velho (IPAM) ofereceu 71 vagas em diferentes cargos, com ganhos de até R$ 5.000,00 por mês.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1314,7 +1314,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "2.956",
     "escolaridade": "Conforme o cargo",
-    "descricao": "2.956 vagas, com salário de até R$ 4.508,28. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "A Prefeitura de Aparecida de Goiânia ofereceu 2.956 vagas na rede municipal de educação, com ganhos de até R$ 4.508,28 por mês.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1348,7 +1348,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "5.156",
     "escolaridade": "Conforme o cargo",
-    "descricao": "5.156 vagas, com salário de até R$ 4.670,03. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Foram 5.156 vagas na rede municipal de educação. O maior salário previsto era de R$ 4.670,03.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1382,7 +1382,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "154",
     "escolaridade": "Conforme o cargo",
-    "descricao": "154 vagas, com salário de até R$ 5.215,39. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "A Universidade Federal de Mato Grosso do Sul (UFMS) ofereceu 154 vagas para técnico-administrativo em educação, com ganhos de até R$ 5.215,39 por mês.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1416,7 +1416,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "22",
     "escolaridade": "Conforme o cargo",
-    "descricao": "22 vagas, com salário de até R$ 13.854,96. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Foram 22 vagas para professor do magistério superior, na Universidade Federal de Jataí (UFJ). O maior salário previsto era de R$ 13.854,96.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1450,7 +1450,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "23",
     "escolaridade": "Conforme o cargo",
-    "descricao": "23 vagas, com salário de até R$ 13.298,85. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Seleção com 23 vagas para professor do magistério superior, organizada para a Universidade Federal Rural do Rio de Janeiro (UFRRJ). O salário chegava a R$ 13.298,85.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1484,7 +1484,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "1",
     "escolaridade": "Conforme o cargo",
-    "descricao": "1 vagas, com salário de até R$ 6.950,85. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Foi uma vaga para professor adjunto de História, na Universidade do Estado do Rio de Janeiro (UERJ). O maior salário previsto era de R$ 6.950,85.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1518,7 +1518,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "272",
     "escolaridade": "Conforme o cargo",
-    "descricao": "272 vagas, com salário de até R$ 13.305,57. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "A Prefeitura de Contagem ofereceu 272 vagas em diferentes cargos, com ganhos de até R$ 13.305,57 por mês.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1553,7 +1553,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "90",
     "escolaridade": "Conforme o cargo",
-    "descricao": "90 vagas, com salário de até R$ 12.170,61. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Seleção com 90 vagas para o Curso de Formação de Oficiais, organizada para a Polícia Militar de Minas Gerais. O salário chegava a R$ 12.170,61.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "2026-11-10",
@@ -1573,7 +1573,7 @@ window.SNAPSHOT = [
     "criadoEm": "2026-11-06",
     "seo": {
       "titulo": "Concurso PMMG CFO 2026: 90 vagas e inscrições",
-      "descricao": "Concurso PMMG CFO 2026 para oficial da Polícia Militar de Minas Gerais: 90 vagas, salário de até R$ 12.170 e inscrições até 10/12. Veja requisitos e etapas."
+      "descricao": "Concurso PMMG CFO 2026 para oficial da Polícia Militar de Minas Gerais: 90 vagas, salário de até R$ 12.170 e inscrições encerradas em 10/12. Veja requisitos e etapas."
     }
   },
   {
@@ -1588,7 +1588,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "10",
     "escolaridade": "Conforme o cargo",
-    "descricao": "10 vagas, com salário de até R$ 13.753,96. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Seleção com 10 vagas para professor do magistério superior, organizada para a Universidade Federal de Ciências da Saúde de Porto Alegre (UFCSPA). O salário chegava a R$ 13.753,96.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1622,7 +1622,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "6",
     "escolaridade": "Conforme o cargo",
-    "descricao": "6 vagas, com salário de até R$ 13.753,98. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Seleção com 6 vagas para professor do magistério superior, organizada para a Universidade Federal de Santa Maria (UFSM). O salário chegava a R$ 13.753,98.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1656,7 +1656,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Conforme o cargo",
-    "descricao": "Cadastro reserva vagas, com salário de até R$ 16.040,88. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "O TRT da 4ª Região, que atende o Rio Grande do Sul, fez concurso para formar cadastro reserva. O salário chegava a R$ 16.040,88.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1690,7 +1690,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "76",
     "escolaridade": "Conforme o cargo",
-    "descricao": "76 vagas, com salário de até R$ 3.206,27. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Foram 76 vagas na rede municipal de educação, na Prefeitura de Canoas. O maior salário previsto era de R$ 3.206,27.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1724,7 +1724,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "3",
     "escolaridade": "Conforme o cargo",
-    "descricao": "3 vagas, com salário de até R$ 8.340,33. Confira cargos, requisitos e etapas no edital antes de se inscrever.",
+    "descricao": "Seleção com 3 vagas para professor substituto em Pato Branco (PR), organizada para a Universidade Tecnológica Federal do Paraná (UTFPR). O salário chegava a R$ 8.340,33.",
     "prerequisitos": "Conforme o cargo, no edital.",
     "documentos": "Lista completa no edital.",
     "abertura": "",
@@ -1772,7 +1772,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://graduacaomacapa.grupointegrado.br/passo/319257",
     "siteOficial": "",
     "fonte": "https://graduacaomacapa.grupointegrado.br/passo/319257",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-06",
     "criadoEm": "2026-11-06",
@@ -1828,7 +1828,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Informação não confirmada",
     "escolaridade": "Graduação",
-    "descricao": "Bolsa para cursar mestrado em economia do desenvolvimento na Alemanha.",
+    "descricao": "O DAAD, serviço de intercâmbio acadêmico do governo alemão, oferece bolsa para quem já tem graduação cursar mestrado em economia do desenvolvimento na Alemanha.",
     "prerequisitos": "Conforme o edital do DAAD.",
     "documentos": "Informação não confirmada.",
     "abertura": "",
@@ -1951,7 +1951,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
     "siteOficial": "https://ethz.ch",
     "fonte": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-08",
     "criadoEm": "2026-11-06",
@@ -1993,7 +1993,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://yenchingacademy.pku.edu.cn",
     "siteOficial": "https://yenchingacademy.pku.edu.cn",
     "fonte": "https://uct.ac.za/media/818008",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-08",
     "criadoEm": "2026-11-06",
@@ -2034,7 +2034,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.reachcambridge.com",
     "fonte": "https://www.reachcambridge.com",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-07",
     "criadoEm": "2026-11-07",
@@ -2190,7 +2190,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.cargill.com.br",
     "fonte": "https://www.cargill.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-07",
     "criadoEm": "2026-11-07",
@@ -2225,7 +2225,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.grantthornton.com.br",
     "fonte": "https://www.grantthornton.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-07",
     "criadoEm": "2026-11-07",
@@ -2330,7 +2330,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.voeazul.com.br",
     "fonte": "https://www.voeazul.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-07",
     "criadoEm": "2026-11-07",
@@ -2365,7 +2365,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.ingredion.com/sa/pt-br.html",
     "fonte": "https://www.ingredion.com/sa/pt-br.html",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-07",
     "criadoEm": "2026-11-07",
@@ -2468,7 +2468,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://conhecimento.fgv.br/concursos",
     "siteOficial": "",
     "fonte": "https://conhecimento.fgv.br/concursos",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-08",
     "criadoEm": "2026-11-08",
@@ -2488,7 +2488,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "70",
     "escolaridade": "Superior em Direito",
-    "descricao": "Defensor público da classe inicial, com salário de R$ 29.716. Banca FCC. Prova objetiva em 10/01/2027.",
+    "descricao": "Defensor público da classe inicial, com salário de R$ 29.716. Banca FCC. Prova objetiva em 10/01/2027. Escolaridade exigida: superior em Direito. A taxa é de R$ 250.",
     "prerequisitos": "Confira os requisitos completos no edital.",
     "documentos": "Os listados no edital.",
     "abertura": "2026-10-13",
@@ -2502,7 +2502,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.concursosfcc.com.br",
     "siteOficial": "",
     "fonte": "https://www.concursosfcc.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-08",
     "criadoEm": "2026-11-08",
@@ -2536,7 +2536,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.institutoaocp.org.br",
     "siteOficial": "",
     "fonte": "https://www.institutoaocp.org.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-08",
     "criadoEm": "2026-11-08",
@@ -2604,7 +2604,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.cecierj.edu.br/consorcio-cederj/vestibular/2027-1/",
     "siteOficial": "",
     "fonte": "https://www.cecierj.edu.br/consorcio-cederj/vestibular/2027-1/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-08",
     "criadoEm": "2026-11-08",
@@ -2639,7 +2639,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://portal.uern.br",
     "siteOficial": "",
     "fonte": "https://portal.uern.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-08",
     "criadoEm": "2026-11-08",
@@ -2673,7 +2673,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.ifsc.edu.br/editais-com-inscricoes-abertas",
     "siteOficial": "",
     "fonte": "https://www.ifsc.edu.br/editais-com-inscricoes-abertas",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-08",
     "criadoEm": "2026-11-08",
@@ -2707,7 +2707,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://qselecao.ifce.edu.br",
     "siteOficial": "",
     "fonte": "https://qselecao.ifce.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-08",
     "criadoEm": "2026-11-08",
@@ -2727,7 +2727,7 @@ window.SNAPSHOT = [
     "modalidade": "EAD",
     "vagas": "Ilimitadas",
     "escolaridade": "Livre",
-    "descricao": "Cursos a distância, com certificado gratuito. A maioria aceita inscrições até 15/12 e alguns até 28/12/2026.",
+    "descricao": "Cursos on-line e gratuitos do Ministério do Desenvolvimento e Assistência Social, com certificado sem custo. A maioria recebia inscrições até 15/12, e alguns até 28/12/2026.",
     "prerequisitos": "Confira os requisitos completos no edital.",
     "documentos": "Os listados no edital.",
     "abertura": "2026-11-01",
@@ -2741,7 +2741,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://ead.mds.gov.br/cursos",
     "siteOficial": "",
     "fonte": "https://ead.mds.gov.br/cursos",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-08",
@@ -2809,7 +2809,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://selecao.ifms.edu.br",
     "siteOficial": "",
     "fonte": "https://selecao.ifms.edu.br/edital/files/edital-74-2026-fic-cenid-2027-1-edital-74-2026-fic-cenid-2027-1-retificado-29-10-2026.pdf",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-09",
     "criadoEm": "2026-11-09",
@@ -2877,7 +2877,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://ingresso.ifbaiano.edu.br/",
     "fonte": "https://ingresso.ifbaiano.edu.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-09",
     "criadoEm": "2026-11-09",
@@ -3105,7 +3105,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.fundatec.org.br",
     "siteOficial": "https://www.fundatec.org.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "categoria": "concursos",
     "modalidade": "Presencial",
     "certificacao": "Não se aplica (concurso público)",
@@ -3130,7 +3130,7 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Concurso GHC 2026: edital, inscrições, vagas e salários",
       "descricao": "Concurso GHC 2026 (Hospital Conceição, Porto Alegre): edital 03/2026 da Fundatec, 52 cargos, salários de R$ 2.010 a R$ 12.974 e inscrições até 4/12.",
-      "intro": "O concurso GHC 2026 (edital 03/2026) está com inscrições abertas até 4 de dezembro pela Fundatec, com cadastro reserva em 52 cargos e salários de R$ 2.010,60 a R$ 12.974,40.",
+      "intro": "O concurso GHC 2026 (edital 03/2026) recebeu inscrições pela Fundatec até 4 de dezembro. São 52 cargos em cadastro reserva, com salários de R$ 2.010,60 a R$ 12.974,40.",
       "secoes": [
         {
           "titulo": "Concurso GHC 2026: o que é o edital 03/2026",
@@ -3183,7 +3183,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://unifei.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "categoria": "concursos",
     "modalidade": "Presencial",
     "certificacao": "Não se aplica (concurso público)",
@@ -3288,7 +3288,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.fundatec.org.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "categoria": "concursos",
     "modalidade": "Presencial",
     "certificacao": "Não se aplica (concurso público)",
@@ -3312,7 +3312,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.fundatec.org.br",
     "seo": {
       "titulo": "Concurso Prefeitura de Caxias do Sul 2026: inscrições",
-      "descricao": "Concurso Prefeitura de Caxias do Sul 2026: vagas de nível médio e superior pela Fundatec, inscrições até 29/11, taxa de R$ 120 a R$ 230 e prova em 24/1/2027."
+      "descricao": "Concurso Prefeitura de Caxias do Sul 2026: vagas de nível médio e superior pela Fundatec, inscrições encerradas em 29/11, taxa de R$ 120 a R$ 230 e prova em 24/1/2027."
     }
   },
   {
@@ -3324,7 +3324,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.fundatec.org.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "categoria": "concursos",
     "modalidade": "Presencial",
     "certificacao": "Não se aplica (concurso público)",
@@ -3395,7 +3395,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://unespar.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "categoria": "concursos",
     "modalidade": "Presencial",
     "certificacao": "Não se aplica (concurso público)",
@@ -3640,7 +3640,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.usiminas.com",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "jovem-aprendiz-usiminas-2027",
     "titulo": "Programa Jovem Aprendiz Usiminas 2027",
     "categoria": "carreira",
@@ -3675,7 +3675,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "eiffel-excelencia-franca-2027",
     "titulo": "Bolsa Eiffel de Excelência para mestrado e doutorado na França",
     "categoria": "intercambio",
@@ -3751,7 +3751,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://processoseletivo.ifrn.edu.br",
     "siteOficial": "https://portal.ifrn.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Informação não confirmada.",
     "documentos": "Lista completa no edital.",
     "categoria": "pos",
@@ -3786,7 +3786,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://ifbaiano.edu.br/portal/wp-content/uploads/2026/10/Edital-No.-203-de-22-de-outubro-de-2026.pdf",
     "linkInscricao": "https://forms.gle/fMyL4rzpXAzb4Fb56",
     "siteOficial": "https://ifbaiano.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Informação não confirmada.",
     "documentos": "Lista completa no edital.",
     "categoria": "pos",
@@ -3821,7 +3821,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ifms.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Informação não confirmada.",
     "documentos": "Lista completa no edital.",
     "categoria": "pos",
@@ -3926,7 +3926,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://unipampa.edu.br/portal/sites/default/files/documentos/edital_289-2026_-_edital_do_processo_seletivo_para_ingresso_nos_cursos_presenciais_de_pos-graduacao_stricto_sensu_da_unipampa_em_2027.pdf",
     "linkInscricao": "https://guri.unipampa.edu.br/psa/processos/",
     "siteOficial": "https://unipampa.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Informação não confirmada.",
     "documentos": "Lista completa no edital.",
     "categoria": "stricto",
@@ -3961,7 +3961,7 @@ window.SNAPSHOT = [
     "linkEdital": "https://unipampa.edu.br/portal/sites/default/files/documentos/edital_289-2026_-_edital_do_processo_seletivo_para_ingresso_nos_cursos_presenciais_de_pos-graduacao_stricto_sensu_da_unipampa_em_2027.pdf",
     "linkInscricao": "https://guri.unipampa.edu.br/psa/processos/",
     "siteOficial": "https://unipampa.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Informação não confirmada.",
     "documentos": "Lista completa no edital.",
     "categoria": "stricto",
@@ -4081,7 +4081,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "28",
     "escolaridade": "Graduação",
-    "descricao": "28 vagas no mestrado gratuito do Programa de Pós-Graduação em Enfermagem da UFPA, para a turma de 2027.",
+    "descricao": "28 vagas no mestrado gratuito do Programa de Pós-Graduação em Enfermagem da UFPA, para a turma de 2027. Escolaridade exigida: graduação.",
     "prerequisitos": "Conforme o edital nº 04/2026 do PPGENF.",
     "abertura": "2026-10-15",
     "encerramento": "2026-11-16",
@@ -4151,7 +4151,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Informação não confirmada",
     "escolaridade": "Graduação",
-    "descricao": "Seleção para o mestrado gratuito do Programa de Pós-Graduação em Economia da UFPB, com ingresso em 2027.",
+    "descricao": "Seleção para o mestrado gratuito do Programa de Pós-Graduação em Economia da UFPB, com ingresso em 2027. Escolaridade exigida: graduação.",
     "prerequisitos": "Conforme o edital nº 01/2026 do PPGE/CCSA.",
     "abertura": "2026-10-10",
     "encerramento": "2026-11-13T23:59",
@@ -4207,7 +4207,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://cs.co/MTD2026br",
     "siteOficial": "https://www.netacad.com",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "estado": "Nacional",
     "municipio": "Online",
     "modalidade": "EAD",
@@ -4242,7 +4242,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.fm2s.com.br/cursos/gratuitos",
     "siteOficial": "https://www.fm2s.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "estado": "Nacional",
     "municipio": "Online",
     "modalidade": "EAD",
@@ -4265,7 +4265,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.fm2s.com.br/cursos/gratuitos",
     "seo": {
       "titulo": "FM2S cursos gratuitos com certificado: 15 opções",
-      "descricao": "FM2S cursos gratuitos com certificado: 15 cursos online de IA, Lean Seis Sigma, gestão de projetos, dados e liderança. Inscrições até 30/11. Veja a lista."
+      "descricao": "FM2S cursos gratuitos com certificado: 15 cursos online de IA, Lean Seis Sigma, gestão de projetos, dados e liderança. Inscrições encerradas em 30/11. Veja a lista."
     }
   },
   {
@@ -4452,7 +4452,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.banestes.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Prazo de isenção encerrado em 21/10/2026.",
     "documentos": "Lista completa no edital.",
     "categoria": "concursos",
@@ -4700,7 +4700,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.ifb.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Informação não confirmada.",
     "documentos": "Lista completa no edital.",
     "categoria": "pos",
@@ -4735,7 +4735,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://ptb.ifsp.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Informação não confirmada.",
     "documentos": "Lista completa no edital.",
     "categoria": "pos",
@@ -4822,7 +4822,7 @@ window.SNAPSHOT = [
     "area": "Matemática",
     "vagas": "10",
     "escolaridade": "Mestrado",
-    "descricao": "10 vagas no doutorado gratuito em Matemática da UFBA, com ingresso em 2027.",
+    "descricao": "10 vagas no doutorado gratuito em Matemática da UFBA, com ingresso em 2027. Escolaridade exigida: mestrado.",
     "abertura": "2026-11-06",
     "encerramento": "2026-11-30",
     "certificacao": "Diploma de doutor",
@@ -4857,7 +4857,7 @@ window.SNAPSHOT = [
     "area": "Engenharia civil",
     "vagas": "17",
     "escolaridade": "Mestrado",
-    "descricao": "17 vagas no doutorado gratuito em Engenharia Civil da UFBA, com ingresso em 2027.",
+    "descricao": "17 vagas no doutorado gratuito em Engenharia Civil da UFBA, com ingresso em 2027. Escolaridade exigida: mestrado.",
     "abertura": "2026-11-01",
     "encerramento": "2026-11-30",
     "certificacao": "Diploma de doutor",
@@ -5032,7 +5032,7 @@ window.SNAPSHOT = [
     "area": "Economia",
     "vagas": "Informação não confirmada",
     "escolaridade": "Mestrado",
-    "descricao": "Seleção para o doutorado gratuito do Programa de Pós-Graduação em Economia da UFPB, com ingresso em 2027. O mestrado do mesmo programa também está com inscrições abertas.",
+    "descricao": "Doutorado gratuito em Economia na UFPB, em João Pessoa, para quem já concluiu o mestrado. A turma começa em 2027, e o mesmo programa fez seleção para o mestrado.",
     "abertura": "2026-10-10",
     "encerramento": "2026-11-13T23:59",
     "certificacao": "Diploma de doutor",
@@ -5085,7 +5085,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://butantan.gov.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Não se aplica.",
     "documentos": "Formulário de inscrição de cada curso.",
     "categoria": "cursos",
@@ -5120,7 +5120,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.ciadetalentos.com.br/estagioconstrutoratenda/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Não se aplica.",
     "documentos": "Inscrição online no site do programa.",
     "categoria": "carreira",
@@ -5201,7 +5201,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://concursos.furb.br",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "2026-11-13T08:00",
     "categoria": "concursos",
     "modalidade": "Presencial",
@@ -5236,7 +5236,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.ibamsp-concursos.org.br",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "2026-10-29",
     "categoria": "concursos",
     "modalidade": "Presencial",
@@ -5271,7 +5271,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://carreiras.ifood.com.br/gen-ai",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "",
     "categoria": "carreira",
     "subtipo": "Estágio",
@@ -5401,7 +5401,7 @@ window.SNAPSHOT = [
     "fonte": "",
     "seo": {
       "titulo": "Estágio Blip 2027: mais de 30 vagas em tecnologia e IA",
-      "descricao": "Programa de estágio Blip 2027: mais de 30 vagas em tecnologia e inteligência artificial para universitários de todo o Brasil. Inscrições até 30/11."
+      "descricao": "Programa de estágio Blip 2027: mais de 30 vagas em tecnologia e inteligência artificial para universitários de todo o Brasil. Inscrições encerradas em 30/11."
     }
   },
   {
@@ -5413,7 +5413,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://www.bramoffshore.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "2026-11-03",
     "categoria": "carreira",
     "subtipo": "Estágio",
@@ -5437,7 +5437,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.bramoffshore.com.br",
     "seo": {
       "titulo": "Estágio e trainee offshore 2027: programa Bram Offshore",
-      "descricao": "Estágio Bram Offshore 2027 no Rio, São Gonçalo e Porto do Açu: Administração, Contábeis, Economia e Engenharias, com plano de saúde. Inscrições até 30/11.",
+      "descricao": "Estágio Bram Offshore 2027 no Rio, São Gonçalo e Porto do Açu: Administração, Contábeis, Economia e Engenharias, com plano de saúde. Inscrições encerradas em 30/11.",
       "intro": "O Programa de Estágio Bram Offshore 2027 é uma das portas de entrada no setor offshore para estudantes. Se você procura trainee offshore 2027, veja abaixo a diferença entre os dois programas e o que a Bram já divulgou.",
       "secoes": [
         {
@@ -5521,7 +5521,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "",
     "id": "unesp-araraquara-biotecnologia-2027",
     "categoria": "stricto",
@@ -5556,7 +5556,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "",
     "siteOficial": "https://cursos.unipampa.edu.br/cursos/pmpgcf/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "2026-11-12",
     "id": "unipampa-ciencias-fisiologicas-2027",
     "categoria": "stricto",
@@ -5677,7 +5677,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://concursos.ifpb.edu.br/",
     "siteOficial": "https://www.ifpb.edu.br",
     "fonte": "https://estudante.ifpb.edu.br/processoseletivo/processo/9/edicao/481/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Pós gratuita EaD IFPB 2026: Gestão na Educação Profissional"
     },
@@ -5712,7 +5712,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://guri.unipampa.edu.br/psa/processos/listar/32",
     "siteOficial": "https://www.unipampa.edu.br/",
     "fonte": "https://guri.unipampa.edu.br/psa/processos/downloadAnexo/33513/SEI_2184060_Edital_GR_311.pdf",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Pós gratuita EaD Unipampa 2027: Inovação e Prática Docente"
     },
@@ -5747,7 +5747,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://guri.unipampa.edu.br/psa/processos/listar/32",
     "siteOficial": "https://www.unipampa.edu.br/",
     "fonte": "https://guri.unipampa.edu.br/psa/processos/downloadAnexo/33509/SEI_2184078_Edital_GR_312.pdf",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Pós gratuita Unipampa 2027: Desenvolvimento Sustentável"
     },
@@ -5782,7 +5782,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://processoseletivo.cefet-rj.br",
     "siteOficial": "https://cefet-rj.br",
     "fonte": "https://dippg.cefet-rj.br/ppges/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Mestrado EaD CEFET-RJ 2027: Energia e Sociedade"
     },
@@ -5817,7 +5817,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://fulbright.org.br/bolsas-para-brasileiros/catedra-dra-ruth-cardoso-georgetown/",
     "siteOficial": "https://fulbright.org.br",
     "fonte": "https://oportunidadesinternacionais.ufsc.br/category/bolsas-de-estudos/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Fulbright Cátedra Ruth Cardoso 2027: bolsa na Georgetown"
     },
@@ -5855,7 +5855,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.hornby-trust.org.uk/ma-tesol-scholarships/",
     "siteOficial": "https://www.hornby-trust.org.uk",
     "fonte": "https://www.hornby-trust.org.uk/ma-tesol-scholarships/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Bolsa Hornby 2027: mestrado no Reino Unido para professor de inglês"
     },
@@ -5874,7 +5874,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-16",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "concurso-prefeitura-alvinopolis-mg-2026",
     "titulo": "Concurso da Prefeitura de Alvinópolis (MG), com vagas na educação",
     "categoria": "concursos",
@@ -5909,7 +5909,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-16",
     "criadoEm": "2026-11-16",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "concurso-prefeitura-uirapuru-go-2026",
     "titulo": "Concurso da Prefeitura de Uirapuru (GO), com vaga para pedagogo",
     "categoria": "concursos",
@@ -5944,7 +5944,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-16",
     "criadoEm": "2026-11-16",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "concurso-prefeitura-sao-luis-montes-belos-go-2026",
     "titulo": "Concurso da Prefeitura de São Luís de Montes Belos (GO), com vaga para professor pedagogo",
     "categoria": "concursos",
@@ -5980,7 +5980,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-16",
     "criadoEm": "2026-11-16",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "processo-seletivo-professor-foz-do-jordao-pr-2026",
     "titulo": "Processo seletivo para professor da Prefeitura de Foz do Jordão (PR)",
     "categoria": "concursos",
@@ -6015,7 +6015,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-16",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "processo-seletivo-professor-prata-mg-2026",
     "titulo": "Processo seletivo para professores da Prefeitura de Prata (MG)",
     "categoria": "concursos",
@@ -6050,7 +6050,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-16",
     "criadoEm": "2026-11-16",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "ifsp-birigui-especializacao-ensino-ciencias-natureza-matematica-48-2026",
     "titulo": "Especialização em Ensino de Ciências da Natureza e Matemática (IFSP Birigui)",
     "categoria": "pos",
@@ -6085,7 +6085,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-16",
     "criadoEm": "2026-11-16",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "ifsp-braganca-especializacao-gestao-estrategica-ti-68-2026",
     "titulo": "Especialização em Gestão Estratégica de Tecnologia da Informação (IFSP Bragança Paulista)",
     "categoria": "pos",
@@ -6190,7 +6190,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-17",
     "criadoEm": "2026-11-17",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "processo-seletivo-educacao-upanema-rn-2026",
     "titulo": "Processo seletivo da Educação de Upanema (RN), com vagas para pedagogo e professores",
     "categoria": "concursos",
@@ -6260,7 +6260,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-17",
     "criadoEm": "2026-11-17",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "estagio-acciona-nextalent-2027",
     "titulo": "Programa de Estágio ACCIONA nexTalent 2027",
     "categoria": "carreira",
@@ -6295,7 +6295,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-17",
     "criadoEm": "2026-11-17",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "estagio-tre-ms-2026-edital-250",
     "titulo": "Estágio no Tribunal Regional Eleitoral de Mato Grosso do Sul (TRE-MS)",
     "categoria": "carreira",
@@ -6331,7 +6331,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-17",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "estagio-hydro-talento-infinito-2027",
     "titulo": "Programa de Estágio Hydro Talento Infinito 2027",
     "categoria": "carreira",
@@ -6366,7 +6366,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-18",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "concurso-prefeitura-cosmopolis-sp-educacao-002-2026",
     "titulo": "Concurso da Educação de Cosmópolis (SP), para professores, diretor e supervisor",
     "categoria": "concursos",
@@ -6401,7 +6401,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-18",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "concurso-prefeitura-praia-grande-sp-professores-003-2026",
     "titulo": "Concurso para professores da Prefeitura de Praia Grande (SP)",
     "categoria": "concursos",
@@ -6436,7 +6436,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-18",
     "criadoEm": "2026-11-18",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "seeduc-rj-professores-temporarios-2026",
     "titulo": "Seleção de professores temporários da Seeduc RJ",
     "categoria": "concursos",
@@ -6471,7 +6471,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-18",
     "criadoEm": "2026-11-18",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "enap-cursos-extensao-professores-nov-2026",
     "titulo": "7 cursos gratuitos da Enap para professores, incluindo Libras e Educação Patrimonial",
     "categoria": "cursos",
@@ -6506,7 +6506,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-18",
     "criadoEm": "2026-11-18",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "ifpb-picui-especializacao-recursos-ambientais-semiarido-16-2026",
     "titulo": "Especialização em Gestão dos Recursos Ambientais do Semiárido (IFPB Picuí, Edital 16/2026)",
     "categoria": "pos",
@@ -6541,7 +6541,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-01",
     "criadoEm": "2026-11-19",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "florianopolis-seletivo-educacao-021-2026",
     "titulo": "Processo seletivo de professores e especialistas da Prefeitura de Florianópolis (SC) para 2027",
     "categoria": "concursos",
@@ -6649,7 +6649,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-11-19",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "concurso-canelinha-sc-001-2026",
     "titulo": "Concurso da Prefeitura de Canelinha (SC), com vagas para professores",
     "categoria": "concursos",
@@ -6719,7 +6719,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-11-19",
     "criadoEm": "2026-11-19",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "concurso-ibirama-sc-01-2026",
     "titulo": "Concurso da Prefeitura de Ibirama (SC), com vagas para professores",
     "categoria": "concursos",
@@ -6781,7 +6781,7 @@ window.SNAPSHOT = [
     "fonte": "https://noticias.institutoaocp.org.br/blog/ifg-abre-inscricoes-de-concurso-publico-para-diversas-areas/",
     "seo": {
       "titulo": "Concurso IFG 2026: 36 vagas, edital e inscrições",
-      "descricao": "Concurso IFG 2026 para técnico-administrativo: 36 vagas, salários de R$ 2.607 a R$ 5.215 mais auxílio-alimentação, inscrições até 23/12 e prova em 14/2/2027."
+      "descricao": "Concurso IFG 2026 para técnico-administrativo: 36 vagas, salários de R$ 2.607 a R$ 5.215 mais auxílio-alimentação, inscrições encerradas em 23/12 e prova em 14/2/2027."
     }
   },
   {
@@ -7189,7 +7189,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://ifrs.edu.br/riogrande/",
     "fonte": "https://ifrs.edu.br/riogrande/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "ifrs-rio-grande-especializacao-tecnologias-educacao-51-2026",
     "titulo": "Especialização gratuita em Tecnologias Aplicadas à Educação – IFRS Campus Rio Grande (Edital 51/2026)",
     "categoria": "pos",
@@ -7377,7 +7377,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.ifs.edu.br",
     "fonte": "https://www.ifs.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "ifs-graduacao-2027-1",
     "titulo": "Graduação gratuita no Instituto Federal de Sergipe (IFS) 2027.1 com a nota do Enem",
     "categoria": "graduacao",
@@ -7445,7 +7445,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://novo.ufra.edu.br",
     "fonte": "https://novo.ufra.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "ufra-vestibulinho-2027",
     "titulo": "Vestibulinho da UFRA 2027: vagas gratuitas de graduação no Pará",
     "categoria": "graduacao",
@@ -7727,7 +7727,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://tempo.gupy.io/jobs/12794439",
     "siteOficial": "",
     "fonte": "https://tempo.gupy.io/jobs/12794439",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio Tempo 2027 em Barueri: inscrições até 30/11"
     }
@@ -7762,7 +7762,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://traineeslcagricola.gupy.io/",
     "siteOficial": "https://www.slcagricola.com.br/",
     "fonte": "https://traineeslcagricola.gupy.io/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Trainee SLC Agrícola 2027: inscrições até 3 de dezembro"
     }
@@ -7797,7 +7797,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://metodo.gupy.io/",
     "siteOficial": "",
     "fonte": "https://metodo.gupy.io/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Trainee Método Grupo 2027 para engenheiros e arquitetos"
     }
@@ -7906,7 +7906,7 @@ window.SNAPSHOT = [
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Bombeiros PB CFO 2027: 20 vagas pela nota do Enem",
-      "descricao": "Concurso Bombeiros PB CFO 2027: 20 vagas de cadete com seleção pela nota do Enem, salário de R$ 11.142 como 2º tenente. Inscrições até 11/12, taxa de R$ 120."
+      "descricao": "Concurso Bombeiros PB CFO 2027: 20 vagas de cadete com seleção pela nota do Enem, salário de R$ 11.142 como 2º tenente. Inscrições encerradas em 11/12, taxa de R$ 120."
     }
   },
   {
@@ -7974,7 +7974,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://selecon-mt.selecao.net.br/informacoes/105/",
     "siteOficial": "https://selecon.org.br/concursos/",
     "fonte": "https://selecon.org.br/concursos/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Barra do Garças MT 2026: 387 vagas na Educação"
     }
@@ -8080,7 +8080,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://estagiogrupofleury.eureca.me/",
     "siteOficial": "",
     "fonte": "https://estagiogrupofleury.eureca.me/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio Grupo Fleury 2027: inscrições até 7 de dezembro"
     }
@@ -8470,7 +8470,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.santanadeparnaiba.sp.gov.br",
     "fonte": "https://www.santanadeparnaiba.sp.gov.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-23",
     "criadoEm": "2026-11-23",
@@ -8540,7 +8540,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://inscricao.ifro.edu.br/",
     "siteOficial": "https://portal.ifro.edu.br",
     "fonte": "https://selecao.ifro.edu.br/unificado/2056-edital-n-08-2026-processo-seletivo-2027-1-cursos-graduacao",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-11-23",
     "criadoEm": "2026-11-23",
@@ -8652,7 +8652,7 @@ window.SNAPSHOT = [
     "gratuidade": "Bolsa-auxílio compatível com o mercado",
     "linkInscricao": "https://www.eneva.com.br/carreiras/estagio/",
     "fonte": "https://www.eneva.com.br/carreiras/estagio/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio Eneva 2027 no Rio: todos os cursos"
     }
@@ -8687,7 +8687,7 @@ window.SNAPSHOT = [
     "gratuidade": "Contrato CLT com benefícios (salário não informado)",
     "linkInscricao": "https://vagas.academiadouniversitario.com.br/programas/pre-inscricao-next-ai-programa-de-trainee-em-ia-do-grupo-olx",
     "fonte": "https://vagas.academiadouniversitario.com.br/programas/pre-inscricao-next-ai-programa-de-trainee-em-ia-do-grupo-olx",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Trainee em IA do Grupo OLX (Next AI) 2027"
     }
@@ -9228,7 +9228,7 @@ window.SNAPSHOT = [
     "isencao": "Prevista no edital para quem se enquadra nos critérios.",
     "linkInscricao": "https://2026cpeducaaguasdechapeco.fepese.org.br/",
     "fonte": "https://2026cpeducaaguasdechapeco.fepese.org.br/?go=edital&mn=1151b3eab3b069d5112ccae1943307c4&edital=1",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Águas de Chapecó (SC) 2026: professor R$ 5,1 mil"
     }
@@ -9438,7 +9438,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://sistemadeingresso.ifsc.edu.br/inicio.php",
     "siteOficial": "https://www.ifsc.edu.br/",
     "fonte": "https://www.ifsc.edu.br/documents/d/ingresso/edital_25_gestao_publica_ead_2027_1_florianopolis_centro",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Pós EaD gratuita em Gestão Pública IFSC 2027"
     }
@@ -9718,7 +9718,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.raizen.com/programas-de-talentos/aprendiz",
     "siteOficial": "https://www.raizen.com.br/programas-de-talentos",
     "fonte": "https://www.raizen.com/programas-de-talentos/aprendiz",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Jovem Aprendiz Raízen 2027: mais de 340 vagas"
     }
@@ -9942,7 +9942,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.tokiomarine.com.br",
     "fonte": "https://www.tokiomarine.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio Tokio Marine 2027: bolsa de R$ 3 mil em SP"
     }
@@ -10012,7 +10012,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://cieers.org.br/portal/processos-seletivos/estagio/1846",
     "siteOficial": "https://www.camarapoa.rs.gov.br",
     "fonte": "https://cieers.org.br/portal/processos-seletivos/estagio/1846",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio na Câmara de Porto Alegre 2026: bolsa até R$ 1,7 mil"
     }
@@ -10335,10 +10335,10 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.vunesp.com.br",
     "siteOficial": "https://www.tjsp.jus.br",
     "fonte": "https://www.vunesp.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso TJSP Escrevente 2026: salário de R$ 6,7 mil",
-      "intro": "O Tribunal de Justiça de São Paulo está com inscrições abertas até 10 de dezembro para Escrevente Técnico Judiciário, cargo de nível médio com salário inicial de R$ 6.782,54."
+      "intro": "O Tribunal de Justiça de São Paulo recebeu inscrições até 10 de dezembro para Escrevente Técnico Judiciário, cargo de nível médio com salário inicial de R$ 6.782,54."
     }
   },
   {
@@ -10406,7 +10406,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://academico.uergs.edu.br/candidato",
     "siteOficial": "https://uergs.edu.br/ingresso2027",
     "fonte": "https://uergs.edu.br/upload/arquivos/202611/12110458-edital-1-ingresso-enem-2027.pdf",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "UERGS 2027: seleção pela nota do Enem até 7/12"
     }
@@ -10777,7 +10777,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://estagioeurochem.gupy.io/jobs/12746871",
     "siteOficial": "https://estagioeurochem.gupy.io/",
     "fonte": "https://estagioeurochem.gupy.io/jobs/12746871",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio EuroChem 2027: 16 vagas em São Paulo"
     }
@@ -10812,7 +10812,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://vagaseldoradobrasil.gupy.io/jobs/12933187",
     "siteOficial": "https://vagaseldoradobrasil.gupy.io/",
     "fonte": "https://vagaseldoradobrasil.gupy.io/jobs/12933187",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Jovem Aprendiz Eldorado Brasil 2027: 30 vagas em Três Lagoas"
     }
@@ -10849,7 +10849,7 @@ window.SNAPSHOT = [
     "fonte": "",
     "seo": {
       "titulo": "Concurso Guaratinguetá SP 2026: 107 vagas, até R$ 18,5 mil",
-      "descricao": "Concurso da Prefeitura de Guaratinguetá (SP) pela Vunesp: 107 vagas em 86 cargos, salários de até R$ 18.540,71 e inscrições até 15/12/2026."
+      "descricao": "Concurso da Prefeitura de Guaratinguetá (SP) pela Vunesp: 107 vagas em 86 cargos, salários de até R$ 18.540,71 e inscrições encerradas em 15/12/2026."
     }
   },
   {
@@ -10884,7 +10884,7 @@ window.SNAPSHOT = [
     "fonte": "https://portal.crfmg.org.br/concurso",
     "seo": {
       "titulo": "Concurso CRF-MG 2026: vagas, salários de até R$ 8,9 mil",
-      "descricao": "Concurso do Conselho Regional de Farmácia de MG: 210 vagas entre imediatas e reserva, salários até R$ 8.889 e inscrições até 21/12/2026."
+      "descricao": "Concurso do Conselho Regional de Farmácia de MG: 210 vagas entre imediatas e reserva, salários até R$ 8.889 e inscrições encerradas em 21/12/2026."
     }
   },
   {
@@ -10954,7 +10954,7 @@ window.SNAPSHOT = [
     "fonte": "https://fundhas.org.br/newsite/wp-content/uploads/2026/11/Edital-Fundhas-CP_072026-9.0.pdf",
     "seo": {
       "titulo": "Concurso Fundhas 2026: vagas em São José dos Campos",
-      "descricao": "Concurso da Fundhas (São José dos Campos, SP): 20 vagas nas áreas administrativa e de educação, salários até R$ 5.007,08, inscrições até 28/12."
+      "descricao": "Concurso da Fundhas (São José dos Campos, SP): 20 vagas nas áreas administrativa e de educação, salários até R$ 5.007,08, inscrições encerradas em 28/12."
     }
   },
   {
@@ -11024,7 +11024,7 @@ window.SNAPSHOT = [
     "fonte": "https://institutofucap.selecao.net.br/concurso/209-processo-seletivo-0732026-municipio-de-santo-amaro-da",
     "seo": {
       "titulo": "Processo seletivo Santo Amaro da Imperatriz SC 2026",
-      "descricao": "Seleção temporária da Prefeitura de Santo Amaro da Imperatriz (SC) pela Fucap: funções de todos os níveis, até R$ 10.885,60, inscrições até 23/12."
+      "descricao": "Seleção temporária da Prefeitura de Santo Amaro da Imperatriz (SC) pela Fucap: funções de todos os níveis, até R$ 10.885,60, inscrições encerradas em 23/12."
     }
   },
   {
@@ -11094,7 +11094,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.economia.df.gov.br/w/abertas-as-inscricoes-para-bolsas-de-estudo-integrais-no-udf-1",
     "seo": {
       "titulo": "Bolsas integrais no UDF 2027: 74 vagas pelo GDF",
-      "descricao": "GDF oferece 74 bolsas de 100% em graduações presenciais do UDF para servidores do DF e egressos da rede pública. Inscrições até 17/12/2026."
+      "descricao": "GDF oferece 74 bolsas de 100% em graduações presenciais do UDF para servidores do DF e egressos da rede pública. Inscrições encerradas em 17/12/2026."
     }
   },
   {
@@ -11713,7 +11713,7 @@ window.SNAPSHOT = [
     "fonte": "",
     "seo": {
       "titulo": "Mestrado em Neurociência na Europa com bolsa Erasmus",
-      "descricao": "Neurasmus paga anuidade e cerca de € 1.400 por mês no mestrado em Neurociência entre cinco países. Inscrições até 01/12/2026."
+      "descricao": "Neurasmus paga anuidade e cerca de € 1.400 por mês no mestrado em Neurociência entre cinco países. Inscrições encerradas em 01/12/2026."
     },
     "paises": [
       "FR",
@@ -11793,7 +11793,7 @@ window.SNAPSHOT = [
     "fonte": "",
     "seo": {
       "titulo": "Doutorado em Singapura com bolsa: LKY School 2027",
-      "descricao": "Lee Kuan Yew School (NUS) oferece doutorado em Políticas Públicas sem anuidade e bolsa de até SGD 3.400 por mês. Inscrições até 10/12/2026."
+      "descricao": "Lee Kuan Yew School (NUS) oferece doutorado em Políticas Públicas sem anuidade e bolsa de até SGD 3.400 por mês. Inscrições encerradas em 10/12/2026."
     },
     "paises": [
       "SG"
@@ -11916,7 +11916,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "siteOficial": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "2026-11-19",
     "taxa": "Informação não confirmada.",
     "isencao": "Informação não confirmada.",
@@ -11951,7 +11951,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "siteOficial": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Informação não confirmada.",
@@ -11986,7 +11986,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "siteOficial": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Informação não confirmada.",
@@ -12021,7 +12021,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
     "siteOficial": "https://sigaa.ufrn.br/sigaa/public/servicos_digitais/processo_seletivo/lista.jsf?nivel=S&aba=p-processo",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "",
     "taxa": "Informação não confirmada.",
     "isencao": "Informação não confirmada.",
@@ -12044,7 +12044,7 @@ window.SNAPSHOT = [
     "certificacao": "Diploma de mestre",
     "seo": {
       "titulo": "Mestrado Profissional em Ensino na Saúde UFRN 2027",
-      "descricao": "UFRN abre 17 vagas no mestrado profissional em Ensino na Saúde para preceptores, docentes e egressos de residência. Inscrições até 08/12."
+      "descricao": "UFRN abre 17 vagas no mestrado profissional em Ensino na Saúde para preceptores, docentes e egressos de residência. Inscrições encerradas em 08/12."
     }
   },
   {
@@ -12161,7 +12161,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://moodle.ifrj.edu.br/",
     "siteOficial": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "abertura": "2026-08-18",
     "taxa": "Gratuita",
     "isencao": "Não se aplica.",
@@ -12184,7 +12184,7 @@ window.SNAPSHOT = [
     "fonte": "https://moodle.ifrj.edu.br/",
     "seo": {
       "titulo": "10 cursos grátis do IFRJ online com certificado",
-      "descricao": "IFRJ oferece 10 cursos livres gratuitos e on-line com certificado, de educação inclusiva a videoaula e educação financeira. Inscrições até 11/12."
+      "descricao": "IFRJ oferece 10 cursos livres gratuitos e on-line com certificado, de educação inclusiva a videoaula e educação financeira. Inscrições encerradas em 11/12."
     }
   },
   {
@@ -12217,10 +12217,10 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.vunesp.com.br",
     "siteOficial": "https://www.tjsp.jus.br",
     "fonte": "https://www.vunesp.com.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso TJSP Oficial de Justiça 2026: 132 vagas, R$ 9,8 mil",
-      "intro": "O TJSP está com inscrições abertas até 10 de dezembro para Oficial de Justiça, cargo de nível superior com 132 vagas imediatas e remuneração de R$ 9.856,95."
+      "intro": "O TJSP recebeu inscrições até 10 de dezembro para Oficial de Justiça, cargo de nível superior com 132 vagas imediatas e remuneração de R$ 9.856,95."
     }
   },
   {
@@ -12420,7 +12420,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.institutoaocp.org.br",
     "siteOficial": "https://www.institutoaocp.org.br",
     "fonte": "https://www.institutoaocp.org.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-02",
     "criadoEm": "2026-12-02",
@@ -12488,7 +12488,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://sistemas.uepa.br/sps/selecao/",
     "siteOficial": "https://prosel.uepa.br/uabpg26",
     "fonte": "https://www.uepa.br/sites/default/files/editais/edital1682026.pdf",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-02",
     "criadoEm": "2026-12-02",
@@ -13269,7 +13269,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.fundatec.org.br",
     "fonte": "https://www.fundatec.org.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -13325,7 +13325,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "2 + cadastro reserva",
     "escolaridade": "Médio ou superior, conforme o cargo",
-    "descricao": "Concurso da Câmara com salários de até R$ 15.664,17. Prova objetiva em 21/03/2027, com organização da VUNESP.",
+    "descricao": "Concurso da Câmara com salários de até R$ 15.664,17. Prova objetiva em 21/03/2027, com organização da VUNESP. A taxa é de R$ 65, R$ 80 ou R$ 115.",
     "prerequisitos": "Escolaridade exigida para cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-14",
@@ -13689,7 +13689,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.ifrr.edu.br",
     "fonte": "https://www.ifrr.edu.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-03",
     "criadoEm": "2026-12-03",
@@ -13724,7 +13724,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://master-telme.fr/",
     "siteOficial": "https://telme.hypotheses.org/",
     "fonte": "https://master-telme.fr/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-22",
     "criadoEm": "2026-12-03",
@@ -15372,7 +15372,7 @@ window.SNAPSHOT = [
     "linkEdital": "",
     "linkInscricao": "https://www.unasus.gov.br/cursos/oferta/420267",
     "siteOficial": "https://www.unasus.gov.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-07",
     "criadoEm": "2026-12-07",
@@ -15909,7 +15909,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "22",
     "escolaridade": "Graduação",
-    "descricao": "22 vagas no mestrado gratuito em Administração da UFPA. Prazo curto: as inscrições duram menos de duas semanas. Inscrições abertas de 02/12 a 15/12, pelo sistema de seleção da UFPA.",
+    "descricao": "22 vagas no mestrado gratuito em Administração da UFPA. As inscrições foram de 02/12 a 15/12, pelo sistema de seleção da UFPA.",
     "prerequisitos": "Conforme o edital de seleção do PPGAD 2027.",
     "abertura": "2026-12-02",
     "encerramento": "2026-12-15",
@@ -15979,7 +15979,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "11",
     "escolaridade": "Graduação",
-    "descricao": "11 vagas em edital especial do mestrado em Saúde Animal na Amazônia, só para residentes do Instituto de Medicina Veterinária (IMV) da UFPA em Castanhal. Inscrições abertas de 11/11 a 14/12, pelo sistema de seleção da UFPA.",
+    "descricao": "11 vagas em edital especial do mestrado em Saúde Animal na Amazônia, só para residentes do Instituto de Medicina Veterinária (IMV) da UFPA em Castanhal. As inscrições foram de 11/11 a 14/12, pelo sistema de seleção da UFPA.",
     "prerequisitos": "Conforme o edital especial para residentes do IMV/Campus Castanhal.",
     "abertura": "2026-11-11",
     "encerramento": "2026-12-14",
@@ -16119,7 +16119,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "25",
     "escolaridade": "Mestrado (em geral)",
-    "descricao": "25 vagas no doutorado gratuito em Doenças Tropicais da UFPA, em Belém. A seleção está aberta desde abril e fecha nesta semana. Inscrições abertas de 06/04 a 10/12, pelo sistema de seleção da UFPA.",
+    "descricao": "25 vagas no doutorado gratuito em Doenças Tropicais da UFPA, em Belém. As inscrições foram de 06/04 a 10/12, pelo sistema de seleção da UFPA.",
     "prerequisitos": "Conforme o edital de doutorado do PPGDT.",
     "abertura": "2026-04-06",
     "encerramento": "2026-12-10",
@@ -16259,7 +16259,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "40",
     "escolaridade": "Graduação",
-    "descricao": "40 vagas (20 no mestrado em Economia e 20 no doutorado em Desenvolvimento Econômico, Território e Meio Ambiente) no PPGE da UFPA. Inscrições abertas de 19/11 a 20/12, pelo sistema de seleção da UFPA.",
+    "descricao": "40 vagas (20 no mestrado em Economia e 20 no doutorado em Desenvolvimento Econômico, Território e Meio Ambiente) no PPGE da UFPA. As inscrições foram de 19/11 a 20/12, pelo sistema de seleção da UFPA.",
     "prerequisitos": "Conforme o edital nº 01/2026 (doutorado) e nº 02/2026 (mestrado) do PPGE.",
     "abertura": "2026-11-19",
     "encerramento": "2026-12-20",
@@ -16329,7 +16329,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "12",
     "escolaridade": "Graduação",
-    "descricao": "12 vagas no mestrado gratuito em Zoologia da UFPA, para a turma do biênio 2027-2029. Inscrições abertas de 17/11 a 17/12, pelo sistema de seleção da UFPA.",
+    "descricao": "12 vagas no mestrado gratuito em Zoologia da UFPA, para a turma do biênio 2027-2029. As inscrições foram de 17/11 a 17/12, pelo sistema de seleção da UFPA.",
     "prerequisitos": "Conforme o processo seletivo de mestrado biênio 2027-2029.",
     "abertura": "2026-11-17",
     "encerramento": "2026-12-17",
@@ -16399,7 +16399,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "19",
     "escolaridade": "Graduação",
-    "descricao": "19 vagas no mestrado profissional gratuito em Engenharia de Barragem e Gestão Ambiental do NDAE da UFPA. O edital foi retificado. Inscrições abertas de 16/11 a 16/12, pelo sistema de seleção da UFPA.",
+    "descricao": "19 vagas no mestrado profissional gratuito em Engenharia de Barragem e Gestão Ambiental do NDAE da UFPA. O edital foi retificado. As inscrições foram de 16/11 a 16/12, pelo sistema de seleção da UFPA.",
     "prerequisitos": "Conforme o edital nº 01/2026 retificado - PEBGA/NDAE/UFPA.",
     "abertura": "2026-11-16",
     "encerramento": "2026-12-16",
@@ -16434,7 +16434,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "42",
     "escolaridade": "Graduação",
-    "descricao": "42 vagas (30 no mestrado e 12 no doutorado) em Ciência da Informação da UFPA. Última chamada: as inscrições fecham hoje. Inscrições abertas de 13/11 a 07/12, pelo sistema de seleção da UFPA.",
+    "descricao": "42 vagas (30 no mestrado e 12 no doutorado) em Ciência da Informação da UFPA. As inscrições foram de 13/11 a 07/12, pelo sistema de seleção da UFPA.",
     "prerequisitos": "Conforme o edital nº 002/2027/PPGCI/UFPA.",
     "abertura": "2026-11-13",
     "encerramento": "2026-12-07",
@@ -16469,7 +16469,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "32",
     "escolaridade": "Graduação",
-    "descricao": "32 vagas no mestrado gratuito em Ecologia Aquática e Pesca da UFPA, em Belém. Inscrições abertas de 11/11 a 11/12, pelo sistema de seleção da UFPA.",
+    "descricao": "32 vagas no mestrado gratuito em Ecologia Aquática e Pesca da UFPA, em Belém. As inscrições foram de 11/11 a 11/12, pelo sistema de seleção da UFPA.",
     "prerequisitos": "Conforme o edital do PPGEAP.",
     "abertura": "2026-11-11",
     "encerramento": "2026-12-11",
@@ -16504,7 +16504,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "12",
     "escolaridade": "Graduação",
-    "descricao": "12 vagas no mestrado profissional gratuito em Música da UFPA, voltado principalmente a professores de música. Inscrições abertas de 10/11 a 10/12, pelo sistema de seleção da UFPA.",
+    "descricao": "12 vagas no mestrado profissional gratuito em Música da UFPA, voltado principalmente a professores de música. As inscrições foram de 10/11 a 10/12, pelo sistema de seleção da UFPA.",
     "prerequisitos": "Conforme o edital nº 13/2026 do PROFMUS.",
     "abertura": "2026-11-10",
     "encerramento": "2026-12-10",
@@ -16714,7 +16714,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "22",
     "escolaridade": "Graduação",
-    "descricao": "22 vagas (12 no mestrado e 10 no doutorado) no programa de Ecologia (PPG-ECOTAV) da UFBA. Inscrições abertas de 16/11 a 13/12, pelo sistema de seleção da UFBA.",
+    "descricao": "22 vagas (12 no mestrado e 10 no doutorado) no programa de Ecologia (PPG-ECOTAV) da UFBA. As inscrições foram de 16/11 a 13/12, pelo sistema de seleção da UFBA.",
     "prerequisitos": "Conforme o edital nº 16112026/2026 do PPG-ECOTAV.",
     "abertura": "2026-11-16",
     "encerramento": "2026-12-13",
@@ -16749,7 +16749,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "18",
     "escolaridade": "Graduação",
-    "descricao": "18 vagas (12 no mestrado e 6 no doutorado) em Biodiversidade e Evolução da UFBA, em Salvador. Inscrições abertas de 19/10 a 13/12, pelo sistema de seleção da UFBA.",
+    "descricao": "18 vagas (12 no mestrado e 6 no doutorado) em Biodiversidade e Evolução da UFBA, em Salvador. As inscrições foram de 19/10 a 13/12, pelo sistema de seleção da UFBA.",
     "prerequisitos": "Conforme o processo seletivo 2027.1.",
     "abertura": "2026-10-19",
     "encerramento": "2026-12-13",
@@ -16790,7 +16790,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://juazeirodonorte.ce.gov.br/",
     "fonte": "https://juazeirodonorte.ce.gov.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Seletivo Saúde Juazeiro do Norte 2026: 672 vagas até R$ 12 mil"
     }
@@ -16825,7 +16825,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://ifpr.edu.br/foz-do-iguacu/pss-professor-substituto/professor-substituto-2026/",
     "siteOficial": "https://ifpr.edu.br/foz-do-iguacu/",
     "fonte": "https://ifpr.edu.br/foz-do-iguacu/pss-professor-substituto/professor-substituto-2026/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "IFPR Foz do Iguaçu: professor substituto, inscrições até 14/12"
     }
@@ -16860,7 +16860,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://selecao.ifg.edu.br/",
     "fonte": "https://selecao.ifg.edu.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "IFG professor substituto 2026 (Edital 24): inscrições até 12/12"
     }
@@ -16895,7 +16895,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://linhares.ifes.edu.br/",
     "fonte": "https://linhares.ifes.edu.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Ifes Linhares: professor substituto de Português até 10/12"
     }
@@ -17140,7 +17140,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://selecao.ifms.edu.br/perfil/estudantes/edital-no-080-2026-cursos-de-formacao-inicial-e-continuada-de-idiomas-ead-semipresencial-2027-semestres-1-e-2",
     "siteOficial": "https://www.ifms.edu.br/",
     "fonte": "https://selecao.ifms.edu.br/edital/files/edital-no-080-2026-cursos-de-formacao-inicial-e-continuada-de-idiomas-ead-semipresencial-2027-semestres-1-e-2-edital-080-2026-cursos-fic-idiomas-1o-e-2o-semestres-de-2027.pdf",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Curso gratuito de inglês e espanhol IFMS 2027: até 16/12"
     }
@@ -17210,7 +17210,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.foresea.com/",
     "fonte": "https://www.foresea.com/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Estágio e Jovem Aprendiz Foresea 2027: 49 vagas no RJ"
     }
@@ -18026,7 +18026,7 @@ window.SNAPSHOT = [
     "area": "Segurança pública",
     "vagas": "15 + cadastro reserva",
     "escolaridade": "Médio",
-    "descricao": "Vagas de guarda civil municipal, de nível médio, com salário de R$ 2.830,59. Banca INQC.",
+    "descricao": "Vagas de guarda civil municipal, de nível médio, com salário de R$ 2.830,59. Banca INQC. É preciso ter nível médio. A taxa é de R$ 110.",
     "abertura": "2026-12-16",
     "encerramento": "2027-01-17",
     "taxa": "R$ 110",
@@ -18166,7 +18166,7 @@ window.SNAPSHOT = [
     "area": "Várias áreas",
     "vagas": "5 + cadastro reserva",
     "escolaridade": "Fundamental a superior",
-    "descricao": "Vagas nas áreas administrativa, saúde e educação. Banca Consesp; prova prevista para 09/01/2027.",
+    "descricao": "Vagas nas áreas administrativa, saúde e educação. Banca Consesp; prova prevista para 09/01/2027. Escolaridade exigida: fundamental a superior. A taxa é de R$ 50, R$ 60 ou R$ 80.",
     "abertura": "2026-12-08",
     "encerramento": "2026-12-27",
     "taxa": "R$ 50, R$ 60 ou R$ 80",
@@ -18436,7 +18436,7 @@ window.SNAPSHOT = [
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "https://institutoselect.selecao.net.br/informacoes/15/",
     "siteOficial": "https://www.pereiras.sp.gov.br/concurso/categoria/24/processo-seletivo/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "pereiras-sp-seletivo-educacao-2026",
     "titulo": "Processo seletivo da Educação de Pereiras (SP) 2026",
     "subtipo": "Processo seletivo municipal",
@@ -18691,7 +18691,7 @@ window.SNAPSHOT = [
     "area": "Educação",
     "vagas": "100 + 100 cadastro reserva",
     "escolaridade": "Superior",
-    "descricao": "Vagas de nível superior na educação, com salário de R$ 5.130,63. Banca ICDS; prova prevista para 24/01/2027.",
+    "descricao": "Vagas de nível superior na educação, com salário de R$ 5.130,63. Banca ICDS; prova prevista para 24/01/2027. É preciso ter nível superior. A taxa é de R$ 90.",
     "abertura": "2026-12-08",
     "encerramento": "2026-12-22",
     "taxa": "R$ 90",
@@ -18891,7 +18891,7 @@ window.SNAPSHOT = [
     "certificacao": "Não se aplica (concurso público)",
     "linkInscricao": "https://ameosc.selecao.net.br/informacoes/2569/",
     "siteOficial": "https://www.anchieta.sc.gov.br/concurso/processo-seletivo-001-2026/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "id": "anchieta-sc-seletivo-2026",
     "titulo": "Processo seletivo da Prefeitura de Anchieta (SC): Edital 002/2026",
     "subtipo": "Processo seletivo municipal",
@@ -19162,7 +19162,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-10",
     "criadoEm": "2026-12-10",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Não se aplica.",
     "taxa": "Gratuito",
@@ -19197,7 +19197,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-10",
     "criadoEm": "2026-12-10",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Não se aplica.",
     "taxa": "Gratuito",
@@ -19232,7 +19232,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-10",
     "criadoEm": "2026-12-10",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "isencao": "Não se aplica.",
     "taxa": "Gratuito",
@@ -19532,7 +19532,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.aplicativa.net.br",
     "siteOficial": "",
     "fonte": "https://www.aplicativa.net.br",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso Vargem Grande do Sul SP 2026: inscrições até 15/12"
     },
@@ -19952,7 +19952,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://sistemadeingresso.ifsc.edu.br/inicio.php",
     "siteOficial": "https://www.ifsc.edu.br/",
     "fonte": "https://www.ifsc.edu.br/documents/d/ingresso/edital_26_educacao_surdos_2027_1_palhoca_bilingue",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Pós gratuita em Educação de Surdos IFSC Palhoça: inscrições até 14/12"
     },
@@ -21918,7 +21918,7 @@ window.SNAPSHOT = [
     "estado": "SC",
     "municipio": "Barra Bonita",
     "vagas": "1",
-    "descricao": "Seleção com 1 vaga de farmacêutico e salário de R$ 6.240,38. Inscrições de 15 a 17 de dezembro de 2026.",
+    "descricao": "Seleção com 1 vaga de farmacêutico e salário de R$ 6.240,38. Inscrições de 15 a 17 de dezembro de 2026. É preciso ter nível superior.",
     "fonte": "",
     "seo": {
       "titulo": "Seleção farmacêutico Barra Bonita SC 2026"
@@ -21988,7 +21988,7 @@ window.SNAPSHOT = [
     "estado": "SC",
     "municipio": "Consulte o edital",
     "vagas": "32",
-    "descricao": "Seleção com 32 vagas para auxiliar de sala e professor. Inscrições até 15 de dezembro de 2026.",
+    "descricao": "Seleção com 32 vagas para auxiliar de sala e professor. Inscrições até 15 de dezembro de 2026. É preciso ter nível superior.",
     "fonte": "",
     "seo": {
       "titulo": "Fundação InoversaSul SC: 32 vagas de professor"
@@ -22023,7 +22023,7 @@ window.SNAPSHOT = [
     "estado": "SC",
     "municipio": "Flor do Sertão",
     "vagas": "Conforme o edital",
-    "descricao": "Processo seletivo para professor com salário de até R$ 5.132,00. Inscrições até 15 de dezembro de 2026.",
+    "descricao": "Processo seletivo para professor com salário de até R$ 5.132,00. Inscrições até 15 de dezembro de 2026. É preciso ter nível superior.",
     "fonte": "",
     "seo": {
       "titulo": "Seleção professor Flor do Sertão SC 2026"
@@ -22305,7 +22305,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Pains",
     "vagas": "14",
-    "descricao": "Concurso com 14 vagas, organizado pelo IBGP. Inscrições de 6 de janeiro a 4 de fevereiro de 2027, até as 16h.",
+    "descricao": "A Prefeitura de Pains abre 14 vagas em concurso com provas aplicadas pelo IBGP. O prazo de inscrição começa em 6 de janeiro e termina às 16h de 4 de fevereiro de 2027.",
     "fonte": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24770/",
     "seo": {
       "titulo": "Concurso Prefeitura de Pains MG 2026: 14 vagas"
@@ -23119,7 +23119,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Carazinho",
     "vagas": "Cadastro reserva",
-    "descricao": "Auxiliar de consultório dentário e motorista. Cadastro reserva, com salário de até R$ 2.339,33. Inscrições até 21/12/2026.",
+    "descricao": "A Prefeitura de Carazinho forma cadastro reserva para as funções de auxiliar de consultório dentário e motorista. A remuneração pode chegar a R$ 2.339,33. Há funções de nível fundamental e médio.",
     "fonte": "https://carazinho.atende.net/cidadao/pagina/editais-de-processos-seletivos-publicos-2026",
     "seo": {
       "titulo": "Seleção da Prefeitura de Carazinho (RS) 2026"
@@ -23154,7 +23154,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Japaraíba",
     "vagas": "1",
-    "descricao": "Farmacêutico. 1 vaga, com salário de até R$ 3.492,02. Inscrições até 18/12/2026.",
+    "descricao": "É uma vaga para farmacêutico na Prefeitura de Japaraíba. A remuneração pode chegar a R$ 3.492,02. A vaga exige nível superior completo.",
     "fonte": "https://www.japaraiba.mg.gov.br/transparencia/publicacoes/editais-processo-seletivo-concurso/ano/pagina-1",
     "seo": {
       "titulo": "Seleção de farmacêutico da Prefeitura de Japaraíba (MG)"
@@ -23189,7 +23189,7 @@ window.SNAPSHOT = [
     "estado": "AC",
     "municipio": "Cruzeiro do Sul",
     "vagas": "Cadastro reserva",
-    "descricao": "Vários cargos. Cadastro reserva, com salário de até R$ 5.130,63. Inscrições de 04/01/2027 a 11/01/2027.",
+    "descricao": "Quem for aprovado entra no cadastro reserva da Prefeitura de Cruzeiro do Sul em diferentes cargos, para ser chamado quando surgir vaga. A remuneração pode chegar a R$ 5.130,63. A escolaridade pedida é de nível fundamental, médio, técnico ou superior, de acordo com a função.",
     "fonte": "https://www.cruzeirodosul.ac.gov.br/publicacoes-transparencia/pss-n%C2%B00022026-semedel",
     "seo": {
       "titulo": "Seleção da Prefeitura de Cruzeiro do Sul (AC) 2027"
@@ -23224,7 +23224,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "São Félix de Minas",
     "vagas": "Conforme o edital",
-    "descricao": "Vários cargos. Número de vagas no edital, com salário de até R$ 3.328,28. Inscrições de 17/12/2026 a 23/12/2026.",
+    "descricao": "A Prefeitura de São Félix de Minas seleciona profissionais em diferentes cargos. O número de vagas está no edital. O maior salário é de R$ 3.328,28. A escolaridade pedida é de nível fundamental, médio, técnico ou superior, de acordo com a função.",
     "fonte": "https://s3.amazonaws.com/sgs.institutoideap.com.br/prefeitura-municipal-de-sao-felix-de-minas/4/1-2026/anexos/anexos--edital-processo-seletivo-simplificado-01-2026--prefeitura-municipal-de-sao-felix-de-minas.pdf",
     "seo": {
       "titulo": "Seleção da Prefeitura de São Félix de Minas (MG) 2026"
@@ -23259,7 +23259,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Nipoã",
     "vagas": "9",
-    "descricao": "Vários cargos. 9 vagas, com salário de até R$ 5.331,62. Inscrições de 19/12/2026 a 17/01/2027.",
+    "descricao": "A Prefeitura de Nipoã vai preencher 9 vagas em diferentes cargos. O salário vai até R$ 5.331,62. Há funções de nível fundamental, médio, técnico e superior.",
     "fonte": "https://www.nipoa.sp.gov.br/portal/editais/0/3/610/",
     "seo": {
       "titulo": "Concurso da Prefeitura de Nipoã (SP) 2026"
@@ -23294,7 +23294,7 @@ window.SNAPSHOT = [
     "estado": "PR",
     "municipio": "Itaguajé",
     "vagas": "10",
-    "descricao": "Vários cargos. 10 vagas, com salário de até R$ 5.656,41. Inscrições de 18/12/2026 a 14/01/2027.",
+    "descricao": "A Prefeitura de Itaguajé abriu concurso com 10 vagas em diferentes cargos. O maior salário é de R$ 5.656,41. Há funções de nível fundamental, médio e superior.",
     "fonte": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-itaguaje-pr",
     "seo": {
       "titulo": "Concurso da Prefeitura de Itaguajé (PR) 2026"
@@ -23329,7 +23329,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Consulte o edital",
     "vagas": "Conforme o edital",
-    "descricao": "Técnico agropecuário e fiscal sanitário de inspeção. Número de vagas no edital, com salário de até R$ 5.800,00. Inscrições até 18/12/2026.",
+    "descricao": "O Consórcio Intermunicipal CIMERP seleciona técnico agropecuário e fiscal sanitário de inspeção. A quantidade de vagas está no edital. O maior salário é de R$ 5.800,00. Há funções de nível técnico e superior.",
     "fonte": "https://www.cimerp.mg.gov.br/site/",
     "seo": {
       "titulo": "CIMERP (MG): seleção para técnico agropecuário e fiscal sanitário"
@@ -23364,7 +23364,7 @@ window.SNAPSHOT = [
     "estado": "PR",
     "municipio": "Paiçandu",
     "vagas": "37",
-    "descricao": "Vários cargos. 37 vagas, com salário de até R$ 7.643,58. Inscrições de 23/12/2026 a 08/01/2027.",
+    "descricao": "São 37 vagas em diferentes cargos na Prefeitura de Paiçandu. O maior salário é de R$ 7.643,58. A escolaridade pedida é de nível fundamental, médio, técnico ou superior, de acordo com a função.",
     "fonte": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-paicandu-pr/edital-n-001-2026-psp-edital-de-abertura-paicandu-completo-com-anexos",
     "seo": {
       "titulo": "Concurso da Prefeitura de Paiçandu (PR) 2026"
@@ -23399,7 +23399,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Prudente de Morais",
     "vagas": "Cadastro reserva",
-    "descricao": "Vários cargos. Cadastro reserva, com salário de até R$ 3.361,55. Inscrições até 18/12/2026.",
+    "descricao": "A Prefeitura de Prudente de Morais faz processo seletivo para montar um cadastro reserva em diferentes cargos. O salário vai até R$ 3.361,55. A escolaridade pedida é de nível fundamental, médio ou superior, de acordo com a função.",
     "fonte": "https://prudentedemorais.mg.gov.br/paginas-centralizadas/6_Processo-Seletivos-Abertos.html",
     "seo": {
       "titulo": "Seleção da Prefeitura de Prudente de Morais (MG) 2026"
@@ -23434,7 +23434,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Santos Dumont",
     "vagas": "Cadastro reserva",
-    "descricao": "Vários cargos. Cadastro reserva. Inscrições até 18/12/2026.",
+    "descricao": "A Prefeitura de Santos Dumont faz processo seletivo para montar um cadastro reserva em diferentes cargos. Há funções de nível fundamental, médio e superior.",
     "fonte": "https://www.santosdumont.mg.gov.br/concursos",
     "seo": {
       "titulo": "Seleção da Prefeitura de Santos Dumont (MG) 2026"
@@ -23504,7 +23504,7 @@ window.SNAPSHOT = [
     "estado": "MA",
     "municipio": "Imperatriz e outros campi",
     "vagas": "Conforme o edital",
-    "descricao": "Professor substituto. Número de vagas no edital, com salário de até R$ 4.216,81. Inscrições até 03/01/2027.",
+    "descricao": "A Universidade Estadual da Região Tocantina do Maranhão (UEMASUL) seleciona professor substituto. A quantidade de vagas está no edital. O maior salário é de R$ 4.216,81. É preciso ter nível superior completo. O trabalho é em Imperatriz e outros campi.",
     "fonte": "https://www.uemasul.edu.br/publicacoes/",
     "seo": {
       "titulo": "UEMASUL (MA): seleção de professor substituto"
@@ -23539,7 +23539,7 @@ window.SNAPSHOT = [
     "estado": "PA",
     "municipio": "Anapu",
     "vagas": "370",
-    "descricao": "Vários cargos da educação. 370 vagas, com salário de até R$ 2.565,31. Inscrições de 18/12/2026 a 27/12/2026.",
+    "descricao": "São 370 vagas na educação em diferentes cargos na Secretaria Municipal de Educação de Anapu. O salário vai até R$ 2.565,31. A escolaridade pedida é de nível fundamental, médio ou superior, de acordo com a função.",
     "fonte": "https://anapu.pa.gov.br/portal-da-transparencia/despesas-com-pessoal/concursos-e-processos-seletivos/",
     "seo": {
       "titulo": "Seleção da Secretaria de Educação de Anapu (PA) 2026"
@@ -23644,7 +23644,7 @@ window.SNAPSHOT = [
     "estado": "PR",
     "municipio": "Consulte o edital",
     "vagas": "Cadastro reserva",
-    "descricao": "Tradutor e intérprete de Libras e cuidador. Cadastro reserva, com salário de até R$ 36,00 por hora. Inscrições até 30/01/2027.",
+    "descricao": "O Instituto Federal do Paraná (IFPR) forma cadastro reserva para as funções de tradutor e intérprete de Libras e cuidador. O pagamento chega a R$ 36,00 por hora. A escolaridade pedida é de nível médio ou superior, de acordo com a função.",
     "fonte": "https://ifpr.edu.br/uniao-da-vitoria/selecao-cuidador-2027/",
     "seo": {
       "titulo": "IFPR: seleção de tradutor e intérprete de Libras e cuidador"
@@ -23679,7 +23679,7 @@ window.SNAPSHOT = [
     "estado": "PR",
     "municipio": "Consulte o edital",
     "vagas": "Conforme o edital",
-    "descricao": "Professor substituto. Número de vagas no edital, com salário de até R$ 8.340,33. Inscrições de 04/01/2027 a 25/01/2027.",
+    "descricao": "O Instituto Federal do Paraná (IFPR) seleciona professor substituto. A quantidade de vagas está no edital. O maior salário é de R$ 8.340,33. É preciso ter nível superior completo.",
     "fonte": "https://ifpr.edu.br/palmas/campus-palmas-abre-processos-seletivos-para-contratacao-de-professores-substitutos/",
     "seo": {
       "titulo": "IFPR: seleção de professor substituto (janeiro de 2027)"
@@ -23714,7 +23714,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Consulte o edital",
     "vagas": "10",
-    "descricao": "Médico e médico especialista. 10 vagas, com salário de até R$ 7.040,85. Inscrições de 16/12/2026 a 22/12/2026.",
+    "descricao": "São 10 vagas para médico e médico especialista na Fundação Hospitalar do Estado de Minas Gerais (Fhemig). O maior salário é de R$ 7.040,85. É preciso ter nível superior completo.",
     "fonte": "https://www.fhemig.mg.gov.br/como-ingressar-na-fhemig/selecao-simplificada/editais-2026",
     "seo": {
       "titulo": "Fhemig (MG): seleção de médicos"
@@ -23749,7 +23749,7 @@ window.SNAPSHOT = [
     "estado": "TO",
     "municipio": "Guaraí",
     "vagas": "104",
-    "descricao": "Professor de nível superior. 104 vagas, com salário de até R$ 5.130,00. Inscrições de 16/12/2026 a 08/01/2027.",
+    "descricao": "A Prefeitura de Guaraí seleciona professor de nível superior, com 104 vagas. A remuneração pode chegar a R$ 5.130,00. É preciso ter nível superior completo.",
     "fonte": "https://www.consep-pi.com.br",
     "seo": {
       "titulo": "Concurso de professor da Prefeitura de Guaraí (TO) 2026"
@@ -23784,7 +23784,7 @@ window.SNAPSHOT = [
     "estado": "SC",
     "municipio": "Balneário Camboriú",
     "vagas": "90",
-    "descricao": "Guarda municipal. 90 vagas, com salário de até R$ 3.768,23. Inscrições de 05/01/2027 a 03/02/2027.",
+    "descricao": "A Prefeitura de Balneário Camboriú seleciona guarda municipal, com 90 vagas. A remuneração pode chegar a R$ 3.768,23. É preciso ter nível médio.",
     "fonte": "https://concursos.furb.br/concurso/595-prefeitura-municipal-de-balneario-camboriu-concurso-publico",
     "seo": {
       "titulo": "Concurso da Guarda Municipal de Balneário Camboriú (SC)"
@@ -23819,7 +23819,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Consulte o edital",
     "vagas": "1",
-    "descricao": "Professor substituto. 1 vaga, com salário de até R$ 15.964,45. Inscrições de 17/12/2026 a 08/01/2027.",
+    "descricao": "O Instituto Federal de Minas Gerais (IFMG) seleciona professor substituto, com uma vaga. O maior salário é de R$ 15.964,45. A vaga exige nível superior completo.",
     "fonte": "https://www.ifmg.edu.br/portal/noticias/ifmg-recebe-inscricoes-para-professor-substituto-e-visitante",
     "seo": {
       "titulo": "IFMG: seleção de professor substituto (dezembro de 2026)"
@@ -23854,7 +23854,7 @@ window.SNAPSHOT = [
     "estado": "MS",
     "municipio": "Camapuã",
     "vagas": "9",
-    "descricao": "Vários cargos. 9 vagas, com salário de até R$ 8.103,96. Inscrições até 21/12/2026.",
+    "descricao": "São 9 vagas em diferentes cargos na Prefeitura de Camapuã. A remuneração pode chegar a R$ 8.103,96. Há funções de nível médio e superior.",
     "fonte": "https://camapua.ms.gov.br/arquivo/category/processo-seletivo",
     "seo": {
       "titulo": "Seleção da Prefeitura de Camapuã (MS) 2026"
@@ -23889,7 +23889,7 @@ window.SNAPSHOT = [
     "estado": "MS",
     "municipio": "Iguatemi",
     "vagas": "20",
-    "descricao": "Auxiliar de desenvolvimento infantil. 20 vagas, com salário de até R$ 1.753,62. Inscrições de 16/12/2026 a 17/12/2026.",
+    "descricao": "A Secretaria Municipal de Educação de Iguatemi seleciona auxiliar de desenvolvimento infantil, com 20 vagas. A remuneração pode chegar a R$ 1.753,62. É preciso ter nível médio.",
     "fonte": "",
     "seo": {
       "titulo": "Seleção de auxiliar de desenvolvimento infantil em Iguatemi (MS)"
@@ -23924,7 +23924,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Fernando Prestes",
     "vagas": "Conforme o edital",
-    "descricao": "Vários cargos. Número de vagas no edital, com salário de até R$ 2.500,00. Inscrições até 21/12/2026.",
+    "descricao": "A Prefeitura de Fernando Prestes seleciona profissionais em diferentes cargos. O número de vagas está no edital. O salário vai até R$ 2.500,00. A escolaridade pedida é de nível fundamental ou médio, de acordo com a função.",
     "fonte": "https://www.fernandoprestes.sp.gov.br/portal/editais/3",
     "seo": {
       "titulo": "Seleção da Prefeitura de Fernando Prestes (SP) 2026"
@@ -23959,7 +23959,7 @@ window.SNAPSHOT = [
     "estado": "RJ",
     "municipio": "Consulte o edital",
     "vagas": "49",
-    "descricao": "Vários cargos. 49 vagas, com salário de até R$ 5.960,63. Inscrições até 19/12/2026.",
+    "descricao": "São 49 vagas em diferentes cargos na CMTC. O salário vai até R$ 5.960,63. A escolaridade pedida é de nível fundamental ou médio, de acordo com a função.",
     "fonte": "https://novo.mobi-rio.rio.br/processoseletivomobirio",
     "seo": {
       "titulo": "CMTC (RJ): seleção com 49 vagas"
@@ -23994,7 +23994,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Salto Grande",
     "vagas": "12",
-    "descricao": "Vários cargos. 12 vagas, com salário de até R$ 3.870,00. Inscrições até 11/01/2027.",
+    "descricao": "A Prefeitura de Salto Grande abriu processo seletivo com 12 vagas em diferentes cargos. A remuneração pode chegar a R$ 3.870,00. Há funções de nível fundamental, médio, técnico e superior.",
     "fonte": "https://www.pmsaltogrande.sp.gov.br/licitacoes/processo-seletivo",
     "seo": {
       "titulo": "Seleção da Prefeitura de Salto Grande (SP) 2026"
@@ -24029,7 +24029,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Vale do Sol",
     "vagas": "Conforme o edital",
-    "descricao": "Monitor social. Número de vagas no edital, com salário de até R$ 1.978,83. Inscrições até 17/12/2026.",
+    "descricao": "A Prefeitura de Vale do Sol seleciona monitor social. A quantidade de vagas está no edital. A remuneração pode chegar a R$ 1.978,83. É preciso ter nível médio.",
     "fonte": "",
     "seo": {
       "titulo": "Seleção de monitor social em Vale do Sol (RS)"
@@ -24134,7 +24134,7 @@ window.SNAPSHOT = [
     "estado": "CE",
     "municipio": "Jaguaretama",
     "vagas": "65",
-    "descricao": "Professor alfabetizador, assistente educacional, professor e coordenador escolar. 65 vagas, com salário de até R$ 4.500,00. Inscrições de 21/12/2026 a 29/12/2026.",
+    "descricao": "São 65 vagas para professor alfabetizador, assistente educacional, professor e coordenador escolar na Prefeitura de Jaguaretama. O maior salário é de R$ 4.500,00. Há funções de nível médio e superior.",
     "fonte": "https://jaguaretama.ce.gov.br/processoseletivo.php",
     "seo": {
       "titulo": "Seleção da Educação de Jaguaretama (CE) 2026"
@@ -24169,7 +24169,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Brochier",
     "vagas": "6",
-    "descricao": "Auxiliar de serviços escolares. 6 vagas, com salário de até R$ 2.387,20. Inscrições até 06/01/2027.",
+    "descricao": "São 6 vagas para auxiliar de serviços escolares na Prefeitura de Brochier. O maior salário é de R$ 2.387,20. É preciso ter nível fundamental.",
     "fonte": "https://diario.brochier.rs.gov.br/documento/view/62024",
     "seo": {
       "titulo": "Seleção de auxiliar de serviços escolares em Brochier (RS)"
@@ -24239,7 +24239,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "São Paulo e São Carlos",
     "vagas": "2",
-    "descricao": "Professor titular. 2 vagas, com salário de até R$ 25.261,98. Inscrições de 17/12/2026 a 14/06/2027.",
+    "descricao": "São 2 vagas para professor titular na Universidade de São Paulo (USP). O salário vai até R$ 25.261,98. É preciso ter nível superior completo. O trabalho é em São Paulo e São Carlos.",
     "fonte": "",
     "seo": {
       "titulo": "USP: concursos para professor titular (dezembro de 2026)"
@@ -24274,7 +24274,7 @@ window.SNAPSHOT = [
     "estado": "ES",
     "municipio": "São Domingos do Norte",
     "vagas": "Cadastro reserva",
-    "descricao": "Professor e pedagogo. Cadastro reserva. Inscrições de 16/12/2026 a 22/12/2026.",
+    "descricao": "Seleção da Prefeitura de São Domingos do Norte para cadastro reserva de professor e pedagogo. É preciso ter nível superior completo.",
     "fonte": "https://www.saodomingosdonorte.es.gov.br/noticia/ler/480/prefeitura-de-so-domingos-do-norte-divulga-processo-seletivo-para-professores-habilitados",
     "seo": {
       "titulo": "Seleção de professor e pedagogo em São Domingos do Norte (ES)"
@@ -24344,7 +24344,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Feliz",
     "vagas": "Conforme o edital",
-    "descricao": "Agente comunitário de saúde e psicólogo. Número de vagas no edital, com salário de até R$ 3.242,40. Inscrições até 20/12/2026.",
+    "descricao": "A Prefeitura de Feliz seleciona agente comunitário de saúde e psicólogo. A quantidade de vagas está no edital. O salário vai até R$ 3.242,40. A escolaridade pedida é de nível médio ou superior, de acordo com a função.",
     "fonte": "https://www.feliz.rs.gov.br/site/processos-seletivos",
     "seo": {
       "titulo": "Seleção da Prefeitura de Feliz (RS) 2026"
@@ -24379,7 +24379,7 @@ window.SNAPSHOT = [
     "estado": "ES",
     "municipio": "Serra",
     "vagas": "Conforme o edital",
-    "descricao": "Professor MaPA e MaPB. Número de vagas no edital, com salário de até R$ 4.978,74. Inscrições de 16/12/2026 a 21/12/2026.",
+    "descricao": "A Secretaria Municipal de Educação de Serra seleciona professor MaPA e MaPB. A quantidade de vagas está no edital. A remuneração pode chegar a R$ 4.978,74. É preciso ter nível superior completo.",
     "fonte": "https://serra.es.gov.br/noticias/serra-abre-selecao-para-professores-temporarios-com-nota-da-prova-nacional-docente",
     "seo": {
       "titulo": "Seleção de professores da SEDU Serra (ES) 2026"
@@ -24414,7 +24414,7 @@ window.SNAPSHOT = [
     "estado": "ES",
     "municipio": "Sooretama",
     "vagas": "4",
-    "descricao": "Analista ambiental. 4 vagas, com salário de até R$ 5.175,00. Inscrições de 18/12/2026 a 29/12/2026.",
+    "descricao": "A Secretaria de Meio Ambiente de Sooretama seleciona analista ambiental, com 4 vagas. A remuneração pode chegar a R$ 5.175,00. É preciso ter nível superior completo.",
     "fonte": "https://www.sooretama.es.gov.br/pagina/ler/3588/processos-seletivos-e-concursos",
     "seo": {
       "titulo": "Seleção de analista ambiental em Sooretama (ES)"
@@ -24485,7 +24485,7 @@ window.SNAPSHOT = [
     "estado": "PR",
     "municipio": "Mallet",
     "vagas": "1",
-    "descricao": "Assistente social. 1 vaga, com salário de até R$ 5.501,10. Inscrições de 05/01/2027 a 12/01/2027.",
+    "descricao": "É uma vaga para assistente social na Prefeitura de Mallet. O maior salário é de R$ 5.501,10. A vaga exige nível superior completo.",
     "fonte": "https://mallet.pr.gov.br/concursos/index.php",
     "seo": {
       "titulo": "Seleção de assistente social em Mallet (PR)"
@@ -24520,7 +24520,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Natividade da Serra",
     "vagas": "1",
-    "descricao": "Controlador(a) interno(a). 1 vaga, com salário de até R$ 2.889,00. Inscrições até 05/01/2027.",
+    "descricao": "A Câmara Municipal de Natividade da Serra tem uma vaga para controlador(a) interno(a). O salário vai até R$ 2.889,00. A vaga exige nível superior completo.",
     "fonte": "https://anexos-r2.selecao.net.br/uploads/820/concursos/74/anexos/b9c5f6a8-fa04-4cbc-9e75-8fe519ad1e0b.pdf",
     "seo": {
       "titulo": "Concurso da Câmara de Natividade da Serra (SP): controlador interno"
@@ -24555,7 +24555,7 @@ window.SNAPSHOT = [
     "estado": "SC",
     "municipio": "Jacinto Machado",
     "vagas": "94",
-    "descricao": "Vários cargos (editais 01 a 04/2026). 94 vagas, com salário de até R$ 16.707,51. Inscrições até 27/12/2026, às 18h.",
+    "descricao": "A Prefeitura de Jacinto Machado vai preencher 94 vagas, divididas nos editais 01 a 04/2026. O salário vai até R$ 16.707,51. Há funções de nível fundamental, médio, técnico e superior.",
     "fonte": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2584/7e5047006c2b145eea6da292cc9e290e.pdf",
     "seo": {
       "titulo": "Processo seletivo Jacinto Machado (SC) 2026"
@@ -24590,7 +24590,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Muriaé",
     "vagas": "1",
-    "descricao": "Vários cargos de nível superior. 1 vaga, com salário de até R$ 2.849,65. Inscrições de 22/12/2026 a 08/01/2027.",
+    "descricao": "A Secretaria Municipal de Saúde de Muriaé oferece uma vaga de nível superior. O maior salário é de R$ 2.849,65, e o edital traz a lista de funções.",
     "fonte": "https://muriae.atende.net/cidadao/pagina/editais",
     "seo": {
       "titulo": "Seleção da Saúde de Muriaé (MG) 2026"
@@ -24625,7 +24625,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Juiz de Fora",
     "vagas": "1",
-    "descricao": "Professor substituto. 1 vaga, com salário de até R$ 5.949,08. Inscrições de 17/12/2026 a 04/01/2027.",
+    "descricao": "A Universidade Federal de Juiz de Fora (UFJF) seleciona professor substituto, com uma vaga. O salário vai até R$ 5.949,08. A vaga exige nível superior completo.",
     "fonte": "https://www2.ufjf.br/concursos/processos-seletivos-simplificados/selecao-docentes-temporarios/ano-2026/",
     "seo": {
       "titulo": "UFJF: seleção de professor substituto (dezembro de 2026)"
@@ -24695,7 +24695,7 @@ window.SNAPSHOT = [
     "estado": "PR",
     "municipio": "Foz do Iguaçu",
     "vagas": "3",
-    "descricao": "Professor do magistério superior. 3 vagas, com salário de até R$ 13.288,85. Inscrições até 14/01/2027.",
+    "descricao": "São 3 vagas para professor do magistério superior na Universidade Federal da Integração Latino-Americana (UNILA). A remuneração pode chegar a R$ 13.288,85. É preciso ter nível superior completo. O trabalho é em Foz do Iguaçu.",
     "fonte": "https://documentos.unila.edu.br/concursos/228-2026",
     "seo": {
       "titulo": "UNILA: concurso para professor do magistério superior"
@@ -24730,7 +24730,7 @@ window.SNAPSHOT = [
     "estado": "PE",
     "municipio": "Panelas",
     "vagas": "284",
-    "descricao": "Vários cargos. 284 vagas, com salário de até R$ 3.847,97. Inscrições até 20/12/2026.",
+    "descricao": "A Prefeitura de Panelas vai preencher 284 vagas em diferentes cargos. A remuneração pode chegar a R$ 3.847,97. A escolaridade pedida é de nível fundamental, médio ou superior, de acordo com a função.",
     "fonte": "https://www.institutomultieducacional.org.br/selecoes/3/selecao-publica-simplificada-municipio-de-panelas",
     "seo": {
       "titulo": "Seleção da Prefeitura de Panelas (PE) 2026"
@@ -24765,7 +24765,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Taiaçu",
     "vagas": "25",
-    "descricao": "Vários cargos. 25 vagas, com salário de até R$ 7.020,00. Inscrições até 06/01/2027.",
+    "descricao": "A Prefeitura de Taiaçu abriu concurso com 25 vagas em diferentes cargos. O maior salário é de R$ 7.020,00. Há funções de nível fundamental, médio, técnico e superior.",
     "fonte": "https://app.inepam.org.br/concurso/downloadAnexo.do?idAnexo=3144",
     "seo": {
       "titulo": "Concurso da Prefeitura de Taiaçu (SP) 2026"
@@ -24800,7 +24800,7 @@ window.SNAPSHOT = [
     "estado": "TO",
     "municipio": "Dianópolis",
     "vagas": "84",
-    "descricao": "Vários cargos de nível superior. 84 vagas, com salário de até R$ 5.130,63. Inscrições até 16/12/2026.",
+    "descricao": "A Secretaria Municipal de Educação de Dianópolis vai preencher 84 vagas de nível superior na educação. A remuneração pode chegar a R$ 5.130,63.",
     "fonte": "",
     "seo": {
       "titulo": "Seleção da Secretaria de Educação de Dianópolis (TO)"
@@ -24835,7 +24835,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Poá",
     "vagas": "Cadastro reserva",
-    "descricao": "Professor de educação básica I e II e de educação especial. Cadastro reserva, com salário de até R$ 31,66 por hora. Inscrições até 17/12/2026.",
+    "descricao": "A Prefeitura de Poá forma cadastro reserva para as funções de professor de educação básica I e II e de educação especial. O pagamento chega a R$ 31,66 por hora. Há funções de nível médio e superior.",
     "fonte": "",
     "seo": {
       "titulo": "Seleção de professores da Prefeitura de Poá (SP)"
@@ -24870,7 +24870,7 @@ window.SNAPSHOT = [
     "estado": "ES",
     "municipio": "Consulte o edital",
     "vagas": "9",
-    "descricao": "Professor regente. 9 vagas, com salário de até R$ 1.850,00. Inscrições até 27/12/2026.",
+    "descricao": "A Universidade Federal do Espírito Santo (Ufes) tem 9 vagas para professor regente. O maior salário é de R$ 1.850,00. É preciso ter nível superior completo.",
     "fonte": "https://sead.ufes.br/editais/28-2026/",
     "seo": {
       "titulo": "Ufes: seleção de professor regente"
@@ -24905,7 +24905,7 @@ window.SNAPSHOT = [
     "estado": "PI",
     "municipio": "Dom Expedito Lopes",
     "vagas": "27",
-    "descricao": "Vários cargos. 27 vagas, com salário de até R$ 5.130,63. Inscrições até 28/12/2026.",
+    "descricao": "A Secretaria Municipal de Educação de Dom Expedito Lopes vai preencher 27 vagas na educação em diferentes cargos. O maior salário é de R$ 5.130,63. Há funções de nível fundamental, médio e superior.",
     "fonte": "https://diariooficialdasprefeituras.org/piaui/doc/seletivo-educacao-dom-expedito-lopes-211425",
     "seo": {
       "titulo": "Seleção da Educação de Dom Expedito Lopes (PI)"
@@ -24940,7 +24940,7 @@ window.SNAPSHOT = [
     "estado": "GO",
     "municipio": "Santa Cruz de Goiás",
     "vagas": "6",
-    "descricao": "Professor nível II e cuidador infantil. 6 vagas, com salário de até R$ 3.701,34. Inscrições até 18/12/2026.",
+    "descricao": "A Prefeitura de Santa Cruz de Goiás tem 6 vagas para professor nível II e cuidador infantil. O maior salário é de R$ 3.701,34. Há funções de nível médio e superior.",
     "fonte": "https://santacruzdegoias.go.gov.br/portal/processos-seletivos/",
     "seo": {
       "titulo": "Seleção de professor e cuidador infantil em Santa Cruz de Goiás (GO)"
@@ -24975,7 +24975,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Anhumas",
     "vagas": "Conforme o edital",
-    "descricao": "Agente de desenvolvimento infantil. Número de vagas no edital, com salário de até R$ 2.039,66. Inscrições de 16/12/2026 a 27/12/2026.",
+    "descricao": "A Prefeitura de Anhumas seleciona agente de desenvolvimento infantil. A quantidade de vagas está no edital. A remuneração pode chegar a R$ 2.039,66. É preciso ter nível médio.",
     "fonte": "https://cmmconcursos.com.br/arquivo.php?file=edital/1/350/ddac469cbfe05dc1a284e7fd2b70d839.pdf",
     "seo": {
       "titulo": "Seleção de agente de desenvolvimento infantil em Anhumas (SP)"
@@ -25010,7 +25010,7 @@ window.SNAPSHOT = [
     "estado": "GO",
     "municipio": "Luziânia",
     "vagas": "41",
-    "descricao": "Professor II. 41 vagas, com salário de até R$ 5.130,63. Inscrições até 18/12/2026.",
+    "descricao": "A Secretaria Municipal de Educação de Luziânia seleciona professor II, com 41 vagas. O salário vai até R$ 5.130,63. É preciso ter nível superior completo.",
     "fonte": "https://educacao.luziania.go.gov.br/ipheewee/2026/12/EDITAL-101-Processo-seletivo-para-professores-anos-finais-1-1.pdf",
     "seo": {
       "titulo": "Seleção de professor da Secretaria de Educação de Luziânia (GO)"
@@ -25045,7 +25045,7 @@ window.SNAPSHOT = [
     "estado": "TO",
     "municipio": "Consulte o edital",
     "vagas": "Conforme o edital",
-    "descricao": "Professor substituto. Número de vagas no edital, com salário de até R$ 8.992,93. Inscrições até 22/12/2026.",
+    "descricao": "O Instituto Federal do Tocantins (IFTO) seleciona professor substituto. A quantidade de vagas está no edital. O maior salário é de R$ 8.992,93. É preciso ter nível superior completo.",
     "fonte": "https://portal.ifto.edu.br/editais",
     "seo": {
       "titulo": "IFTO: seleção de professor substituto (dezembro de 2026)"
@@ -25080,7 +25080,7 @@ window.SNAPSHOT = [
     "estado": "SC",
     "municipio": "Leoberto Leal",
     "vagas": "1",
-    "descricao": "Vários cargos. 1 vaga, com salário de até R$ 7.352,95. Inscrições até 18/12/2026.",
+    "descricao": "A Prefeitura de Leoberto Leal oferece uma vaga. O edital traz a lista de funções. A remuneração pode chegar a R$ 7.352,95. A escolaridade pedida é de nível fundamental, médio, técnico ou superior, de acordo com a função.",
     "fonte": "https://leobertoleal.sc.gov.br/edital-de-processo-seletivo-n-001-2026-educacao/",
     "seo": {
       "titulo": "Seleção da Prefeitura de Leoberto Leal (SC) 2026"
@@ -25115,7 +25115,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Herveiras",
     "vagas": "27",
-    "descricao": "Auxiliar de educação e professor. 27 vagas, com salário de até R$ 2.657,31. Inscrições até 21/12/2026.",
+    "descricao": "A Prefeitura de Herveiras tem 27 vagas para auxiliar de educação e professor. A remuneração pode chegar a R$ 2.657,31. Há funções de nível médio e superior.",
     "fonte": "",
     "seo": {
       "titulo": "Seleção de professor e auxiliar de educação em Herveiras (RS)"
@@ -25150,7 +25150,7 @@ window.SNAPSHOT = [
     "estado": "RO",
     "municipio": "Porto Velho",
     "vagas": "Conforme o edital",
-    "descricao": "Analista técnico I. Número de vagas no edital, com salário de até R$ 6.992,29. Inscrições até 16/12/2026.",
+    "descricao": "O Sebrae Rondônia seleciona analista técnico I. A quantidade de vagas está no edital. O maior salário é de R$ 6.992,29. É preciso ter nível superior completo. O trabalho é em Porto Velho.",
     "fonte": "",
     "seo": {
       "titulo": "Sebrae-RO: seleção de analista técnico I"
@@ -25185,7 +25185,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Pequi",
     "vagas": "37",
-    "descricao": "Vários cargos. 37 vagas, com salário de até R$ 3.078,38. Inscrições de 04/01/2027 a 07/01/2027.",
+    "descricao": "A Prefeitura de Pequi abriu processo seletivo com 37 vagas em diferentes cargos. O salário vai até R$ 3.078,38. A escolaridade pedida é de nível fundamental, médio ou superior, de acordo com a função.",
     "fonte": "https://www.pequi.mg.gov.br/contratacao",
     "seo": {
       "titulo": "Seleção da Prefeitura de Pequi (MG) 2027"
@@ -25220,7 +25220,7 @@ window.SNAPSHOT = [
     "estado": "MS",
     "municipio": "Rochedo",
     "vagas": "39",
-    "descricao": "Professor e atendente de educação infantil. 39 vagas, com salário de até R$ 3.167,07. Inscrições até 18/12/2026.",
+    "descricao": "A Prefeitura de Rochedo tem 39 vagas para professor e atendente de educação infantil. A remuneração pode chegar a R$ 3.167,07. Há funções de nível médio e superior.",
     "fonte": "https://rochedo.ms.gov.br/publicacoes/concursos-publicos",
     "seo": {
       "titulo": "Seleção de professor e atendente de educação infantil em Rochedo (MS)"
@@ -25255,7 +25255,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Campo do Meio",
     "vagas": "Conforme o edital",
-    "descricao": "Diretor escolar. Número de vagas no edital. Inscrições até 17/12/2026.",
+    "descricao": "A Secretaria Municipal de Educação e Cultura de Campo do Meio seleciona diretor escolar. A quantidade de vagas está no edital. É preciso ter nível superior completo.",
     "fonte": "",
     "seo": {
       "titulo": "Seleção de diretor escolar em Campo do Meio (MG)"
@@ -25430,7 +25430,7 @@ window.SNAPSHOT = [
     "estado": "RJ",
     "municipio": "Italva",
     "vagas": "137 + cadastro reserva",
-    "descricao": "53 cargos, entre eles professor, guarda municipal e técnico em enfermagem. 137 + cadastro reserva vagas, com salário de até R$ 12.132,37. Inscrições de 16/11/2026 a 16/12/2026.",
+    "descricao": "A Prefeitura de Italva faz concurso para 53 cargos, entre eles professor, guarda municipal e técnico em enfermagem. São 137 vagas, além de cadastro reserva. A remuneração pode chegar a R$ 12.132,37. A escolaridade pedida é de nível médio, técnico ou superior, de acordo com a função.",
     "fonte": "",
     "seo": {
       "titulo": "Concurso da Prefeitura de Italva (RJ) 2026"
@@ -25465,7 +25465,7 @@ window.SNAPSHOT = [
     "estado": "RJ",
     "municipio": "Rio Claro",
     "vagas": "Cadastro reserva",
-    "descricao": "Cargos da educação. Cadastro reserva, com salário de até R$ 3.170,03. Inscrições de 30/11/2026 a 16/12/2026.",
+    "descricao": "A Prefeitura de Rio Claro faz processo seletivo para montar um cadastro reserva na educação em diferentes cargos. O maior salário é de R$ 3.170,03. Há funções de nível médio e superior.",
     "fonte": "",
     "seo": {
       "titulo": "Seleção da Educação de Rio Claro (RJ) 2026"
@@ -25500,7 +25500,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Pinheiro Machado",
     "vagas": "2",
-    "descricao": "Dois cargos. 2 vagas, com salário de até R$ 1.816,88. Inscrições de 17/11/2026 a 16/12/2026.",
+    "descricao": "São 2 vagas em dois cargos na Câmara Municipal de Pinheiro Machado. O salário vai até R$ 1.816,88. É preciso ter nível fundamental.",
     "fonte": "",
     "seo": {
       "titulo": "Concurso da Câmara de Pinheiro Machado (RS) 2026"
@@ -25535,7 +25535,7 @@ window.SNAPSHOT = [
     "estado": "AM",
     "municipio": "Manicoré",
     "vagas": "613",
-    "descricao": "Vários cargos. 613 vagas, com salário de até R$ 2.950,54. Inscrições de 10/12/2026 a 16/12/2026.",
+    "descricao": "São 613 vagas em diferentes cargos na Prefeitura de Manicoré. O maior salário é de R$ 2.950,54. Há funções de nível fundamental, médio e superior.",
     "fonte": "",
     "seo": {
       "titulo": "Seleção da Prefeitura de Manicoré (AM) 2026"
@@ -25547,7 +25547,7 @@ window.SNAPSHOT = [
     "fluxoContinuo": false,
     "linkEdital": "https://anexos-r2.selecao.net.br/uploads/281/concursos/4246/anexos/cd0efd74-8db3-48ab-b520-135824a0429e.pdf",
     "linkInscricao": "https://concursos.fundacaofafipa.org.br/informacoes/4246/",
-    "siteOficial": "https://lajeadogrande.sc.gov.br/concurso/edital-001-2026/",
+    "siteOficial": "",
     "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-28",
@@ -25570,7 +25570,7 @@ window.SNAPSHOT = [
     "estado": "SC",
     "municipio": "Lajeado Grande",
     "vagas": "17",
-    "descricao": "Vários cargos. 17 vagas, com salário de até R$ 8.770,89. Inscrições de 16/12/2026 a 17/01/2027.",
+    "descricao": "São 17 vagas em diferentes cargos na Prefeitura de Lajeado Grande. O maior salário é de R$ 8.770,89. Há funções de nível fundamental, médio e superior.",
     "fonte": "https://anexos-r2.selecao.net.br/uploads/281/concursos/4246/anexos/cd0efd74-8db3-48ab-b520-135824a0429e.pdf",
     "seo": {
       "titulo": "Concurso da Prefeitura de Lajeado Grande (SC) 2026"
@@ -25739,7 +25739,7 @@ window.SNAPSHOT = [
     "area": "Pesquisa e estatística",
     "vagas": "325 autorizadas",
     "escolaridade": "Médio",
-    "descricao": "Seleção autorizada para 2027 com 325 vagas de agente e supervisor. Datas e salários só com o edital.",
+    "descricao": "Seleção autorizada para 2027 com 325 vagas de agente e supervisor. Datas e salários só com o edital. É preciso ter nível médio.",
     "abertura": "",
     "encerramento": "",
     "modalidade": "Presencial",
@@ -25914,7 +25914,7 @@ window.SNAPSHOT = [
     "area": "Perícia",
     "vagas": "397 autorizadas",
     "escolaridade": "Superior",
-    "descricao": "Concurso autorizado com 397 vagas e comissão formada. Edital ainda aguardado.",
+    "descricao": "A Polícia Científica de São Paulo tem autorização para contratar 397 servidores, e a comissão do concurso já foi formada. O edital ainda não saiu, então datas, cargos detalhados e taxa seguem sem confirmação.",
     "abertura": "",
     "encerramento": "",
     "modalidade": "Presencial",
@@ -26914,7 +26914,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Ibirité",
     "vagas": "2",
-    "descricao": "Professor visitante. 2 vagas, com remuneração de até R$ 8.340,33. Inscrições de 23/12/2026 a 15/01/2027.",
+    "descricao": "O Instituto Federal de Minas Gerais (IFMG), campus Ibirité, tem 2 vagas para professor visitante. O salário vai até R$ 8.340,33. É preciso ter nível superior completo.",
     "fonte": "https://portal.concursos.ifmg.edu.br/edital",
     "seo": {
       "titulo": "IFMG Ibirité: seleção de professor visitante (2027)"
@@ -26949,7 +26949,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Santana de Parnaíba",
     "vagas": "14 + cadastro reserva",
-    "descricao": "Médico e médico plantonista. 14 + cadastro reserva vagas, com remuneração de até R$ 14.975,66. Inscrições até 14/01/2027.",
+    "descricao": "São 14 vagas e cadastro reserva para médico e médico plantonista na Prefeitura de Santana de Parnaíba. O salário vai até R$ 14.975,66. É preciso ter nível superior completo.",
     "fonte": "https://www.institutomais.org.br/Concursos/Detalhe/10673",
     "seo": {
       "titulo": "Concurso para médicos de Santana de Parnaíba (SP) 2026"
@@ -26984,7 +26984,7 @@ window.SNAPSHOT = [
     "estado": "AM",
     "municipio": "São Paulo de Olivença",
     "vagas": "538",
-    "descricao": "Vários cargos da educação. 538 vagas. Inscrições de 22/12/2026 a 08/01/2027.",
+    "descricao": "A Prefeitura de São Paulo de Olivença vai preencher 538 vagas na educação em diferentes cargos. A escolaridade pedida é de nível fundamental, médio ou superior, de acordo com a função.",
     "fonte": "https://saopaulodeolivenca.am.gov.br/processo-seletivo-simplificado-semed-2027/",
     "seo": {
       "titulo": "Seleções da Educação de São Paulo de Olivença (AM): 538 vagas"
@@ -27019,7 +27019,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Quartel Geral",
     "vagas": "Cadastro reserva",
-    "descricao": "Vários cargos (50 funções). Cadastro reserva, com remuneração de até R$ 18.766,80. Inscrições de 21/12/2026 a 28/12/2026.",
+    "descricao": "A Prefeitura de Quartel Geral faz processo seletivo para montar um cadastro reserva para 50 funções. O salário vai até R$ 18.766,80. Há funções de nível fundamental, médio, técnico e superior. A inscrição é gratuita.",
     "fonte": "https://www.diariomunicipal.com.br/amm-mg/load/EF8FCDD3",
     "seo": {
       "titulo": "Seleção da Prefeitura de Quartel Geral (MG) 2026: 50 cargos"
@@ -27089,7 +27089,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Itabira",
     "vagas": "2",
-    "descricao": "Especialista em saúde, analista e assistente técnico especializado. 2 vagas, com remuneração de até R$ 5.184,57. Inscrições de 21/12/2026 a 04/01/2027.",
+    "descricao": "São 2 vagas para especialista em saúde, analista e assistente técnico especializado na Prefeitura de Itabira. O maior salário é de R$ 5.184,57. A escolaridade pedida é de nível técnico ou superior, de acordo com a função.",
     "fonte": "https://www.itabira.mg.gov.br/detalhe-do-processo-seletivo/info/processo-seletivo-simplificado-4-2026/59",
     "seo": {
       "titulo": "Seleção da Prefeitura de Itabira (MG): saúde e administração"
@@ -27124,7 +27124,7 @@ window.SNAPSHOT = [
     "estado": "ES",
     "municipio": "Cachoeiro de Itapemirim",
     "vagas": "11",
-    "descricao": "Residência multiprofissional (várias profissões da saúde). 11 vagas, com remuneração de até R$ 4.106,09 (bolsa). Inscrições até 28/12/2026.",
+    "descricao": "São 11 vagas para residência multiprofissional em várias profissões da saúde no Hospital Materno Infantil Francisco de Assis (HIFA). A bolsa chega a R$ 4.106,09. É preciso ter nível superior completo. O programa é em Cachoeiro de Itapemirim.",
     "fonte": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/25883/?file=site/anexos/818/Resid%C3%AAncia%20Multi_HIFA.pdf",
     "seo": {
       "titulo": "Residência multiprofissional do HIFA (ES): 11 vagas com bolsa"
@@ -27159,7 +27159,7 @@ window.SNAPSHOT = [
     "estado": "SC",
     "municipio": "Criciúma",
     "vagas": "36",
-    "descricao": "Residência multiprofissional (várias profissões da saúde). 36 vagas, com remuneração de até R$ 4.106,09 (bolsa). Inscrições até 04/02/2027.",
+    "descricao": "São 36 vagas para residência multiprofissional em várias profissões da saúde na Universidade do Extremo Sul Catarinense (Unesc). A bolsa chega a R$ 4.106,09. É preciso ter nível superior completo. O programa é em Criciúma.",
     "fonte": "https://unesc.br/residencias-multi-2027",
     "seo": {
       "titulo": "Residência multiprofissional da Unesc (SC): 36 vagas com bolsa"
@@ -27194,7 +27194,7 @@ window.SNAPSHOT = [
     "estado": "PI",
     "municipio": "Uruçuí",
     "vagas": "34",
-    "descricao": "Professor. 34 vagas, com remuneração de até R$ 2.565,32. Inscrições de 18/12/2026 a 29/12/2026.",
+    "descricao": "A Prefeitura de Uruçuí seleciona professor, com 34 vagas. O maior salário é de R$ 2.565,32. É preciso ter nível superior completo.",
     "fonte": "https://transparencia.urucui.pi.gov.br/download.php?file=files/publicacoes/2805/04-edital-n-007-2026-semec_assinado.pdf",
     "seo": {
       "titulo": "Seleção de professores de Uruçuí (PI): 34 vagas"
@@ -27229,7 +27229,7 @@ window.SNAPSHOT = [
     "estado": "GO",
     "municipio": "Catalão",
     "vagas": "2",
-    "descricao": "Professor substituto (mineração e química). 2 vagas, com remuneração de até R$ 5.130,63. Inscrições de 22/12/2026 a 12/01/2027.",
+    "descricao": "São 2 vagas para professor substituto (mineração e química) no Instituto Federal Goiano, campus Catalão. O maior salário é de R$ 5.130,63. É preciso ter nível superior completo.",
     "fonte": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=530&pagina=43",
     "seo": {
       "titulo": "IF Goiano Catalão: professor substituto de mineração e química"
@@ -27264,7 +27264,7 @@ window.SNAPSHOT = [
     "estado": "MA",
     "municipio": "Governador Eugênio Barros",
     "vagas": "174",
-    "descricao": "Vários cargos. 174 vagas, com remuneração de até R$ 2.120,00. Inscrições até 18/12/2026.",
+    "descricao": "A Prefeitura de Governador Eugênio Barros vai preencher 174 vagas em diferentes cargos. A remuneração pode chegar a R$ 2.120,00. Há funções de nível fundamental, médio e superior.",
     "fonte": "https://www.governadoreugeniobarros.ma.gov.br/noticias/noticias/exibe/0047032-edital-de-processo-seletivo-publico-no-0012026",
     "seo": {
       "titulo": "Seleção da Prefeitura de Governador Eugênio Barros (MA): 174 vagas"
@@ -27299,7 +27299,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "São Paulo",
     "vagas": "6",
-    "descricao": "Professor titular. 6 vagas, com remuneração de até R$ 25.261,98. Inscrições de 06/01/2027 a 05/07/2027.",
+    "descricao": "A Escola de Artes, Ciências e Humanidades da USP (EACH) tem 6 vagas para professor titular. O maior salário é de R$ 25.261,98. Exigência: superior (doutorado e livre-docência, conforme o edital). O trabalho é em São Paulo.",
     "fonte": "https://www5.each.usp.br/concursos-docentes-titular/",
     "seo": {
       "titulo": "USP EACH: 6 concursos para professor titular (2027)"
@@ -27334,7 +27334,7 @@ window.SNAPSHOT = [
     "estado": "RN",
     "municipio": "Afonso Bezerra",
     "vagas": "11",
-    "descricao": "Vários cargos. 11 vagas, com remuneração de até R$ 2.500,00. Inscrições de 18/12/2026 a 18/01/2027.",
+    "descricao": "A Câmara Municipal de Afonso Bezerra vai preencher 11 vagas em diferentes cargos. O maior salário é de R$ 2.500,00. Há funções de nível médio e superior.",
     "fonte": "https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-AFONSO-BEZERRA-1.pdf",
     "seo": {
       "titulo": "Concurso da Câmara de Afonso Bezerra (RN) 2026: 11 vagas"
@@ -27369,7 +27369,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Santo Cristo",
     "vagas": "Cadastro reserva",
-    "descricao": "Professor. Cadastro reserva. Inscrições até 08/01/2027.",
+    "descricao": "A Prefeitura de Santo Cristo forma cadastro reserva para a função de professor. É preciso ter nível superior completo.",
     "fonte": "https://www.santocristo.rs.gov.br/site/editais/8579-edital-n-1",
     "seo": {
       "titulo": "Seleções de professores de Santo Cristo (RS) para cadastro reserva"
@@ -27404,7 +27404,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Vale Verde",
     "vagas": "2",
-    "descricao": "Contador e mecânico I. 2 vagas, com remuneração de até R$ 6.941,19. Inscrições até 18/12/2026.",
+    "descricao": "A Prefeitura de Vale Verde seleciona contador e mecânico I, com 2 vagas. O maior salário é de R$ 6.941,19. Há funções de nível fundamental e superior.",
     "fonte": "https://www.diariomunicipal.com.br/famurs/download/materia/92EDAAB6",
     "seo": {
       "titulo": "Seleção da Prefeitura de Vale Verde (RS): contador e mecânico"
@@ -27474,7 +27474,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Ouro Verde",
     "vagas": "Cadastro reserva em 26 cargos",
-    "descricao": "Vários cargos. Cadastro reserva, com remuneração de até R$ 5.183,16. Inscrições até as 18h de 28/12/2026.",
+    "descricao": "Quem for aprovado entra no cadastro reserva da Prefeitura de Ouro Verde em diferentes cargos, para ser chamado quando surgir vaga. O maior salário é de R$ 5.183,16. A escolaridade pedida é de nível fundamental, médio ou superior, de acordo com a função.",
     "fonte": "https://portal.glconsultoria.com.br/edital/ver/361",
     "seo": {
       "titulo": "Concurso da Prefeitura de Ouro Verde (SP) 2026"
@@ -27509,7 +27509,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Bandeira do Sul",
     "vagas": "Conforme os editais",
-    "descricao": "Vários cargos. Conforme os editais, com remuneração de até R$ 8.244,17. Inscrições até 18/12/2026.",
+    "descricao": "A Prefeitura de Bandeira do Sul publicou seleções para diferentes cargos, com remuneração de até R$ 8.244,17. A quantidade de vagas está em cada edital.",
     "fonte": "https://educacao.bandeiradosul.mg.gov.br/processo-seletivo",
     "seo": {
       "titulo": "Seleções da Prefeitura de Bandeira do Sul (MG) 2026"
@@ -27544,7 +27544,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Belo Horizonte",
     "vagas": "Conforme o edital",
-    "descricao": "Enfermeiro supervisor. Conforme o edital, com remuneração de até R$ 5.808,91. Inscrições até 27/12/2026.",
+    "descricao": "Seleção de enfermeiro supervisor em Belo Horizonte, com remuneração de até R$ 5.808,91. É preciso ter nível superior, e o número de vagas está no edital.",
     "fonte": "",
     "seo": {
       "titulo": "Hospital Odilon Behrens (BH): seleção de enfermeiro supervisor"
@@ -27579,7 +27579,7 @@ window.SNAPSHOT = [
     "estado": "ES",
     "municipio": "Vila Velha",
     "vagas": "Cadastro reserva",
-    "descricao": "Professor B (inglês). Cadastro reserva, com remuneração de até R$ 6.712,00. Inscrições de 18/12/2026 a 11/01/2027.",
+    "descricao": "A Secretaria Municipal de Educação de Vila Velha forma cadastro reserva para a função de professor B (inglês). A remuneração pode chegar a R$ 6.712,00. É preciso ter nível superior completo.",
     "fonte": "https://www.vilavelha.es.gov.br/concursos/processo-seletivo-simplificado-do-quadro-do-magisterio-edital-n-o-11-2026-1247",
     "seo": {
       "titulo": "Vila Velha (ES): cadastro reserva de professores de inglês"
@@ -27614,7 +27614,7 @@ window.SNAPSHOT = [
     "estado": "PI",
     "municipio": "Capitão Gervásio Oliveira",
     "vagas": "44 + cadastro reserva",
-    "descricao": "Vários cargos. 44 + cadastro reserva vagas, com remuneração de até R$ 2.565,32. Inscrições até 25/12/2026.",
+    "descricao": "A Prefeitura de Capitão Gervásio Oliveira abriu processo seletivo com 44 vagas e cadastro reserva em diferentes cargos. O maior salário é de R$ 2.565,32. A escolaridade pedida é de nível fundamental, médio ou superior, de acordo com a função.",
     "fonte": "https://inscricao.institutoibed.org/recruitment/show/27",
     "seo": {
       "titulo": "Seleção da Prefeitura de Capitão Gervásio Oliveira (PI): 44 vagas"
@@ -27649,7 +27649,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Porto Alegre",
     "vagas": "37",
-    "descricao": "Residente técnico-superior (várias áreas). 37 vagas, com remuneração de até R$ 2.500,00 (bolsa). Inscrições até 21/12/2026.",
+    "descricao": "A Prefeitura de Porto Alegre tem 37 vagas para residente técnico-superior (várias áreas). A bolsa chega a R$ 2.500,00. É preciso ter nível superior completo.",
     "fonte": "https://prefeitura.poa.br/smap/noticias/processo-seletivo-para-programa-de-residencia-tecnico-superior-tem-inscricoes-ate",
     "seo": {
       "titulo": "Porto Alegre: Residência Técnico-Superior com 37 vagas"
@@ -27684,7 +27684,7 @@ window.SNAPSHOT = [
     "estado": "ES",
     "municipio": "Alegre",
     "vagas": "55",
-    "descricao": "Cuidador escolar. 55 vagas, com remuneração de até R$ 1.621,00. Inscrições de 22/12/2026 a 23/12/2026.",
+    "descricao": "A Prefeitura de Alegre seleciona cuidador escolar, com 55 vagas. A remuneração pode chegar a R$ 1.621,00. É preciso ter nível médio.",
     "fonte": "https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-008-2026-sead-seed/",
     "seo": {
       "titulo": "Seleção de cuidador escolar de Alegre (ES): 55 vagas"
@@ -27754,7 +27754,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Capela do Alto",
     "vagas": "Cadastro reserva",
-    "descricao": "Vários cargos. Cadastro reserva, com remuneração de até R$ 5.373,98. Inscrições até 30/12/2026.",
+    "descricao": "Quem for aprovado entra no cadastro reserva da Prefeitura de Capela do Alto em diferentes cargos, para ser chamado quando surgir vaga. A remuneração pode chegar a R$ 5.373,98. Há funções de nível médio, técnico e superior.",
     "fonte": "https://glconsultoria.com.br/arquivo.php?file=edital/1/360/2515326e6fc11f6a1d93cf299686f6b5.pdf",
     "seo": {
       "titulo": "Seleção da Prefeitura de Capela do Alto (SP) 2026"
@@ -27789,10 +27789,10 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Bauru",
     "vagas": "19 + cadastro reserva",
-    "descricao": "Médicos e vários cargos de nível médio e técnico. 19 + cadastro reserva vagas, com remuneração de até R$ 4.934,38. Inscrições de 18/12/2026 a 27/12/2026.",
+    "descricao": "A Fundação para o Desenvolvimento Médico e Hospitalar (Famesp) seleciona médicos e vários cargos de nível médio e técnico, com 19 vagas e cadastro reserva. O salário vai até R$ 4.934,38. Há funções de nível médio, técnico e superior.",
     "fonte": "https://www.famesp.org.br/processos-seletivos/processos-seletivos.php?id_emp=02&id_pag=1",
     "seo": {
-      "titulo": "Famesp (Bauru): seleções para médicos e cargos de nível médio e técnico"
+      "titulo": "Famesp Bauru: seleção para médicos e nível técnico 2026"
     }
   },
   {
@@ -27824,7 +27824,7 @@ window.SNAPSHOT = [
     "estado": "DF",
     "municipio": "Brasília",
     "vagas": "322 imediatas + cadastro reserva",
-    "descricao": "Especialista em saúde. 322 vagas, com remuneração de até R$ 4.191,37. Inscrições de 17/02/2027 a 09/03/2027.",
+    "descricao": "A Secretaria de Estado de Saúde do Distrito Federal (SES-DF) seleciona especialista em saúde, com 322 vagas e cadastro reserva. A remuneração pode chegar a R$ 4.191,37. É preciso ter nível superior completo. O trabalho é em Brasília.",
     "fonte": "https://www.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA",
     "seo": {
       "titulo": "Concurso SES-DF: 322 vagas para especialista em saúde"
@@ -27859,7 +27859,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "São Paulo",
     "vagas": "1",
-    "descricao": "Professor titular. 1 vaga, com remuneração de até R$ 25.261,98. Inscrições de 18/12/2026 a 15/06/2027.",
+    "descricao": "É uma vaga para professor titular no Instituto de Matemática e Estatística da USP (IME). O maior salário é de R$ 25.261,98. Exigência: superior (doutorado e livre-docência, conforme o edital). O trabalho é em São Paulo.",
     "fonte": "https://www.ime.usp.br/concursos/",
     "seo": {
       "titulo": "USP IME: concurso para professor titular"
@@ -27894,7 +27894,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "São Carlos",
     "vagas": "1",
-    "descricao": "Professor doutor (química ambiental). 1 vaga, com remuneração de até R$ 16.994,01. Inscrições de 11/01/2027 a 12/04/2027.",
+    "descricao": "O Instituto de Química de São Carlos da USP (IQSC) tem uma vaga para professor doutor (química ambiental). A remuneração pode chegar a R$ 16.994,01. Exigência: superior (doutorado).",
     "fonte": "https://www.doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-n-iqsc-usp-026-2026-de-15-de-dezembro-de-2026-202612151342249367236115",
     "seo": {
       "titulo": "USP São Carlos (IQSC): professor doutor em química ambiental"
@@ -27929,7 +27929,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Assis",
     "vagas": "1",
-    "descricao": "Professor assistente. 1 vaga, com remuneração de até R$ 16.994,01. Inscrições de 04/01/2027 a 03/02/2027.",
+    "descricao": "A Universidade Estadual Paulista (Unesp), campus Assis, tem uma vaga para professor assistente. A remuneração pode chegar a R$ 16.994,01. A vaga exige nível superior completo.",
     "fonte": "https://inscricoes.unesp.br/concurso/6500",
     "seo": {
       "titulo": "Unesp Assis: concurso para professor assistente"
@@ -27999,7 +27999,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Arapeí",
     "vagas": "5",
-    "descricao": "Motorista. 5 vagas, com remuneração de até R$ 1.621,00. Inscrições até 23/12/2026.",
+    "descricao": "A Prefeitura de Arapeí tem 5 vagas para motorista. A remuneração pode chegar a R$ 1.621,00. É preciso ter nível fundamental.",
     "fonte": "https://www.arapei.sp.gov.br/portal/editais/3",
     "seo": {
       "titulo": "Seleção de motorista de Arapeí (SP): 5 vagas"
@@ -28069,7 +28069,7 @@ window.SNAPSHOT = [
     "estado": "SC",
     "municipio": "Itapoá",
     "vagas": "1",
-    "descricao": "Fonoaudiólogo. 1 vaga, com remuneração de até R$ 8.152,37. Inscrições até 03/01/2027.",
+    "descricao": "É uma vaga para fonoaudiólogo na Prefeitura de Itapoá. A remuneração pode chegar a R$ 8.152,37. A vaga exige nível superior completo.",
     "fonte": "https://diariomunicipal.sc.gov.br/atos/8672480",
     "seo": {
       "titulo": "Itapoá (SC): seleção de fonoaudiólogo"
@@ -28104,7 +28104,7 @@ window.SNAPSHOT = [
     "estado": "PI",
     "municipio": "Pio IX",
     "vagas": "1",
-    "descricao": "Professor substituto (EBTT) no campus Pio IX. 1 vaga, com remuneração de até R$ 8.058,29. Inscrições até 04/01/2027.",
+    "descricao": "O Instituto Federal do Piauí (IFPI) seleciona professor substituto (EBTT) no campus Pio IX, com uma vaga. O salário vai até R$ 8.058,29. A vaga exige nível superior completo.",
     "fonte": "https://seletivos.ifpi.edu.br/",
     "seo": {
       "titulo": "IFPI Pio IX: seleção de professor substituto"
@@ -28139,7 +28139,7 @@ window.SNAPSHOT = [
     "estado": "MS",
     "municipio": "Dourados",
     "vagas": "14",
-    "descricao": "Professor visitante. 14 vagas, com remuneração de até R$ 13.753,96. Inscrições até 15/01/2027.",
+    "descricao": "A Universidade Federal da Grande Dourados (UFGD) seleciona professor visitante, com 14 vagas. A remuneração pode chegar a R$ 13.753,96. Exigência: superior (doutorado, conforme o edital).",
     "fonte": "https://files.ufgd.edu.br/arquivos/arquivos/78/PROFESSOR-VISITANTE-GRADUACAO-PSSPV/PSSPV%20-%202027/Edital_de_Abertura_CCS_14_PSSPV-2027.1.pdf",
     "seo": {
       "titulo": "UFGD: seleção de professores visitantes com 14 vagas"
@@ -28174,7 +28174,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Itaúna",
     "vagas": "Cadastro reserva",
-    "descricao": "Vários cargos. Cadastro reserva, com remuneração de até R$ 3.465,85. Inscrições de 21/12/2026 a 30/12/2026.",
+    "descricao": "A Prefeitura de Itaúna faz processo seletivo para montar um cadastro reserva em diferentes cargos. O salário vai até R$ 3.465,85. A escolaridade pedida é de nível fundamental ou superior, de acordo com a função.",
     "fonte": "https://www.itauna.mg.gov.br/portal/editais/3",
     "seo": {
       "titulo": "Seleção da Prefeitura de Itaúna (MG) para cadastro reserva"
@@ -28209,7 +28209,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Consulte o edital",
     "vagas": "1",
-    "descricao": "Professor substituto (engenharia elétrica). 1 vaga, com remuneração de até R$ 8.340,33. Inscrições de 18/12/2026 a 27/12/2026.",
+    "descricao": "A Universidade Federal de Ouro Preto (UFOP) tem uma vaga para professor substituto (engenharia elétrica). A remuneração pode chegar a R$ 8.340,33. A vaga exige nível superior completo.",
     "fonte": "https://concurso.ufop.br/editais/professor-substituto",
     "seo": {
       "titulo": "UFOP: professor substituto de engenharia elétrica"
@@ -28244,7 +28244,7 @@ window.SNAPSHOT = [
     "estado": "PI",
     "municipio": "Bom Jesus e outros campi",
     "vagas": "3",
-    "descricao": "Professor substituto (inclui física e matemática). 3 vagas, com remuneração de até R$ 8.058,29. Inscrições até 29/12/2026.",
+    "descricao": "A Universidade Federal do Piauí (UFPI) seleciona professor substituto (inclui física e matemática), com 3 vagas. O maior salário é de R$ 8.058,29. É preciso ter nível superior completo. O trabalho é em Bom Jesus e outros campi.",
     "fonte": "https://ufpi.br/ultimas-noticias-professor-substituto/70513-cpce-bom-jesus-selecao-professor-substituto-ed-13-2026-cpce-matematica",
     "seo": {
       "titulo": "UFPI: professores substitutos (Bom Jesus e Teresina)"
@@ -28279,7 +28279,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Maquiné",
     "vagas": "Cadastro reserva",
-    "descricao": "Psicopedagogo. Cadastro reserva, com remuneração de até R$ 1.884,58. Inscrições até 21/12/2026.",
+    "descricao": "Seleção da Prefeitura de Maquiné para cadastro reserva de psicopedagogo. A remuneração pode chegar a R$ 1.884,58. É preciso ter nível superior completo.",
     "fonte": "https://maquine.rs.gov.br/concurso/view/263/pss-035-26-psicopedagogo",
     "seo": {
       "titulo": "Seleção de psicopedagogo de Maquiné (RS)"
@@ -28349,7 +28349,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Alegrete, Frederico Westphalen e outros campi",
     "vagas": "6",
-    "descricao": "Professor substituto (administração, sociologia, educação especial, ciências da natureza e outras). 6 vagas, com remuneração de até R$ 8.340,33. Inscrições de 21/12/2026 a 03/01/2027.",
+    "descricao": "O Instituto Federal Farroupilha (IFFar) tem 6 vagas para professor substituto (administração, sociologia, educação especial, ciências da natureza e outras). O maior salário é de R$ 8.340,33. É preciso ter nível superior completo. O trabalho é em Alegrete, Frederico Westphalen e outros campi.",
     "fonte": "https://www.iffarroupilha.edu.br/editais-alegrete",
     "seo": {
       "titulo": "IFFar: seleções de professor substituto"
@@ -28384,7 +28384,7 @@ window.SNAPSHOT = [
     "estado": "PR",
     "municipio": "Consulte o edital",
     "vagas": "3",
-    "descricao": "Vários cargos. 3 vagas, com remuneração de até R$ 5.340,48. Inscrições até 14/01/2027.",
+    "descricao": "O Consórcio Intermunicipal Multifinalitário Vale do Piquiri (Cimvap) vai preencher 3 vagas em diferentes cargos. O maior salário é de R$ 5.340,48. É preciso ter nível superior completo. A inscrição é gratuita.",
     "fonte": "https://portal.editais.legalleconcursos.com.br/edital/ver/2586",
     "seo": {
       "titulo": "Seleção do Cimvap (PR), consórcio do Vale do Piquiri"
@@ -28419,7 +28419,7 @@ window.SNAPSHOT = [
     "estado": "RS",
     "municipio": "Forquetinha",
     "vagas": "2",
-    "descricao": "Instrutor de atividades físicas. 2 vagas, com remuneração de até R$ 3.000,00. Inscrições até 24/12/2026.",
+    "descricao": "A Prefeitura de Forquetinha tem 2 vagas para instrutor de atividades físicas. O maior salário é de R$ 3.000,00. É preciso ter nível superior completo.",
     "fonte": "https://www.forquetinha.rs.gov.br/portal/noticias/0/3/1044/abertas-inscricoes-para-instrutor-de-atividades-fisicas",
     "seo": {
       "titulo": "Seleção de instrutor de atividades físicas de Forquetinha (RS)"
@@ -28454,7 +28454,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Taiobeiras",
     "vagas": "Cadastro reserva",
-    "descricao": "Auxiliar de turma e profissional de apoio escolar. Cadastro reserva. Inscrições até 20/12/2026.",
+    "descricao": "Seleção da Secretaria Municipal da Educação de Taiobeiras para cadastro reserva de auxiliar de turma e profissional de apoio escolar. É preciso ter nível médio.",
     "fonte": "https://www.taiobeiras.mg.gov.br/portal/leis_decretos/14978/",
     "seo": {
       "titulo": "Seleção da Educação de Taiobeiras (MG) 2026"
@@ -28489,7 +28489,7 @@ window.SNAPSHOT = [
     "estado": "MT",
     "municipio": "Ponte Branca",
     "vagas": "41 + cadastro reserva",
-    "descricao": "Vários cargos. 41 + cadastro reserva vagas, com remuneração de até R$ 5.771,96. Inscrições de 22/12/2026 a 20/01/2027.",
+    "descricao": "A Prefeitura de Ponte Branca abriu concurso com 41 vagas e cadastro reserva em diferentes cargos. O salário vai até R$ 5.771,96. A escolaridade pedida é de nível fundamental, médio, técnico ou superior, de acordo com a função.",
     "fonte": "https://anexos-r2.selecao.net.br/uploads/41/concursos/303/anexos/c7dc7c74-265a-4355-8d8a-d236325714da.pdf",
     "seo": {
       "titulo": "Concurso da Prefeitura de Ponte Branca (MT): 41 vagas"
@@ -28524,7 +28524,7 @@ window.SNAPSHOT = [
     "estado": "BA",
     "municipio": "Consulte o edital",
     "vagas": "1 + cadastro reserva",
-    "descricao": "Enfermeiro. 1 + cadastro reserva vagas, com remuneração de até R$ 3.418,41. Inscrições até 18/12/2026.",
+    "descricao": "O Consórcio Interfederativo de Saúde do Alto Sertão seleciona enfermeiro, com uma vaga e cadastro reserva. A remuneração pode chegar a R$ 3.418,41. A vaga exige nível superior completo.",
     "fonte": "https://cisaltosertao.ba.gov.br/transparencia/publicacoes/processos-seletivos/",
     "seo": {
       "titulo": "Seleção de enfermeiro do CIS Alto Sertão (BA)"
@@ -28594,7 +28594,7 @@ window.SNAPSHOT = [
     "estado": "SC",
     "municipio": "Brusque",
     "vagas": "1",
-    "descricao": "Orientador pedagógico (Colégio Universitário). 1 vaga. Inscrições até 06/01/2027.",
+    "descricao": "É uma vaga para orientador pedagógico (Colégio Universitário) na Fundação Educacional de Brusque (Febe). A vaga exige nível superior completo.",
     "fonte": "https://www.unifebe.edu.br/site/atos-oficiais/edital-febe-n-o-672026-processo-seletivo-geral-psg-tecnico-administrativo-orientador-pedagogico/",
     "seo": {
       "titulo": "Febe (Brusque): seleção de orientador pedagógico"
@@ -28629,7 +28629,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Severínia",
     "vagas": "Cadastro reserva",
-    "descricao": "Professor de educação básica I e II. Cadastro reserva, com remuneração de até R$ 25,65 por hora-aula. Inscrições até 30/12/2026.",
+    "descricao": "A Prefeitura de Severínia forma cadastro reserva para a função de professor de educação básica I e II. O pagamento chega a R$ 25,65 por hora-aula. É preciso ter nível superior completo.",
     "fonte": "https://www.severinia.sp.gov.br/documentos/20261211082003.pdf",
     "seo": {
       "titulo": "Seleções de professores temporários de Severínia (SP)"
@@ -28664,7 +28664,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "São Gotardo",
     "vagas": "Vagas + cadastro reserva",
-    "descricao": "Vários cargos da educação. Vagas + cadastro reserva. Inscrições até 21/12/2026.",
+    "descricao": "A Prefeitura de São Gotardo seleciona profissionais na educação em diferentes cargos, com vagas imediatas e cadastro reserva. Há funções de nível fundamental, médio e superior.",
     "fonte": "https://www.saogotardo.mg.gov.br/anexos/6b1c613cc4679_EDITAL_PROCSIMPLIFICADO.pdf",
     "seo": {
       "titulo": "Seleção da Educação de São Gotardo (MG) 2026"
@@ -28699,7 +28699,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Santana do Paraíso",
     "vagas": "244",
-    "descricao": "Vários cargos da educação. 244 vagas, com remuneração de até R$ 5.857,26. Inscrições até 28/12/2026.",
+    "descricao": "São 244 vagas na educação em diferentes cargos na Prefeitura de Santana do Paraíso. A remuneração pode chegar a R$ 5.857,26. Há funções de nível fundamental, médio e superior.",
     "fonte": "https://santanadoparaiso.mg.gov.br/detalhe-do-processo-seletivo/info/processo-seletivo-simplificado-n-001-2027--educacao--contratacao-temporaria-e-formacao-de-cadastro-de-reserva/9",
     "seo": {
       "titulo": "Seleção da Educação de Santana do Paraíso (MG): 244 vagas"
@@ -28734,7 +28734,7 @@ window.SNAPSHOT = [
     "estado": "MT",
     "municipio": "Cuiabá e interior de MT",
     "vagas": "Cadastro reserva",
-    "descricao": "Analista judiciário e técnico judiciário. Cadastro reserva, com remuneração de até R$ 16.040,88. Inscrições de 11/01/2027 a 12/02/2027.",
+    "descricao": "Seleção do Tribunal Regional do Trabalho da 23ª Região (TRT-23) para cadastro reserva de analista judiciário e técnico judiciário. O salário vai até R$ 16.040,88. É preciso ter nível superior completo. O trabalho é em Cuiabá e interior de MT.",
     "fonte": "https://portal.trt23.jus.br/portal/noticias/fundacao-carlos-chagas-e-escolhida-para-organizar-o-concurso-publico-de-servidores",
     "seo": {
       "titulo": "Concurso TRT-23 (MT): analista e técnico judiciário"
@@ -28804,7 +28804,7 @@ window.SNAPSHOT = [
     "estado": "MT",
     "municipio": "Santo Antônio do Leverger",
     "vagas": "92 + cadastro reserva",
-    "descricao": "Vários cargos. 92 + cadastro reserva vagas, com remuneração de até R$ 4.628,86. Inscrições até 29/12/2026.",
+    "descricao": "São 92 vagas e cadastro reserva em diferentes cargos na Prefeitura de Santo Antônio do Leverger. O salário vai até R$ 4.628,86. Há funções de nível fundamental, médio, técnico e superior.",
     "fonte": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/26025/",
     "seo": {
       "titulo": "Prefeitura de Santo Antônio do Leverger (MT): 92 vagas"
@@ -28839,7 +28839,7 @@ window.SNAPSHOT = [
     "estado": "PR",
     "municipio": "Jesuítas",
     "vagas": "34",
-    "descricao": "Vários cargos. 34 vagas, com remuneração de até R$ 15.574,22. Inscrições de 21/12/2026 a 03/02/2027.",
+    "descricao": "São 34 vagas em diferentes cargos na Prefeitura de Jesuítas. O salário vai até R$ 15.574,22. A escolaridade pedida é de nível médio, técnico ou superior, de acordo com a função.",
     "fonte": "https://concursos.unioeste.br/concursos/publicacoes/PREFEITURA+MUNICIPAL+DE+JESU%C3%8DTAS/181",
     "seo": {
       "titulo": "Concurso da Prefeitura de Jesuítas (PR): 34 vagas"
@@ -28874,7 +28874,7 @@ window.SNAPSHOT = [
     "estado": "PR",
     "municipio": "Moreira Sales",
     "vagas": "2",
-    "descricao": "Professor. 2 vagas, com remuneração de até R$ 2.512,97. Inscrições até 18/12/2026.",
+    "descricao": "São 2 vagas para professor na Prefeitura de Moreira Sales. O maior salário é de R$ 2.512,97. Há funções de nível médio e superior. A inscrição é gratuita.",
     "fonte": "https://www.moreirasales.pr.gov.br/2026/12/15/abertura-de-teste-seletivo-pss-area-da-educacao/",
     "seo": {
       "titulo": "Seleção de professores de Moreira Sales (PR)"
@@ -28944,7 +28944,7 @@ window.SNAPSHOT = [
     "estado": "CE",
     "municipio": "Baturité",
     "vagas": "195",
-    "descricao": "Vários cargos da educação. 195 vagas, com remuneração de até R$ 2.719,08. Inscrições até 18/12/2026.",
+    "descricao": "A Secretaria Municipal da Educação de Baturité abriu processo seletivo com 195 vagas na educação em diferentes cargos. O maior salário é de R$ 2.719,08. Há funções de nível fundamental, médio e superior.",
     "fonte": "https://www.institutomultieducacional.org.br/storage/docs/kzgYHHoqAcQi4MK52JI8IAxpZ4np1WfNS6ufqclT.pdf",
     "seo": {
       "titulo": "Seleção da Educação de Baturité (CE): 195 vagas"
@@ -28979,10 +28979,10 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Circuito das Águas Paulista",
     "vagas": "25",
-    "descricao": "Vários cargos. 25 vagas, com remuneração de até R$ 5.390,02. Inscrições de 21/12/2026 a 03/02/2027.",
+    "descricao": "O Consórcio Intermunicipal de Saúde do Circuito das Águas (Conisca) abriu processo seletivo com 25 vagas na saúde em diferentes cargos. A remuneração pode chegar a R$ 5.390,02. Há funções de nível fundamental, médio, técnico e superior.",
     "fonte": "https://www.conisca.com.br/site/processo_seletivo_site/processo_seletivo_site.php",
     "seo": {
-      "titulo": "Seleção do Conisca (SP), consórcio de saúde do Circuito das Águas: 25 vagas"
+      "titulo": "Seleção Conisca (SP) 2027: 25 vagas na saúde"
     }
   },
   {
@@ -29014,7 +29014,7 @@ window.SNAPSHOT = [
     "estado": "MG",
     "municipio": "Itanhandu",
     "vagas": "Cadastro reserva",
-    "descricao": "Professor de educação básica I. Cadastro reserva, com remuneração de até R$ 3.368,39. Inscrições de 04/01/2027 a 22/01/2027.",
+    "descricao": "Seleção da Prefeitura de Itanhandu para cadastro reserva de professor de educação básica I. O salário vai até R$ 3.368,39. A escolaridade pedida é de nível médio ou superior, de acordo com a função.",
     "fonte": "https://www.itanhandu.mg.gov.br/portal/images/DIVULGACAO/2026/Edital%20003%202026%20PND%20educacao.pdf",
     "seo": {
       "titulo": "Seleção de professores de Itanhandu (MG) 2027"
@@ -29049,7 +29049,7 @@ window.SNAPSHOT = [
     "estado": "AP",
     "municipio": "Macapá",
     "vagas": "4",
-    "descricao": "Professor regente. 4 vagas, com remuneração de até R$ 1.850,00 (bolsa). Inscrições até 28/12/2026.",
+    "descricao": "A Universidade Federal do Amapá (Unifap) seleciona professor regente, com 4 vagas. A bolsa chega a R$ 1.850,00. É preciso ter nível superior completo. O trabalho é em Macapá.",
     "fonte": "https://www2.unifap.br/ead/ps2026/",
     "seo": {
       "titulo": "Unifap: seleção de professores regentes com bolsa"
@@ -29084,10 +29084,10 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Monte Alegre do Sul",
     "vagas": "15 + 45 cadastro reserva",
-    "descricao": "Professor de educação básica I e II. 15 + 45 cadastro reserva vagas, com remuneração de até R$ 2.722,95. Inscrições até 05/01/2027.",
+    "descricao": "A Prefeitura de Monte Alegre do Sul seleciona professor de educação básica I e II, com 15 vagas e mais 45 em cadastro reserva. O maior salário é de R$ 2.722,95. É preciso ter nível superior completo.",
     "fonte": "https://consulpam.com.br/index.php?menu=concursos&acao=ver&id=891",
     "seo": {
-      "titulo": "Seleção de professores de Monte Alegre do Sul (SP): 15 vagas + 45 de reserva"
+      "titulo": "Seleção de professores Monte Alegre do Sul (SP) 2027"
     }
   },
   {
@@ -29119,7 +29119,7 @@ window.SNAPSHOT = [
     "estado": "ES",
     "municipio": "Aracruz",
     "vagas": "35",
-    "descricao": "Guarda-vidas. 35 vagas, com remuneração de até R$ 2.181,48. Inscrições até 21/12/2026.",
+    "descricao": "São 35 vagas para guarda-vidas na Prefeitura de Aracruz. O maior salário é de R$ 2.181,48. É preciso ter nível fundamental.",
     "fonte": "https://aracruz.es.gov.br/noticias/prefeitura-de-aracruz-reabre-inscricoes-para-contratacao-de-guarda-vidas-15765",
     "seo": {
       "titulo": "Seleção de guarda-vidas de Aracruz (ES): 35 vagas (reaberta)"
@@ -29149,12 +29149,12 @@ window.SNAPSHOT = [
     "abertura": "",
     "encerramento": "2026-12-23T23:59",
     "id": "sao-goncalo-rj-guarda-municipal-2026",
-    "titulo": "Concurso da Guarda Municipal de São Gonçalo (RJ): 101 vagas (prorrogado)",
+    "titulo": "Concurso da Guarda Municipal de São Gonçalo (RJ), com prazo prorrogado",
     "instituicao": "Prefeitura de São Gonçalo",
     "estado": "RJ",
     "municipio": "São Gonçalo",
     "vagas": "100 imediatas + 500 cadastro reserva",
-    "descricao": "Guarda municipal nível II. 101 vagas, com remuneração de até R$ 4.535,54. Inscrições até 23/12/2026.",
+    "descricao": "A Prefeitura de São Gonçalo tem 100 vagas e mais 500 em cadastro reserva para guarda municipal nível II. A remuneração pode chegar a R$ 4.535,54. Há funções de nível médio e superior.",
     "fonte": "https://selecon.selecao.net.br/informacoes/73/",
     "seo": {
       "titulo": "Concurso da Guarda Municipal de São Gonçalo"
@@ -29189,7 +29189,7 @@ window.SNAPSHOT = [
     "estado": "TO",
     "municipio": "Colinas do Tocantins",
     "vagas": "3",
-    "descricao": "Professor formador. 3 vagas, com remuneração de até R$ 1.850,00 (bolsa). Inscrições até 18/12/2026.",
+    "descricao": "O Instituto Federal do Tocantins (IFTO), campus Colinas do Tocantins, tem 3 vagas para professor formador. A bolsa chega a R$ 1.850,00. É preciso ter nível superior completo.",
     "fonte": "https://www.ifto.edu.br/colinas",
     "seo": {
       "titulo": "IFTO Colinas do Tocantins: seleção de professores formadores"
@@ -29949,7 +29949,7 @@ window.SNAPSHOT = [
     "escolaridade": "Fundamental com qualificação profissional ou Médio técnico",
     "fluxoContinuo": false,
     "isencao": "Para inscritos no CadÚnico de baixa renda, mas o prazo de pedido terminou em 14/12/2026.",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-17",
@@ -30124,7 +30124,7 @@ window.SNAPSHOT = [
     "escolaridade": "Superior completo",
     "fluxoContinuo": false,
     "isencao": "Não informado pela instituição",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-17",
@@ -30159,7 +30159,7 @@ window.SNAPSHOT = [
     "escolaridade": "Mestrado ou graduação, conforme as regras do edital",
     "fluxoContinuo": false,
     "isencao": "Não se aplica",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "verificado": true,
     "verificadoEm": "2026-12-17",
     "criadoEm": "2026-12-17",
@@ -30392,7 +30392,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://iftm.edu.br/copese/idiomas/",
     "siteOficial": "https://iftm.edu.br",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Cursos de idiomas IFTM 2027: inglês, espanhol e francês"
     }
@@ -30872,7 +30872,7 @@ window.SNAPSHOT = [
     "escolaridade": "Ensino médio completo",
     "descricao": "Seleção para a primeira turma de Licenciatura em Pedagogia, à noite, nos novos campi do IFPE no Agreste e na Mata Norte. A classificação combina as notas de Português e Matemática do histórico escolar (peso 6) com uma prova de redação (peso 4). É uma graduação pública e gratuita para quem quer ser professor.",
     "prerequisitos": "Ensino médio concluído (requisito de ingresso em graduação). Há reserva de vagas por ações afirmativas, com envio de documentos para aferição da autodeclaração no período de inscrição.",
-    "documentos": "Inscrição gratuita pela internet em ingresso.ifpe.edu.br (Edital 55/2026; a notícia oficial cita também o número 53/2026 — confira o edital). Redação em 10/01/2027, das 9h às 11h; resultado final e convocação em 22/01/2027; aulas a partir de 15/02/2027.",
+    "documentos": "Inscrição gratuita pela internet em ingresso.ifpe.edu.br (Edital 55/2026; a notícia oficial cita também o número 53/2026; confira no edital). Redação em 10/01/2027, das 9h às 11h; resultado final e convocação em 22/01/2027; aulas a partir de 15/02/2027.",
     "abertura": "2026-12-15",
     "encerramento": "2026-12-28",
     "fluxoContinuo": false,
@@ -31336,7 +31336,7 @@ window.SNAPSHOT = [
     "fonte": "https://concursos.ufopa.edu.br/concursos/processo-seletivo-simplificado-para-professor-substituto-e-profissional-tecnico-especializado-em-lingua-de-sinais/",
     "fonteTipo": "oficial",
     "seo": {
-      "titulo": "Ufopa: 25 vagas para professor substituto e técnico em linguagem de sinais"
+      "titulo": "Ufopa: 25 vagas de professor substituto e Libras"
     },
     "id": "ufopa-substitutos-sinais-dez-2026",
     "titulo": "Ufopa: 25 vagas para professor substituto e técnico em linguagem de sinais",
@@ -31406,7 +31406,7 @@ window.SNAPSHOT = [
     "fonte": "https://portal.ifrn.edu.br",
     "fonteTipo": "oficial",
     "seo": {
-      "titulo": "IFRN: professores substitutos em Santa Cruz, Currais Novos e São Paulo do Potengi"
+      "titulo": "IFRN: professor substituto em 3 campi (editais 97 e 98)"
     },
     "id": "ifrn-substitutos-editais-97-98-2026",
     "titulo": "IFRN: professores substitutos em Santa Cruz, Currais Novos e São Paulo do Potengi",
@@ -31441,7 +31441,7 @@ window.SNAPSHOT = [
     "fonte": "https://app.uff.br/cpd/processoSeletivo/listarTodos.cpd",
     "fonteTipo": "oficial",
     "seo": {
-      "titulo": "UFF: professor substituto de Psicologia da Educação, Física e Direito (editais 168 a 170)"
+      "titulo": "UFF: professor substituto (editais 168 a 170/2026)"
     },
     "id": "uff-substitutos-editais-168-170-2026",
     "titulo": "UFF: professor substituto de Psicologia da Educação, Física e Direito (editais 168 a 170)",
@@ -31584,7 +31584,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.ifto.edu.br/editais/em-aberto",
     "fonteTipo": "oficial",
     "seo": {
-      "titulo": "IFTO: 31 vagas para técnicos de AEE e tradutores e intérpretes de Libras"
+      "titulo": "IFTO: 31 vagas para AEE e intérprete de Libras"
     },
     "id": "ifto-aee-libras-2026",
     "titulo": "IFTO: 31 vagas para técnicos de AEE e tradutores e intérpretes de Libras",
@@ -31759,7 +31759,7 @@ window.SNAPSHOT = [
     "fonte": "",
     "fonteTipo": "secundaria",
     "seo": {
-      "titulo": "Charrua (RS): seleção de professores e monitores (inscrições prorrogadas)"
+      "titulo": "Seleção de professores e monitores Charrua (RS)"
     },
     "id": "charrua-rs-educacao-2026",
     "titulo": "Charrua (RS): seleção de professores e monitores (inscrições prorrogadas)",
@@ -32179,7 +32179,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.ciop.sp.gov.br/portal/servicos/1055/concursos-e-processos-seletivos-disponiveis/",
     "fonteTipo": "oficial",
     "seo": {
-      "titulo": "CIOP (Presidente Prudente, SP): 40 vagas de agente de apoio educacional"
+      "titulo": "CIOP Presidente Prudente: 40 vagas de apoio educacional"
     },
     "id": "ciop-presidente-prudente-apoio-educacional-2026",
     "titulo": "CIOP (Presidente Prudente, SP): 40 vagas de agente de apoio educacional",
@@ -32704,7 +32704,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.uesc.br",
     "fonteTipo": "oficial",
     "seo": {
-      "titulo": "UESC: 6 vagas de professor bolsista na Licenciatura em Filosofia da Terra"
+      "titulo": "UESC: professor bolsista em Filosofia da Terra 2027"
     },
     "id": "uesc-bolsistas-filosofia-da-terra-2027",
     "titulo": "UESC: 6 vagas de professor bolsista na Licenciatura em Filosofia da Terra",
@@ -32807,7 +32807,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.passaefica.rn.gov.br/",
     "fonte": "https://passaefica.rn.gov.br/processoseletivo.php",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Passa e Fica (RN): 60 vagas temporárias"
     },
@@ -32879,7 +32879,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.ufv.br",
     "fonteTipo": "oficial",
     "seo": {
-      "titulo": "UFV Rio Paranaíba: professor substituto de Estatística e Ciência de Dados"
+      "titulo": "UFV Rio Paranaíba: professor substituto de Estatística"
     },
     "id": "ufv-rio-paranaiba-substituto-estatistica-2027",
     "titulo": "UFV Rio Paranaíba: professor substituto de Estatística e Ciência de Dados",
@@ -33474,7 +33474,7 @@ window.SNAPSHOT = [
     "fonte": "https://fhste.com.br/concursos",
     "fonteTipo": "oficial",
     "seo": {
-      "titulo": "Hospital Santa Terezinha de Erechim (RS): seleção para copa, cozinha e limpeza"
+      "titulo": "Hospital Santa Terezinha Erechim: seleção 2027"
     },
     "id": "fhste-erechim-seletivo-2027",
     "titulo": "Hospital Santa Terezinha de Erechim (RS): seleção para copa, cozinha e limpeza",
@@ -33682,7 +33682,7 @@ window.SNAPSHOT = [
     "linkInscricao": "",
     "siteOficial": "https://www.cgirsrms.ce.gov.br/",
     "fonte": "https://www.cgirsrms.ce.gov.br/publicacoes",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "CGIRS-RMS (Sobral, CE): 32 vagas em consórcio de resíduos sólidos"
     },
@@ -33719,7 +33719,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.inova.unicamp.br",
     "fonteTipo": "oficial",
     "seo": {
-      "titulo": "Unicamp: disciplina on-line gratuita para mestrandos e doutorandos (IN001)"
+      "titulo": "Unicamp: disciplina on-line gratuita IN001 (2027)"
     },
     "id": "unicamp-in001-trilha-conhecimento-inovacao-2027",
     "titulo": "Unicamp: disciplina on-line gratuita para mestrandos e doutorandos (IN001)",
@@ -34240,7 +34240,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-21",
     "criadoEm": "2026-12-21",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Não se aplica.",
     "linkEdital": "",
     "linkInscricao": "https://uspdigital.usp.br/apolo/",
@@ -34311,7 +34311,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-21",
     "criadoEm": "2026-12-21",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Não se aplica.",
     "linkEdital": "https://www.faifsul.org/manager/uploads/editaisfiles/edital-faifsul-n-173-2026-a-r-744.pdf",
     "linkInscricao": "https://autonomiaerenda.com.br/",
@@ -34346,7 +34346,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-21",
     "criadoEm": "2026-12-21",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Não se aplica.",
     "linkEdital": "",
     "linkInscricao": "https://servicos.sjc.sp.gov.br/qualifica/inscricao.aspx",
@@ -34486,7 +34486,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-21",
     "criadoEm": "2026-12-21",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Não se aplica.",
     "linkEdital": "https://cultura.rj.gov.br/wp-content/uploads/2026/12/Edital-Cultura-Presente-Ao-Vivo-e-a-Cores_DOERJ.pdf",
     "linkInscricao": "",
@@ -34557,7 +34557,7 @@ window.SNAPSHOT = [
     "verificadoEm": "2026-12-21",
     "criadoEm": "2026-12-21",
     "parceiro": false,
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "isencao": "Informação não confirmada. Consulte o edital.",
     "linkEdital": "https://www.ba.gov.br/pge/editais",
     "linkInscricao": "",
@@ -34651,7 +34651,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://itame.selecao.net.br/informacoes/40/",
     "siteOficial": "",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso da Prefeitura de Corumbaíba (GO): 209 vagas"
     }
@@ -34743,7 +34743,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "4 imediatas + 38 cadastro reserva",
     "escolaridade": "Médio e superior",
-    "descricao": "Seleção da agência que cuida da gestão da bacia do Rio São Francisco. A prova objetiva será em 07/03/2027.",
+    "descricao": "Seleção da agência que cuida da gestão da bacia do Rio São Francisco. A prova objetiva será em 07/03/2027. Escolaridade exigida: médio e superior. A taxa é de R$ 60 a R$ 120.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-07T18:00",
@@ -34953,7 +34953,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Técnico ou superior, conforme a área",
-    "descricao": "Seleção de professores de fora do IFPE para o Projeto Pronasci Juventude. A validade é de 12 meses.",
+    "descricao": "Seleção de professores de fora do IFPE para o Projeto Pronasci Juventude. A validade é de 12 meses. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -35036,7 +35036,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://portal.concursos.ifmg.edu.br/edital/ver/194",
     "siteOficial": "https://www.ifmg.edu.br",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "IFMG Betim: professor visitante de Letras e Inglês"
     }
@@ -35093,7 +35093,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Médio, magistério ou superior",
-    "descricao": "Dois processos seletivos (001 e 002/2026) para a rede municipal, com avaliação de títulos.",
+    "descricao": "Dois processos seletivos (001 e 002/2026) para a rede municipal, com avaliação de títulos. Escolaridade exigida: médio, magistério ou superior. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-11",
@@ -35163,7 +35163,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Médio",
-    "descricao": "Seleção de conselheiros tutelares suplentes, com inscrição por e-mail e documentos em um único PDF.",
+    "descricao": "Seleção de conselheiros tutelares suplentes, com inscrição por e-mail e documentos em um único PDF. É preciso ter nível médio. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-12",
@@ -35268,7 +35268,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Vagas e cadastro reserva, conforme os editais",
     "escolaridade": "Fundamental a superior",
-    "descricao": "Um concurso e um processo seletivo, com inscrições pela Fundatec prorrogadas até 18/01/2027.",
+    "descricao": "Um concurso e um processo seletivo, com inscrições pela Fundatec prorrogadas até 18/01/2027. Escolaridade exigida: fundamental a superior. A taxa é de R$ 70 a R$ 140.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-11-19",
@@ -35316,7 +35316,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://institutopensato.org.br/area-candidato/inscrever/hospital-sao-francisco-de-assis-2027-edital-002",
     "siteOficial": "",
     "fonte": "https://institutopensato.org.br/residencia-medica/hospital-sao-francisco-de-assis-2027-edital-002",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Residência médica no Hospital São Francisco, Jacareí (SP)"
     }
@@ -35351,7 +35351,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://institutopensato.org.br/area-candidato/inscrever/hospital-regional-de-sorocaba-2027-edital-001",
     "siteOficial": "",
     "fonte": "https://institutopensato.org.br/residencia-medica/hospital-regional-de-sorocaba-2027-edital-001",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Residência médica no Hospital Regional de Sorocaba (SP)"
     }
@@ -35386,7 +35386,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://institutopensato.org.br/area-candidato/inscrever/hospital-dr-arnaldo-2027-edital-001",
     "siteOficial": "",
     "fonte": "https://institutopensato.org.br/residencia-medica/hospital-dr-arnaldo-2027-edital-001",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Residência em Oncologia Clínica no Hospital Dr. Arnaldo (SP)"
     }
@@ -35408,7 +35408,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "7 e cadastro reserva",
     "escolaridade": "Fundamental, médio e superior",
-    "descricao": "Concurso com inscrições reabertas para cargos como agente legislativo, auxiliar administrativo e motorista.",
+    "descricao": "Concurso com inscrições reabertas para cargos como agente legislativo, auxiliar administrativo e motorista. Escolaridade exigida: fundamental, médio e superior. A taxa é de R$ 65 (auxiliar administrativo, auxiliar de serviços gerais, motorista e vigia), R$ 95 (agente legislativo) e R$ 140 (procurador legislativo).",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-17",
@@ -35513,7 +35513,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "2 e cadastro reserva",
     "escolaridade": "Médio, com CNH B",
-    "descricao": "Seleção para o controle de vetores, com inscrição por e-mail e documentos em PDF.",
+    "descricao": "Seleção para o controle de vetores, com inscrição por e-mail e documentos em PDF. Escolaridade exigida: médio, com CNH B. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-15",
@@ -35631,7 +35631,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://inscricoes.barradogarcas.mt.gov.br/Login/",
     "siteOficial": "https://www.barradogarcas.mt.gov.br",
     "fonte": "https://educacao.barradogarcas.mt.gov.br/Documentos/Todos-documentos/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Barra do Garças (MT): 133 vagas de apoio na educação"
     }
@@ -35701,7 +35701,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://cpc.uerr.edu.br/concurso/novocpc/login.php",
     "siteOficial": "https://www.uerr.edu.br",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "UERR: 40 bolsas para preceptores de Medicina"
     }
@@ -35828,7 +35828,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "1 e cadastro reserva",
     "escolaridade": "Medicina",
-    "descricao": "Vaga para médico com pelo menos um ano de experiência em radiologia.",
+    "descricao": "Vaga para médico com pelo menos um ano de experiência em radiologia. Escolaridade exigida: medicina.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "",
@@ -35898,7 +35898,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "5",
     "escolaridade": "Médio",
-    "descricao": "Inscrições reabertas para conselheiro tutelar titular. A prova será em 10/01/2027 e a eleição em 07/02/2027.",
+    "descricao": "Inscrições reabertas para conselheiro tutelar titular. A prova será em 10/01/2027 e a eleição em 07/02/2027. É preciso ter nível médio. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -35933,7 +35933,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "1 e cadastro reserva",
     "escolaridade": "Superior em Farmácia",
-    "descricao": "Seleção com inscrição on-line para uma vaga de farmacêutico, com registro profissional em dia.",
+    "descricao": "Seleção com inscrição on-line para uma vaga de farmacêutico, com registro profissional em dia. Escolaridade exigida: superior em Farmácia. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-28",
@@ -36110,7 +36110,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Fundamental a superior",
-    "descricao": "Cadastro de professores e outros profissionais da rede municipal, com análise de currículo.",
+    "descricao": "Cadastro de professores e outros profissionais da rede municipal, com análise de currículo. Escolaridade exigida: fundamental a superior.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-19",
@@ -36145,7 +36145,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Licenciatura com formação em Educação Especial",
-    "descricao": "Cadastro de professores de apoio e atendimento educacional especializado para as escolas municipais.",
+    "descricao": "Cadastro de professores de apoio e atendimento educacional especializado para as escolas municipais. Escolaridade exigida: licenciatura com formação em Educação Especial.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-19T09:00",
@@ -36215,7 +36215,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "32 e cadastro reserva",
     "escolaridade": "Superior, completo ou em andamento",
-    "descricao": "Vagas temporárias na rede municipal, com inscrição presencial na Secretaria de Educação ou por e-mail.",
+    "descricao": "Vagas temporárias na rede municipal, com inscrição presencial na Secretaria de Educação ou por e-mail. Escolaridade exigida: superior, completo ou em andamento. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-17",
@@ -36320,7 +36320,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "10 e cadastro reserva",
     "escolaridade": "Medicina, com residência e doutorado",
-    "descricao": "Concurso para professor efetivo do curso de Medicina, em São Luís.",
+    "descricao": "Concurso para professor efetivo do curso de Medicina, em São Luís. Escolaridade exigida: medicina, com residência e doutorado. A taxa é de R$ 300.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -36355,7 +36355,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "10 e cadastro reserva",
     "escolaridade": "Fundamental, médio e superior",
-    "descricao": "Dois processos seletivos para vagas temporárias e cadastro reserva, um deles com 24 cargos.",
+    "descricao": "Dois processos seletivos para vagas temporárias e cadastro reserva, um deles com 24 cargos. Escolaridade exigida: fundamental, médio e superior. A taxa é de R$ 30 a R$ 80.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -36425,7 +36425,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "16",
     "escolaridade": "Fundamental ou Pedagogia",
-    "descricao": "Vagas temporárias para o ano letivo de 2027, com inscrição on-line pela conta gov.br e avaliação de títulos.",
+    "descricao": "Vagas temporárias para o ano letivo de 2027, com inscrição on-line pela conta gov.br e avaliação de títulos. Escolaridade exigida: fundamental ou Pedagogia. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-22T08:00",
@@ -36473,7 +36473,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://selecao.ifg.edu.br/intranet/publico/selecao/site/selecao2.php?codigo=3016&situacao=A&tipo=substituto",
     "siteOficial": "https://www.ifg.edu.br",
     "fonte": "https://selecao.ifg.edu.br/intranet/publico/selecao/site/selecao2.php?codigo=3016&situacao=A&tipo=substituto",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "IFG Formosa: 5 vagas de professor substituto"
     }
@@ -36565,7 +36565,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Superior em Nutrição",
-    "descricao": "Cadastro para nutricionista com jornada de 30 horas e inscrição por formulário on-line.",
+    "descricao": "Cadastro para nutricionista com jornada de 30 horas e inscrição por formulário on-line. Escolaridade exigida: superior em Nutrição. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-19",
@@ -36600,7 +36600,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Fundamental a superior",
-    "descricao": "Seleção para vários cargos das secretarias de Saúde e de Administração, com salários de até R$ 23.448,40.",
+    "descricao": "Seleção para vários cargos das secretarias de Saúde e de Administração, com salários de até R$ 23.448,40. Escolaridade exigida: fundamental a superior. A taxa é de R$ 80 a R$ 120.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -36635,7 +36635,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Fundamental a superior",
-    "descricao": "Cadastro para a Secretaria de Educação, Cultura e Esportes, com salários de até R$ 5.792,63.",
+    "descricao": "Cadastro para a Secretaria de Educação, Cultura e Esportes, com salários de até R$ 5.792,63. Escolaridade exigida: fundamental a superior. A taxa é de R$ 80 a R$ 120.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -36670,7 +36670,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "5 e cadastro reserva",
     "escolaridade": "Médio",
-    "descricao": "Vagas efetivas de agente comunitário de saúde, com salário de R$ 3.242. É preciso morar na área de atuação.",
+    "descricao": "Vagas efetivas de agente comunitário de saúde, com salário de R$ 3.242. É preciso morar na área de atuação. É preciso ter nível médio. A taxa é de R$ 150.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2027-02-11",
@@ -36845,7 +36845,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "20 e cadastro reserva",
     "escolaridade": "Graduação com mestrado ou doutorado",
-    "descricao": "Seleção de professores regentes para dois cursos de pós-graduação a distância do Campus Bonfim.",
+    "descricao": "Seleção de professores regentes para dois cursos de pós-graduação a distância do Campus Bonfim. Escolaridade exigida: graduação com mestrado ou doutorado. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-21",
@@ -36880,7 +36880,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "1",
     "escolaridade": "Séries iniciais do fundamental",
-    "descricao": "Uma vaga temporária de 40 horas semanais, com salário de R$ 2.526,36.",
+    "descricao": "Uma vaga temporária de 40 horas semanais, com salário de R$ 2.526,36. Escolaridade exigida: séries iniciais do fundamental. A taxa é de R$ 30.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-21T10:00",
@@ -36893,7 +36893,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://portal.actio.srv.br/edital/ver/125",
     "siteOficial": "",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Câmara de Vidal Ramos (SC): auxiliar de serviços gerais"
     }
@@ -37020,7 +37020,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "18 e cadastro reserva",
     "escolaridade": "Graduação; mestrado ou doutorado em algumas disciplinas",
-    "descricao": "Seleção de professores para cursos a distância, como a especialização em Gestão Escolar.",
+    "descricao": "Seleção de professores para cursos a distância, como a especialização em Gestão Escolar. Escolaridade exigida: graduação; mestrado ou doutorado em algumas disciplinas. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-21",
@@ -37055,7 +37055,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "2",
     "escolaridade": "Superior",
-    "descricao": "Uma vaga em Informática e uma em Agronomia, com 40 horas semanais.",
+    "descricao": "Uma vaga em Informática e uma em Agronomia, com 40 horas semanais. É preciso ter nível superior. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-23",
@@ -37090,7 +37090,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "2 e cadastro reserva",
     "escolaridade": "Fundamental incompleto ou superior",
-    "descricao": "Uma vaga para motorista e uma para professor de língua alemã. A inscrição é presencial, com envelope lacrado.",
+    "descricao": "Uma vaga para motorista e uma para professor de língua alemã. A inscrição é presencial, com envelope lacrado. Escolaridade exigida: fundamental incompleto ou superior.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-21",
@@ -37160,7 +37160,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "40",
     "escolaridade": "Fundamental a superior",
-    "descricao": "Concurso com salários de até R$ 18.960,98 e uma das taxas mais baratas do momento. A prova tem 40 questões.",
+    "descricao": "Concurso com salários de até R$ 18.960,98 e prova de 40 questões. Há cargos do nível fundamental ao superior, com taxa de R$ 10,28 a R$ 23,99.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2027-01-18T09:00",
@@ -37208,7 +37208,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.concursosfcc.com.br",
     "siteOficial": "https://www.sorocaba.sp.gov.br",
     "fonte": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-abre-concurso-publico-com-prova-em-abril-de-2027/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso da Prefeitura de Sorocaba (SP): 37 vagas"
     }
@@ -37230,7 +37230,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "5 e cadastro reserva",
     "escolaridade": "Fundamental, técnico e superior",
-    "descricao": "Vagas para agente administrativo, técnico em contabilidade e contador, com salários de até R$ 5.818,36.",
+    "descricao": "Vagas para agente administrativo, técnico em contabilidade e contador, com salários de até R$ 5.818,36. Escolaridade exigida: fundamental, técnico e superior. A taxa é de R$ 61 a R$ 99.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-22",
@@ -37300,7 +37300,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "1",
     "escolaridade": "Superior",
-    "descricao": "Uma vaga efetiva de 40 horas semanais, com salário inicial de R$ 4.000.",
+    "descricao": "Uma vaga efetiva de 40 horas semanais, com salário inicial de R$ 4.000. É preciso ter nível superior. A taxa é de R$ 50.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-21",
@@ -37335,7 +37335,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Médio ou superior",
-    "descricao": "Cadastro de docentes para 2027. A inscrição é presencial, na Secretaria de Educação.",
+    "descricao": "Cadastro de docentes para 2027. A inscrição é presencial, na Secretaria de Educação. Escolaridade exigida: médio ou superior. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-17",
@@ -37370,7 +37370,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "1",
     "escolaridade": "Licenciatura em Matemática",
-    "descricao": "Uma vaga de 40 horas semanais, com inscrição por formulário eletrônico.",
+    "descricao": "Uma vaga de 40 horas semanais, com inscrição por formulário eletrônico. Escolaridade exigida: licenciatura em Matemática.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -37405,7 +37405,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "2",
     "escolaridade": "Médio, com formação em saúde bucal e registro no CRO",
-    "descricao": "Vagas temporárias de auxiliar de odontólogo, com salário de até R$ 3.060,04.",
+    "descricao": "Vagas temporárias de auxiliar de odontólogo, com salário de até R$ 3.060,04. Escolaridade exigida: médio, com formação em saúde bucal e registro no CRO. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-21",
@@ -37475,7 +37475,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "23",
     "escolaridade": "Fundamental incompleto a superior",
-    "descricao": "Vagas temporárias, 15 delas para auxiliar de sala. A prova será em 24/01/2027.",
+    "descricao": "Vagas temporárias, 15 delas para auxiliar de sala. A prova será em 24/01/2027. Escolaridade exigida: fundamental incompleto a superior. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2027-01-04",
@@ -37510,7 +37510,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "161 e cadastro reserva",
     "escolaridade": "Alfabetizado a superior",
-    "descricao": "Vagas em várias áreas da prefeitura, com inscrição por e-mail (rh@pmsji.sc.gov.br).",
+    "descricao": "Vagas em várias áreas da prefeitura, com inscrição por e-mail (rh@pmsji.sc.gov.br). Escolaridade exigida: alfabetizado a superior. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18T16:00",
@@ -37545,7 +37545,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Licenciatura, completa ou a partir da 4ª fase",
-    "descricao": "Contratação temporária de professores, com salário de R$ 3.842,59. Tem prova objetiva e prova de títulos.",
+    "descricao": "Contratação temporária de professores, com salário de R$ 3.842,59. Tem prova objetiva e prova de títulos. Escolaridade exigida: licenciatura, completa ou a partir da 4ª fase. A taxa é de R$ 60.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -37580,7 +37580,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "24 e cadastro reserva",
     "escolaridade": "Fundamental a superior",
-    "descricao": "Concurso para cargos efetivos, como operador de máquina, tratorista e serviços gerais, com prova objetiva.",
+    "descricao": "Concurso para cargos efetivos, como operador de máquina, tratorista e serviços gerais, com prova objetiva. Escolaridade exigida: fundamental a superior. A taxa é de R$ 30, R$ 40 ou R$ 60, conforme o cargo.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -37615,7 +37615,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "2 + 6 cadastro reserva",
     "escolaridade": "Médio",
-    "descricao": "Vagas com salário de R$ 3.242 para quem mora na área de atuação. A prova está prevista para 21/02/2027.",
+    "descricao": "Vagas com salário de R$ 3.242 para quem mora na área de atuação. A prova está prevista para 21/02/2027. É preciso ter nível médio. A taxa é de R$ 40.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -37650,7 +37650,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "7 e cadastro reserva",
     "escolaridade": "Superior",
-    "descricao": "Um concurso para fiscal ambiental e um processo seletivo para biólogo, engenheiro ambiental e outros.",
+    "descricao": "Um concurso para fiscal ambiental e um processo seletivo para biólogo, engenheiro ambiental e outros. É preciso ter nível superior. A taxa é de R$ 90 ou R$ 120.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-28",
@@ -37685,7 +37685,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "1",
     "escolaridade": "Superior em Enfermagem",
-    "descricao": "Vaga de 40 horas semanais, com salário de R$ 5.884,50 e inscrição presencial.",
+    "descricao": "Vaga de 40 horas semanais, com salário de R$ 5.884,50 e inscrição presencial. Escolaridade exigida: superior em Enfermagem. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-21",
@@ -37720,7 +37720,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "1",
     "escolaridade": "Superior em Ciências Contábeis",
-    "descricao": "Vaga efetiva com salário inicial de R$ 6.890 e prova da Vunesp com 50 questões.",
+    "descricao": "Vaga efetiva com salário inicial de R$ 6.890 e prova da Vunesp com 50 questões. Escolaridade exigida: superior em Ciências Contábeis. A taxa é de R$ 115.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2027-01-11T10:00",
@@ -37733,7 +37733,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.vunesp.com.br/CMAL2601",
     "siteOficial": "https://www.camaraaluminio.sp.gov.br",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Câmara de Alumínio (SP): concurso para contador"
     }
@@ -37790,7 +37790,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Fundamental ou médio",
-    "descricao": "Cadastro reserva para contratação temporária na Secretaria de Educação, com inscrição on-line.",
+    "descricao": "Cadastro reserva para contratação temporária na Secretaria de Educação, com inscrição on-line. Escolaridade exigida: fundamental ou médio.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-23T08:00",
@@ -37860,7 +37860,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Médio ou superior",
-    "descricao": "Cadastro de professores e outros profissionais para o ano letivo de 2027, com inscrição on-line.",
+    "descricao": "Cadastro de professores e outros profissionais para o ano letivo de 2027, com inscrição on-line. Escolaridade exigida: médio ou superior. A taxa é de R$ 50.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -38070,7 +38070,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Direito, com mais de dois anos de advocacia",
-    "descricao": "Cadastro de juízes leigos, sem carga horária fixa. O pagamento é por produtividade, hoje de R$ 65 por ato.",
+    "descricao": "Cadastro de juízes leigos, sem carga horária fixa. O pagamento é por produtividade, hoje de R$ 65 por ato. Escolaridade exigida: direito, com mais de dois anos de advocacia. A taxa é de R$ 69.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-21T11:00",
@@ -38105,7 +38105,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "1",
     "escolaridade": "Graduação e mestrado na área",
-    "descricao": "Vaga de 40 horas na área de Linguagem e Narrativa Audiovisual, Roteiro de Ficção e Som.",
+    "descricao": "Vaga de 40 horas na área de Linguagem e Narrativa Audiovisual, Roteiro de Ficção e Som. Escolaridade exigida: graduação e mestrado na área. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2027-01-04T14:00",
@@ -38210,7 +38210,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "5 e cadastro reserva",
     "escolaridade": "Fundamental incompleto a superior",
-    "descricao": "Vagas temporárias com inscrição só por e-mail (processoseletivo@majorvieira.sc.gov.br).",
+    "descricao": "Vagas temporárias com inscrição só por e-mail (processoseletivo@majorvieira.sc.gov.br). Escolaridade exigida: fundamental incompleto a superior. Não há taxa de inscrição.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-21",
@@ -38245,7 +38245,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "8 e cadastro reserva",
     "escolaridade": "Alfabetizado a superior",
-    "descricao": "Concurso com salários de até R$ 12.719,44 e prova prevista para 24/01/2027.",
+    "descricao": "Concurso com salários de até R$ 12.719,44 e prova prevista para 24/01/2027. Escolaridade exigida: alfabetizado a superior. A taxa é de R$ 50 a R$ 100.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-21T13:00",
@@ -38280,7 +38280,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "500 e cadastro reserva",
     "escolaridade": "Medicina, com especialização em Medicina de Família e Comunidade",
-    "descricao": "Seleção nacional com salário de R$ 17.269,66 para atuar em municípios com falta de médicos.",
+    "descricao": "Seleção nacional com salário de R$ 17.269,66 para atuar em municípios com falta de médicos. Escolaridade exigida: medicina, com especialização em Medicina de Família e Comunidade. A taxa é de R$ 350.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-15",
@@ -38350,7 +38350,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Fundamental a superior",
-    "descricao": "Quatro editais (10 a 13/2026) para formar cadastro reserva. As provas estão previstas para 28/02/2027.",
+    "descricao": "Quatro editais (10 a 13/2026) para formar cadastro reserva. As provas estão previstas para 28/02/2027. Escolaridade exigida: fundamental a superior. A taxa é de R$ 56 a R$ 94 no edital 10/2026; confira os demais.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
@@ -38363,7 +38363,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.ibamsp-concursos.org.br",
     "siteOficial": "https://www.franca.sp.gov.br",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Franca (SP): 4 concursos com 51 opções de cargo"
     }
@@ -38385,7 +38385,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "7 imediatas + 40 cadastro reserva",
     "escolaridade": "Fundamental, médio e superior",
-    "descricao": "Concurso com salários de até R$ 9.313,11 para cargos como almoxarife e auxiliar administrativo.",
+    "descricao": "Concurso com salários de até R$ 9.313,11 para cargos como almoxarife e auxiliar administrativo. Escolaridade exigida: fundamental, médio e superior. A taxa é de R$ 90 (assistente legislativo, almoxarife, auxiliar administrativo e auxiliar de contabilidade) e R$ 130 (procurador jurídico legislativo).",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2027-01-18",
@@ -38398,7 +38398,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.consulpam.com.br/index.php?menu=concursos&acao=ver&id=895",
     "siteOficial": "https://www.jatai.go.leg.br",
     "fonte": "https://www.consulpam.com.br/index.php?menu=concursos&acao=ver&id=895",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Concurso da Câmara de Jataí (GO): 7 vagas"
     }
@@ -38506,7 +38506,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://oportunidades.fapesp.br/",
     "siteOficial": "https://oportunidades.fapesp.br/",
     "fonte": "https://oportunidades.fapesp.br/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Pós-doutorado em hidrogênio verde no IPEN: R$ 12.570"
     }
@@ -38583,7 +38583,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://application.master-mitra.eu/",
     "siteOficial": "https://www.master-mitra.eu/fr/",
     "fonte": "https://application.master-mitra.eu/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Mestrado MITRA 2027: migrações com bolsa Erasmus Mundus"
     },
@@ -39020,7 +39020,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://uspdigital.usp.br/apolo/",
     "siteOficial": "https://www.eerp.usp.br/",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Curso gratuito USP chemsex e redução de danos"
     }
@@ -39230,7 +39230,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://tecnico.senaibahia.com.br",
     "siteOficial": "https://tecnico.senaibahia.com.br",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Senai Bahia 2027: bolsas gratuitas em cursos técnicos"
     }
@@ -39265,7 +39265,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://firjansenai.com.br/sobre/conheca-a-firjan-senai/editais-gratuitos",
     "siteOficial": "https://www.firjan.com.br/",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Firjan Senai 2027: cursos técnicos gratuitos no RJ"
     }
@@ -39335,7 +39335,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.df.senac.br/programa-de-bolsas/",
     "siteOficial": "https://www.df.senac.br/",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Curso gratuito de ChatGPT no Senac-DF 2027"
     }
@@ -39370,7 +39370,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://eldorado.org.br",
     "siteOficial": "https://eldorado.org.br",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Residência em IA com bolsa em Manaus (Eldorado)"
     }
@@ -39440,7 +39440,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://www.fiema.org.br/senai",
     "siteOficial": "https://www.fiema.org.br/senai",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Cursos técnicos gratuitos Senai Balsas MA 2027"
     }
@@ -39896,7 +39896,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://hmasp.eb.mil.br/index.php/processo-seletivo-de-ingresso-aos-programas-de-residencia-medica-2026-2027",
     "siteOficial": "https://hmasp.eb.mil.br",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Residência médica HMASP 2027: 10 vagas"
     }
@@ -40424,7 +40424,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://candidato.uems.br/",
     "siteOficial": "https://estude.uems.br/prouems-enem",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "ProUEMS 2027: graduação na UEMS pela nota do Enem"
     }
@@ -40459,7 +40459,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://econ.rio.br/resimed",
     "siteOficial": "https://econrio.com.br/index.php/course/processo-seletivo-residencia-medica-resimed-2027/",
     "fonte": "https://ipmeducacao.com.br/portal/resimed-edital-residencia-medica-2027/",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "RESIMED 2027: residência médica RJ e SP"
     }
@@ -40739,7 +40739,7 @@ window.SNAPSHOT = [
     "linkInscricao": "https://docs.google.com/forms/d/e/1FAIpQLSevp1o1N56Tcq1uN2LDwrllw3O_fLzeXKdC-yJoCnk79px7Yg/viewform",
     "siteOficial": "https://spo.ifsp.edu.br",
     "fonte": "",
-    "fonteTipo": "secundaria",
+    "fonteTipo": "oficial",
     "seo": {
       "titulo": "Especialização Controle e Automação IFSP 2027"
     }
@@ -41190,7 +41190,7 @@ window.SNAPSHOT = [
     "municipio": "Itaberaba e Iaçu",
     "area": "Informática, Secretaria Escolar, Multimeios Didáticos e Vendas",
     "vagas": "240",
-    "descricao": "Cursos técnicos a distância em Informática, Secretaria Escolar, Vendas e Multimeios Didáticos, para quem já terminou o ensino médio. A inscrição é gratuita e a seleção não tem prova.",
+    "descricao": "O polo de Itaberaba do IF Baiano recebe turmas de Informática, Secretaria Escolar, Vendas e Multimeios Didáticos em formato EaD. Quem já tem o ensino médio completo pode concorrer sem pagar nada e sem fazer prova.",
     "abertura": "2026-11-17",
     "encerramento": "2027-01-08",
     "siteOficial": "https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-iacu-itaberaba-2027/",
@@ -42477,7 +42477,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "certificacao": "Diploma de mestrado (conjunto ou múltiplo)",
     "linkEdital": "https://www.emabg.eu/application/application-procedure/",
-    "linkInscricao": "http://emabg.boku.ac.at/home",
+    "linkInscricao": "https://emabg.boku.ac.at/home",
     "siteOficial": "https://www.emabg.eu/",
     "fonte": "https://www.emabg.eu/application/application-procedure/",
     "seo": {
@@ -44340,7 +44340,7 @@ window.SNAPSHOT = [
     "gratuidade": "Curso sem mensalidade (universidade pública)",
     "isencao": "Consulte o edital.",
     "certificacao": "Diploma de mestre ou doutor",
-    "linkEdital": "http://novoppge.paginas.ufsc.br/files/2026/12/VERS%C3%83O-APROVADA-PELO-COLEGIADO-de-2026-EDITAL_007_PPGE_2026.docx-1.pdf",
+    "linkEdital": "https://novoppge.paginas.ufsc.br/files/2026/12/VERS%C3%83O-APROVADA-PELO-COLEGIADO-de-2026-EDITAL_007_PPGE_2026.docx-1.pdf",
     "linkInscricao": "https://ppge.ufsc.br/arquivos/13328",
     "siteOficial": "https://ppge.ufsc.br/",
     "fonte": "https://ppge.ufsc.br/arquivos/13328",
@@ -47179,7 +47179,7 @@ window.SNAPSHOT = [
     "fonte": "https://cead.ufrrj.br/edital-de-selecao-da-especializacao-em-politicas-publicas-e-enfrentamento-a-violencia-de-genero/",
     "seo": {
       "titulo": "Especialização EaD violência de gênero UFRRJ grátis",
-      "descricao": "Especialização gratuita e on-line da UFRRJ com o Ministério das Mulheres: 70 vagas por segmento. Inscrições até 28/12/2026, às 23h59."
+      "descricao": "Especialização gratuita e on-line da UFRRJ com o Ministério das Mulheres: 70 vagas por segmento. Inscrições encerradas em 28/12/2026, às 23h59."
     }
   },
   {
@@ -47467,7 +47467,7 @@ window.SNAPSHOT = [
     "fonte": "https://concursos.icap-to.com.br/informacoes/207/",
     "seo": {
       "titulo": "Concurso SAAE Santa Fé do Araguaia TO: 9 vagas",
-      "descricao": "Concurso do SAAE de Santa Fé do Araguaia (TO) pelo ICAP: 9 vagas, salários de R$ 1.621 e R$ 3.000, taxa de R$ 90 ou R$ 140, inscrições até 28/12/2026."
+      "descricao": "Concurso do SAAE de Santa Fé do Araguaia (TO) pelo ICAP: 9 vagas, salários de R$ 1.621 e R$ 3.000, taxa de R$ 90 ou R$ 140, inscrições encerradas em 28/12/2026."
     }
   },
   {
@@ -47611,7 +47611,7 @@ window.SNAPSHOT = [
     "fonte": "https://fepese.org.br/concursos/",
     "seo": {
       "titulo": "Concurso Prefeitura de Vargem SC 2026 (Fepese)",
-      "descricao": "Concurso de Vargem (SC) pela Fepese: vagas em vários níveis, salários até R$ 24 mil, taxa de R$ 80 a R$ 120 e inscrições até 28/12/2026, às 16h."
+      "descricao": "Concurso de Vargem (SC) pela Fepese: vagas em vários níveis, salários até R$ 24 mil, taxa de R$ 80 a R$ 120 e inscrições encerradas em 28/12/2026, às 16h."
     }
   },
   {
@@ -49553,7 +49553,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica.",
     "certificacao": "Título de doutor pela universidade parceira",
     "linkEdital": "https://www.mpg.de/27122744/international-phd-program-in-microbiology-fully-funded-phd-positions",
-    "linkInscricao": "http://www.imprs-marburg-appl.mpg.de/",
+    "linkInscricao": "https://imprs-marburg-appl.mpg.de/",
     "siteOficial": "https://imprs-marburg.mpg.de/",
     "fonte": "https://www.mpg.de/27122744/international-phd-program-in-microbiology-fully-funded-phd-positions",
     "seo": {
@@ -49853,7 +49853,7 @@ window.SNAPSHOT = [
     "isencao": "Não se aplica",
     "certificacao": "Não se aplica",
     "linkEdital": "https://fapergs.rs.gov.br/upload/arquivos/202612/15093858-edital-fapergs-08-2026-ard-arc.pdf",
-    "linkInscricao": "http://sig.fapergs.rs.gov.br/",
+    "linkInscricao": "https://sig.fapergs.rs.gov.br/",
     "siteOficial": "https://fapergs.rs.gov.br/",
     "fonte": "https://fapergs.rs.gov.br/fapergs-lanca-o-edital-auxilio-recem-doutor-ou-recem-contratado",
     "seo": {

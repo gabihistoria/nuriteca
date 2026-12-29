@@ -15,13 +15,16 @@ const semLinkBom = o => generico(o.linkInscricao) && generico(o.linkEdital);
 const falta = o => o.fluxoContinuo || !o.encerramento ? 999 : dias(HOJE, o.encerramento.slice(0, 10));
 const idade = o => o.verificadoEm ? dias(o.verificadoEm.slice(0, 10), HOJE) : 999;
 // 0: fecha em até 7 dias e não foi vista nos últimos 2 dias; 1: sem link direto e não vista há 5 dias; 2: as mais antigas
-const grupo = o => falta(o) <= 7 && idade(o) >= 2 ? 0 : semLinkBom(o) && idade(o) >= 5 ? 1 : 2;
+// links que falharam no teste automático de 29/12/2026: conferir antes dos demais (saem da lista quando a ficha é confirmada)
+const SUSP = path.join(__dirname, "links-a-reconferir.json"), susp = fs.existsSync(SUSP) ? JSON.parse(fs.readFileSync(SUSP, "utf8")) : {};
+const grupo = o => susp[o.id] && idade(o) >= 1 ? 0 : falta(o) <= 7 && idade(o) >= 2 ? 0 : semLinkBom(o) && idade(o) >= 5 ? 1 : 2;
 const [cmd, ...r] = process.argv.slice(2);
 const acha = id => { const o = A.find(o => o.id === id); if (!o) { console.error("id não existe: " + id); process.exit(1); } return o; };
 const grava = () => fs.writeFileSync(REG, JSON.stringify(reg, Object.keys(reg).sort().concat("data", "motivo", "vezes"), 1) + "\n");
 if (cmd === "ok") {
   if (!r.length) { console.error("faltou o id"); process.exit(1); }
-  for (const id of r) { acha(id).verificadoEm = HOJE; delete reg[id]; }
+  for (const id of r) { acha(id).verificadoEm = HOJE; delete reg[id]; delete susp[id]; }
+  if (fs.existsSync(SUSP)) fs.writeFileSync(SUSP, JSON.stringify(susp, null, 1) + "\n");
   fs.writeFileSync(ARQ, src.slice(0, src.indexOf("window.SNAPSHOT")) + "window.SNAPSHOT = " + JSON.stringify(A, null, 2) + ";\n"); grava();
   console.log(`${r.length} ficha(s) com conferência de ${HOJE}.`);
 } else if (cmd === "falha") {

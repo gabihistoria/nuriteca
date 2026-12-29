@@ -430,11 +430,11 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612291327"></script>
-<script defer src="/popup.js?v=202612291327"></script>
-<script src="/banners.js?v=202612291327"></script>
-<script src="/estados-mapa.js?v=202612291327"></script>
-<script src="/curriculo.js?v=202612291327"></script>
+<script src="/data.js?v=202612291651"></script>
+<script defer src="/popup.js?v=202612291651"></script>
+<script src="/banners.js?v=202612291651"></script>
+<script src="/estados-mapa.js?v=202612291651"></script>
+<script src="/curriculo.js?v=202612291651"></script>
 <script src="/testes.js"></script>
 <script>
 (function(){
@@ -921,14 +921,14 @@ function viewDetalhe(id){
     <aside class="side">
       <div class="box">
         <strong>Onde me inscrevo?</strong>
-        ${insc?`<a class="btn" href="${esc(insc)}" target="_blank" rel="noopener">Ir para a inscrição oficial</a>`:`<p class="note unconfirmed">Link de inscrição não confirmado. Use o edital ou o site oficial.</p>`}
+        ${st==="encerrada"?`<p class="note">As inscrições terminaram, por isso não há botão de inscrição.</p>${insc&&!edital&&!site?`<a class="btn ghost" href="${esc(insc)}" target="_blank" rel="noopener">Página oficial da seleção</a>`:""}`:insc?`<a class="btn" href="${esc(insc)}" target="_blank" rel="noopener">Ir para a inscrição oficial</a>`:`<p class="note unconfirmed">Link de inscrição não confirmado. Use o edital ou o site oficial.</p>`}
         ${edital?`<a class="btn ghost" href="${esc(edital)}" target="_blank" rel="noopener">Ler o edital</a>`:""}
         ${site?`<a class="btn ghost" href="${esc(site)}" target="_blank" rel="noopener">Site oficial</a>`:""}
         <button class="btn ghost" data-fav="${esc(o.id)}" aria-pressed="${favs.has(o.id)}">${favs.has(o.id)?"Guardada":"Guardar em Minhas oportunidades"}</button>
       </div>
       <div class="box note">
         <p style="margin-top:0"><strong>Última verificação:</strong> ${esc(fmtDate(parseDate(o.verificadoEm))||"não informada")}</p>
-        <p><strong>Fonte:</strong> ${fonte?`<a href="${esc(fonte)}" target="_blank" rel="noopener">${o.fonteTipo==="oficial"?"página oficial":"notícia ou agregador"}</a>`:(o.fonteTipo==="oficial"?"site da instituição":"notícia, a conferir no edital")}</p>
+        <p><strong>Fonte:</strong> ${fonte?`<a href="${esc(fonte)}" target="_blank" rel="noopener">${o.fonteTipo==="oficial"?"página oficial":"página da instituição"}</a>`:(o.fonteTipo==="oficial"?"site da instituição":"a conferir no edital oficial")}</p>
         <p style="margin-bottom:0">A inscrição é feita só no site da instituição. Confira sempre o edital: datas podem ser prorrogadas ou alteradas.</p>
       </div>
       ${(()=>{const sl={concursos:"concursos",cursos:"cursos",graduacao:"graduacao",pos:"pos-graduacao",stricto:"mestrado-e-doutorado",bolsas:"bolsas",descontos:"descontos",intercambio:"intercambios-gratuitos",carreira:"estagio-e-trainee"}[o.categoria]; if(!sl) return ""; const perm=`https://nuriteca.com.br/${sl}/${o.id}/`; return `<div class="box note"><p style="margin-top:0"><strong>Página desta oportunidade</strong></p><p>Endereço fixo, bom para compartilhar: <a href="${esc(perm)}">${esc(perm.replace("https://",""))}</a></p><button class="btn ghost" type="button" onclick="(navigator.clipboard?navigator.clipboard.writeText('${esc(perm)}'):Promise.reject()).then(()=>{this.textContent='Link copiado'}).catch(()=>{})">Copiar link</button></div>`})()}
@@ -1082,7 +1082,7 @@ function listaPais(){
 }
 function desenhaMapa(){
   const box=document.getElementById("mm-mapas"); if(!box) return;
-  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612291327"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
+  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612291651"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
   const tem=new Set(intercAbertos().flatMap(paisesDe));
   const svg=([w,h,p])=>{ const it=Object.entries(p), at=(k)=>tem.has(k)?` class="on${paisSel===k?" sel":""}" data-pais="${k}"`:""; it.sort((a,b)=>tem.has(a[0])-tem.has(b[0])); return `<svg viewBox="0 0 ${w} ${h}">${it.map(([k,d])=>`<path${at(k)} d="${d}">${tem.has(k)?`<title>${esc(nomePais(k))}</title>`:""}</path>`).join("")}</svg>`; };
   box.querySelector(".mm-w").innerHTML=svg(MAPA_MUNDO.w); box.querySelector(".mm-e").innerHTML=svg(MAPA_MUNDO.e)+"<figcaption>Europa de perto</figcaption>";
@@ -1275,7 +1275,7 @@ function viewSobre(){
     <h1 style="font-size:40px">Como verificamos</h1>
     <p>Cada oportunidade na Nuriteca tem link oficial (quando existe), data da última verificação e a indicação de onde veio a informação.</p>
     <p><strong>Status automático.</strong> Quando o prazo final passa, a oportunidade sai das abertas sozinha. Se uma data não pôde ser confirmada, ela aparece como "Em verificação" e nunca como aberta.</p>
-    <p><strong>Fonte oficial ou notícia.</strong> Na página de cada oportunidade dizemos se a informação veio direto da instituição ou de uma notícia. Quando vem de notícia, leia o edital antes de se inscrever.</p>
+    <p><strong>Só fonte oficial.</strong> Os links da Nuriteca levam à instituição responsável pela oportunidade ou à banca contratada por ela, nunca a outros portais. Quando ainda não encontramos a página oficial, avisamos na ficha e deixamos sem link. Os textos são escritos por nós. Encontrou um erro ou um link quebrado? <a href="/contato/">Conte para a gente</a>.</p>
     <p><strong>Gratuito de verdade.</strong> Separamos o que é totalmente gratuito do que tem curso gratuito mas cobra taxa de inscrição. Concursos públicos aparecem com o valor da taxa.</p>
     <p><strong>Sem inscrição aqui.</strong> A Nuriteca nunca cobra nem recebe inscrições. Só pedimos nome e e-mail se você escrever pelo <a href="/contato/">Fale conosco</a>. Toda inscrição é feita no site da instituição.</p>
   </div>`;

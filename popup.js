@@ -14,15 +14,6 @@
     texto: "Espanha, Geórgia, Canadá, Japão e mais: vistos, renda exigida e o que mudou em 2027.",
     botao: "Ler o guia",
     espera: 20000
-  }, {
-    ativo: false,
-    id: "awin-galicia-mba",
-    link: "https://www.awin1.com/cread.php?awinmid=123238&awinaffid=3168839&ued=https%3A%2F%2Fgestao.galiciaeducacao.com.br%2Fmba",
-    imagem: "/banners/mba-galicia.jpg",
-    titulo: "Seu MBA 100% online",
-    texto: "R$\u00a0166,50 em 24x no cartão, ou R$\u00a01.998 à vista no Pix.",
-    botao: "Ver os MBAs",
-    espera: 40000
   }];
   var hoje = Date.now(), P = null;
   for (var i = 0; i < LISTA.length; i++) {

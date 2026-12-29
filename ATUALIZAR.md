@@ -107,6 +107,25 @@ Regra da Gabi (21/12/2026), vale todo dia:
 
 Cores, letras e formas ficam em um lugar só: `tema-noite.css`. Ele vale para o app e para as páginas do Google. Depois de mudar esse arquivo, rode `node gerar-paginas.js`, que atualiza a versão dele em todas as páginas.
 
+## Independência editorial: regra permanente (Gabi, 29/12/2026)
+
+Vale para tudo o que entra ou muda na Nuriteca, todos os dias, sem exceção: fichas, guias, páginas, botões, oportunidades para estrangeiros no Brasil e para brasileiros no exterior.
+
+1. **Nunca usar link de plataforma concorrente**, nem como destino, nem como fonte. Isso inclui agregadores, cursinhos, blogs, escritórios que vendem visto e sites de notícia.
+2. **Nunca copiar** texto, título, descrição, artigo ou estrutura de concorrente, nem em parte. Também não vale trocar palavras de um texto alheio. Leia o edital ou a página oficial e escreva do zero.
+3. **Fonte é a primária:** universidade, instituto, órgão público, empresa, fundação ou a banca contratada por eles. O que aparecer num agregador serve no máximo de pista. A informação publicada tem que vir da página oficial.
+4. **Texto próprio, útil e pensado para o Google:** 2 ou 3 frases completas dizendo o que é, para quem e o que a pessoa ganha. Nada de "Vários cargos. 9 vagas. Inscrições até", nem frase repetida de outra ficha.
+5. **Abrir todos os links antes de publicar** e conferir se são da MESMA oportunidade, com o mesmo edital e o prazo valendo.
+6. **Não achou a página oficial?** Ficha nova não entra: vai para o relatório como pendência. Ficha antiga fica sem link.
+7. Seleção encerrada não mostra botão de inscrição. O gerador cuida disso sozinho.
+
+### Como a trava funciona
+- `regras-editoriais.js` tem a lista de concorrentes, as frases prontas de portal e a medida de texto repetido. Achou concorrente novo? Acrescente à lista. Nunca retire nem afrouxe sem pedido da Gabi.
+- `dominios-oficiais.json` tem os sites já conferidos. Endereço novo que não termine em .gov, .edu e parecidos dá ERRO até alguém confirmar, na página da própria instituição, que ele é dela ou da banca. Só depois rode `node verificar-dados.js oficial endereco.com.br`. Aprovar sem conferir é quebrar a regra.
+- `gerar-paginas.js` roda o verificador antes de tudo e não gera nada se houver erro.
+- `links-a-reconferir.json` lista fichas cujos links falharam no teste automático de 29/12/2026. A fila de conferência põe essas na frente, e elas saem da lista quando confirmadas.
+- O que a trava não enxerga: cópia de um texto que está em outro site, e link que abre mas mudou de assunto. Isso depende de quem escreve e de quem confere.
+
 ## Regras que o verificador passou a cobrar (22/12/2026)
 - Nenhum campo de link, nem `fonte`, pode levar a concorrente ou site de notícia. Sem fonte oficial, deixe vazio.
 - `estado`: sigla, "Nacional" ou várias siglas ("SP, PR e PE"). No exterior, use "Nacional" e preencha `paises`.
@@ -122,7 +141,7 @@ Objetivo: quem usa a Nuriteca encontra oportunidade real, com link que funciona,
 3. **Não deu para confirmar?** Rode `node fila-conferencia.js falha <id> "motivo"`. Nunca mude a data de verificação sem ter confirmado.
 4. **Link genérico** (página inicial da banca ou da universidade) deve virar o link direto da oportunidade.
 5. **Encerrou?** Corrija o `encerramento`. O site tira sozinho das abertas e marca como encerrada. Não apague a ficha.
-6. **Só link oficial.** Concorrentes, agregadores e notícias servem para descobrir, nunca para linkar.
+6. **Só link oficial.** Ver "Independência editorial": concorrente nunca é link, fonte nem modelo de texto.
 7. **Gratuidade:** nunca chame de gratuito o que tem pagamento obrigatório. Se só o certificado é pago, escreva em `gratuidade` "Curso gratuito, com certificado pago opcional" e o preço em `certificacao`. Se o acesso gratuito é parcial ou tem prazo, diga isso na descrição.
 8. **Cursos internacionais:** pesquisar também cursos livres e gratuitos de instituições de outros países que aceitem brasileiros (Harvard, Stanford, universidades francesas e muitas menores). Informar idioma, modalidade, custo, certificado e nacionalidades aceitas.
 9. **Voluntariado e programas de pesquisa** entram em toda pesquisa, assim como oportunidades para estrangeiros no Brasil (`estrangeiros: true`).

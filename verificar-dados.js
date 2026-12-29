@@ -7,8 +7,14 @@ const A = window.SNAPSHOT || [];
 
 const CATS = ["concursos", "cursos", "graduacao", "pos", "stricto", "bolsas", "descontos", "intercambio", "carreira"];
 const UFS = "AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split(" ");
-// concorrentes e sites de notícia: nunca entram em nenhum campo de link (regra da Gabi)
-const PROIBIDOS = /\/\/([\w-]+\.)*(pciconcursos|acheconcursos|concursosnobrasil|jcconcursos|estrategiaconcursos|grancursosonline|qconcursos|direcaoconcursos|pebsp|estagiotrainee|partiuintercambio|estudarfora|querobolsa|horabrasil|folhadirigida|novaconcursos|aprovaconcursos|focanavaga|blogdovestibular|napratica|fdr|grupomedcof|minhaoperadora|atarde|maisgoias|soubrasilia|imirante|correiodopovopenedo|diariodorio|prefeituras|prefeituradesp)\.(com|org|net)(\.br)?(\/|$)/i;
+const fs = require("fs");
+const R = require(path.join(__dirname, "regras-editoriais.js"));
+const OFICIAIS = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, "dominios-oficiais.json"), "utf8")));
+if (process.argv[2] === "oficial") { // aprova um site novo, depois de conferido na página da instituição
+  const h = String(process.argv[3] || "").toLowerCase().replace(/^www\./, "");
+  if (!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(h) || R.concorrente("https://" + h)) { console.error("endereço inválido ou proibido: " + h); process.exit(1); }
+  OFICIAIS.add(h); fs.writeFileSync(path.join(__dirname, "dominios-oficiais.json"), JSON.stringify([...OFICIAIS].sort(), null, 1) + "\n"); console.log("aprovado: " + h); process.exit(0);
+}
 const HOJE = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
 const erros = [], avisos = [], semOficial = [], reconferir = [], encerrando = [];
 const vazio = v => !v || /^informação não confirmada/i.test(String(v).trim());
@@ -30,8 +36,8 @@ for (const o of A) {
   if (o.categoria === "intercambio" && !Array.isArray(o.paises)) avisos.push(`${nome}: falta "paises" (ex.: ["GB","FR"]). É o que acende o país no mapa dos intercâmbios.`);
   if (o.paises && (!Array.isArray(o.paises) || o.paises.some(p => !/^[A-Z]{2}$/.test(p)))) erros.push(`${nome}: "paises" deve ser uma lista de códigos de 2 letras, como ["GB","FR"].`);
   if (o.estado && o.estado !== "Nacional" && !String(o.estado).split(/,\s*|\s+e\s+/).every(u => UFS.includes(u))) erros.push(`${nome}: estado "${o.estado}" não vale. Use a sigla, "Nacional" ou várias siglas ("SP, PR e PE"). No exterior, use "Nacional" e preencha "paises".`);
-  for (const f of ["linkInscricao", "linkEdital", "siteOficial", "fonte"]) if (o[f] && PROIBIDOS.test(o[f])) erros.push(`${nome}: "${f}" leva a site concorrente ou de notícia (${o[f]}). Só link oficial; sem fonte oficial, deixe vazio.`);
-  for (const f of ["linkInscricao", "linkEdital", "siteOficial"]) if (/^http:/.test(o[f] || "")) avisos.push(`${nome}: "${f}" sem https. Teste a versão segura.`);
+  for (const f of ["linkInscricao", "linkEdital", "siteOficial", "fonte"]) if (o[f] && R.concorrente(o[f])) erros.push(`${nome}: "${f}" leva a site concorrente ou de notícia (${o[f]}). Só link oficial; sem fonte oficial, deixe vazio.`);
+  for (const f of ["linkInscricao", "linkEdital", "siteOficial"]) if (/^http:/.test(o[f] || "")) erros.push(`${nome}: "${f}" sem https. Use a versão segura do endereço.`);
   if (vazio(o.fonte)) avisos.push(`${nome}: sem fonte.`);
   for (const f of ["linkInscricao", "linkEdital", "siteOficial", "fonte"]) if (o[f] && !/^https?:\/\//.test(o[f])) erros.push(`${nome}: "${f}" não é um link válido.`);
   if (!o.seo || !o.seo.titulo) avisos.push(`${nome}: sem título para o Google (seo.titulo). Será usado o título normal.`);
@@ -55,6 +61,40 @@ for (const o of A) andar(o, "", (v, campo) => {
     if (u.username || u.password || /^[\d.]+$/.test(u.hostname) || /(^|\.)xn--/.test(u.hostname)) erros.push(`${nome}: "${campo}" tem endereço disfarçado (${u.hostname}).`);
     if (ENCURTADOR.test(u.hostname)) erros.push(`${nome}: "${campo}" usa encurtador (${u.hostname}). Coloque o endereço final.`); }
 });
+
+// ---------- Regras editoriais (29/12/2026): ver regras-editoriais.js e a seção "Independência editorial" do ATUALIZAR.md ----------
+const novosDominios = new Map();
+const conferirLink = (u, onde) => {
+  if (/^http:/i.test(u)) erros.push(`${onde}: link sem https (${u}).`);
+  if (R.concorrente(u)) { erros.push(`${onde}: leva a concorrente, agregador ou site de notícia (${u}). Troque pela página oficial ou tire o link.`); return; }
+  const h = R.host(u); if (h && !R.oficialPorTerminacao(u) && !OFICIAIS.has(h)) (novosDominios.get(h) || novosDominios.set(h, []).get(h)).push(onde);
+};
+for (const o of A) {
+  for (const f of ["linkInscricao", "linkEdital", "siteOficial", "fonte"]) if (o[f]) conferirLink(o[f], `${o.id} (${f})`);
+  for (const f of ["titulo", "descricao", "prerequisitos", "documentos"]) for (const re of R.CARA_DE_COPIA) { const m = String(o[f] || "").match(re); if (m) erros.push(`${o.id}: "${f}" tem frase pronta de portal ("${m[0]}"). Escreva com palavras próprias.`); }
+  // ficha criada a partir de 30/12/2026 entra só completa: link oficial direto, fonte oficial e texto próprio
+  if ((o.criadoEm || "") >= "2026-12-30") {
+    if (!o.linkInscricao && !o.linkEdital) erros.push(`${o.id}: ficha nova sem link oficial da inscrição nem do edital. Não cadastre sem isso.`);
+    if (!o.fonte || o.fonteTipo !== "oficial") erros.push(`${o.id}: ficha nova precisa de "fonte" com a página oficial e fonteTipo "oficial".`);
+    if (String(o.descricao).length < 110) erros.push(`${o.id}: ficha nova com descrição de menos de 110 caracteres. Explique o que é, para quem e o principal benefício.`);
+  }
+}
+// guias, páginas do app, anúncios e scripts também passam pela mesma regra de links
+require(path.join(__dirname, "guias.js"));
+const GUIAS = window.GUIAS || [], linksDe = t => String(t).match(/https?:\/\/[^\s"'<>\\`)]+/g) || [];
+for (const g of GUIAS) { for (const u of new Set(linksDe(JSON.stringify(g).replace(/\\"/g, '"')))) conferirLink(u, `guia ${g.slug}`);
+  for (const re of R.CARA_DE_COPIA) { const m = String(g.html || "").replace(/<[^>]+>/g, " ").match(re); if (m) erros.push(`guia ${g.slug}: frase pronta de portal ("${m[0]}").`); } }
+for (const arq of ["index.html", "banners.js", "popup.js", "testes.js", "curriculo.js"]) { const p = path.join(__dirname, arq); if (fs.existsSync(p)) for (const u of new Set(linksDe(fs.readFileSync(p, "utf8")))) if (!/\$\{|w3\.org/.test(u)) conferirLink(u.replace(/&amp;/g, "&"), arq); }
+if (novosDominios.size) for (const [h, on] of novosDominios) erros.push(`site ainda não conferido: ${h} (em ${on.slice(0, 3).join(", ")}). Confirme pela página da própria instituição que o endereço é dela ou da banca contratada. Só então rode: node verificar-dados.js oficial ${h}`);
+// textos repetidos dentro da própria Nuriteca
+{ const T = A.map(o => ({ o, b: R.blocos(o.descricao) })), ind = new Map();
+  T.forEach((t, i) => t.b.forEach(x => (ind.get(x) || ind.set(x, []).get(x)).push(i)));
+  const vistos = new Set();
+  T.forEach((t, i) => { const c = new Map(); t.b.forEach(x => { const l = ind.get(x); if (l.length < 40) for (const j of l) if (j > i) c.set(j, (c.get(j) || 0) + 1); });
+    for (const [j, n] of c) if (n >= 5) { const v = R.semelhanca(t.b, T[j].b), k = t.o.id + T[j].o.id; if (v >= 0.6 && !vistos.has(k)) { vistos.add(k);
+      const nova = [t.o, T[j].o].some(o => (o.criadoEm || "") >= "2026-12-30"); (v >= 0.8 || nova ? erros : avisos).push(`texto repetido (${Math.round(v * 100)}%): ${t.o.id} e ${T[j].o.id}. Reescreva uma das descrições.`); } } });
+  const H = GUIAS.map(g => ({ g, b: R.blocos(g.html, 8) }));
+  H.forEach((x, i) => H.slice(i + 1).forEach(y => { const v = R.semelhanca(x.b, y.b); if (v >= 0.35) erros.push(`guias parecidos demais (${Math.round(v * 100)}%): ${x.g.slug} e ${y.g.slug}. Reescreva um deles.`); })); }
 
 const usoLink = {}; for (const o of A) if (o.linkInscricao) usoLink[o.linkInscricao] = (usoLink[o.linkInscricao] || 0) + 1;
 // possíveis duplicatas: mesma categoria, títulos muito parecidos ou mesmo link de inscrição específico

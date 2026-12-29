@@ -8,6 +8,9 @@ const SITE = "https://nuriteca.com.br";
 const ROOT = __dirname;
 
 global.window = {};
+// Trava editorial: se o verificador achar concorrente, link inseguro ou texto copiado, nenhuma página é gerada.
+{ const v = require("child_process").spawnSync(process.execPath, [path.join(__dirname, "verificar-dados.js")], { encoding: "utf8", maxBuffer: 1 << 26 });
+  if (v.status !== 0) { console.error((v.stdout || "").split("\nAVISOS")[0].slice(0, 6000) + (v.stderr || "") + "\nNada foi gerado. Corrija os ERROS acima e rode de novo."); process.exit(1); } }
 require(path.join(ROOT, "data.js"));
 const DATA = window.SNAPSHOT || [];
 try { require(path.join(ROOT, "guias.js")); } catch (e) {}
@@ -157,7 +160,7 @@ function seoTitle(o){
   return `${o.titulo} | Nuriteca`;
 }
 function seoDesc(o){
-  if (o.seo && o.seo.descricao) return o.seo.descricao;
+  if (o.seo && o.seo.descricao) return status(o).cls === "closed" ? o.seo.descricao.replace(/([Ii])nscrições (?:abertas )?(?:vão )?até (?:o dia )?(\d{2}\/\d{2})/, "$1nscrições encerradas em $2") : o.seo.descricao;
   const st = status(o), v = vagasTxt(o);
   const prazo = o.fluxoContinuo ? "Inscrições abertas o ano todo." : (o.encerramento && st.cls !== "closed" ? `Inscrições até ${fmtShort(o.encerramento)}.` : (st.cls === "closed" ? "Inscrições encerradas." : ""));
   return cut([`${o.titulo}${v ? `: ${v}` : ""}.`, prazo, o.descricao].filter(Boolean).join(" "), 158);
@@ -175,8 +178,8 @@ function autoIntro(o){
   const quem = semInst ? "" : ` Quem oferece: ${inst}.`;
   const hooks = {
     concursos: [
-      `${art(inst)}${inst} ${st.cls === "soon" ? "vai abrir inscrições" : st.cls === "closed" ? "teve seleção" : "está com seleção aberta"}${Fc}. Nesta página você confere quem pode participar, os requisitos, a taxa e o link oficial de inscrição.`,
-      `Procurando informações sobre ${/^(sele|prova|especializ|bolsa|chamada|resid|olimp|gradua|vaga)/i.test(nome) ? "a" : "o"} ${lower1(nome)}? Em resumo${Fc || ": veja abaixo os detalhes"}. Abaixo estão requisitos, prazos e como se inscrever.`,
+      `${art(inst)}${inst} ${st.cls === "soon" ? "vai abrir inscrições" : st.cls === "closed" ? "teve seleção" : "está com seleção aberta"}${Fc}. ${st.cls === "closed" ? "Abaixo ficam registrados os requisitos, a taxa e as datas." : `Nesta página você confere quem pode participar, os requisitos, a taxa${o.linkInscricao ? " e o link oficial de inscrição" : " e como se inscrever"}.`}`,
+      `${st.cls === "closed" ? "Quer saber como foi" : "Procurando informações sobre"} ${/^(sele|prova|especializ|bolsa|chamada|resid|olimp|gradua|vaga)/i.test(nome) ? "a" : "o"} ${lower1(nome)}? Em resumo${Fc || ": veja abaixo os detalhes"}. ${st.cls === "closed" ? "Abaixo ficam registrados os requisitos e as datas." : "Abaixo estão requisitos, prazos e como se inscrever."}`,
     ],
     cursos: [
       semInst ? `Quer estudar de graça${/certific/i.test(o.certificacao||"") ? " e ainda ganhar certificado" : ""}? ${nome}${Fc}.` : `Quer estudar de graça${/certific/i.test(o.certificacao||"") ? " e ainda ganhar certificado" : ""}? ${art(inst)}${inst} oferece ${lower1(nome)}${F}.`,
@@ -203,7 +206,7 @@ function autoIntro(o){
 }
 function autoSobre(o){
   const p = [];
-  if (ok(o.modalidade) || ok(o.area)) p.push(`${ok(o.modalidade) ? `A oportunidade é ${o.modalidade === "EAD" ? "a distância (EaD)" : lower1(o.modalidade)}` : "A oportunidade"}${ok(o.area) && !/diversas/i.test(o.area) ? `, na área de ${lower1(o.area)}` : ""}${o.subtipo ? ` (${lower1(o.subtipo)})` : ""}.`);
+  if (ok(o.modalidade) || ok(o.area)) p.push(`${ok(o.modalidade) ? `A oportunidade é ${o.modalidade === "EAD" ? "a distância (EaD)" : lower1(o.modalidade)}` : "A oportunidade"}${ok(o.area) && !/divers[ao]s|vári[ao]s/i.test(o.area) ? `, na área de ${lower1(o.area)}` : ""}${o.subtipo ? ` (${lower1(o.subtipo)})` : ""}.`);
   if (isPaid(o)) p.push(`A taxa de inscrição é ${/^de /i.test(o.taxa) ? noPeriod(o.taxa).replace(/^De /, "de ") : "de " + noPeriod(o.taxa)}${/gratuito/i.test(o.gratuidade||"") ? ", mas o curso em si é gratuito" : ""}.`);
   else if (/gratuit/i.test((o.taxa||"") + (o.gratuidade||""))) p.push("A inscrição é gratuita.");
   if (ok(o.certificacao) && !/não se aplica/i.test(o.certificacao)) p.push(/^certificad|^diploma/i.test(o.certificacao) ? `${noPeriod(o.certificacao)}.` : `Certificado: ${lower1(noPeriod(o.certificacao))}.`);
@@ -213,6 +216,7 @@ function howTo(o){
   const st = status(o), host = hostOf(o.linkInscricao || o.siteOficial || o.linkEdital);
   const steps = [];
   if (suspensa(o)) return ["Não pague taxa nem faça inscrição agora: a seleção está suspensa.", `Acompanhe os avisos ${host ? `no site oficial (${host})` : "no site oficial"}.`, "Quando reabrir, leia o edital atualizado antes de se inscrever: datas e regras podem mudar."];
+  if (st.cls === "closed") return [o.linkEdital ? "O edital (link abaixo) continua valendo para quem se inscreveu: é nele que estão as fases e os recursos." : "Quem se inscreveu deve acompanhar as fases e os resultados na página da instituição.", "Quem perdeu o prazo pode usar os requisitos desta página para se preparar para uma próxima edição.", "Não pague nada a quem prometer inscrição fora do prazo."];
   steps.push(o.linkEdital ? "Leia o edital completo (link abaixo): ele é o documento que vale, com todas as regras." : "Leia o edital ou as regras completas no site oficial antes de se inscrever.");
   if (ok(o.escolaridade) || ok(o.prerequisitos)) steps.push(`Confira se você cumpre os requisitos${ok(o.escolaridade) ? `, como a escolaridade exigida (${lower1(noPeriod(o.escolaridade))})` : ""}.`);
   if (isPaid(o)) steps.push(`Separe o valor da taxa (${noPeriod(o.taxa)}).${ok(o.isencao) && !/não se aplica|conforme o edital/i.test(o.isencao) ? ` Isenção: ${lower1(noPeriod(o.isencao))}.` : " Veja no edital se você tem direito à isenção."}`);
@@ -303,10 +307,13 @@ function itemPage(o){
   const c = CATS[o.categoria], st = status(o);
   const sec = (title, rows) => { rows = rows.filter(([,v]) => ok(v)); return rows.length ? `<h2>${esc(title)}</h2><dl>${rows.map(([k,v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""; };
   const sobreExtra = (o.seo && o.seo.sobre) || autoSobre(o);
+  // inscrição encerrada: some o botão de inscrição, para ninguém ser levado a uma seleção que já acabou
+  const enc = st.cls === "closed" && !suspensa(o);
   const btns = [
-    o.linkInscricao && `<a class="btn" href="${esc(o.linkInscricao)}" rel="noopener" target="_blank">Ir para a inscrição oficial</a>`,
+    enc && o.linkInscricao && !o.linkEdital && !o.siteOficial && `<a class="btn ghost" href="${esc(o.linkInscricao)}" rel="noopener" target="_blank">Página oficial da seleção</a>`,
+    !enc && o.linkInscricao && `<a class="btn" href="${esc(o.linkInscricao)}" rel="noopener" target="_blank">Ir para a inscrição oficial</a>`,
     o.linkEdital && `<a class="btn ghost" href="${esc(o.linkEdital)}" rel="noopener" target="_blank">Ler o edital</a>`,
-    o.siteOficial && `<a class="btn ${o.linkInscricao ? "ghost" : ""}" href="${esc(o.siteOficial)}" rel="noopener" target="_blank">Site oficial</a>`,
+    o.siteOficial && `<a class="btn ${o.linkInscricao || enc ? "ghost" : ""}" href="${esc(o.siteOficial)}" rel="noopener" target="_blank">Site oficial</a>`,
   ].filter(Boolean).join("");
   const rel = related(o), guias = guidesFor(o);
   const body = `<nav class="crumbs"><a href="/">Início</a> › <a href="/${c.slug}/">${esc(c.nome)}</a></nav>
@@ -322,10 +329,10 @@ ${(o.seo && o.seo.secoes || []).map(x => `<h2>${esc(x.titulo)}</h2>${[].concat(x
 ${sec("Quem pode participar", [["Requisitos", /^confira os requisitos completos no edital/i.test(o.prerequisitos||"") ? "" : o.prerequisitos], ["Escolaridade", o.escolaridade], ["Onde", ondeTxt(o)], ["Modalidade", o.modalidade]])}
 ${sec("Vagas, benefícios e certificado", [["Vagas", o.vagas], ["Área", /diversas/i.test(o.area||"") ? "" : o.area], ["Custo", o.gratuidade && !/^gratuito$/i.test(o.gratuidade) ? o.gratuidade : (/gratuit/i.test(o.gratuidade||"") ? "Gratuito" : "")], ["Certificado", o.certificacao && !/não se aplica/i.test(o.certificacao) ? o.certificacao : ""]])}
 ${sec("Datas e prazos", [["Abertura das inscrições", o.abertura ? fmtDate(o.abertura) : ""], ["Fim das inscrições", o.fluxoContinuo ? "Fluxo contínuo" : (o.encerramento ? fmtDate(o.encerramento) : "")], ["Situação", st.txt], ["Taxa de inscrição", o.taxa], ["Isenção da taxa", o.isencao && !/não se aplica/i.test(o.isencao) ? o.isencao : ""]])}
-<h2>Como se inscrever</h2>
+<h2>${enc ? "Para as próximas etapas" : "Como se inscrever"}</h2>
 <ol class="steps">${howTo(o).map(x => `<li>${esc(x)}</li>`).join("")}</ol>
 <div class="btns">${btns}<a class="btn ghost" href="/#op-${esc(o.id)}">Salvar na Nuriteca</a></div>
-<p class="note">A inscrição é feita só no site oficial da instituição. Datas podem ser prorrogadas ou mudar: confira sempre o edital.${o.fonte ? ` Fonte da informação: <a href="${esc(o.fonte)}" rel="noopener nofollow" target="_blank">${esc(hostOf(o.fonte))}</a>${o.fonteTipo === "oficial" ? " (fonte oficial)" : ""}.` : ""}</p>
+<p class="note">${enc ? "Esta seleção já encerrou, por isso a página não tem botão de inscrição." : "A inscrição é feita só no site oficial da instituição."} Datas podem ser prorrogadas ou mudar: confira sempre o edital.${o.fonte ? ` Fonte da informação: <a href="${esc(o.fonte)}" rel="noopener nofollow" target="_blank">${esc(hostOf(o.fonte))}</a>${o.fonteTipo === "oficial" ? " (fonte oficial)" : ""}.` : ""}</p>
 ${(o.seo && o.seo.faq || []).length ? `<h2>Perguntas frequentes</h2>${o.seo.faq.map(f => `<h3>${esc(f.p)}</h3><p>${esc(f.r)}</p>`).join("")}` : ""}
 <p class="upd">Última atualização: ${esc(fmtDate(o.verificadoEm || o.criadoEm || ""))}</p>
 ${rel.length ? `<h2>${isOpen(o) ? "Aproveite e veja também" : "Outras oportunidades abertas"}</h2><ul class="list">${rel.map(listItem).join("")}</ul>` : ""}

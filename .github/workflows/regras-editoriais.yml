@@ -1,0 +1,12 @@
+name: Regras editoriais
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node verificar-dados.js
