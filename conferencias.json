@@ -35,9 +35,9 @@
   "vezes": 1
  },
  "arroio-do-padre-rs-enfermeiro-2026": {
-  "data": "2026-12-25",
-  "motivo": "a busca não achou a página oficial desta seleção",
-  "vezes": 1
+  "data": "2026-12-29",
+  "motivo": "a página oficial não pôde ser aberta nesta execução",
+  "vezes": 2
  },
  "barao-de-melgaco-mt-professores-2027": {
   "data": "2026-12-23",
@@ -55,9 +55,9 @@
   "vezes": 1
  },
  "capes-catedra-jorge-amado-2026": {
-  "data": "2026-12-23",
-  "motivo": "página oficial abre sem mostrar a lista de oportunidades",
-  "vezes": 1
+  "data": "2026-12-29",
+  "motivo": "a página oficial mostra 30/12 às 17h, mas a cópia lida era de 21/12",
+  "vezes": 2
  },
  "cetesb-concurso-2026": {
   "data": "2026-12-26",
@@ -124,6 +124,11 @@
   "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
   "vezes": 1
  },
+ "estagio-supergasbras-2027": {
+  "data": "2026-12-29",
+  "motivo": "a página do programa abriu, mas não mostra o prazo e cita o programa 2026",
+  "vezes": 1
+ },
  "etec-registro-docente-cajati-2026": {
   "data": "2026-12-23",
   "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
@@ -164,6 +169,11 @@
   "motivo": "só foram achados os editais 021 e 036/2026, já encerrados; nenhum de dezembro",
   "vezes": 2
  },
+ "iffar-professor-substituto-dez-2026": {
+  "data": "2026-12-29",
+  "motivo": "a busca não achou os editais de dezembro no site oficial",
+  "vezes": 1
+ },
  "ifpe-pronasci-juventude-professores-2026": {
   "data": "2026-12-27",
   "motivo": "a página inicial do IFPE anuncia inscrição até 27/12, mas a notícia e o edital não puderam ser abertos",
@@ -180,9 +190,9 @@
   "vezes": 1
  },
  "jaguaretama-ce-selecao-educacao-2026": {
-  "data": "2026-12-23",
-  "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
-  "vezes": 1
+  "data": "2026-12-29",
+  "motivo": "a página oficial não pôde ser aberta nesta execução e a busca não a encontrou",
+  "vezes": 2
  },
  "janduis-rn-assistencia-social-2026": {
   "data": "2026-12-24",
@@ -195,9 +205,9 @@
   "vezes": 2
  },
  "juruaia-mg-seletivo-apoio-escolar-2026": {
-  "data": "2026-12-25",
-  "motivo": "a busca não achou a página oficial desta seleção",
-  "vezes": 1
+  "data": "2026-12-29",
+  "motivo": "a página oficial não pôde ser aberta nesta execução e a busca não a encontrou",
+  "vezes": 2
  },
  "laranjal-pr-selecao-professores-2026": {
   "data": "2026-12-24",
@@ -215,9 +225,9 @@
   "vezes": 1
  },
  "nova-petropolis-rs-motorista-professor-alemao-2026": {
-  "data": "2026-12-25",
-  "motivo": "página certa abriu, mas não mostra o prazo de inscrição",
-  "vezes": 1
+  "data": "2026-12-29",
+  "motivo": "a página oficial não pôde ser aberta nesta execução",
+  "vezes": 2
  },
  "nova-resende-mg-seletivo-18-2026": {
   "data": "2026-12-26",
@@ -230,9 +240,9 @@
   "vezes": 1
  },
  "passa-e-fica-rn-seletivo-2026": {
-  "data": "2026-12-23",
-  "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
-  "vezes": 1
+  "data": "2026-12-29",
+  "motivo": "a página oficial não pôde ser aberta nesta execução e a busca não a encontrou",
+  "vezes": 2
  },
  "pelotas-rs-professor-educacao-infantil-2026": {
   "data": "2026-12-28",
@@ -255,14 +265,19 @@
   "vezes": 2
  },
  "santo-antonio-do-leverger-mt-selecao-2026": {
-  "data": "2026-12-28",
-  "motivo": "a página da banca abriu sem a lista de concursos",
-  "vezes": 4
+  "data": "2026-12-29",
+  "motivo": "a página oficial não pôde ser aberta nesta execução",
+  "vezes": 5
+ },
+ "santo-estevao-ba-reda-2026": {
+  "data": "2026-12-29",
+  "motivo": "a busca não achou a página oficial desta seleção",
+  "vezes": 1
  },
  "sao-bernardino-sc-seletivo-2026": {
-  "data": "2026-12-28",
-  "motivo": "site oficial não abriu",
-  "vezes": 1
+  "data": "2026-12-29",
+  "motivo": "a página oficial não pôde ser aberta nesta execução e a busca não a encontrou",
+  "vezes": 2
  },
  "sao-miguel-do-iguacu-pr-educacao-2026": {
   "data": "2026-12-23",
@@ -315,14 +330,19 @@
   "vezes": 1
  },
  "tres-arroios-rs-concurso-2026": {
-  "data": "2026-12-26",
-  "motivo": "site oficial não abriu",
-  "vezes": 2
+  "data": "2026-12-29",
+  "motivo": "site da banca não abriu",
+  "vezes": 3
+ },
+ "uemasul-professor-substituto-dez-2026": {
+  "data": "2026-12-29",
+  "motivo": "a página de publicações abriu sem a lista de editais",
+  "vezes": 1
  },
  "uemg-vestibular-2027": {
-  "data": "2026-12-28",
-  "motivo": "site oficial não abriu",
-  "vezes": 4
+  "data": "2026-12-29",
+  "motivo": "site oficial recusou a leitura; a busca mostra o aviso de inscrições de 04 a 29/12, mas a página não abriu",
+  "vezes": 5
  },
  "uerr-professores-temporarios-2027": {
   "data": "2026-12-24",
@@ -330,8 +350,13 @@
   "vezes": 1
  },
  "ufca-concurso-dez-2026": {
-  "data": "2026-12-25",
-  "motivo": "página certa abriu sem o prazo; há três retificações (editais 64, 65 e 66/2026) que não foram lidas",
+  "data": "2026-12-29",
+  "motivo": "o cronograma lido mostra 30/12 às 22h, mas há versão mais nova e retificações que não puderam ser abertas",
+  "vezes": 2
+ },
+ "ufopa-substitutos-sinais-dez-2026": {
+  "data": "2026-12-29",
+  "motivo": "a busca não achou a página oficial desta seleção",
   "vezes": 1
  },
  "ufpa-arquitetura-urbanismo-servidores-2027": {
@@ -470,19 +495,24 @@
   "vezes": 1
  },
  "ufpi-professor-substituto-bom-jesus-2026": {
-  "data": "2026-12-25",
-  "motivo": "página certa abriu, mas não mostra o prazo de inscrição",
-  "vezes": 1
+  "data": "2026-12-29",
+  "motivo": "a página oficial não pôde ser aberta nesta execução e a busca não a encontrou",
+  "vezes": 2
  },
  "ufscar-portadores-diploma-2027": {
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "motivo": "as páginas de ingresso abriram sem o prazo",
+  "vezes": 2
+ },
+ "ufv-rio-paranaiba-substituto-estatistica-2027": {
+  "data": "2026-12-29",
+  "motivo": "a busca não achou a página oficial desta seleção",
   "vezes": 1
  },
  "unemat-mediador-pedagogico-2026": {
-  "data": "2026-12-28",
-  "motivo": "site oficial não abriu",
-  "vezes": 1
+  "data": "2026-12-29",
+  "motivo": "o edital aparece em andamento no site, mas sem o prazo",
+  "vezes": 2
  },
  "uniao-paulista-sp-concurso-2026": {
   "data": "2026-12-28",
@@ -490,9 +520,9 @@
   "vezes": 3
  },
  "urucui-pi-selecao-professores-2026": {
-  "data": "2026-12-23",
-  "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
-  "vezes": 1
+  "data": "2026-12-29",
+  "motivo": "a página oficial não pôde ser aberta nesta execução e a busca não a encontrou",
+  "vezes": 2
  },
  "vitoria-das-missoes-rs-concurso-2026": {
   "data": "2026-12-28",
