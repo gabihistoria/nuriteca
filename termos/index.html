@@ -430,11 +430,11 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/data.js?v=202612291109"></script>
-<script defer src="/popup.js?v=202612291109"></script>
-<script src="/banners.js?v=202612291109"></script>
-<script src="/estados-mapa.js?v=202612291109"></script>
-<script src="/curriculo.js?v=202612291109"></script>
+<script src="/data.js?v=202612291226"></script>
+<script defer src="/popup.js?v=202612291226"></script>
+<script src="/banners.js?v=202612291226"></script>
+<script src="/estados-mapa.js?v=202612291226"></script>
+<script src="/curriculo.js?v=202612291226"></script>
 <script src="/testes.js"></script>
 <script>
 (function(){
@@ -791,10 +791,10 @@ function viewInicio(){
           </g>
         </svg>
       </div>
-      <aside class="hero-ad" aria-label="Publicidade">
+      ${new Date()<new Date("2027-04-01T00:00:00-03:00")?`<aside class="hero-ad" aria-label="Publicidade">
         <span class="hero-ad-tag">Publicidade</span>
-        <a class="${window.nuriAnuncios&&nuriAnuncios()?"":"sem-img"}" rel="sponsored noopener" target="_blank" href="https://www.awin1.com/cread.php?s=5140949&amp;v=32843&amp;q=453987&amp;r=3168839"><img ${window.nuriAnuncios&&nuriAnuncios()?"src":"data-anuncio"}="https://www.awin1.com/cshow.php?s=5140949&amp;v=32843&amp;q=453987&amp;r=3168839" width="300" height="250" alt="GOL: onde tem sol, tem GOL. Reserve sua viagem de verão" onerror="this.parentNode.classList.add('sem-img')"><span class="ad-reserva"><b>Onde tem sol, tem GOL.</b><span>Reserve sua viagem de verão</span><em>Ver passagens →</em></span></a>
-      </aside>
+        <a rel="sponsored noopener" target="_blank" href="https://www.awin1.com/cread.php?s=5140949&amp;v=32843&amp;q=453987&amp;r=3168839"><img src="/parceiros/gol-verao-2027.png" width="300" height="250" alt="GOL: onde tem sol, tem GOL. Reserve sua viagem de verão" onerror="this.parentNode.classList.add('sem-img')"><span class="ad-reserva"><b>Onde tem sol, tem GOL.</b><span>Reserve sua viagem de verão</span><em>Ver passagens →</em></span></a>
+      </aside>`:""}
       </div>
     </section>
   </div></div>
@@ -1055,7 +1055,7 @@ function listaPais(){
 }
 function desenhaMapa(){
   const box=document.getElementById("mm-mapas"); if(!box) return;
-  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612291109"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
+  if(!window.MAPA_MUNDO){ if(!document.getElementById("mm-js")){ const j=document.createElement("script"); j.id="mm-js"; j.src="/mapa-mundo.js?v=202612291226"; j.onload=desenhaMapa; j.onerror=()=>{ const b=document.getElementById("mm-mapas"); if(b) b.hidden=true; }; document.head.appendChild(j); } return; }
   const tem=new Set(intercAbertos().flatMap(paisesDe));
   const svg=([w,h,p])=>{ const it=Object.entries(p), at=(k)=>tem.has(k)?` class="on${paisSel===k?" sel":""}" data-pais="${k}"`:""; it.sort((a,b)=>tem.has(a[0])-tem.has(b[0])); return `<svg viewBox="0 0 ${w} ${h}">${it.map(([k,d])=>`<path${at(k)} d="${d}">${tem.has(k)?`<title>${esc(nomePais(k))}</title>`:""}</path>`).join("")}</svg>`; };
   box.querySelector(".mm-w").innerHTML=svg(MAPA_MUNDO.w); box.querySelector(".mm-e").innerHTML=svg(MAPA_MUNDO.e)+"<figcaption>Europa de perto</figcaption>";
@@ -1174,7 +1174,7 @@ privacidade:{t:"Política de privacidade", h:`
 </ul>
 <p>Mesmo desativando os anúncios personalizados, você continuará vendo anúncios, só que menos relacionados aos seus interesses. A Nuriteca não tem acesso aos dados que o Google coleta por meio desses cookies e não controla quais anúncios aparecem. Anúncios não são recomendações da Nuriteca.</p>
 <h2>7. Links de parceiros: Awin</h2>
-<p>Alguns anúncios, como o da GOL na página inicial, vêm da rede de afiliados <b>Awin</b>. Se você aceitar os anúncios, a imagem é carregada dos servidores da Awin, que podem receber dados técnicos, como endereço IP e tipo de navegador. Se você clicar, a Awin e o anunciante podem usar cookies para registrar que a visita veio da Nuriteca, e podemos receber uma comissão se houver compra. Esses anúncios aparecem marcados como Publicidade. Veja a <a href="https://www.awin.com/br/privacy" target="_blank" rel="noopener">política de privacidade da Awin</a>.</p>
+<p>Alguns anúncios, como o da GOL na página inicial, vêm da rede de afiliados <b>Awin</b>. A imagem do anúncio fica guardada na própria Nuriteca e não usa cookies, por isso aparece para todos. Se você clicar, a Awin recebe dados técnicos, como endereço IP e tipo de navegador, e a Awin e o anunciante podem usar cookies para registrar que a visita veio da Nuriteca, e podemos receber uma comissão se houver compra. Esses anúncios aparecem marcados como Publicidade. Veja a <a href="https://www.awin.com/br/privacy" target="_blank" rel="noopener">política de privacidade da Awin</a>.</p>
 <h2>8. Links para outros sites</h2>
 <p>A Nuriteca leva você aos sites oficiais de concursos, cursos e instituições. Ao sair daqui, valem as políticas de privacidade desses sites, pelas quais não respondemos.</p>
 <h2>9. Compartilhamento</h2>
@@ -1190,13 +1190,13 @@ privacidade:{t:"Política de privacidade", h:`
 cookies:{t:"Política de cookies", h:`
 <p>Cookies e tecnologias parecidas são pequenos arquivos ou registros que um site guarda no seu navegador.</p>
 <h2>Sua escolha</h2>
-<p>Os anúncios de parceiros só carregam se você aceitar. Você pode mudar a sua escolha agora: <button type="button" class="btn small" data-cookies="abrir">Rever escolha de cookies</button></p>
+<p>Os anúncios que usam cookies ao carregar, como os do Google, só aparecem se você aceitar. Você pode mudar a sua escolha agora: <button type="button" class="btn small" data-cookies="abrir">Rever escolha de cookies</button></p>
 <h2>1. Armazenamento local da Nuriteca</h2>
 <p>Usamos o armazenamento local do navegador para lembrar das suas oportunidades salvas, dos seus alertas e do currículo que você montar. Essas informações não saem do seu aparelho.</p>
 <h2>2. Cookies de publicidade (Google AdSense)</h2>
 <p>Se você aceitar, a Nuriteca exibe anúncios do Google AdSense. O Google e seus parceiros usam cookies para mostrar anúncios, inclusive com base nas suas visitas a este e a outros sites, medir resultados e evitar fraudes. Você pode desativar os anúncios personalizados nas <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configurações de anúncios do Google</a> ou em <a href="https://optout.aboutads.info" target="_blank" rel="noopener">aboutads.info</a>. Mais detalhes na nossa <a href="/privacidade/">Política de privacidade</a>.</p>
 <h2>3. Links de parceiros (Awin)</h2>
-<p>Anúncios de parceiros, como o da GOL, vêm da rede de afiliados Awin. A imagem só carrega se você aceitar. Ao carregar ou clicar no anúncio, a Awin e o anunciante podem usar cookies para registrar que a visita veio da Nuriteca.</p>
+<p>Anúncios de parceiros, como o da GOL, vêm da rede de afiliados Awin. A imagem fica guardada na própria Nuriteca, não usa cookies e aparece para todos. Só quando você clica no anúncio, a Awin e o anunciante podem usar cookies para registrar que a visita veio da Nuriteca.</p>
 <h2>4. Outros serviços</h2>
 <p>As fontes do site vêm do Google Fonts, e o site é hospedado no GitHub Pages. Para contar visitas, usamos o Cloudflare Web Analytics, que não usa cookies. Esses serviços podem registrar dados técnicos de acesso conforme as políticas deles.</p>
 <h2>5. Como apagar ou bloquear</h2>
@@ -1220,7 +1220,7 @@ function viewLegal(k){
   const d=LEGAL[k];
   return `<div class="wrap legal" style="padding-top:28px;padding-bottom:28px;max-width:760px">
     <h1 style="font-size:40px">${d.t}</h1>${d.h}
-    <p class="note" style="margin-top:28px">Última atualização: ${LEGAL_ATUALIZ}.</p>
+    <p class="note" style="margin-top:28px">Última atualização: ${k==="cookies"||k==="privacidade"?"29 de dezembro de 2026":LEGAL_ATUALIZ}.</p>
     <p class="note">Veja também: ${Object.entries(LEGAL).filter(([kk])=>kk!==k).map(([kk,v])=>`<a href="/${kk}/">${v.t}</a>`).join(" · ")}</p>
   </div>`;
 }
