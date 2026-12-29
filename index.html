@@ -807,29 +807,32 @@ function viewInicio(){
     ${secLuz()}
   </div>`;
 }
-/* Newsletter Luz da Semana. Enquanto LUZ_ENVIO estiver vazio, o formulário não aparece no site. */
-const LUZ_ENVIO = "";
-const luzPrevia = () => /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+/* Newsletter Luz da Semana. O formulário é do beehiiv e só carrega quando a pessoa clica. */
+const LUZ_FORM = "ab686c17-3088-4666-9012-ee02bc15f7ca";
 function secLuz(){
-  if(!LUZ_ENVIO && !luzPrevia()) return "";
-  const op = a => a.map(v=>`<option>${v}</option>`).join("");
   return `<section class="luz" aria-labelledby="luz-t">
     <div class="luz-txt">
-      <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><path d="M27 31A14 14 0 1 1 22 5.500A11.500 11.500 0 1 0 27 31Z" fill="#DDB967"/><path d="M32 8l1.200 3.300L36.500 12.500l-3.300 1.200L32 17l-1.200-3.300L27.500 12.500l3.300-1.200Z" fill="#F6EFE0"/></svg>
+      <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M27 31A14 14 0 1 1 22 5.5A11.5 11.5 0 1 0 27 31Z" fill="#DDB967"/><path d="M32 8l1.2 3.300L36.500 12.500l-3.300 1.200L32 17l-1.200-3.300L27.500 12.500l3.300-1.200Z" fill="#F6EFE0"/></svg>
       <h2 id="luz-t">Luz da Semana</h2>
       <p>As melhores oportunidades gratuitas e o que está para fechar, uma vez por semana no seu e-mail.</p>
     </div>
-    <form class="luz-form" id="luz-form">
-      <label>Seu nome<input name="nome" autocomplete="given-name" required maxlength="60"></label>
-      <label>Seu e-mail<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
-      <label>O que você procura?<select name="interesse" required><option value="">Escolha</option>${op(["Concursos","Cursos gratuitos","Graduação","Pós, mestrado e doutorado","Intercâmbio e bolsas","Estágio e trainee"])}</select></label>
-      <label>Que idioma quer aprender?<select name="idioma" required><option value="">Escolha</option>${op(["Inglês","Espanhol","Francês","Italiano","Alemão","Outro","Nenhum agora"])}</select></label>
-      <label class="luz-ok"><input type="checkbox" name="aceite" required><span>Quero receber a Luz da Semana. Li a <a href="/privacidade/">Política de privacidade</a> e posso sair quando quiser.</span></label>
-      <label class="luz-ok"><input type="checkbox" name="candeia"><span>Também quero saber das novidades de aulas de idiomas da Nuriteca. <em>(opcional)</em></span></label>
-      <button class="btn" type="submit">Quero receber</button>
-    </form>
+    <div class="luz-caixa" id="luz-caixa">
+      <button class="btn" type="button" data-luz>Quero receber</button>
+      <small>Grátis. Você sai quando quiser.</small>
+    </div>
   </section>`;
 }
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest("[data-luz]"); if(!b) return;
+  const c = b.parentNode; c.closest(".luz").classList.add("aberta");
+  c.innerHTML = '<p class="luz-esp" role="status">Abrindo o formulário…</p><div class="luz-embed"></div>';
+  const sc = document.createElement("script"); sc.async = true;
+  sc.src = "https://subscribe-forms.beehiiv.com/v3/loader.js"; sc.setAttribute("data-beehiiv-form", LUZ_FORM);
+  const aviso = t => { const p = c.querySelector(".luz-esp"); if(p) p.innerHTML = t; };
+  sc.onload = () => { const p = c.querySelector(".luz-esp"); if(p) p.remove(); };
+  sc.onerror = () => aviso('O formulário não abriu. Escreva para <a href="mailto:nuriteca@gabihistoria.com.br">nuriteca@gabihistoria.com.br</a>.');
+  c.querySelector(".luz-embed").appendChild(sc);
+});
 
 function filterControls(prefix){
   const opt = (arr, sel, all="Todos") => `<option value="">${all}</option>` + arr.map(v=>`<option${v===sel?" selected":""}>${esc(v)}</option>`).join("");
@@ -1199,17 +1202,19 @@ privacidade:{t:"Política de privacidade", h:`
 <p>Mesmo desativando os anúncios personalizados, você continuará vendo anúncios, só que menos relacionados aos seus interesses. A Nuriteca não tem acesso aos dados que o Google coleta por meio desses cookies e não controla quais anúncios aparecem. Anúncios não são recomendações da Nuriteca.</p>
 <h2>7. Links de parceiros: Awin</h2>
 <p>Alguns anúncios, como o da GOL na página inicial, vêm da rede de afiliados <b>Awin</b>. A imagem do anúncio fica guardada na própria Nuriteca e não usa cookies, por isso aparece para todos. Se você clicar, a Awin recebe dados técnicos, como endereço IP e tipo de navegador, e a Awin e o anunciante podem usar cookies para registrar que a visita veio da Nuriteca, e podemos receber uma comissão se houver compra. Esses anúncios aparecem marcados como Publicidade. Veja a <a href="https://www.awin.com/br/privacy" target="_blank" rel="noopener">política de privacidade da Awin</a>.</p>
-<h2>8. Links para outros sites</h2>
+<h2>8. Newsletter Luz da Semana</h2>
+<p>Se você se inscrever, guardamos seu nome, e-mail, o que você procura, o idioma que quer aprender e se quer avisos sobre aulas de idiomas. Usamos esses dados só para enviar a newsletter e, se você autorizar, esses avisos. O formulário e a lista ficam no <a href="https://www.beehiiv.com/privacy" target="_blank" rel="noopener">beehiiv</a>, empresa dos Estados Unidos, o que envolve transferência internacional de dados. O formulário só carrega quando você clica em "Quero receber" e, a partir daí, o beehiiv pode receber dados técnicos e usar cookies. Para sair, use o link no fim de cada e-mail. Para apagar seus dados, escreva para nuriteca@gabihistoria.com.br.</p>
+<h2>9. Links para outros sites</h2>
 <p>A Nuriteca leva você aos sites oficiais de concursos, cursos e instituições. Ao sair daqui, valem as políticas de privacidade desses sites, pelas quais não respondemos.</p>
-<h2>9. Compartilhamento</h2>
+<h2>10. Compartilhamento</h2>
 <p>Não vendemos nem alugamos dados pessoais. Os dados só são compartilhados com os serviços citados nesta política, na medida necessária para funcionar, ou quando exigido por lei.</p>
-<h2>10. Por quanto tempo guardamos</h2>
+<h2>11. Por quanto tempo guardamos</h2>
 <p>Mensagens do Fale conosco são apagadas em até 12 meses depois da última resposta, a não ser que a lei exija guardar por mais tempo.</p>
-<h2>11. Crianças e adolescentes</h2>
+<h2>12. Crianças e adolescentes</h2>
 <p>A Nuriteca é voltada a estudantes e adultos que buscam oportunidades de estudo e trabalho. Não coletamos de propósito dados de crianças. Se você é responsável e acredita que uma criança nos enviou dados, fale com a gente para apagarmos.</p>
-<h2>12. Seus direitos</h2>
+<h2>13. Seus direitos</h2>
 <p>Pela LGPD, você pode pedir a confirmação de que tratamos seus dados, o acesso, a correção, a exclusão, a portabilidade e informações sobre compartilhamento, entre outros direitos. É só escrever para <a href="mailto:nuriteca@gabihistoria.com.br">nuriteca@gabihistoria.com.br</a>. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
-<h2>13. Alterações</h2>
+<h2>14. Alterações</h2>
 <p>Esta política pode ser atualizada quando passarmos a usar novas ferramentas. A data da última atualização aparece no fim da página. Veja também a nossa <a href="/cookies/">Política de cookies</a>.</p>`},
 cookies:{t:"Política de cookies", h:`
 <p>Cookies e tecnologias parecidas são pequenos arquivos ou registros que um site guarda no seu navegador.</p>
