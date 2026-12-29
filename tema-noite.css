@@ -407,3 +407,17 @@ h1.tela{font-size:34px;margin:26px 0 0}
 .cc-top .cc-tipo{display:block;font-style:normal;font-size:13px;font-weight:600;color:var(--petroleo);margin-bottom:2px}
 .cq-f.cq-3{grid-template-columns:2fr 1fr 1fr}
 @media (max-width:700px){.cq-f.cq-3{grid-template-columns:1fr 1fr}.cq-f.cq-3 label:first-child{grid-column:1/-1}}
+
+/* ---------- newsletter Luz da Semana ---------- */
+.luz{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px 48px;align-items:center;margin:44px 0 8px;padding:38px 40px;background:#10283A;color:#F6EFE0;border-radius:var(--raio)}
+.luz h2{font-size:34px;margin:12px 0 10px;color:#F6EFE0}
+.luz p{margin:0;font-size:17px;line-height:1.5;color:#D5DAD8}
+.luz-form{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+.luz-form label{display:grid;gap:6px;font-size:14px;font-weight:600;color:#F6EFE0;min-width:0}
+.luz-form input:not([type=checkbox]),.luz-form select{width:100%;min-height:46px;padding:0 12px;font:400 16px var(--body);color:#15232E;background:#F6EFE0;border:1px solid #F6EFE0;border-radius:var(--raio-p)}
+.luz-form .luz-ok{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-weight:400;line-height:1.45}
+.luz-ok input{flex:none;width:19px;height:19px;margin:1px 0 0;accent-color:#DDB967}
+.luz-ok a{color:#DDB967}.luz-ok em{font-style:normal;color:#AEBBC0}
+.luz-form .btn{grid-column:1/-1;justify-self:start;min-height:46px;padding:0 24px;background:#DDB967;color:#10283A;font-weight:700}
+.luz-form .btn:hover{background:#E7C987}
+@media(max-width:760px){.luz{grid-template-columns:1fr;padding:28px 20px}.luz-form{grid-template-columns:1fr}.luz-form .btn{width:100%;justify-self:stretch}}

@@ -804,7 +804,31 @@ function viewInicio(){
     </nav>
     ${secEstados()}
     <a class="cv-bola" href="/curriculo/"><span class="cv-ic" aria-hidden="true">${ICO_AD.curriculo}</span><span><b>Crie seu currículo grátis</b><small>3 modelos, pronto em PDF</small></span></a>
+    ${secLuz()}
   </div>`;
+}
+/* Newsletter Luz da Semana. Enquanto LUZ_ENVIO estiver vazio, o formulário não aparece no site. */
+const LUZ_ENVIO = "";
+const luzPrevia = () => /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+function secLuz(){
+  if(!LUZ_ENVIO && !luzPrevia()) return "";
+  const op = a => a.map(v=>`<option>${v}</option>`).join("");
+  return `<section class="luz" aria-labelledby="luz-t">
+    <div class="luz-txt">
+      <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><path d="M27 31A14 14 0 1 1 22 5.500A11.500 11.500 0 1 0 27 31Z" fill="#DDB967"/><path d="M32 8l1.200 3.300L36.500 12.500l-3.300 1.200L32 17l-1.200-3.300L27.500 12.500l3.300-1.200Z" fill="#F6EFE0"/></svg>
+      <h2 id="luz-t">Luz da Semana</h2>
+      <p>As melhores oportunidades gratuitas e o que está para fechar, uma vez por semana no seu e-mail.</p>
+    </div>
+    <form class="luz-form" id="luz-form">
+      <label>Seu nome<input name="nome" autocomplete="given-name" required maxlength="60"></label>
+      <label>Seu e-mail<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+      <label>O que você procura?<select name="interesse" required><option value="">Escolha</option>${op(["Concursos","Cursos gratuitos","Graduação","Pós, mestrado e doutorado","Intercâmbio e bolsas","Estágio e trainee"])}</select></label>
+      <label>Que idioma quer aprender?<select name="idioma" required><option value="">Escolha</option>${op(["Inglês","Espanhol","Francês","Italiano","Alemão","Outro","Nenhum agora"])}</select></label>
+      <label class="luz-ok"><input type="checkbox" name="aceite" required><span>Quero receber a Luz da Semana. Li a <a href="/privacidade/">Política de privacidade</a> e posso sair quando quiser.</span></label>
+      <label class="luz-ok"><input type="checkbox" name="candeia"><span>Também quero saber das novidades de aulas de idiomas da Nuriteca. <em>(opcional)</em></span></label>
+      <button class="btn" type="submit">Quero receber</button>
+    </form>
+  </section>`;
 }
 
 function filterControls(prefix){
