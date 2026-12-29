@@ -150,7 +150,7 @@ Objetivo: quem usa a Nuriteca encontra oportunidade real, com link que funciona,
 
 ### Quem faz o quê
 - **Madrugada:** a tarefa de conferência confere a fila, corrige e publica sozinha só correções de fichas que já existem.
-- **Manhã:** a tarefa de atualização pesquisa novidades em todas as categorias e pede aprovação antes de publicar fichas novas.
+- **Manhã:** a tarefa de atualização pesquisa novidades em todas as categorias e publica sozinha as fichas novas e as correções (autorizado pela Gabi em 29/12/2026), desde que o verificador e o gerador passem sem erro. Guias, visual, scripts e regras editoriais continuam dependendo do ok dela.
 - As duas partem sempre da `main` mais recente. Se a `main` andou, refaça a mudança sobre ela e rode o gerador de novo; nunca resolva conflito nas páginas geradas à mão.
 
 ## Estágio e trainee: pesquisa obrigatória todos os dias (Gabi, 23/12/2026)
