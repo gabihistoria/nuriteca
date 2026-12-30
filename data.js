@@ -51339,5 +51339,41 @@ window.SNAPSHOT = [
       "titulo": "Curso técnico gratuito em saúde UFPB 2027",
       "descricao": "180 vagas em Enfermagem, Análises Clínicas, Cuidados de Idosos e outros, sem prova. Inscrições até 17/01/2027."
     }
+  },
+  {
+    "id": "ifpr-uniao-da-vitoria-especializacao-educacao-ciencia-tecnologia-106-2026",
+    "categoria": "pos",
+    "titulo": "Especialização gratuita em Educação, Ciência e Tecnologia do IFPR União da Vitória (Edital 106/2026)",
+    "subtipo": "Especialização",
+    "instituicao": "Instituto Federal do Paraná (IFPR), Campus União da Vitória",
+    "estado": "PR",
+    "municipio": "União da Vitória",
+    "area": "Educação",
+    "modalidade": "Presencial (terças e quintas, das 19h às 22h15)",
+    "vagas": "40 (20 de ampla concorrência e 20 distribuídas entre categorias de cotas)",
+    "escolaridade": "Superior completo",
+    "descricao": "Especialização gratuita de 360 horas, com foco em tecnologias digitais no ensino, multiletramentos e pesquisa. A seleção é só por sorteio público, em 19 de fevereiro de 2027, às 15h, sem prova. As aulas começam em 9 de março de 2027, à noite, e podem ocorrer alguns sábados letivos.",
+    "prerequisitos": "Diploma de curso superior, com preferência para professores da Educação Infantil, do Ensino Fundamental e do Ensino Médio; profissionais que atuam ou têm interesse na área da Educação também podem participar.",
+    "documentos": "Documento de identificação, CPF e diploma de graduação ou histórico escolar com declaração de conclusão, conforme o edital.",
+    "abertura": "2026-11-30",
+    "encerramento": "2027-02-12T23:59",
+    "fluxoContinuo": false,
+    "taxa": "Não informado pela instituição",
+    "isencao": "Não se aplica",
+    "gratuidade": "Curso totalmente gratuito (instituição pública federal)",
+    "certificacao": "Certificado de especialista emitido pelo IFPR",
+    "linkEdital": "https://sei.ifpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4699179&id_orgao_publicacao=0",
+    "linkInscricao": "https://ifpr.edu.br/uniao-da-vitoria/ifpr-abre-inscricoes-para-especializacao-gratuita-em-educacao-ciencia-e-tecnologia/",
+    "siteOficial": "https://ifpr.edu.br/uniao-da-vitoria/especializacao/pos-graduacao-lato-sensu-em-educacao-ciencia-e-tecnologia/",
+    "fonte": "https://ifpr.edu.br/uniao-da-vitoria/ifpr-abre-inscricoes-para-especializacao-gratuita-em-educacao-ciencia-e-tecnologia/",
+    "fonteTipo": "oficial",
+    "verificado": true,
+    "verificadoEm": "2026-12-30",
+    "criadoEm": "2026-12-30",
+    "parceiro": false,
+    "seo": {
+      "titulo": "IFPR: pós gratuita em Educação por sorteio (2027)",
+      "descricao": "IFPR União da Vitória abre 40 vagas na especialização gratuita em Educação, Ciência e Tecnologia, por sorteio. Inscrições até 12/02/2027."
+    }
   }
 ];
