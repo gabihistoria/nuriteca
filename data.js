@@ -50639,5 +50639,45 @@ window.SNAPSHOT = [
       "titulo": "Programa de Verão 2027 de Matemática da UFV",
       "descricao": "UFV abre inscrições para o Workshop de Verão 2027 e o curso de EDO, com certificado. Pôsteres até 02/02 e inscrições até 26/02/2027."
     }
+  },
+  {
+    "id": "emirates-comissario-de-bordo-dubai-2027",
+    "categoria": "intercambio",
+    "titulo": "Emirates 2027: comissário de bordo em Dubai com moradia paga",
+    "subtipo": "Trabalho no exterior",
+    "instituicao": "Emirates (seleção no Brasil com a agência Fly Right International)",
+    "estado": "Nacional",
+    "municipio": "Dubai, Emirados Árabes Unidos (seleção em São Paulo e no Rio de Janeiro)",
+    "area": "Aviação e atendimento a passageiros",
+    "modalidade": "Presencial (no exterior)",
+    "vagas": "Não informado pela instituição",
+    "escolaridade": "Ensino médio completo",
+    "descricao": "A Emirates seleciona comissários de bordo no Brasil em janeiro de 2027: dias 23 e 24 em São Paulo e dia 26 no Rio de Janeiro, somente para candidatos convidados depois da inscrição on-line. O trabalho é em Dubai. A empresa informa média de US$ 3.061 por mês (cerca de R$ 17,4 mil na cotação de 29/12/2026), somando salário fixo e horas de voo, com moradia mobiliada compartilhada, transporte para o trabalho, 30 dias de férias, uma passagem anual para o país de origem e assistência médica. O visto de trabalho é providenciado pela Emirates. A inscrição tem duas partes: o site de carreiras da Emirates e o formulário da Fly Right, agência indicada pela própria companhia no Brasil. O prazo final de inscrição não é informado.",
+    "prerequisitos": "A partir de 21 anos; inglês fluente, falado e escrito; ensino médio completo; pelo menos um ano de experiência em hotelaria ou atendimento ao cliente; altura mínima de 1,60 m e alcance de 2,12 m; nenhuma tatuagem visível com o uniforme; condições de obter o visto de trabalho dos Emirados Árabes Unidos.",
+    "documentos": "Inscrição on-line no site da Emirates e formulário de candidato no site da Fly Right.",
+    "abertura": "",
+    "encerramento": "",
+    "fluxoContinuo": false,
+    "taxa": "Gratuita: a Emirates informa que nunca cobra candidatos. Os exames médicos antes da contratação são pagos por quem for aprovado.",
+    "isencao": "Não se aplica.",
+    "gratuidade": "Emprego remunerado, com moradia e visto por conta da empresa",
+    "certificacao": "Não se aplica",
+    "linkEdital": "https://www.emiratesgroupcareers.com/cabin-crew/",
+    "linkInscricao": "https://www.emiratesgroupcareers.com/cabin-crew/",
+    "siteOficial": "https://flyrightintl.com/",
+    "fonte": "https://www.emiratesgroupcareers.com/cabin-crew/",
+    "fonteTipo": "oficial",
+    "verificado": true,
+    "verificadoEm": "2026-12-30",
+    "criadoEm": "2026-12-30",
+    "parceiro": false,
+    "paises": [
+      "AE"
+    ],
+    "seo": {
+      "titulo": "Emirates contrata comissários no Brasil em janeiro de 2027",
+      "intro": "A Emirates está selecionando brasileiros para trabalhar como comissários de bordo em Dubai, com moradia e visto por conta da empresa. A seleção de janeiro de 2027 acontece em São Paulo e no Rio de Janeiro, só para convidados, e a inscrição é gratuita.",
+      "descricao": "Seleção da Emirates em São Paulo e no Rio para trabalhar em Dubai, com moradia e visto. Veja salário, requisitos e como se inscrever."
+    }
   }
 ];
