@@ -51358,7 +51358,7 @@ window.SNAPSHOT = [
     "abertura": "2026-11-30",
     "encerramento": "2027-02-12T23:59",
     "fluxoContinuo": false,
-    "taxa": "Não informado pela instituição",
+    "taxa": "Informação não confirmada. Consulte o edital.",
     "isencao": "Não se aplica",
     "gratuidade": "Curso totalmente gratuito (instituição pública federal)",
     "certificacao": "Certificado de especialista emitido pelo IFPR",
@@ -51373,6 +51373,7 @@ window.SNAPSHOT = [
     "parceiro": false,
     "seo": {
       "titulo": "IFPR: pós gratuita em Educação por sorteio (2027)",
+      "intro": "O IFPR de União da Vitória, no Paraná, abriu 40 vagas em uma especialização gratuita voltada principalmente a professores da educação básica. A seleção é por sorteio, sem prova, e as inscrições vão até 12/02/2027.",
       "descricao": "IFPR União da Vitória abre 40 vagas na especialização gratuita em Educação, Ciência e Tecnologia, por sorteio. Inscrições até 12/02/2027."
     }
   }
