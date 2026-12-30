@@ -14,6 +14,16 @@
   "motivo": "site oficial não abriu",
   "vezes": 4
  },
+ "anchieta-sc-seletivo-2026": {
+  "data": "2026-12-30",
+  "motivo": "O site da AMEOSC não abriu (erro no site); não deu para confirmar o prazo.",
+  "vezes": 1
+ },
+ "angical-do-piaui-seletivo-educacao-2026": {
+  "data": "2026-12-30",
+  "motivo": "A página do Instituto Legatus não abriu (erro no site) e a busca só achou notícias antigas da prefeitura; não deu para confirmar o prazo.",
+  "vezes": 1
+ },
  "antonio-carlos-sc-seletivo-2027": {
   "data": "2026-12-25",
   "motivo": "a página oficial não pôde ser aberta nesta execução",
@@ -44,10 +54,25 @@
   "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
   "vezes": 1
  },
+ "belmonte-sc-concurso-e-seletivo-2026": {
+  "data": "2026-12-30",
+  "motivo": "Os sites da AMEOSC e da Prefeitura de Belmonte não abriram (erro no site); não deu para confirmar o prazo.",
+  "vezes": 1
+ },
+ "camara-caratinga-mg-contador-2026": {
+  "data": "2026-12-30",
+  "motivo": "O site do Instituto Consulplan não abriu (erro no site); não deu para confirmar.",
+  "vezes": 1
+ },
  "camara-lajinha-mg-concurso-01-2026": {
   "data": "2026-12-28",
   "motivo": "a página da banca abriu sem a lista de concursos",
   "vezes": 4
+ },
+ "campus-france-etudes-en-france-2027-2028": {
+  "data": "2026-12-30",
+  "motivo": "As páginas do Campus France Brasil (estude-na-franca-em-2027 e candidatura-via-campus-france) só mostram as datas-limite numa imagem que não dá para ler; o texto diz apenas 'até janeiro'. Não deu para confirmar 17/01/2027. Obs.: a página informa taxa Campus France de R$ 600,00, que pode entrar na ficha.",
+  "vezes": 1
  },
  "capes-catedra-jorge-amado-2026": {
   "data": "2026-12-30",
@@ -69,9 +94,24 @@
   "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
   "vezes": 1
  },
+ "clarendon-oxford-2027-2028": {
+  "data": "2026-12-30",
+  "motivo": "A página da Clarendon (ox.ac.uk/.../clarendon/applicants) diz só que é preciso se inscrever no curso até o prazo de dezembro ou de janeiro, sem datas; não deu para confirmar o horário de 07/01/2027 09:00.",
+  "vezes": 1
+ },
  "cnpq-desinformacao-plataformas-35-2026": {
   "data": "2026-12-24",
   "motivo": "a lista do CNPq mostra fim em 31/03/2026, ano que parece erro; conferir no edital",
+  "vezes": 1
+ },
+ "coari-am-educacao-255-vagas-2027": {
+  "data": "2026-12-30",
+  "motivo": "O Diário Oficial dos Municípios do Amazonas não pôde ser lido por inteiro e a parte aberta não traz o edital; não deu para confirmar.",
+  "vezes": 1
+ },
+ "coari-am-professores-333-vagas-2027": {
+  "data": "2026-12-30",
+  "motivo": "O Diário Oficial dos Municípios do Amazonas não pôde ser lido por inteiro e a parte aberta não traz o edital; não deu para confirmar.",
   "vezes": 1
  },
  "colorado-do-oeste-ro-concurso-2026": {
@@ -89,6 +129,11 @@
   "motivo": "a lista oficial de seleções não cita tratorista",
   "vezes": 1
  },
+ "divinolandia-sp-processo-seletivo-2026": {
+  "data": "2026-12-30",
+  "motivo": "A página do Processo Seletivo 001/2026 no site da prefeitura bloqueia acesso automático; não deu para confirmar o prazo.",
+  "vezes": 1
+ },
  "dom-expedito-lopes-pi-selecao-educacao-2026": {
   "data": "2026-12-25",
   "motivo": "a busca não achou a página oficial desta seleção",
@@ -97,6 +142,16 @@
  "dourados-ms-selecoes-professores-2026": {
   "data": "2026-12-23",
   "motivo": "site oficial não abriu",
+  "vezes": 1
+ },
+ "eags-2028": {
+  "data": "2026-12-30",
+  "motivo": "A notícia da FAB e o portal de ingresso da EEAR não abriram (erro no site); não deu para confirmar o prazo de 05/01/2027.",
+  "vezes": 1
+ },
+ "emilianopolis-sp-professores-enfermeiro-2027": {
+  "data": "2026-12-30",
+  "motivo": "O site da Prefeitura de Emilianópolis não abriu (erro no site); não deu para confirmar.",
   "vezes": 1
  },
  "estagio-ac-camargo-enfermagem-2027": {
@@ -114,10 +169,15 @@
   "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
   "vezes": 1
  },
- "estagio-supergasbras-2027": {
-  "data": "2026-12-29",
-  "motivo": "a página do programa abriu, mas não mostra o prazo e cita o programa 2026",
+ "estagio-shell-2027": {
+  "data": "2026-12-30",
+  "motivo": "A página do programa (vagas.bettha.com/programa-estagio-shell-2027) mostra 7 vagas no RJ e em SP e formatura a partir de dez/2028, mas não traz data final; não deu para confirmar o prazo de 05/01/2027.",
   "vezes": 1
+ },
+ "estagio-supergasbras-2027": {
+  "data": "2026-12-30",
+  "motivo": "A página do programa (supergasbras.across.jobs) continua com o título 'Programa de Estágio Supergasbras 2026' e não mostra data de encerramento; não dá para confirmar o prazo de 31/12/2026.",
+  "vezes": 2
  },
  "etec-registro-docente-cajati-2026": {
   "data": "2026-12-23",
@@ -174,19 +234,64 @@
   "motivo": "a busca não achou os editais de dezembro no site oficial",
   "vezes": 1
  },
+ "ifg-especializacao-telecomunicacoes-predios-inteligentes-048-2026": {
+  "data": "2026-12-30",
+  "motivo": "As páginas do IFG que abriram são da turma anterior (Edital 056/2025, inscrições até 15/01/2026) e a lista de editais de pós em andamento não mostra o 048/2026; o site de seleção não pôde ser aberto. Não deu para confirmar.",
+  "vezes": 1
+ },
+ "ifnmg-professor-substituto-dez-2026": {
+  "data": "2026-12-30",
+  "motivo": "A notícia do IFNMG e a página de professor substituto não abriram (erro no site); não deu para confirmar o prazo.",
+  "vezes": 1
+ },
  "ifpe-pronasci-juventude-professores-2026": {
   "data": "2026-12-27",
   "motivo": "a página inicial do IFPE anuncia inscrição até 27/12, mas a notícia e o edital não puderam ser abertos",
   "vezes": 4
+ },
+ "ifpi-professor-substituto-dez-2026": {
+  "data": "2026-12-30",
+  "motivo": "O portal de seletivos do IFPI e a notícia do campus Pio IX não abriram (erro no site); não deu para confirmar o prazo.",
+  "vezes": 1
+ },
+ "ifrr-professor-regente-pos-ead-2027": {
+  "data": "2026-12-30",
+  "motivo": "A notícia do IFRR tem endereço longo demais para ser aberto pela ferramenta e a ficha não tem link direto; não deu para confirmar.",
+  "vezes": 1
+ },
+ "ifrs-mestrado-profissional-educacao-basica-2027": {
+  "data": "2026-12-30",
+  "motivo": "A página do Edital 47/2026 abriu (publicado em 15/10/2026, sem retificações), mas as datas e vagas estão só no PDF, que não pôde ser aberto; não deu para confirmar o período de 04/01 a 12/02/2027.",
+  "vezes": 1
+ },
+ "ifsc-ia-generativa-educacao-2027": {
+  "data": "2026-12-30",
+  "motivo": "O portal do IFSC exige verificação de navegador e não abriu; a ficha também não tem link direto. Não deu para confirmar.",
+  "vezes": 1
  },
  "ifsp-tae-concurso-2026": {
   "data": "2026-12-30",
   "motivo": "o site do IFSP não abriu",
   "vezes": 1
  },
+ "imbuia-sc-concurso-2026": {
+  "data": "2026-12-30",
+  "motivo": "O portal da Actio lista o Processo Seletivo 01/2026 de Imbuia como 'em andamento', mas sem datas, e a página da prefeitura não abriu; não deu para confirmar o prazo de 04/01/2027.",
+  "vezes": 1
+ },
+ "itaipulandia-pr-selecao-professores-2026": {
+  "data": "2026-12-30",
+  "motivo": "A lista de concursos da prefeitura mostra o PSS 02/2026 (Educação) 'Em Andamento', mas sem período de inscrição; a página de detalhes não pôde ser aberta. Não deu para confirmar o prazo de 04/01/2027.",
+  "vezes": 1
+ },
  "itapema-sc-concurso-2026": {
   "data": "2026-12-26",
   "motivo": "prazo de 21/01 confere, mas a banca mostra 77 vagas e a ficha diz 75",
+  "vezes": 1
+ },
+ "itapoa-sc-selecoes-saude-2027": {
+  "data": "2026-12-30",
+  "motivo": "A página da Secretaria de Educação de Itapoá mostra só o Edital 025/2026 de fonoaudiólogo, de maio/2026; não achei a seleção com prazo em 03/01/2027 e o ato do Diário Oficial não pôde ser aberto. Não deu para confirmar.",
   "vezes": 1
  },
  "itauna-mg-selecao-cadastro-reserva-2026": {
@@ -214,15 +319,40 @@
   "motivo": "o site da prefeitura cita a designação 2027, mas sem o prazo",
   "vezes": 2
  },
+ "jovem-aprendiz-record-2026": {
+  "data": "2026-12-30",
+  "motivo": "A página de vagas da Record (recordtv.gupy.io) ainda lista 'Programa de Aprendiz 2026' (São Paulo) e 'Programa de Aprendiz' (Manaus) como banco de talentos, mas não mostra prazo; não dá para confirmar o encerramento em 31/12/2026.",
+  "vezes": 1
+ },
  "juruaia-mg-seletivo-apoio-escolar-2026": {
   "data": "2026-12-29",
   "motivo": "a página oficial não pôde ser aberta nesta execução e a busca não a encontrou",
   "vezes": 2
  },
+ "juvrio-espacos-da-juventude-cursos-jan-2027": {
+  "data": "2026-12-30",
+  "motivo": "As páginas da JUVRio e da prefeitura.rio sobre as 3,5 mil vagas respondem 'Sua requisição foi negada' a acesso automático; não deu para confirmar.",
+  "vezes": 1
+ },
  "laranjal-pr-selecao-professores-2026": {
   "data": "2026-12-24",
   "motivo": "não foi possível abrir a página oficial nesta execução",
   "vezes": 2
+ },
+ "master-mind-ku-leuven-mestrado-belgica-2027": {
+  "data": "2026-12-30",
+  "motivo": "A página da bolsa na KU Leuven não abriu (o site não respondeu) e o Study in Flanders não traz o prazo de 2027-2028; não deu para confirmar.",
+  "vezes": 1
+ },
+ "mendonca-sp-seletivo-003-2026": {
+  "data": "2026-12-30",
+  "motivo": "O site da banca Inepam não respondeu e a ficha não tem link direto oficial; não deu para confirmar.",
+  "vezes": 1
+ },
+ "monte-alegre-do-sul-sp-selecao-professores-2027": {
+  "data": "2026-12-30",
+  "motivo": "A lista da Consulpam mostra o Edital 002/2026 (Magistério) de Monte Alegre do Sul com 'Inscrições Abertas', mas sem datas; a página do edital não pôde ser aberta. Não deu para confirmar o prazo de 05/01/2027.",
+  "vezes": 1
  },
  "mucambo-ce-concurso-educacao-gcm-2026": {
   "data": "2026-12-28",
@@ -243,6 +373,11 @@
   "data": "2026-12-26",
   "motivo": "a busca não trouxe o edital 18/2026",
   "vezes": 2
+ },
+ "novo-sao-joaquim-mt-concurso-2026": {
+  "data": "2026-12-30",
+  "motivo": "A página do concurso na IBGP (concurso.jsp?cod=765) abriu sem conteúdo (cabeçalho de outro órgão, campos de datas e taxas vazios); não deu para confirmar o prazo.",
+  "vezes": 1
  },
  "parai-rs-concurso-2026": {
   "data": "2026-12-23",
@@ -324,6 +459,11 @@
   "motivo": "a página da banca abriu sem conteúdo",
   "vezes": 1
  },
+ "senac-cursos-ia-gratuitos-dez-2026": {
+  "data": "2026-12-30",
+  "motivo": "A plataforma Orango do Senac não abriu (erro no site); os cursos de IA aparecem na busca, mas não deu para confirmar gratuidade e oferta atual na página.",
+  "vezes": 1
+ },
  "serra-talhada-pe-trabalho-social-2026": {
   "data": "2026-12-26",
   "motivo": "a busca no site da prefeitura não achou o edital desta seleção",
@@ -349,6 +489,16 @@
   "motivo": "o portal oficial de seleções não abriu",
   "vezes": 2
  },
+ "trainee-acciona-ixpa-2027": {
+  "data": "2026-12-30",
+  "motivo": "A página do iXPA 2027 (acciona.com.br/trabalhe-conosco/talento-jovem/programa-ixpa) mostra 'Inscrições abertas' e os requisitos batem, mas não traz data final; não deu para confirmar o prazo de 18/01/2027.",
+  "vezes": 1
+ },
+ "trainee-pagbank-ia-2027": {
+  "data": "2026-12-30",
+  "motivo": "A página do programa na Eureca abre sem conteúdo (carrega só com JavaScript) e a página de carreiras do PagBank não cita o trainee em IA; não deu para confirmar o prazo de 05/01/2027.",
+  "vezes": 1
+ },
  "uemasul-professor-substituto-dez-2026": {
   "data": "2026-12-29",
   "motivo": "a página de publicações abriu sem a lista de editais",
@@ -362,6 +512,11 @@
  "uerr-professores-temporarios-2027": {
   "data": "2026-12-24",
   "motivo": "edital consolidado 68/2026 saiu em 21/12, mas o PDF não abriu e a página não mostra o prazo",
+  "vezes": 1
+ },
+ "ufac-mediador-gestao-escolar-ead-2027": {
+  "data": "2026-12-30",
+  "motivo": "A página do Edital Niead 02/2026 abriu, mas o texto que veio não mostra datas nem vagas (só título e início da validade em 18/12/2026); não deu para confirmar o prazo.",
   "vezes": 1
  },
  "ufca-concurso-dez-2026": {
@@ -514,9 +669,24 @@
   "motivo": "a página oficial não pôde ser aberta nesta execução e a busca não a encontrou",
   "vezes": 2
  },
+ "ufrgs-13-substitutos-dez-2026": {
+  "data": "2026-12-30",
+  "motivo": "A página de editais da Progesp/UFRGS não abriu (o site não respondeu) e o link do Diário Oficial não pôde ser aberto; não deu para confirmar.",
+  "vezes": 1
+ },
+ "ufrn-bioquimica-mestrado-doutorado-2027": {
+  "data": "2026-12-30",
+  "motivo": "O SIGAA da UFRN não mostrou o processo seletivo 2027 do programa (a notícia que abriu é de 2024); não deu para confirmar o prazo de 22/01/2027.",
+  "vezes": 1
+ },
  "ufv-rio-paranaiba-substituto-estatistica-2027": {
-  "data": "2026-12-29",
-  "motivo": "a busca não achou a página oficial desta seleção",
+  "data": "2026-12-30",
+  "motivo": "A página de concursos docentes da UFV (soc.ufv.br) não mostra esta seleção, e a ficha não tem link direto; não deu para confirmar.",
+  "vezes": 2
+ },
+ "ufvjm-vagas-remanescentes-2027-1": {
+  "data": "2026-12-30",
+  "motivo": "A página do Edital 47/2026 abriu, mas só mostra publicação (04/12), retificação do cronograma (11/12) e início das inscrições (21/12), sem data final; o PDF não pôde ser aberto. Não deu para confirmar o prazo de 04/01/2027.",
   "vezes": 1
  },
  "uiramuta-rr-educacao-337-vagas-2027": {
@@ -529,14 +699,29 @@
   "motivo": "a busca não achou a página do edital 22/2026",
   "vezes": 3
  },
+ "unesp-concurso-dez-2026": {
+  "data": "2026-12-30",
+  "motivo": "O sistema de inscrições da Unesp só carrega com JavaScript e a ficha não tem link direto nem fonte oficial; não deu para confirmar.",
+  "vezes": 1
+ },
  "uniao-paulista-sp-concurso-2026": {
   "data": "2026-12-28",
   "motivo": "a página da banca não pôde ser aberta nesta execução",
   "vezes": 3
  },
+ "unicamp-in001-trilha-conhecimento-inovacao-2027": {
+  "data": "2026-12-30",
+  "motivo": "a notícia oficial aberta descreve curso presencial só para alunos da Unicamp, com 50 vagas até 18/12; a ficha diz on-line e 200 vagas",
+  "vezes": 2
+ },
  "unirio-professor-substituto-247-2026": {
   "data": "2026-12-30",
   "motivo": "a busca não achou a página do edital 247/2026",
+  "vezes": 1
+ },
+ "unisa-cursos-gratuitos-dez-2026": {
+  "data": "2026-12-30",
+  "motivo": "A notícia oficial da Unisa que abriu é de julho/2026 (cursos de férias) e não traz prazo; não achei página com o prazo de 31/01/2027.",
   "vezes": 1
  },
  "urucui-pi-selecao-professores-2026": {
@@ -553,5 +738,10 @@
   "data": "2026-12-30",
   "motivo": "o site da banca não abriu e a busca não achou a página da prefeitura",
   "vezes": 4
+ },
+ "vsi-protair-salvador-bahia-2027": {
+  "data": "2026-12-30",
+  "motivo": "A página da missão de Salvador no France Volontaires não apareceu na busca e o link da ficha não pôde ser aberto; só a missão de Millau foi confirmada (prazo 05/01/2027).",
+  "vezes": 1
  }
 }
