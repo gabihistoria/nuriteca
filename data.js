@@ -10162,7 +10162,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-11-26",
     "parceiro": false,
     "id": "kaust-fellowship-mestrado-doutorado-2027",
@@ -10484,7 +10484,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-22",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-11-27",
     "parceiro": false,
     "id": "cambridge-university-funding-2027",
@@ -10960,7 +10960,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-24",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-11-30",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "linkEdital": "https://institutolegalle.org.br/arquivo.php?file=edital/1/92/1183dcabeac14a52b8787b5260b829ec.pdf",
@@ -12991,7 +12991,7 @@ window.SNAPSHOT = [
     "fonte": "https://concursos.furb.br/concurso/591-prefeitura-municipal-de-porto-belo-processo-seletivo-edital",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13061,7 +13061,7 @@ window.SNAPSHOT = [
     "fonte": "https://majorgercino.sc.gov.br/concurso/concurso-publicoedital-n-o-001-2026/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-26",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13236,7 +13236,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.tapes.rs.gov.br/portal/editais/0/3/23974/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13446,7 +13446,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.veracruz.sp.gov.br/portal/editais/0/3/999",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13465,7 +13465,7 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "20 + cadastro reserva",
     "escolaridade": "Médio, técnico ou superior, conforme o cargo",
-    "descricao": "Concurso da Câmara de Paranaguá com salários de até R$ 10.055,18. Prova em 31/01/2027, com organização da FAFIPA.",
+    "descricao": "Concurso da Câmara de Paranaguá com salários de até R$ 10.055,18. A organização é da FAFIPA, que publicou um adiamento da prova: a página do concurso destaca 14/02/2027, mas o cronograma ainda cita 31/01/2027, então acompanhe a data no site da banca.",
     "prerequisitos": "Escolaridade exigida para cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-06",
@@ -13481,7 +13481,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.fundacaofafipa.org.br/concurso/4237-concurso-publico-da-camara-municipal-de-paranagua-pr",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13908,7 +13908,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.floodriskmaster.org/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-04",
     "parceiro": false,
     "seo": {
@@ -13949,7 +13949,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.groundwatermaster.eu/how-to-apply",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-04",
     "parceiro": false,
     "seo": {
@@ -14149,7 +14149,7 @@ window.SNAPSHOT = [
     "siteOficial": "",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-24",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14163,15 +14163,15 @@ window.SNAPSHOT = [
     "estado": "SC",
     "municipio": "Itapema",
     "area": "Administração, saúde, educação e área jurídica",
-    "vagas": "75 + cadastro reserva",
+    "vagas": "77 + cadastro reserva",
     "escolaridade": "Fundamental, médio, técnico ou superior, conforme o cargo",
-    "descricao": "Concurso com 75 vagas imediatas em cargos administrativos, da saúde, da educação, jurídicos, de contabilidade e de fisioterapia, com salários de R$ 1.759,54 a R$ 12.308,00. A banca é a FURB e a prova objetiva está prevista para 21/02/2027.",
+    "descricao": "Concurso com 77 vagas imediatas em cargos administrativos, da saúde, da educação, jurídicos, de contabilidade e de fisioterapia, com salários de R$ 1.759,54 a R$ 12.308,00. A banca é a FURB e a prova objetiva está prevista para 21/02/2027.",
     "abertura": "2026-12-15",
     "encerramento": "2027-01-21",
     "taxa": "De R$ 60 a R$ 150, conforme o nível",
     "fonte": "https://concursos.furb.br/",
     "seo": {
-      "titulo": "Concurso Prefeitura de Itapema SC 2026: 75 vagas pela FURB"
+      "titulo": "Concurso Prefeitura de Itapema SC 2026: 77 vagas pela FURB"
     }
   },
   {
@@ -14184,7 +14184,7 @@ window.SNAPSHOT = [
     "siteOficial": "",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14499,7 +14499,7 @@ window.SNAPSHOT = [
     "siteOficial": "",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14919,7 +14919,7 @@ window.SNAPSHOT = [
     "siteOficial": "https://www.luislandia.mg.gov.br/publicacoes/edital-01-2026/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-27",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -18074,7 +18074,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-24",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18109,7 +18109,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-22",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18424,7 +18424,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-22",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -19019,7 +19019,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -19334,7 +19334,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-24",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -19356,7 +19356,7 @@ window.SNAPSHOT = [
     "vagas": "Informação não confirmada.",
     "escolaridade": "Ensino superior (bacharelado ou tecnólogo) em curso",
     "descricao": "Estágio de 6 horas diárias com bolsa de R$ 2.300 e pacote de benefícios. A trilha de desenvolvimento junta inteligência artificial e habilidades humanas. O trainee do grupo tem prazo separado, até 12/01/2027.",
-    "prerequisitos": "Disponibilidade mínima de 15 meses para estagiar.",
+    "prerequisitos": "Ensino superior em andamento (bacharelado ou tecnólogo), com formatura prevista a partir de julho de 2028. Disponibilidade mínima de 15 meses para estagiar.",
     "abertura": "",
     "encerramento": "2027-01-06",
     "linkInscricao": "https://estagioboticario.eb.99jobs.com/#v2-inscricao",
@@ -19642,7 +19642,7 @@ window.SNAPSHOT = [
       "titulo": "Seleção Riqueza SC 2026: técnico em enfermagem e enfermeira"
     },
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-11",
     "parceiro": false
   },
@@ -19677,7 +19677,7 @@ window.SNAPSHOT = [
       "titulo": "Seleção professores Riqueza SC 2026: R$ 3.202,76"
     },
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-11",
     "parceiro": false
   },
@@ -19817,7 +19817,7 @@ window.SNAPSHOT = [
       "titulo": "Concurso Santa Luzia MG 2026: 454 vagas, inscrições de 17/12 a 15/1"
     },
     "verificado": true,
-    "verificadoEm": "2026-12-27",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-11",
     "parceiro": false
   },
@@ -20603,7 +20603,7 @@ window.SNAPSHOT = [
     "siteOficial": "https://irapua.sp.gov.br/publicacoes/processo-seletivo-1490940521",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -22108,7 +22108,7 @@ window.SNAPSHOT = [
     "siteOficial": "",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-27",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -23764,7 +23764,7 @@ window.SNAPSHOT = [
     "siteOficial": "",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-24",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -24640,7 +24640,7 @@ window.SNAPSHOT = [
     "siteOficial": "",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-23",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -25550,7 +25550,7 @@ window.SNAPSHOT = [
     "siteOficial": "",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "concursos",
@@ -26141,7 +26141,7 @@ window.SNAPSHOT = [
     "siteOficial": "https://ctec.ufal.br/posgraduacao/ppgeq/edital-01-2026-ppgeq-cpg-propep-ufal/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-26",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-16",
     "parceiro": false,
     "categoria": "stricto",
@@ -28364,7 +28364,7 @@ window.SNAPSHOT = [
     "siteOficial": "https://portal.editais.legalleconcursos.com.br/edital/ver/2586",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-17",
     "parceiro": false,
     "categoria": "concursos",
@@ -28959,7 +28959,7 @@ window.SNAPSHOT = [
     "siteOficial": "https://www.conisca.com.br/site/processo_seletivo_site/processo_seletivo_site.php",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-17",
     "parceiro": false,
     "categoria": "concursos",
@@ -30400,7 +30400,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-22",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-14",
     "parceiro": false,
     "modalidade": "Presencial",
@@ -31984,7 +31984,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-18",
     "parceiro": false,
     "categoria": "concursos",
@@ -32159,7 +32159,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-18",
     "parceiro": false,
     "categoria": "concursos",
@@ -32264,7 +32264,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-18",
     "parceiro": false,
     "categoria": "concursos",
@@ -33314,7 +33314,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-18",
     "parceiro": false,
     "categoria": "concursos",
@@ -33922,7 +33922,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-21",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -34378,7 +34378,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -34413,7 +34413,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -35289,7 +35289,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "id": "residencia-hsfa-jacarei-sp-2027",
@@ -35324,7 +35324,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "id": "residencia-hospital-regional-sorocaba-2027",
@@ -36586,7 +36586,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "id": "sombrio-sc-saude-administracao-2027",
@@ -36621,7 +36621,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "id": "sombrio-sc-educacao-2027",
@@ -36971,7 +36971,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-27",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "id": "camara-juvenilia-mg-concurso-2027",
@@ -37286,7 +37286,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "id": "imprev-viradouro-sp-concurso-2027",
@@ -37531,7 +37531,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-22",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "id": "ponte-alta-sc-professores-2027",
@@ -37545,11 +37545,11 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "Cadastro reserva",
     "escolaridade": "Licenciatura, completa ou a partir da 4ª fase",
-    "descricao": "Contratação temporária de professores, com salário de R$ 3.842,59. Tem prova objetiva e prova de títulos. Escolaridade exigida: licenciatura, completa ou a partir da 4ª fase. A taxa é de R$ 60.",
+    "descricao": "Contratação temporária de professores, com salário de R$ 3.842,59. Tem prova objetiva e prova de títulos. Escolaridade exigida: licenciatura, completa ou a partir da 4ª fase. A taxa é de R$ 60. As inscrições agora vão até 15/01/2027.",
     "prerequisitos": "Escolaridade e requisitos de cada cargo, conforme o edital.",
     "documentos": "Informação não confirmada. Consulte o edital.",
     "abertura": "2026-12-18",
-    "encerramento": "2027-01-07T23:59",
+    "encerramento": "2027-01-15T23:59",
     "taxa": "R$ 60",
     "gratuidade": "Taxa de inscrição",
     "isencao": "Até 30/12/2026, para doadores, CadÚnico, voluntários da Justiça Eleitoral e jurados.",
@@ -38993,7 +38993,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-22",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-22",
     "parceiro": false,
     "id": "usp-eerp-chemsex-reducao-de-danos-2027",
@@ -39010,16 +39010,16 @@ window.SNAPSHOT = [
     "descricao": "Curso de extensão a distância sobre chemsex e redução de danos, oferecido de 01/03/2027 a 31/12/2027. É voltado a profissionais e estudantes da saúde, gestores, coletivos LGBTQIAPN+, ONGs e trabalhadores da redução de danos.",
     "prerequisitos": "Profissionais e estudantes da saúde, gestores, integrantes de coletivos LGBTQIAPN+ e ONGs, trabalhadores da redução de danos",
     "documentos": "Inscrição pelo Sistema Apolo da USP",
-    "abertura": "2026-11-24",
+    "abertura": "2026-03-01",
     "encerramento": "2026-12-31T23:59",
     "taxa": "Gratuito",
     "gratuidade": "Curso gratuito",
     "isencao": "Não se aplica",
     "certificacao": "Aprovação com 75% de frequência e nota 70 na avaliação final",
-    "linkEdital": "https://uspdigital.usp.br/apolo/",
-    "linkInscricao": "https://uspdigital.usp.br/apolo/",
+    "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=220400184&cod_edicao=25001&numseqofeedi=1",
+    "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=220400184&cod_edicao=25001&numseqofeedi=1",
     "siteOficial": "https://www.eerp.usp.br/",
-    "fonte": "",
+    "fonte": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=220400184&cod_edicao=25001&numseqofeedi=1",
     "fonteTipo": "oficial",
     "seo": {
       "titulo": "Curso gratuito USP chemsex e redução de danos"
@@ -39168,7 +39168,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-22",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-22",
     "parceiro": false,
     "id": "fapesp-comunicar-ciencia-2026",
@@ -39203,7 +39203,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-22",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-22",
     "parceiro": false,
     "id": "senai-bahia-bolsas-integrais-tecnicos-2027",
@@ -40992,7 +40992,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-23",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -42221,7 +42221,7 @@ window.SNAPSHOT = [
     "documentos": "Conforme o edital.",
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-23",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-23",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -43349,7 +43349,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-24",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-24",
     "parceiro": false,
     "id": "estagio-messer-gases-2027",
@@ -44209,7 +44209,7 @@ window.SNAPSHOT = [
     },
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-24",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-24",
     "parceiro": false,
     "fonteTipo": "oficial"
@@ -44244,7 +44244,7 @@ window.SNAPSHOT = [
     },
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-24",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-24",
     "parceiro": false,
     "fonteTipo": "oficial"
@@ -44279,7 +44279,7 @@ window.SNAPSHOT = [
     },
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-24",
     "parceiro": false,
     "fonteTipo": "oficial"
@@ -44314,7 +44314,7 @@ window.SNAPSHOT = [
     },
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-24",
     "parceiro": false,
     "fonteTipo": "oficial"
@@ -45019,7 +45019,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-25",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-25",
     "parceiro": false,
     "categoria": "concursos",
@@ -45055,7 +45055,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-25",
     "parceiro": false,
     "categoria": "concursos",
@@ -45073,19 +45073,19 @@ window.SNAPSHOT = [
     "area": "Educação, assistência social, saúde e administração",
     "vagas": "4 vagas (2 de Monitor Social Artesanato, 1 de Monitor Social Educação Física e 1 de Agente de Recursos Humanos) e cadastro reserva",
     "escolaridade": "Ensino fundamental, médio e superior, conforme o cargo",
-    "descricao": "Seleção temporária da Prefeitura de Irati, no oeste catarinense, com vagas e cadastro reserva para professores, monitores sociais, agente de RH, técnico em saúde bucal e auxiliar de serviços gerais. Os vencimentos vão de R$ 1.467,51 a R$ 4.875,64, e professores recebem adicional de regência de R$ 384,97. A prova objetiva é em 10/01/2027.",
+    "descricao": "Seleção temporária da Prefeitura de Irati, no oeste catarinense, com vagas e cadastro reserva para professores, monitores sociais, agente de RH, técnico em saúde bucal e auxiliar de serviços gerais. Os vencimentos vão de R$ 1.467,51 a R$ 4.875,64, e professores recebem adicional de regência de R$ 384,97. As inscrições foram prorrogadas até 11/01/2027 e a prova objetiva passou para 31/01/2027.",
     "prerequisitos": "Escolaridade de cada cargo conforme o edital (Agente de RH exige superior em Administração ou Recursos Humanos). Contratação temporária, no Regime Geral de Previdência Social.",
     "abertura": "2026-12-22T13:00",
-    "encerramento": "2026-12-31T23:59",
+    "encerramento": "2027-01-11T23:59",
     "taxa": "R$ 80 (fundamental), R$ 100 (médio) e R$ 120 (superior)",
-    "isencao": "Pedido de 22 a 24/12/2026 (prazo encerrado) para doadores de sangue ou de medula óssea, mesários, inscritos no CadÚnico de baixa renda e quem comprovar não ter renda.",
+    "isencao": "Pedido até 05/01/2027, às 23h59, para doadores de sangue ou de medula óssea, mesários, inscritos no CadÚnico de baixa renda e quem comprovar não ter renda.",
     "linkEdital": "https://anexos-r2.selecao.net.br/uploads/870/concursos/31/anexos/e9a8b983-64ad-4d52-a321-8dee5f87ed7c.pdf",
     "linkInscricao": "https://talentconcursos.selecao.net.br/informacoes/31/",
     "siteOficial": "https://talentconcursos.selecao.net.br/",
     "fonte": "https://talentconcursos.selecao.net.br/informacoes/31/",
     "seo": {
-      "titulo": "Processo seletivo Irati SC 2027: inscrições até 31/12",
-      "descricao": "Prefeitura de Irati (SC) seleciona professores, monitores e agente de RH. Salários até R$ 4,8 mil, taxa de R$ 80 a R$ 120 e prova em 10/01/2027."
+      "titulo": "Processo seletivo Irati SC 2027: inscrições até 11/01",
+      "descricao": "Prefeitura de Irati (SC) seleciona professores, monitores e agente de RH. Salários até R$ 4,8 mil, taxa de R$ 80 a R$ 120 e prova em 31/01/2027."
     }
   },
   {
@@ -45198,7 +45198,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-25",
     "parceiro": false,
     "categoria": "concursos",
@@ -45667,7 +45667,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-25",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -46753,7 +46753,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -46789,7 +46789,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -46825,7 +46825,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -46861,7 +46861,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -46897,7 +46897,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -46933,7 +46933,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -46969,7 +46969,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -47005,7 +47005,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -47041,7 +47041,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -47077,7 +47077,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -47092,11 +47092,11 @@ window.SNAPSHOT = [
     "modalidade": "Presencial",
     "vagas": "13 vagas",
     "escolaridade": "Graduação completa",
-    "descricao": "Seleção discente do Programa de Pós-Graduação em Agricultura e Ambiente (PPGAA), do Campus Arapiraca da Ufal, para 2027.1, com 13 vagas. As inscrições pelo SIGAA terminam em 31/12/2026.",
+    "descricao": "Seleção discente do Programa de Pós-Graduação em Agricultura e Ambiente (PPGAA), do Campus Arapiraca da Ufal, para 2027.1, com 13 vagas. As inscrições pelo SIGAA foram prorrogadas e terminam em 20/01/2027.",
     "prerequisitos": "Requisitos, documentos, etapas e reserva de vagas conforme o edital publicado no SIGAA da Ufal.",
     "documentos": "Inscrição on-line no SIGAA da Ufal (área pública de processos seletivos stricto sensu), com os documentos pedidos no edital.",
     "abertura": "2026-11-12",
-    "encerramento": "2026-12-31",
+    "encerramento": "2027-01-20",
     "taxa": "Não informado na lista do SIGAA; confira no edital",
     "gratuidade": "Curso gratuito (universidade federal); taxa de inscrição conforme o edital",
     "isencao": "Conforme o edital",
@@ -47107,7 +47107,7 @@ window.SNAPSHOT = [
     "fonte": "https://sigaa.sig.ufal.br/sigaa/public/processo_seletivo/lista.jsf?aba=p-stricto&nivel=S",
     "seo": {
       "titulo": "Agricultura e Ambiente Ufal Arapiraca 2027: 13 vagas",
-      "descricao": "PPGAA da Ufal Arapiraca seleciona 13 alunos para 2027.1. Inscrições pelo SIGAA até 31/12/2026."
+      "descricao": "PPGAA da Ufal Arapiraca seleciona 13 alunos para 2027.1. Inscrições pelo SIGAA até 20/01/2027."
     }
   },
   {
@@ -47473,7 +47473,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-26",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "categoria": "concursos",
@@ -47798,7 +47798,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -47813,11 +47813,11 @@ window.SNAPSHOT = [
     "modalidade": "Submissão on-line na plataforma Everest",
     "vagas": "R$ 5,9 milhões no total da chamada",
     "escolaridade": "Pesquisadores e estudantes vinculados a ICTs de Minas Gerais",
-    "descricao": "A 3ª entrada da Chamada FAPEMIG 004/2026 apoia a participação coletiva de pesquisadores e estudantes mineiros em eventos técnico-científicos no Brasil, para apresentar resultados de suas pesquisas. A chamada soma R$ 5,9 milhões e recebe propostas até 31/12/2026, com resultado previsto para 26/02/2027.",
+    "descricao": "A 3ª entrada da Chamada FAPEMIG 004/2026 apoia a participação coletiva de pesquisadores e estudantes mineiros em eventos técnico-científicos no Brasil, para apresentar resultados de suas pesquisas. A chamada soma R$ 5,9 milhões e recebe propostas até 31/12/2026: é preciso começar o preenchimento até as 17h, e o envio do que já foi iniciado vai até as 23h59, com resultado previsto para 26/02/2027.",
     "prerequisitos": "Pesquisadores e estudantes de ICTs de Minas Gerais que vão apresentar trabalhos de pesquisa em eventos no país. Itens financiáveis, teto por proposta e antecedência do evento estão no PDF da chamada e anexos.",
     "documentos": "Proposta na plataforma Everest (everest.fapemig.br), com os anexos da chamada.",
     "abertura": "2026-08-18",
-    "encerramento": "2026-12-31",
+    "encerramento": "2026-12-31T17:00",
     "taxa": "Gratuita",
     "gratuidade": "Sem custo de inscrição; apoio financeiro não reembolsável",
     "isencao": "Não se aplica (inscrição sem taxa).",
@@ -48305,7 +48305,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -50592,7 +50592,7 @@ window.SNAPSHOT = [
     "fonte": "https://pgmat.ufc.br/pt/escola-de-verao-2027/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-29",
+    "verificadoEm": "2026-12-31",
     "criadoEm": "2026-12-29",
     "parceiro": false,
     "estrangeiros": false,

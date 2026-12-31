@@ -79,6 +79,11 @@
   "motivo": "a página oficial mostra 30/12 às 17h, mas a cópia lida ainda era de 21/12",
   "vezes": 3
  },
+ "cassia-mg-farmaceutico-2027": {
+  "data": "2026-12-31",
+  "motivo": "a busca no site da prefeitura só achou uma seleção de 2017",
+  "vezes": 1
+ },
  "cetesb-concurso-2026": {
   "data": "2026-12-26",
   "motivo": "a banca lista o concurso como aberto, mas sem o prazo",
@@ -120,9 +125,9 @@
   "vezes": 2
  },
  "divino-de-sao-lourenco-es-educacao-2026": {
-  "data": "2026-12-30",
-  "motivo": "a lista oficial mostra a seleção 003/2026 da Educação, mas sem o prazo",
-  "vezes": 2
+  "data": "2026-12-31",
+  "motivo": "a notícia oficial 546 confirma a seleção 003/2026, mas o prazo não aparece na lista e o edital não abriu",
+  "vezes": 3
  },
  "divino-de-sao-lourenco-es-tratorista-2027": {
   "data": "2026-12-30",
@@ -175,13 +180,18 @@
   "vezes": 1
  },
  "estagio-supergasbras-2027": {
-  "data": "2026-12-30",
-  "motivo": "A página do programa (supergasbras.across.jobs) continua com o título 'Programa de Estágio Supergasbras 2026' e não mostra data de encerramento; não dá para confirmar o prazo de 31/12/2026.",
-  "vezes": 2
+  "data": "2026-12-31",
+  "motivo": "a página do programa abriu, mas ainda diz edição 2026 e não mostra o prazo",
+  "vezes": 3
  },
  "etec-registro-docente-cajati-2026": {
   "data": "2026-12-23",
   "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
+  "vezes": 1
+ },
+ "febe-brusque-orientador-pedagogico-2027": {
+  "data": "2026-12-31",
+  "motivo": "a busca no site da instituição não achou o edital 67/2026",
   "vezes": 1
  },
  "florida-paulista-sp-concurso-2026": {
@@ -197,6 +207,11 @@
  "fronteiras-pi-selecao-2026": {
   "data": "2026-12-23",
   "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
+  "vezes": 1
+ },
+ "gcm-charqueada-sp-concurso-2026": {
+  "data": "2026-12-31",
+  "motivo": "o site da banca não abriu",
   "vezes": 1
  },
  "guarapari-es-auxiliar-escolar-2026": {
@@ -223,11 +238,6 @@
   "data": "2026-12-26",
   "motivo": "só foram achados os editais 021 e 036/2026, já encerrados; nenhum de dezembro",
   "vezes": 2
- },
- "ifes-serra-tecnico-equipamentos-biomedicos-43-2026": {
-  "data": "2026-12-30",
-  "motivo": "a página oficial mostra o edital aberto e retificado, mas sem o prazo",
-  "vezes": 1
  },
  "iffar-professor-substituto-dez-2026": {
   "data": "2026-12-29",
@@ -279,14 +289,14 @@
   "motivo": "O portal da Actio lista o Processo Seletivo 01/2026 de Imbuia como 'em andamento', mas sem datas, e a página da prefeitura não abriu; não deu para confirmar o prazo de 04/01/2027.",
   "vezes": 1
  },
+ "itabira-mg-selecao-saude-administracao-2026": {
+  "data": "2026-12-31",
+  "motivo": "a busca não achou a página oficial e o link direto não pôde ser aberto nesta execução",
+  "vezes": 1
+ },
  "itaipulandia-pr-selecao-professores-2026": {
   "data": "2026-12-30",
   "motivo": "A lista de concursos da prefeitura mostra o PSS 02/2026 (Educação) 'Em Andamento', mas sem período de inscrição; a página de detalhes não pôde ser aberta. Não deu para confirmar o prazo de 04/01/2027.",
-  "vezes": 1
- },
- "itapema-sc-concurso-2026": {
-  "data": "2026-12-26",
-  "motivo": "prazo de 21/01 confere, mas a banca mostra 77 vagas e a ficha diz 75",
   "vezes": 1
  },
  "itapoa-sc-selecoes-saude-2027": {
@@ -404,6 +414,11 @@
   "motivo": "a prefeitura lista a seleção, mas sem o prazo, e a página dela não abriu",
   "vezes": 4
  },
+ "quatro-marcos-mt-monitores-oficinas-2026": {
+  "data": "2026-12-31",
+  "motivo": "a página de editais da prefeitura abriu, mas não mostra essa seleção",
+  "vezes": 1
+ },
  "residencia-oncologia-dr-arnaldo-sp-2027": {
   "data": "2026-12-26",
   "motivo": "não foi achada página oficial na busca",
@@ -464,6 +479,11 @@
   "motivo": "A plataforma Orango do Senac não abriu (erro no site); os cursos de IA aparecem na busca, mas não deu para confirmar gratuidade e oferta atual na página.",
   "vezes": 1
  },
+ "senac-pa-belem-assistente-producao-3d-2027": {
+  "data": "2026-12-31",
+  "motivo": "a página oficial mostra inscrições abertas (seleção 012/2027), mas sem o prazo",
+  "vezes": 1
+ },
  "serra-talhada-pe-trabalho-social-2026": {
   "data": "2026-12-26",
   "motivo": "a busca no site da prefeitura não achou o edital desta seleção",
@@ -483,6 +503,11 @@
   "data": "2026-12-27",
   "motivo": "site oficial não abriu",
   "vezes": 3
+ },
+ "taiacu-sp-concurso-2026": {
+  "data": "2026-12-31",
+  "motivo": "o site da banca não abriu",
+  "vezes": 1
  },
  "terezopolis-de-goias-seletivo-2026": {
   "data": "2026-12-30",
@@ -523,6 +548,11 @@
   "data": "2026-12-30",
   "motivo": "o cronograma lido mostra 30/12 às 22h, mas a versão mais nova não pôde ser aberta",
   "vezes": 3
+ },
+ "ufdpar-concurso-professor-2026": {
+  "data": "2026-12-31",
+  "motivo": "o site da universidade não abriu",
+  "vezes": 1
  },
  "ufopa-substitutos-sinais-dez-2026": {
   "data": "2026-12-29",
@@ -695,9 +725,9 @@
   "vezes": 1
  },
  "unemat-mediador-pedagogico-2026": {
-  "data": "2026-12-30",
-  "motivo": "a busca não achou a página do edital 22/2026",
-  "vezes": 3
+  "data": "2026-12-31",
+  "motivo": "a página oficial lista o edital 22/2026 em andamento, mas o prazo não aparece e o edital não abriu",
+  "vezes": 4
  },
  "unesp-concurso-dez-2026": {
   "data": "2026-12-30",
@@ -728,11 +758,6 @@
   "data": "2026-12-29",
   "motivo": "a página oficial não pôde ser aberta nesta execução e a busca não a encontrou",
   "vezes": 2
- },
- "usp-eerp-chemsex-reducao-de-danos-2027": {
-  "data": "2026-12-30",
-  "motivo": "a página do curso na USP deu erro ao abrir",
-  "vezes": 1
  },
  "vitoria-das-missoes-rs-concurso-2026": {
   "data": "2026-12-30",
