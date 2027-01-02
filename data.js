@@ -51828,5 +51828,79 @@ window.SNAPSHOT = [
     "seo": {
       "titulo": "Bolsa Erasmus Mundus RADMEP+ 2027: mestrado na Europa"
     }
+  },
+  {
+    "id": "dpu-concurso-defensor-publico-federal-2026",
+    "titulo": "Concurso da Defensoria Pública da União (DPU) para Defensor Público Federal",
+    "categoria": "concursos",
+    "subtipo": "Concurso público federal",
+    "instituicao": "Defensoria Pública da União (DPU), com organização do Cebraspe",
+    "estado": "Nacional",
+    "municipio": "Provas objetiva e dissertativas nas 27 capitais; etapas orais e presenciais em Brasília (DF)",
+    "area": "Direito",
+    "modalidade": "Presencial",
+    "vagas": "14 imediatas (7 ampla concorrência, 1 PcD, 4 pretos e pardos, 1 indígena e 1 quilombola) + cadastro de reserva",
+    "escolaridade": "Superior em Direito",
+    "descricao": "Sétimo concurso da DPU para Defensor Público Federal de Segunda Categoria, com subsídio inicial de R$ 28.955,25 e atuação na defesa de quem não pode pagar advogado na Justiça Federal. A prova objetiva está marcada para 14/03/2027 e será aplicada em todas as capitais, então dá para fazer sem viajar até Brasília na primeira fase.",
+    "prerequisitos": "Bacharelado em Direito com diploma registrado, concluído há pelo menos 3 anos, e 3 anos de atividade jurídica depois da graduação, além dos demais requisitos do edital (como ter 18 anos na posse). Há cotas para PcD, pretos e pardos, indígenas e quilombolas, e cadastro de reserva para pessoas trans.",
+    "documentos": "Inscrição on-line no site do Cebraspe. Comprovação de atividade jurídica e demais documentos nas etapas previstas no edital.",
+    "abertura": "2026-12-31T10:00",
+    "encerramento": "2027-01-25T23:59",
+    "fluxoContinuo": false,
+    "taxa": "Taxa de inscrição de R$ 300,00 (GRU Cobrança, inclusive por Pix)",
+    "gratuidade": "",
+    "isencao": "Isenção total para inscritos no CadÚnico, para quem tem renda familiar per capita de até 1,5 salário mínimo sem CadÚnico e para doadores de medula óssea. Pedido de 31/12/2026 (10h) a 05/01/2027 (18h), horário de Brasília.",
+    "certificacao": "Não se aplica",
+    "linkEdital": "https://cdn.cebraspe.org.br/concursos/DPU_26_DEFENSOR/arquivos/0456741281038BF66F719809F2AD061E5775853ABB1F2164A725386E863E9175.pdf",
+    "linkInscricao": "https://www.cebraspe.org.br/concursos/dpu_26_defensor",
+    "siteOficial": "https://www.cebraspe.org.br/concursos/dpu_26_defensor",
+    "fonte": "https://cdn.cebraspe.org.br/concursos/DPU_26_DEFENSOR/arquivos/0456741281038BF66F719809F2AD061E5775853ABB1F2164A725386E863E9175.pdf",
+    "fonteTipo": "oficial",
+    "verificado": true,
+    "verificadoEm": "2027-01-02",
+    "criadoEm": "2027-01-02",
+    "parceiro": false,
+    "seo": {
+      "titulo": "Concurso DPU 2026 Defensor: 14 vagas e R$ 28,9 mil",
+      "intro": "A Defensoria Pública da União abriu concurso para Defensor Público Federal com subsídio de R$ 28.955,25. As inscrições vão de 31/12/2026 a 25/01/2027 no Cebraspe, e quem está no CadÚnico ou tem baixa renda pode pedir isenção da taxa de R$ 300 só até 05/01/2027."
+    }
+  },
+  {
+    "id": "unsw-scholarships-internacionais-term-2-2027",
+    "titulo": "Bolsas da UNSW Sydney para estudantes internacionais que começam no Term 2 de 2027",
+    "categoria": "intercambio",
+    "subtipo": "Bolsa de graduação e mestrado no exterior",
+    "instituicao": "University of New South Wales (UNSW Sydney)",
+    "estado": "Nacional",
+    "municipio": "Sydney, Austrália",
+    "area": "Todas as áreas de graduação e pós-graduação por disciplinas (coursework)",
+    "modalidade": "Presencial (no exterior)",
+    "vagas": "Número de bolsas não divulgado",
+    "escolaridade": "Ensino médio concluído (graduação) ou graduação concluída (mestrado por disciplinas)",
+    "descricao": "A UNSW Sydney, uma das principais universidades da Austrália, recebe até 26/02/2027 pedidos de bolsa de quem vai começar graduação ou mestrado por disciplinas em tempo integral no Term 2 de 2027. A principal é a International Scientia Coursework Scholarship, que cobre a anuidade inteira ou paga AUD 20.000 por ano durante a duração mínima do curso. Brasileiros e estudantes de qualquer país podem concorrer, desde que tenham a carta de admissão até o prazo.",
+    "prerequisitos": "Ser estudante internacional, ingressar em tempo integral no Term 2 de 2027 em graduação ou pós-graduação por disciplinas (doutorado e mestrado de pesquisa ficam de fora) e ter oferta de admissão da UNSW até 26/02/2027; ofertas condicionais valem, exceto quando a pendência é de inglês ou do requisito Genuine Student. Seleção por mérito acadêmico, liderança, atividades extracurriculares e motivação. UNSW Online e UNSW Canberra não participam.",
+    "documentos": "Candidatura no portal de bolsas da UNSW, com comprovantes para cada critério de seleção. Respostas sem comprovação não são avaliadas.",
+    "abertura": "2026-12-01",
+    "encerramento": "2027-02-26T10:59",
+    "fluxoContinuo": false,
+    "taxa": "Não há taxa para pedir a bolsa; a candidatura ao curso segue as regras da UNSW",
+    "gratuidade": "Bolsa integral da anuidade ou AUD 20.000 por ano (International Scientia); também há AUD 5.000 da Business School e prêmios automáticos de AUD 10.000 ou 20% da anuidade. Moradia, passagem e manutenção não estão incluídas.",
+    "isencao": "Não se aplica.",
+    "certificacao": "Diploma de graduação ou mestrado da UNSW",
+    "linkEdital": "https://www.scholarships.unsw.edu.au/scholarships/id/2017/7431",
+    "linkInscricao": "https://www.scholarships.unsw.edu.au/scholarships/id/2017/7431",
+    "siteOficial": "https://www.scholarships.unsw.edu.au/unsw-scholarships-international-students-commencing-term-2-2027",
+    "fonte": "https://www.scholarships.unsw.edu.au/scholarships/id/2017/7431",
+    "fonteTipo": "oficial",
+    "verificado": true,
+    "verificadoEm": "2027-01-02",
+    "criadoEm": "2027-01-02",
+    "parceiro": false,
+    "paises": [
+      "AU"
+    ],
+    "seo": {
+      "titulo": "Bolsa UNSW 2027 na Austrália: anuidade integral (Term 2)"
+    }
   }
 ];
