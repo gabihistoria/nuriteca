@@ -645,11 +645,11 @@ window.SNAPSHOT = [
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "https://diario.defensoria.am.def.br/wp-content/uploads/2026/10/Edicao_2763-2026__publicada_em_30_outubro_de_2026.pdf",
     "linkInscricao": "https://www.concursosfcc.com.br/concursos/dpeam124/index.html",
-    "siteOficial": "",
-    "fonte": "https://diario.defensoria.am.def.br/wp-content/uploads/2026/10/Edicao_2763-2026__publicada_em_30_outubro_de_2026.pdf",
+    "siteOficial": "https://defensoria.am.def.br/2026/12/29/inscricoes-para-concurso-da-defensoria-publica-do-amazonas-seguem-ate-4-de-janeiro/",
+    "fonte": "https://defensoria.am.def.br/2026/12/29/inscricoes-para-concurso-da-defensoria-publica-do-amazonas-seguem-ate-4-de-janeiro/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-11-06",
     "seo": {
       "titulo": "Concurso DPE-AM 2026: vagas, salários e inscrições"
@@ -1013,17 +1013,17 @@ window.SNAPSHOT = [
     "abertura": "2026-11-12",
     "encerramento": "2027-01-04",
     "fluxoContinuo": false,
-    "taxa": "Informação não confirmada",
+    "taxa": "R$ 250,00, com pagamento até 06/01/2027",
     "gratuidade": "Taxa de inscrição",
     "isencao": "Informação não confirmada.",
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "https://cdn.cebraspe.org.br/concursos/SEAP_PE_26/arquivos/2327822CE642EE75B289D1FEF1BD0A9FCD699F971AC65A85CA07D3786DCF7AC4.pdf",
     "linkInscricao": "https://www.cebraspe.org.br/concursos/seap_pe_26",
     "siteOficial": "https://www.cebraspe.org.br/concursos/seap_pe_26",
-    "fonte": "https://www.cebraspe.org.br/concursos/seap_pe_26",
+    "fonte": "https://www.cebraspe.org.br/secretaria-de-administracao-penitenciaria-e-ressocializacao-de-pernambuco-divulga-concurso-publico-para-policial-penal/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-22",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-11-06",
     "seo": {
       "titulo": "Concurso Policial Penal PE 2026 (SEAP-PE): vagas e inscrições"
@@ -8755,7 +8755,7 @@ window.SNAPSHOT = [
     "fonte": "https://documento.vunesp.com.br/documento/stream/ODAxNjM0Mg%3d%3d",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-28",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-11-24",
     "parceiro": false,
     "seo": {
@@ -10162,7 +10162,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-11-26",
     "parceiro": false,
     "id": "kaust-fellowship-mestrado-doutorado-2027",
@@ -10484,7 +10484,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-11-27",
     "parceiro": false,
     "id": "cambridge-university-funding-2027",
@@ -12350,11 +12350,11 @@ window.SNAPSHOT = [
     "certificacao": "Não se aplica (concurso público)",
     "linkEdital": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
     "linkInscricao": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
-    "siteOficial": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
-    "fonte": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
+    "siteOficial": "https://defensoria.pb.def.br/inscricoes-para-concurso-da-defensoria-publica-da-paraiba-seguem-abertas-ate-4-de-janeiro/",
+    "fonte": "https://defensoria.pb.def.br/inscricoes-para-concurso-da-defensoria-publica-da-paraiba-seguem-abertas-ate-4-de-janeiro/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-02",
     "seo": {
       "titulo": "Concurso DPE-PB 2026: inscrições reabertas até 4/1"
@@ -12991,7 +12991,7 @@ window.SNAPSHOT = [
     "fonte": "https://concursos.furb.br/concurso/591-prefeitura-municipal-de-porto-belo-processo-seletivo-edital",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13061,7 +13061,7 @@ window.SNAPSHOT = [
     "fonte": "https://majorgercino.sc.gov.br/concurso/concurso-publicoedital-n-o-001-2026/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13446,7 +13446,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.veracruz.sp.gov.br/portal/editais/0/3/999",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-03",
     "parceiro": false,
     "seo": {
@@ -13908,7 +13908,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.floodriskmaster.org/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-04",
     "parceiro": false,
     "seo": {
@@ -13949,7 +13949,7 @@ window.SNAPSHOT = [
     "fonte": "https://www.groundwatermaster.eu/how-to-apply",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-04",
     "parceiro": false,
     "seo": {
@@ -14499,7 +14499,7 @@ window.SNAPSHOT = [
     "siteOficial": "",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14604,7 +14604,7 @@ window.SNAPSHOT = [
     "siteOficial": "https://belmonte.sc.gov.br/concurso/concurso-publico-no-004-2026/",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-22",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-07",
     "parceiro": false,
     "categoria": "concursos",
@@ -14620,7 +14620,7 @@ window.SNAPSHOT = [
     "area": "Administração, enfermagem, educação e saúde",
     "vagas": "2 efetivas + 1 temporária, com cadastro reserva",
     "escolaridade": "Fundamental, médio ou superior, conforme o cargo",
-    "descricao": "Dois editais da AMEOSC: concurso efetivo para cargos administrativos, de enfermagem e de educação (R$ 2.326,68 a R$ 5.937,60) e seleção da Saúde para agente comunitário de saúde (R$ 3.242,00) e fisioterapeuta (R$ 5.654,81, cadastro reserva). Prova prevista para 17/01/2027.",
+    "descricao": "Dois editais da AMEOSC: o 009/2026, de concurso efetivo, para cargos administrativos, de enfermagem e de educação (R$ 2.326,68 a R$ 5.937,60) e o 010/2026, seleção da Saúde, para agente comunitário de saúde (R$ 3.242,00) e fisioterapeuta (R$ 5.654,81, cadastro reserva). Prova prevista para 17/01/2027.",
     "abertura": "2026-12-02",
     "encerramento": "2027-01-04",
     "taxa": "De R$ 80 a R$ 150, conforme o edital e o nível",
@@ -18074,7 +18074,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18879,7 +18879,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-26",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -18949,7 +18949,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "categoria": "concursos",
@@ -19404,7 +19404,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-10",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -19425,7 +19425,7 @@ window.SNAPSHOT = [
     "area": "Engenharia, indústria e negócios",
     "vagas": "37 vagas de estágio listadas na página do programa (engenharia, manutenção, produção, design, florestal e outras áreas, em SC e SP)",
     "escolaridade": "Ensino superior em curso",
-    "descricao": "Nona edição do Geração D, com vagas em engenharia, produção, qualidade, química, design, negócios florestais, controladoria, jurídico, comunicação, trade marketing e outras áreas. Início previsto para março de 2027.",
+    "descricao": "Nona edição do Geração D, com vagas em engenharia, produção, qualidade, química, design, negócios florestais, controladoria, jurídico, comunicação, trade marketing e outras áreas. Início previsto para fevereiro ou março de 2027.",
     "prerequisitos": "Requisitos de curso e formatura conforme a vaga.",
     "abertura": "",
     "encerramento": "2027-01-04",
@@ -20603,7 +20603,7 @@ window.SNAPSHOT = [
     "siteOficial": "https://irapua.sp.gov.br/publicacoes/processo-seletivo-1490940521",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-15",
     "parceiro": false,
     "categoria": "concursos",
@@ -28749,7 +28749,7 @@ window.SNAPSHOT = [
     "siteOficial": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113837/prefeitura-de-dracena-abre-inscricoes-para-processos-seletivos-da-educacao",
     "fonteTipo": "oficial",
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-17",
     "parceiro": false,
     "categoria": "concursos",
@@ -28769,7 +28769,7 @@ window.SNAPSHOT = [
     "estado": "SP",
     "municipio": "Dracena",
     "vagas": "Cadastro reserva",
-    "descricao": "A Prefeitura de Dracena (SP) tem dois processos seletivos da Educação para cadastro reserva, com remuneração de até R$ 1.890,84 ou R$ 23,22 por hora-aula. O PS 002/2026 recebe inscrições até 29/12/2026 e o PS 003/2026 (aulas eventuais) até 05/01/2027, às 23h59.",
+    "descricao": "A Prefeitura de Dracena (SP) tem dois processos seletivos da Educação para cadastro reserva, com remuneração de até R$ 1.890,84 ou R$ 23,22 por hora-aula. O PS 003/2026, de aulas eventuais, recebe inscrições até 05/01/2027, às 23h59. O prazo do PS 002/2026 terminou em 29/12/2026.",
     "fonte": "https://www.dracena.sp.gov.br/portal/editais/3",
     "seo": {
       "titulo": "Dracena (SP): seleções da Educação para cadastro reserva"
@@ -30470,7 +30470,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-14",
     "parceiro": false,
     "modalidade": "Presencial",
@@ -31984,7 +31984,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-18",
     "parceiro": false,
     "categoria": "concursos",
@@ -32159,7 +32159,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-18",
     "parceiro": false,
     "categoria": "concursos",
@@ -33734,7 +33734,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-18",
     "parceiro": false,
     "categoria": "intercambio",
@@ -34378,7 +34378,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -35289,7 +35289,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "id": "residencia-hsfa-jacarei-sp-2027",
@@ -35324,7 +35324,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "id": "residencia-hospital-regional-sorocaba-2027",
@@ -38266,7 +38266,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-21",
     "parceiro": false,
     "id": "agsus-500-medicos-familia-2027",
@@ -41801,7 +41801,7 @@ window.SNAPSHOT = [
     "documentos": "Conforme o edital.",
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-23",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-23",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -42329,7 +42329,7 @@ window.SNAPSHOT = [
     "documentos": "Conforme o edital.",
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-23",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -42962,7 +42962,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-24",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-24",
     "parceiro": false,
     "categoria": "intercambio",
@@ -43594,7 +43594,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-24",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-24",
     "parceiro": false,
     "categoria": "concursos",
@@ -45198,7 +45198,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-25",
     "parceiro": false,
     "categoria": "concursos",
@@ -45270,7 +45270,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-25",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-25",
     "parceiro": false,
     "categoria": "concursos",
@@ -45306,7 +45306,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-25",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-25",
     "parceiro": false,
     "categoria": "concursos",
@@ -48197,7 +48197,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-30",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -48629,7 +48629,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-26",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-26",
     "parceiro": false,
     "fonteTipo": "oficial",
@@ -51562,7 +51562,7 @@ window.SNAPSHOT = [
   {
     "fluxoContinuo": false,
     "verificado": true,
-    "verificadoEm": "2026-12-31",
+    "verificadoEm": "2027-01-02",
     "criadoEm": "2026-12-31",
     "parceiro": false,
     "fonteTipo": "oficial",

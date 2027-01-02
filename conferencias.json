@@ -14,11 +14,6 @@
   "motivo": "a busca no site oficial não trouxe a página desta seleção",
   "vezes": 1
  },
- "agsus-500-medicos-familia-2027": {
-  "data": "2027-01-01",
-  "motivo": "a página da banca abriu sem os dados da seleção",
-  "vezes": 1
- },
  "alegre-es-cuidador-escolar-2026": {
   "data": "2026-12-23",
   "motivo": "página certa abriu, mas não mostra o prazo de inscrição",
@@ -33,11 +28,6 @@
   "data": "2026-12-27",
   "motivo": "site oficial não abriu",
   "vezes": 4
- },
- "anchieta-sc-seletivo-2026": {
-  "data": "2026-12-30",
-  "motivo": "O site da AMEOSC não abriu (erro no site); não deu para confirmar o prazo.",
-  "vezes": 1
  },
  "angical-do-piaui-seletivo-educacao-2026": {
   "data": "2026-12-30",
@@ -69,25 +59,25 @@
   "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
   "vezes": 1
  },
- "belmonte-sc-concurso-e-seletivo-2026": {
-  "data": "2026-12-30",
-  "motivo": "Os sites da AMEOSC e da Prefeitura de Belmonte não abriram (erro no site); não deu para confirmar o prazo.",
-  "vezes": 1
- },
  "camara-banabuiu-ce-concurso-2026": {
   "data": "2027-01-01",
   "motivo": "a busca no site oficial não trouxe a página desta seleção",
   "vezes": 1
  },
  "camara-caratinga-mg-contador-2026": {
-  "data": "2026-12-30",
-  "motivo": "O site do Instituto Consulplan não abriu (erro no site); não deu para confirmar.",
-  "vezes": 1
+  "data": "2027-01-02",
+  "motivo": "a busca não trouxe a página da banca com este concurso",
+  "vezes": 2
  },
  "camara-lajinha-mg-concurso-01-2026": {
   "data": "2026-12-28",
   "motivo": "a página da banca abriu sem a lista de concursos",
   "vezes": 4
+ },
+ "camara-paranagua-pr-concurso-2026": {
+  "data": "2027-01-02",
+  "motivo": "a página da banca não abriu",
+  "vezes": 1
  },
  "campus-france-etudes-en-france-2027-2028": {
   "data": "2026-12-30",
@@ -174,20 +164,10 @@
   "motivo": "site oficial não abriu",
   "vezes": 1
  },
- "dpe-am-concurso-2026": {
-  "data": "2027-01-01",
-  "motivo": "a banca lista o concurso como aberto, mas a página com o prazo não permite leitura automática",
-  "vezes": 1
- },
- "dpe-pb-concurso-servidores-reabertura-2026": {
-  "data": "2027-01-01",
-  "motivo": "a banca lista o concurso como aberto, mas a página com o prazo não permite leitura automática",
-  "vezes": 1
- },
  "eags-2028": {
-  "data": "2026-12-30",
-  "motivo": "A notícia da FAB e o portal de ingresso da EEAR não abriram (erro no site); não deu para confirmar o prazo de 05/01/2027.",
-  "vezes": 1
+  "data": "2027-01-02",
+  "motivo": "a notícia oficial da FAB não abriu",
+  "vezes": 2
  },
  "emilianopolis-sp-professores-enfermeiro-2027": {
   "data": "2026-12-30",
@@ -224,11 +204,6 @@
   "motivo": "não foi possível abrir a página oficial nem achá-la pela busca",
   "vezes": 1
  },
- "feas-curitiba-pss-04-05-2026": {
-  "data": "2027-01-01",
-  "motivo": "a busca no site oficial não trouxe a página desta seleção",
-  "vezes": 1
- },
  "febe-brusque-orientador-pedagogico-2027": {
   "data": "2026-12-31",
   "motivo": "a busca no site da instituição não achou o edital 67/2026",
@@ -252,11 +227,6 @@
  "gcm-charqueada-sp-concurso-2026": {
   "data": "2026-12-31",
   "motivo": "o site da banca não abriu",
-  "vezes": 1
- },
- "globe-erasmus-mundus-2027": {
-  "data": "2027-01-01",
-  "motivo": "a busca no site oficial não trouxe a página desta seleção",
   "vezes": 1
  },
  "guarapari-es-auxiliar-escolar-2026": {
@@ -285,9 +255,9 @@
   "vezes": 2
  },
  "iffar-professor-substituto-dez-2026": {
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "motivo": "a busca no site oficial não trouxe a página desta seleção",
-  "vezes": 2
+  "vezes": 3
  },
  "ifg-especializacao-telecomunicacoes-predios-inteligentes-048-2026": {
   "data": "2026-12-30",
@@ -325,9 +295,9 @@
   "vezes": 1
  },
  "ifsp-tae-concurso-2026": {
-  "data": "2026-12-30",
+  "data": "2027-01-02",
   "motivo": "o site do IFSP não abriu",
-  "vezes": 1
+  "vezes": 2
  },
  "imbuia-sc-concurso-2026": {
   "data": "2026-12-30",
@@ -363,11 +333,6 @@
   "data": "2026-12-29",
   "motivo": "a página oficial não pôde ser aberta nesta execução e a busca não a encontrou",
   "vezes": 2
- },
- "jandira-sp-concurso-2026": {
-  "data": "2026-12-30",
-  "motivo": "só o edital 01 foi confirmado até 04/01; faltam os editais 02 a 04",
-  "vezes": 1
  },
  "janduis-rn-assistencia-social-2026": {
   "data": "2026-12-24",
@@ -410,9 +375,9 @@
   "vezes": 1
  },
  "monte-alegre-do-sul-sp-selecao-professores-2027": {
-  "data": "2026-12-30",
-  "motivo": "A lista da Consulpam mostra o Edital 002/2026 (Magistério) de Monte Alegre do Sul com 'Inscrições Abertas', mas sem datas; a página do edital não pôde ser aberta. Não deu para confirmar o prazo de 05/01/2027.",
-  "vezes": 1
+  "data": "2027-01-02",
+  "motivo": "a notícia da prefeitura sobre a seleção saiu do ar",
+  "vezes": 2
  },
  "mucambo-ce-concurso-educacao-gcm-2026": {
   "data": "2026-12-28",
@@ -435,9 +400,9 @@
   "vezes": 2
  },
  "novo-sao-joaquim-mt-concurso-2026": {
-  "data": "2026-12-30",
-  "motivo": "A página do concurso na IBGP (concurso.jsp?cod=765) abriu sem conteúdo (cabeçalho de outro órgão, campos de datas e taxas vazios); não deu para confirmar o prazo.",
-  "vezes": 1
+  "data": "2027-01-02",
+  "motivo": "a página da banca abriu sem a lista de concursos",
+  "vezes": 2
  },
  "parai-rs-concurso-2026": {
   "data": "2026-12-23",
@@ -453,6 +418,11 @@
   "data": "2026-12-28",
   "motivo": "notícia da prefeitura fala em inscrições até 31/12, mas sem número do edital nem data confiável",
   "vezes": 3
+ },
+ "pinhais-pr-concurso-2026": {
+  "data": "2027-01-02",
+  "motivo": "a página da banca não abriu",
+  "vezes": 1
  },
  "porto-esperidiao-mt-concurso-2026": {
   "data": "2026-12-24",
@@ -478,6 +448,11 @@
   "data": "2026-12-26",
   "motivo": "não foi achada página oficial na busca",
   "vezes": 2
+ },
+ "rio-branco-mt-concurso-2026": {
+  "data": "2027-01-02",
+  "motivo": "a página da prefeitura sobre a suspensão não abriu",
+  "vezes": 1
  },
  "santana-da-vargem-mg-transporte-escolar-2027": {
   "data": "2027-01-01",
@@ -524,11 +499,6 @@
   "motivo": "site oficial não abriu",
   "vezes": 4
  },
- "seap-pe-policial-penal-2026": {
-  "data": "2026-12-30",
-  "motivo": "a página da banca abriu sem conteúdo",
-  "vezes": 1
- },
  "senac-cursos-ia-gratuitos-dez-2026": {
   "data": "2026-12-30",
   "motivo": "A plataforma Orango do Senac não abriu (erro no site); os cursos de IA aparecem na busca, mas não deu para confirmar gratuidade e oferta atual na página.",
@@ -549,9 +519,14 @@
   "motivo": "a página de processos seletivos da prefeitura não lista esta seleção",
   "vezes": 2
  },
- "sidrolandia-ms-seletivo-professores-2026": {
-  "data": "2027-01-01",
-  "motivo": "a busca no site oficial não trouxe a página desta seleção",
+ "sombrio-sc-educacao-2027": {
+  "data": "2027-01-02",
+  "motivo": "a busca no site da banca não trouxe a página desta seleção",
+  "vezes": 1
+ },
+ "sombrio-sc-saude-administracao-2027": {
+  "data": "2027-01-02",
+  "motivo": "a busca no site da banca não trouxe a página desta seleção",
   "vezes": 1
  },
  "sooretama-es-analista-ambiental-2026": {
@@ -585,9 +560,9 @@
   "vezes": 1
  },
  "uemasul-professor-substituto-dez-2026": {
-  "data": "2027-01-01",
-  "motivo": "a busca no site oficial não trouxe a página desta seleção",
-  "vezes": 2
+  "data": "2027-01-02",
+  "motivo": "a página de publicações abriu sem carregar a lista de editais",
+  "vezes": 3
  },
  "uemg-vestibular-2027": {
   "data": "2026-12-29",
@@ -615,14 +590,14 @@
   "vezes": 1
  },
  "ufla-concurso-professor-144-2026": {
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "motivo": "o site da UFLA não respondeu",
-  "vezes": 1
+  "vezes": 2
  },
  "ufopa-substitutos-sinais-dez-2026": {
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "motivo": "a busca no site oficial não trouxe a página desta seleção",
-  "vezes": 2
+  "vezes": 3
  },
  "ufpa-arquitetura-urbanismo-servidores-2027": {
   "data": "2026-12-28",
@@ -779,11 +754,6 @@
   "motivo": "a busca no site oficial não trouxe a página desta seleção",
   "vezes": 3
  },
- "ufvjm-vagas-remanescentes-2027-1": {
-  "data": "2026-12-30",
-  "motivo": "A página do Edital 47/2026 abriu, mas só mostra publicação (04/12), retificação do cronograma (11/12) e início das inscrições (21/12), sem data final; o PDF não pôde ser aberto. Não deu para confirmar o prazo de 04/01/2027.",
-  "vezes": 1
- },
  "uiramuta-rr-educacao-337-vagas-2027": {
   "data": "2026-12-30",
   "motivo": "a busca só achou a seleção de 2025",
@@ -830,8 +800,8 @@
   "vezes": 2
  },
  "vsi-protair-salvador-bahia-2027": {
-  "data": "2026-12-30",
-  "motivo": "A página da missão de Salvador no France Volontaires não apareceu na busca e o link da ficha não pôde ser aberto; só a missão de Millau foi confirmada (prazo 05/01/2027).",
-  "vezes": 1
+  "data": "2027-01-02",
+  "motivo": "a vaga de Salvador não apareceu no site oficial; só a de Millau foi confirmada",
+  "vezes": 2
  }
 }
